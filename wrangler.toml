@@ -1,0 +1,21 @@
+# Cloudflare Pages + Functions configuration
+# Docs: https://developers.cloudflare.com/pages/functions/wrangler-configuration/
+
+name = "sail-academy-pare"
+compatibility_date = "2026-12-01"
+pages_build_output_dir = "dist"
+
+# [GANTI] Buat database D1 lalu ganti database_id di bawah:
+#   npx wrangler d1 create sail-academy-db
+[[d1_databases]]
+binding = "DB"
+database_name = "sail-academy-db"
+database_id = "GANTI_DENGAN_DATABASE_ID_DARI_WRANGLER"
+
+# [GANTI] Samakan dengan domain produksi (tanpa garis miring di akhir)
+[vars]
+SITE_URL = "https://sailacademypare.com"
+
+# Secrets (jangan ditulis di file ini):
+#   npx wrangler pages secret put ADMIN_PASSWORD --project-name sail-academy-pare
+#   npx wrangler pages secret put SESSION_SECRET --project-name sail-academy-pare

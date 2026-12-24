@@ -1,0 +1,245 @@
+/* Sail Academy Pare — main interactions (no dependencies) */
+(function () {
+  "use strict";
+
+  var $ = function (s, r) { return (r || document).querySelector(s); };
+  var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
+
+  /* ---------- Header shadow on scroll ---------- */
+  var header = $("#site-header");
+  if (header) {
+    var onScroll = function () {
+      header.classList.toggle("is-scrolled", window.scrollY > 8);
+    };
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+  }
+
+  /* ---------- Mobile navigation ---------- */
+  var toggle = $(".nav-toggle");
+  var nav = $("#primary-nav");
+  if (toggle && nav) {
+    var setNav = function (open) {
+      nav.classList.toggle("is-open", open);
+      document.body.classList.toggle("nav-open", open);
+      toggle.setAttribute("aria-expanded", open ? "true" : "false");
+      toggle.setAttribute("aria-label", open ? "Tutup menu navigasi" : "Buka menu navigasi");
+    };
+    toggle.addEventListener("click", function () {
+      setNav(!nav.classList.contains("is-open"));
+    });
+    $$("a", nav).forEach(function (a) {
+      a.addEventListener("click", function () { setNav(false); });
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && nav.classList.contains("is-open")) {
+        setNav(false);
+        toggle.focus();
+      }
+    });
+    window.addEventListener("resize", function () {
+      if (window.innerWidth > 900) setNav(false);
+    });
+  }
+
+  /* ---------- Footer year ---------- */
+  $$("[data-year]").forEach(function (el) {
+    el.textContent = String(new Date().getFullYear());
+  });
+
+  /* ---------- Attribution (UTM / click ids) stored for the session ---------- */
+  var ATTR_KEY = "sail_attr";
+  var TRACK_KEYS = ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term", "gclid", "fbclid", "ttclid"];
+  function readAttr() {
+    try {
+      return JSON.parse(sessionStorage.getItem(ATTR_KEY) || "null") || {};
+    } catch (e) {
+      return {};
+    }
+  }
+  function captureAttribution() {
+    var params = new URLSearchParams(window.location.search);
+    var attr = {};
+    var has = false;
+    TRACK_KEYS.forEach(function (k) {
+      var v = params.get(k);
+      if (v) {
+        attr[k] = String(v).slice(0, 180);
+        has = true;
+      }
+    });
+    var stored = readAttr();
+    if (has) {
+      attr.referrer = document.referrer || stored.referrer || "";
+      attr.landing_page = window.location.pathname + window.location.search;
+      try { sessionStorage.setItem(ATTR_KEY, JSON.stringify(attr)); } catch (e) {}
+      return attr;
+    }
+    if (stored && Object.keys(stored).length) return stored;
+    attr.referrer = document.referrer || "";
+    attr.landing_page = window.location.pathname + window.location.search;
+    try { sessionStorage.setItem(ATTR_KEY, JSON.stringify(attr)); } catch (e) {}
+    return attr;
+  }
+  var attribution = captureAttribution();
+
+  /* ---------- Track WhatsApp clicks (pixels only fire if loaded) ---------- */
+  document.addEventListener("click", function (e) {
+    var link = e.target.closest ? e.target.closest('[data-track="whatsapp"]') : null;
+    if (!link) return;
+    if (typeof window.sailTrack === "function") {
+      window.sailTrack("whatsapp_click", { location: link.getAttribute("data-track-location") || "unknown" });
+    }
+  });
+
+  /* ---------- Registration form ---------- */
+  var form = $("#registration-form");
+  if (form) {
+    var programSelect = form.querySelector('[name="program"]');
+    var preset = new URLSearchParams(window.location.search).get("program");
+    if (preset && programSelect) {
+      var exists = Array.prototype.some.call(programSelect.options, function (o) { return o.value === preset; });
+      if (exists) programSelect.value = preset;
+    }
+
+    var setError = function (name, msg) {
+      var input = form.querySelector('[name="' + name + '"]');
+      if (!input) return;
+      var field = input.closest(".field");
+      if (!field) return;
+      field.classList.toggle("has-error", Boolean(msg));
+      var err = field.querySelector(".error-msg");
+      if (err) err.textContent = msg || "";
+      if (msg) input.setAttribute("aria-invalid", "true");
+      else input.removeAttribute("aria-invalid");
+    };
+
+    var normalizePhone = function (raw) {
+      var digits = String(raw || "").replace(/[^\d]/g, "");
+      if (digits.indexOf("0") === 0) digits = "62" + digits.slice(1);
+      else if (digits.indexOf("8") === 0) digits = "62" + digits;
+      return digits;
+    };
+
+    $$("input, select, textarea", form).forEach(function (el) {
+      el.addEventListener("input", function () {
+        var field = el.closest(".field");
+        if (field && field.classList.contains("has-error")) setError(el.name, "");
+      });
+    });
+
+    var statusBox = $("#form-status");
+    var submitBtn = form.querySelector('[type="submit"]');
+    var submitLabel = submitBtn ? submitBtn.innerHTML : "";
+
+    var showStatus = function (type, html) {
+      if (!statusBox) return;
+      statusBox.className = "form-status is-" + type;
+      statusBox.innerHTML = html;
+    };
+
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+
+      var name = form.elements["name"].value.trim();
+      var waRaw = form.elements["whatsapp"].value.trim();
+      var wa = normalizePhone(waRaw);
+      var email = form.elements["email"].value.trim();
+      var program = form.elements["program"].value;
+      var message = form.elements["message"].value.trim();
+      var consent = form.elements["consent"].checked;
+      var honey = form.elements["website"] ? form.elements["website"].value : "";
+
+      var valid = true;
+      if (name.length < 2) { setError("name", "Nama minimal 2 karakter."); valid = false; }
+      if (wa.length < 10 || wa.length > 15) { setError("whatsapp", "Nomor WhatsApp tidak valid. Contoh: 0812 3456 7890."); valid = false; }
+      if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { setError("email", "Format email belum benar."); valid = false; }
+      if (!program) { setError("program", "Pilih program yang diminati."); valid = false; }
+      if (message.length > 1000) { setError("message", "Pesan maksimal 1000 karakter."); valid = false; }
+      if (!consent) { setError("consent", "Centang persetujuan agar kami bisa menghubungi kamu."); valid = false; }
+
+      if (!valid) {
+        var firstErr = form.querySelector(".has-error input, .has-error select, .has-error textarea");
+        if (firstErr) firstErr.focus();
+        return;
+      }
+
+      var payload = {
+        name: name,
+        whatsapp: wa,
+        email: email || "",
+        program: program,
+        message: message,
+        consent: true,
+        website: honey,
+        attribution: attribution
+      };
+
+      if (submitBtn) {
+        submitBtn.disabled = true;
+        submitBtn.textContent = "Mengirim…";
+      }
+      if (statusBox) statusBox.className = "form-status";
+
+      fetch("/api/registrations", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload)
+      })
+        .then(function (res) {
+          return res.json().catch(function () { return {}; }).then(function (data) {
+            return { ok: res.ok, status: res.status, data: data };
+          });
+        })
+        .then(function (r) {
+          if (!r.ok) {
+            var msg = (r.data && r.data.error) || "Pendaftaran belum bisa diproses. Silakan coba lagi atau hubungi admin via WhatsApp.";
+            showStatus("error", escapeText(msg) + ' <a href="' + waFallback() + '" target="_blank" rel="noopener">Chat WhatsApp admin</a>');
+            return;
+          }
+          var safeName = escapeText(name);
+          showStatus(
+            "success",
+            "<strong>Terima kasih, " + safeName + "!</strong> Pendaftaranmu sudah kami terima. Admin akan menghubungi via WhatsApp dalam 1×24 jam kerja. " +
+              'Kamu juga bisa langsung <a href="' + waFallback(name) + '" target="_blank" rel="noopener" data-track="whatsapp" data-track-location="form_success">chat admin sekarang</a>.'
+          );
+          form.reset();
+          if (typeof window.sailTrack === "function") {
+            window.sailTrack("lead", { program: program });
+          }
+          if (statusBox && statusBox.scrollIntoView) statusBox.scrollIntoView({ behavior: "smooth", block: "center" });
+        })
+        .catch(function () {
+          showStatus("error", 'Koneksi sedang bermasalah. Silakan coba lagi atau <a href="' + waFallback() + '" target="_blank" rel="noopener">hubungi admin via WhatsApp</a>.');
+        })
+        .then(function () {
+          if (submitBtn) {
+            submitBtn.disabled = false;
+            submitBtn.innerHTML = submitLabel;
+          }
+        });
+    });
+
+    function escapeText(s) {
+      return String(s).replace(/[&<>"']/g, function (c) {
+        return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+      });
+    }
+    function waFallback(name) {
+      var wa = $(".wa-float");
+      var base = wa ? wa.getAttribute("href") : "https://wa.me/";
+      if (!name) return base;
+      var url = new URL(base);
+      url.searchParams.set("text", "Halo Sail Academy Pare, saya " + name + " sudah mengisi formulir pendaftaran dan ingin konfirmasi.");
+      return url.toString();
+    }
+  }
+
+  /* ---------- Consent preferences reset ---------- */
+  $$("[data-consent-reset]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      try { localStorage.removeItem("sail_consent"); } catch (e) {}
+      window.location.reload();
+    });
+  });
+})();
