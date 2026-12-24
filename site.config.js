@@ -17,11 +17,13 @@ module.exports = {
   organizerNote: "SAIL Academy Pare adalah unit program LKP English Booster.",
   parentName: "English Booster Pare",
   parentUrl: "https://kampunginggrisbooster.com",
+  descriptor: "Sekolah Hospitality & Kapal Pesiar",
+  expansion: "School of Accommodation, Interview, and Language",
   tagline: "Siap Interview Kapal Pesiar",
   locale: "id_ID",
   language: "id",
   description:
-    "School of Accommodation, Interview, and Language di Kampung Inggris Pare, Kediri. Program 12 minggu jalur F&B Service dan Housekeeping, maksimal 12 peserta, praktik departemen, Marlins, dan mock interview. Bukan sekadar bisa bahasa Inggris. Siap dinilai agen.",
+    "SAIL Academy Pare adalah Sekolah Hospitality & Kapal Pesiar di Kampung Inggris Pare, Kediri. Program 12 minggu jalur F&B Service dan Housekeeping, maksimal 12 peserta, praktik departemen, Marlins, dan mock interview. Siap Interview Kapal Pesiar.",
 
   contact: {
     // [GANTI] Nomor WhatsApp format internasional tanpa + atau spasi, contoh: 6281234567890

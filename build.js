@@ -124,9 +124,9 @@ function homePage() {
   const body = `<section class="hero">
   <div class="container hero-grid">
     <div class="hero-copy">
-      <p class="eyebrow">SAIL Academy Pare · Kampung Inggris Pare</p>
+      <p class="eyebrow">SAIL Academy Pare — Sekolah Hospitality &amp; Kapal Pesiar</p>
       <h1>Siap Interview Kapal Pesiar</h1>
-      <p class="hero-lead">Bukan sekadar bisa bahasa Inggris. Siap dinilai agen. Program 12 minggu jalur F&amp;B Service atau Housekeeping, maksimal 12 peserta, di Kampung Inggris Pare.</p>
+      <p class="hero-lead">Sekolah hospitality dan kapal pesiar di Kampung Inggris Pare. Bukan sekadar bisa bahasa Inggris—siap dinilai agen melalui program 12 minggu jalur F&amp;B Service atau Housekeeping, maksimal 12 peserta.</p>
       <div class="hero-actions">
         <a class="btn btn-primary btn-lg" href="/pendaftaran/">Cek Kelayakan 1 Menit ${icon("arrowRight")}</a>
         <a class="btn btn-outline-light btn-lg" href="/program/">Lihat Program ${icon("arrowRight")}</a>
@@ -262,9 +262,9 @@ ${chrome.ctaBand({
 })}`;
 
   return chrome.layout({
-    title: "Siap Interview Kapal Pesiar | SAIL Academy Pare",
+    title: "SAIL Academy Pare — Sekolah Hospitality & Kapal Pesiar",
     description:
-      "Program 12 minggu jalur F&B Service dan Housekeeping di Pare, maks. 12 peserta. Harga pilot Rp9.990.000 bertahap.",
+      "SAIL Academy Pare, Sekolah Hospitality & Kapal Pesiar di Pare. Program 12 minggu F&B Service/Housekeeping, maks. 12 peserta, siap interview kapal pesiar.",
     path: "/",
     active: "home",
     jsonLd: [schema.organization(), schema.website(), schema.faqPage(homeFaq)],
@@ -569,15 +569,15 @@ function tentangPage() {
   const body = `${pageHero({
     crumbs,
     eyebrow: "Tentang kami",
-    h1: "Program Hospitality &amp; Kapal Pesiar di Kampung Inggris Pare",
-    lead: "SAIL Academy Pare membantu pemula menyiapkan keterampilan hospitality, bahasa Inggris layanan tamu, dan kesiapan interview untuk hotel dan kapal pesiar.",
+    h1: "SAIL Academy Pare — Sekolah Hospitality &amp; Kapal Pesiar",
+    lead: "SAIL Academy Pare adalah Sekolah Hospitality & Kapal Pesiar di Kampung Inggris Pare yang membantu pemula menyiapkan keterampilan hospitality, bahasa Inggris layanan tamu, dan kesiapan interview untuk hotel dan kapal pesiar.",
   })}
 <section class="section section-white">
   <div class="container about-grid">
     <div class="prose">
       <h2>Berawal dari satu pertanyaan sederhana</h2>
       <p>Banyak orang di sekitar Pare dan daerah lain ingin bekerja di kapal pesiar atau hotel, tetapi belum tahu harus mulai dari mana. Informasi berserakan, biaya tidak jelas, dan masih ada saja yang tertipu janji “dijamin berangkat”.</p>
-      <p>SAIL Academy Pare — School of Accommodation, Interview, and Language — menjawabnya dengan satu program utama yang fokus: 12 minggu, maksimal 12 peserta, jalur F&amp;B Service atau Housekeeping.</p>
+      <p>SAIL adalah singkatan dari <strong>School of Accommodation, Interview, and Language</strong>. Program utamanya fokus pada satu jalur persiapan: 12 minggu, maksimal 12 peserta, jalur F&amp;B Service atau Housekeeping.</p>
       <h2>Sebagai lembaga baru, kami memilih transparan</h2>
       <p>Kami tidak mengklaim alumni, mitra hotel, atau jalur agen yang belum tertulis. OJT dan interview mengikuti ketersediaan, penilaian peserta, dan kesepakatan resmi.</p>
       <p>Yang bisa ditunjukkan sekarang adalah kurikulum, penilaian akhir kelas, rincian biaya, dan batasan program. Itu yang kami tulis di situs ini.</p>
@@ -615,9 +615,9 @@ function tentangPage() {
 ${chrome.ctaBand({ title: "Ingin melihat langsung suasana belajar?", text: "Silakan datang ke lokasi kami di Kampung Inggris Pare, atau hubungi admin untuk membuat janji terlebih dahulu.", waMsg: "Halo SAIL Academy Pare, saya ingin berkunjung ke lokasi." })}`;
 
   return chrome.layout({
-    title: "Tentang SAIL Academy Pare | Hospitality & Kapal Pesiar",
+    title: "Tentang SAIL — Sekolah Hospitality & Kapal Pesiar",
     description:
-      "Kenali SAIL Academy Pare di Kampung Inggris, Pare, Kediri: cara mengajar, prinsip, program hospitality, dan paket kegiatan untuk sekolah.",
+      "Kenali SAIL Academy Pare, Sekolah Hospitality & Kapal Pesiar di Kampung Inggris Pare: kepanjangan SAIL, cara mengajar, prinsip, program, dan paket sekolah.",
     path: "/tentang/",
     active: "tentang",
     jsonLd: [schema.organization(), schema.breadcrumb(crumbs)],

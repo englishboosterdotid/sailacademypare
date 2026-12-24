@@ -2560,3 +2560,13 @@ a{color:var(--ink-800)} a:hover{color:var(--red-700)}
   .site-footer{padding-bottom:calc(var(--float-size) + var(--float-edge) + env(safe-area-inset-bottom,0px) + 20px)}
 }
 @media print{.wa-float,.back-to-top{display:none!important}}
+
+/* Identitas SAIL: descriptor selalu dekat logo */
+.brand-text{min-width:0}
+.brand-text strong{white-space:nowrap}
+.brand-text .brand-descriptor{font-size:.58rem;font-weight:750;letter-spacing:.055em;line-height:1.25;text-transform:none;white-space:nowrap;margin-top:3px}
+.brand-light .brand-text .brand-descriptor{color:rgba(255,255,255,.78)}
+.footer-expansion{font-size:.76rem;line-height:1.5;color:rgba(255,255,255,.58);margin:.75rem 0 0}
+@media(max-width:1180px){.brand-text .brand-descriptor{font-size:.54rem}}
+@media(max-width:640px){.brand{gap:.45rem}.brand .logo-mark{width:36px;height:36px}.brand-text strong{font-size:.98rem}.brand-text .brand-descriptor{font-size:.52rem;letter-spacing:.025em}}
+@media(max-width:380px){.brand-text .brand-descriptor{white-space:normal;max-width:11.5rem}}
