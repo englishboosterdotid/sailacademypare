@@ -1268,6 +1268,7 @@ function build() {
   copyDir(path.join(ROOT, "src", "styles"), path.join(DIST, "styles"));
   copyDir(path.join(ROOT, "src", "scripts"), path.join(DIST, "scripts"));
   copyDir(path.join(ROOT, "src", "assets"), path.join(DIST, "assets"));
+  copyDir(path.join(ROOT, "src", "downloads"), path.join(DIST, "downloads"));
   copyDir(path.join(ROOT, "src", "admin"), path.join(DIST, "admin"));
 
   // pages

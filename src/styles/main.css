@@ -10,8 +10,8 @@
   --ink-800: #0f2438;
   --ink-700: #16344e;
   --ink-600: #234a6b;
-  --teal-700: #a50d26;
-  --teal-600: #c8102e;
+  --teal-700: #B81521;
+  --teal-600: #E5212D;
   --teal-100: #fbe9ec;
   --gold-600: #b77a17;
   --gold-500: #d99a2b;
@@ -2336,9 +2336,9 @@ strong {
 
 /* SAIL Academy Pare — palet navy/merah, emas detail kecil, hijau khusus WhatsApp */
 :root{
-  --ink-950:#07182d;--ink-900:#0b2341;--ink-800:#102a43;--ink-700:#173a5e;--ink-600:#244e78;
-  --teal-700:#0b2341;--teal-600:#173a5e;--teal-100:#e8edf3;
-  --red-700:#a50d26;--red-600:#c8102e;--red-100:#fbe9ed;
+  --ink-950:#07182d;--ink-900:#0F1F43;--ink-800:#102a43;--ink-700:#173a5e;--ink-600:#244e78;
+  --teal-700:#0F1F43;--teal-600:#173a5e;--teal-100:#e8edf3;
+  --red-700:#B81521;--red-600:#E5212D;--red-100:#fbe9ed;
   --gold-600:#8f6b1f;--gold-500:#c9a227;--gold-400:#e6c26a;--gold-100:#f7efda;
   --wa-600:#0b6e36;--wa-500:#0e8544;
   --paper:#f7f5f0;--paper-2:#efeae0;--paper-3:#fffdf8;--line:#ddd8cc;--line-strong:#c9c0ae;
