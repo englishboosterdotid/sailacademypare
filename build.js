@@ -444,6 +444,7 @@ ${chrome.ctaBand({
     path,
     active: "program",
     image: p.image,
+    imageAlt: p.imageAlt,
     jsonLd: [schema.organization(), schema.course(p, path), schema.breadcrumb(crumbs), schema.faqPage(p.faq)],
     body,
   });
@@ -797,7 +798,7 @@ const schoolPackages = [
   {
     id: "hospitality-english-camp",
     image: "fb-service",
-    imageAlt: "Praktik F&B Service dan table setup",
+    imageAlt: "Peserta pelatihan Indonesia mempraktikkan table setup dan tray service di restoran hotel",
     name: "Hospitality English Camp",
     duration: "5 hari",
     minimum: 25,
@@ -811,7 +812,7 @@ const schoolPackages = [
   {
     id: "career-day",
     image: "simulasi-interview",
-    imageAlt: "Simulasi interview hospitality untuk siswa",
+    imageAlt: "Siswa Indonesia berlatih menjawab pertanyaan interview hospitality dalam bahasa Inggris",
     name: "Career Day di Sekolah",
     duration: "Setengah hari",
     minimum: 50,
@@ -859,7 +860,7 @@ function paketSekolahPage() {
         <a class="btn btn-outline-light btn-lg" href="#kalkulator">Hitung Estimasi</a>
       </div>
     </div>
-    <img class="feature-photo" src="/assets/paket-sekolah.webp" alt="Siswa Indonesia belajar table manner dalam rombongan sekolah" width="1280" height="720" fetchpriority="high" decoding="async">
+    <img class="feature-photo" src="/assets/paket-sekolah.webp" alt="Rombongan siswa Indonesia belajar table manner bersama instruktur hospitality" width="1280" height="720" fetchpriority="high" decoding="async">
   </div>
 </section>
 
@@ -878,8 +879,8 @@ function paketSekolahPage() {
       <h2>Rundown satu hari, 08.00–13.00</h2>
       <p class="lead" style="color:var(--muted)">Format ini paling sederhana untuk kunjungan industri SMK Perhotelan, Kuliner, Usaha Layanan Wisata, dan SMA.</p>
       <div class="photo-grid">
-        <img class="feature-photo" src="/assets/fb-service.webp" alt="Praktik F&B Service dan table setup" width="1280" height="720" loading="lazy" decoding="async">
-        <img class="feature-photo" src="/assets/housekeeping.webp" alt="Praktik housekeeping merapikan kamar hotel" width="1280" height="720" loading="lazy" decoding="async">
+        <img class="feature-photo" src="/assets/fb-service.webp" alt="Peserta pelatihan Indonesia mempraktikkan table setup dan tray service di restoran hotel" width="1280" height="720" loading="lazy" decoding="async">
+        <img class="feature-photo" src="/assets/housekeeping.webp" alt="Peserta pelatihan Indonesia merapikan tempat tidur dan memeriksa kamar hotel" width="1280" height="720" loading="lazy" decoding="async">
       </div>
     </div>
     <div>
@@ -965,6 +966,7 @@ ${chrome.ctaBand({ title: "Mau kami hitungkan untuk sekolahmu?", text: "Kirim na
     path: "/paket-sekolah/",
     active: "sekolah",
     image: "/assets/paket-sekolah.webp",
+    imageAlt: "Rombongan siswa Indonesia belajar table manner bersama instruktur hospitality",
     jsonLd: [schema.organization(), schema.breadcrumb(crumbs), schema.schoolPackages(schoolPackages, "/paket-sekolah/"), schema.faqPage(schoolFaq)],
     body,
   });

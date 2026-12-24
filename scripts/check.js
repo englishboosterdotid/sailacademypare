@@ -51,6 +51,17 @@ for (const file of htmlFiles) {
   if (!canonical && !is404) errors.push(`${rel}: missing canonical`);
   if (h1s !== 1) errors.push(`${rel}: expected exactly 1 <h1>, found ${h1s}`);
 
+  // Informative public images and social previews need descriptive alt text.
+  for (const m of html.matchAll(/<img\b[^>]*>/gi)) {
+    const tag = m[0];
+    const alt = (tag.match(/\balt="([^"]*)"/i) || [])[1];
+    if (alt == null || !alt.trim()) errors.push(`${rel}: public <img> missing descriptive alt: ${tag.slice(0, 140)}`);
+  }
+  for (const property of ["og:image:alt", "twitter:image:alt"]) {
+    const pattern = new RegExp(`<meta (?:property|name)="${property}" content="([^"]+)"`, "i");
+    if (!pattern.test(html)) errors.push(`${rel}: missing ${property}`);
+  }
+
   // JSON-LD validity
   for (const m of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) {
     try {

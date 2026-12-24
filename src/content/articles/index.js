@@ -14,13 +14,13 @@ const raw = [
 // Thumbnail per artikel: foto relevan, bukan ikon generik.
 const THUMBS = {
   "cara-jadi-crew-kapal-pesiar": ["hero-kapal-pesiar", "Peserta pelatihan hospitality Indonesia di dek kapal pesiar"],
-  "syarat-kerja-di-kapal-pesiar": ["simulasi-interview", "Simulasi interview hospitality dalam bahasa Inggris"],
-  "gaji-crew-kapal-pesiar": ["layanan-tamu", "Staf hospitality Indonesia melayani tamu hotel"],
-  "posisi-di-kapal-pesiar": ["fb-service", "Praktik F&B Service dan table setup di restoran hotel"],
-  "tips-lolos-interview-kapal-pesiar": ["simulasi-interview", "Latihan menjawab pertanyaan interview kapal pesiar"],
+  "syarat-kerja-di-kapal-pesiar": ["simulasi-interview", "Peserta Indonesia mengikuti simulasi interview hospitality dalam bahasa Inggris"],
+  "gaji-crew-kapal-pesiar": ["layanan-tamu", "Staf hospitality Indonesia melayani tamu di area restoran hotel"],
+  "posisi-di-kapal-pesiar": ["fb-service", "Peserta pelatihan Indonesia mempraktikkan table setup dan tray service di restoran hotel"],
+  "tips-lolos-interview-kapal-pesiar": ["simulasi-interview", "Peserta Indonesia berlatih menjawab pertanyaan interview hospitality dalam bahasa Inggris"],
   "prospek-kerja-perhotelan": ["front-office", "Staf front office Indonesia menyambut tamu hotel"],
-  "biaya-hidup-di-kampung-inggris-pare": ["kelas-english", "Kelas bahasa Inggris hospitality untuk peserta Indonesia"],
-  "memilih-lembaga-kursus-kapal-pesiar": ["housekeeping", "Praktik housekeeping merapikan kamar hotel"],
+  "biaya-hidup-di-kampung-inggris-pare": ["kelas-english", "Peserta Indonesia mengikuti kelas bahasa Inggris untuk layanan hospitality"],
+  "memilih-lembaga-kursus-kapal-pesiar": ["housekeeping", "Peserta pelatihan Indonesia merapikan tempat tidur dan memeriksa kamar hotel"],
 };
 
 const articles = raw

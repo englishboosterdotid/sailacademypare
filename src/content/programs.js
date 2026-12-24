@@ -161,7 +161,7 @@ const programs = [
     "workload": "PT240H",
     "image": "/assets/fb-service.webp",
     "thumb": "/assets/fb-service-thumb.webp",
-    "imageAlt": "Peserta pelatihan Indonesia praktik table setup dan tray service di restoran hotel",
+    "imageAlt": "Peserta pelatihan Indonesia mempraktikkan table setup dan tray service di restoran hotel",
     "facts": [
       {
         "icon": "clock",
@@ -288,7 +288,7 @@ const programs = [
     "workload": "PT240H",
     "image": "/assets/housekeeping.webp",
     "thumb": "/assets/housekeeping-thumb.webp",
-    "imageAlt": "Peserta pelatihan Indonesia praktik merapikan tempat tidur dan memeriksa kamar hotel",
+    "imageAlt": "Peserta pelatihan Indonesia merapikan tempat tidur dan memeriksa kamar hotel",
     "facts": [
       {
         "icon": "clock",
