@@ -2575,8 +2575,8 @@ a{color:var(--ink-800)} a:hover{color:var(--red-700)}
 .team-intro { max-width: 640px; margin: 0 auto 1.75rem; text-align: center; color: var(--muted); line-height: 1.65; }
 .team-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
 .team-card { background: var(--white); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; border-top: 3px solid #E5212D; }
-.team-card img { width: 100%; aspect-ratio: 4 / 3.4; object-fit: cover; object-position: top center; display: block; }
+.team-card img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center; display: block; }
 .team-card h3 { font-size: 1.05rem; margin: 1rem 1.2rem 0.15rem; color: #0F1F43; }
 .team-card .team-role { margin: 0 1.2rem 0.6rem; font-size: 0.82rem; font-weight: 700; color: #E5212D; }
 .team-card p { margin: 0 1.2rem 1.2rem; font-size: 0.88rem; line-height: 1.6; color: var(--muted); }
-@media (max-width: 860px) { .team-grid { grid-template-columns: 1fr; } .team-card img { aspect-ratio: 16 / 10; } }
+@media (max-width: 860px) { .team-grid { grid-template-columns: 1fr; } .team-card img { aspect-ratio: 4 / 5; } }

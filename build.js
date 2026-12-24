@@ -85,7 +85,7 @@ const homeFaq = [
   },
   {
     q: "Berapa biaya kursusnya?",
-    a: "Program utama 12 minggu biaya program Rp9.990.000, dibayar bertahap: deposit Rp1.000.000 setelah lolos konsultasi dan tes speaking, Rp4.500.000 sebelum kelas, Rp4.490.000 sebelum OJT. Camp selama program offline di Pare sudah termasuk. Makan peserta individu hanya by request dengan biaya dan ketentuan yang dikonfirmasi tertulis; dokumen pelaut, medikal, dan visa belum termasuk.",
+    a: "Program utama 12 minggu biaya program Rp9.990.000, dibayar bertahap: deposit Rp1.000.000 setelah lolos konsultasi dan tes speaking, Rp4.500.000 sebelum kelas, Rp4.490.000 sebelum OJT. Camp selama program offline di Pare sudah termasuk. Makan peserta individu bisa ditambah bila diminta, dengan biaya dan ketentuan yang dikonfirmasi tertulis; dokumen pelaut, medikal, dan visa belum termasuk.",
   },
   {
     q: "Apakah harus sudah bisa bahasa Inggris?",
@@ -98,6 +98,10 @@ const homeFaq = [
   {
     q: "Bagaimana cara mendaftar?",
     a: "Mulai dari Cek Kelayakan 1 Menit, lanjut konsultasi WhatsApp, tes speaking singkat, lalu pendaftaran bila programnya cocok.",
+  },
+  {
+    q: "Harus langsung bayar saat konsultasi?",
+    a: "Tidak. Cek kelayakan, konsultasi WhatsApp, dan tes speaking singkat belum berbayar. Deposit Rp1.000.000 baru dibayar setelah kamu lolos konsultasi dan tes speaking, lalu memutuskan mendaftar.",
   },
 ];
 
@@ -116,9 +120,9 @@ function homePage() {
   const latest = articles.slice(0, 3);
   const trust = [
     { label: "Program utama", title: "12 minggu, maks. 12 peserta", desc: "Jalur F&B Service atau Housekeeping di Kampung Inggris Pare." },
-    { label: "Penilaian akhir", title: "Praktik, Marlins, mock interview", desc: "Lulus gate kelas sebelum lanjut OJT hotel." },
+    { label: "Penilaian akhir", title: "Praktik, Marlins, mock interview", desc: "Lulus penilaian akhir dulu, baru lanjut OJT hotel sesuai kesepakatan tertulis." },
     { label: "Untuk sekolah", title: "Hotel Experience Day", desc: "Table manner, hotel tour, dan English for guest service untuk rombongan siswa." },
-    { label: "Lokasi", title: "Pare, Kabupaten Kediri", desc: "Suasana belajar yang mendukung latihan bahasa Inggris setiap hari." },
+    { label: "Lokasi", title: "Pare, Kabupaten Kediri", desc: "Di kawasan kursus bahasa Inggris Pare, Kediri. Camp peserta sudah termasuk." },
   ];
 
   const body = `<section class="hero">
@@ -126,7 +130,7 @@ function homePage() {
     <div class="hero-copy">
       <p class="eyebrow">SAIL Academy Pare — Sekolah Hospitality &amp; Kapal Pesiar</p>
       <h1>Siap Interview Kapal Pesiar</h1>
-      <p class="hero-lead">Sekolah hospitality dan kapal pesiar di Kampung Inggris Pare. Bukan sekadar bisa bahasa Inggris—siap dinilai agen melalui program 12 minggu jalur F&amp;B Service atau Housekeeping, maksimal 12 peserta.</p>
+      <p class="hero-lead">Sudah punya dasar bahasa Inggris, tetapi belum pernah praktik melayani tamu atau interview untuk posisi kapal pesiar? Di program 12 minggu ini kamu berlatih praktik F&amp;B Service atau Housekeeping, bahasa Inggris layanan tamu, simulasi Marlins, dan mock interview. Maksimal 12 peserta per angkatan di Kampung Inggris Pare.</p>
       <div class="hero-actions">
         <a class="btn btn-primary btn-lg" href="/pendaftaran/">Cek Kelayakan 1 Menit ${icon("arrowRight")}</a>
         <a class="btn btn-outline-light btn-lg" href="/program/">Lihat Program ${icon("arrowRight")}</a>
@@ -134,7 +138,8 @@ function homePage() {
       <ul class="hero-points">
         <li>${icon("checkCircle")} 12 minggu, maks. 12 peserta</li>
         <li>${icon("checkCircle")} Praktik departemen + mock interview</li>
-        <li>${icon("checkCircle")} Biaya program Rp9.990.000 bertahap</li>
+        <li>${icon("checkCircle")} Biaya program Rp9.990.000 bertahap, camp termasuk</li>
+        <li>${icon("checkCircle")} Cek kelayakan dan konsultasi awal tanpa pembayaran</li>
       </ul>
     </div>
     ${heroArt()}
@@ -157,7 +162,7 @@ function homePage() {
       <div class="section-head">
         <p class="eyebrow">Program pelatihan</p>
         <h2>Program utama dan pelengkap</h2>
-        <p class="lead">Satu program utama 12 minggu dengan dua jalur, ditambah kelas pelengkap untuk speaking dan persiapan Marlins/interview.</p>
+        <p class="lead">Baru mulai dan belum punya pengalaman departemen? Ambil program utama 12 minggu. Sudah bekerja di hospitality? Ada kelas speaking dan sprint Marlins/interview yang lebih singkat.</p>
       </div>
       <a class="link-arrow" href="/program/">Semua program ${icon("arrowRight")}</a>
     </div>
@@ -172,7 +177,7 @@ function homePage() {
     <div>
       <p class="eyebrow">Kenapa SAIL Academy Pare</p>
       <h2>Yang dinilai saat interview</h2>
-      <p class="lead" style="color:var(--muted)">Keterampilan departemen, bahasa Inggris layanan tamu, grooming, dan cara menjawab interview. Keempatnya dilatih dan dinilai.</p>
+      <p class="lead" style="color:var(--muted)">Bahasa Inggris saja belum cukup. Agen juga menilai cara kamu bekerja di departemen, penampilan, dan jawaban interview. Keempatnya dilatih di kelas dan dinilai sebelum kamu lanjut ke tahap berikutnya.</p>
       <ul class="why-list" style="margin-top:1.6rem">
         ${(site.highlights || [])
           .map(
@@ -186,13 +191,13 @@ function homePage() {
       <h3>12 minggu: fondasi, praktik departemen, lalu interview.</h3>
       <p>Minggu 1–4 fondasi layanan dan guest-service English. Minggu 5–8 keterampilan F&amp;B Service atau Housekeeping. Minggu 9–12 CV, dokumen, mock interview, dan penilaian akhir.</p>
       <ul class="check-list">
-        <li>${icon("checkCircle")} Gate: kehadiran min. 85% dan praktik departemen</li>
+        <li>${icon("checkCircle")} Penilaian akhir: kehadiran min. 85% dan praktik departemen</li>
         <li>${icon("checkCircle")} Percakapan layanan tanpa membaca teks</li>
         <li>${icon("checkCircle")} Simulasi Marlins dan mock interview</li>
-        <li>${icon("checkCircle")} OJT hotel 3–6 bulan setelah lulus gate, sesuai kesepakatan tertulis</li>
+        <li>${icon("checkCircle")} OJT hotel 3–6 bulan setelah lulus penilaian akhir, sesuai kesepakatan tertulis</li>
         <li>${icon("checkCircle")} Tidak ada biaya penempatan</li>
       </ul>
-      ${(site.stats || []).length ? `<p class="why-note">${site.stats.map((s) => `<strong>${chrome.esc(s.value)}</strong> ${chrome.esc(s.label)}`).join(" · ")}</p>` : `<p class="why-note">Jadwal kelas mengikuti angkatan yang sedang dibuka. Tanyakan jadwal terbaru lewat WhatsApp sebelum datang.</p>`}
+      ${(site.stats || []).length ? `<p class="why-note">${site.stats.map((s) => `<strong>${chrome.esc(s.value)}</strong> ${chrome.esc(s.label)}`).join(" · ")}</p>` : `<p class="why-note">Jadwal kelas mengikuti angkatan yang sedang dibuka. Chat WhatsApp untuk jadwal terdekat dan sisa kuota angkatan ini.</p>`}
     </aside>
   </div>
 </section>
@@ -202,7 +207,7 @@ function homePage() {
     ${chrome.sectionHead({
       eyebrow: "Alur pelatihan",
       title: "Dari daftar sampai siap melamar",
-      lead: "Dari cek kelayakan sampai pendampingan interview.",
+      lead: "Mulai dari cek kelayakan tanpa pembayaran, lalu kelas 12 minggu, penilaian akhir, OJT, dan pendampingan interview.",
       align: "center",
     })}
     <ol class="steps">
@@ -210,19 +215,19 @@ function homePage() {
       <li class="step"><span class="step-num">2</span><h3>Minggu 1–4: fondasi</h3><p>Grooming, etiket layanan, guest-service English, dan simulasi Marlins awal.</p></li>
       <li class="step"><span class="step-num">3</span><h3>Minggu 5–8: departemen</h3><p>Praktik F&amp;B Service atau Housekeeping sesuai jalur yang dipilih.</p></li>
       <li class="step"><span class="step-num">4</span><h3>Minggu 9–12: interview</h3><p>CV, dokumen, mock interview, dan penilaian akhir kelas.</p></li>
-      <li class="step"><span class="step-num">5</span><h3>OJT &amp; pendampingan</h3><p>OJT hotel 3–6 bulan bagi yang lulus gate, lalu pendampingan interview melalui jalur resmi.</p></li>
+      <li class="step"><span class="step-num">5</span><h3>OJT &amp; pendampingan</h3><p>OJT hotel 3–6 bulan bagi yang lulus penilaian akhir, sesuai kesepakatan tertulis, lalu pendampingan interview melalui jalur resmi.</p></li>
     </ol>
   </div>
 </section>
 
-${(site.testimonials || []).length ? `<section class="section section-sand" id="testimoni"><div class="container">${chrome.sectionHead({ eyebrow: "Kata alumni", title: "Cerita dari mereka yang sudah melangkah", align: "center" })}<div class="grid grid-3">${site.testimonials.map((t) => `<figure class="value-card" style="margin:0"><blockquote style="margin:0 0 .8rem;font-size:.95rem">“${chrome.esc(t.quote)}”</blockquote><figcaption><strong>${chrome.esc(t.name)}</strong><br><span style="font-size:.82rem;color:var(--muted)">${chrome.esc(t.role || t.program || "")}</span></figcaption></figure>`).join("")}</div></div></section>` : ""}
+${(site.testimonials || []).length ? `<section class="section section-sand" id="testimoni"><div class="container">${chrome.sectionHead({ eyebrow: "Kata alumni", title: "Pengalaman peserta", align: "center" })}<div class="grid grid-3">${site.testimonials.map((t) => `<figure class="value-card" style="margin:0"><blockquote style="margin:0 0 .8rem;font-size:.95rem">“${chrome.esc(t.quote)}”</blockquote><figcaption><strong>${chrome.esc(t.name)}</strong><br><span style="font-size:.82rem;color:var(--muted)">${chrome.esc(t.role || t.program || "")}</span></figcaption></figure>`).join("")}</div></div></section>` : ""}
 
 <section class="section" id="paket-sekolah">
   <div class="container school-hero-grid">
     <div>
       <p class="eyebrow">Untuk sekolah</p>
       <h2>Hotel Experience Day untuk rombongan siswa</h2>
-      <p class="lead" style="color:var(--muted)">Satu hari belajar table manner, hotel tour, service etiquette, dan English for guest service. Minimal 30 siswa, mulai Rp279.000 per siswa, belum termasuk transport dari sekolah.</p>
+      <p class="lead" style="color:var(--muted)">Siswa belajar langsung di hotel: table manner, hotel tour, service etiquette, dan English for guest service. Minimal 30 siswa, mulai Rp279.000 per siswa, belum termasuk transport dari sekolah. Sekolah menerima dokumentasi dan laporan singkat setelah kegiatan.</p>
       <ul class="check-list dark">
         <li>${icon("checkCircle")} Cocok untuk SMK Perhotelan, Kuliner, Usaha Layanan Wisata, dan SMA</li>
         <li>${icon("checkCircle")} Sertifikat setelah menyelesaikan kegiatan dan penilaian sesuai ketentuan, dokumentasi, dan laporan singkat untuk sekolah</li>
@@ -243,7 +248,7 @@ ${(site.testimonials || []).length ? `<section class="section section-sand" id="
       <div class="section-head">
         <p class="eyebrow">Artikel &amp; panduan</p>
         <h2>Baca dulu sebelum mendaftar</h2>
-        <p class="lead">Panduan karier, estimasi biaya hidup, dan hal yang perlu dicek sebelum memilih lembaga kursus.</p>
+        <p class="lead">Cek dulu syarat, kisaran gaji, dan biaya hidup di Pare sebelum kamu memutuskan mendaftar kursus.</p>
       </div>
       <a class="link-arrow" href="/blog/">Semua artikel ${icon("arrowRight")}</a>
     </div>
@@ -257,7 +262,7 @@ ${chrome.faqBlock(homeFaq, { title: "Pertanyaan yang sering diajukan", eyebrow: 
 
 ${chrome.ctaBand({
   title: "Belum yakin harus mulai dari mana?",
-  text: "Ceritakan pendidikan terakhir dan target kerjamu. Admin akan menunjukkan program yang paling masuk akal untuk diambil lebih dulu.",
+  text: "Isi cek kelayakan 1 menit atau chat WhatsApp. Ceritakan pendidikan terakhir dan target kerjamu, admin bantu pilihkan programnya. Konsultasi awal belum berbayar.",
   waMsg: "Halo SAIL Academy Pare, saya ingin tanya program utama 12 minggu.",
 })}`;
 
@@ -285,7 +290,7 @@ function programIndexPage() {
     crumbs,
     eyebrow: "Program pelatihan",
     h1: "Program SAIL Academy Pare",
-    lead: "Program utama 12 minggu jalur F&B Service atau Housekeeping, plus Speaking for Hospitality Work dan Marlins & Interview Sprint sebagai pelengkap.",
+    lead: "Belum punya pengalaman departemen? Mulai dari program utama 12 minggu jalur F&B Service atau Housekeeping. Sudah bekerja di hotel atau restoran? Pilih Speaking for Hospitality Work 4 minggu atau Marlins & Interview Sprint 2–4 minggu.",
   })}
 <section class="section">
   <div class="container">
@@ -296,11 +301,11 @@ function programIndexPage() {
 </section>
 <section class="section section-sand">
   <div class="container narrow">
-    ${chrome.sectionHead({ eyebrow: "Bingung memilih?", title: "Cara memilih program", lead: "Tidak ada satu program yang cocok untuk semua orang. Mulailah dari tujuan kerjamu.", align: "center" })}
+    ${chrome.sectionHead({ eyebrow: "Bingung memilih?", title: "Cara memilih program", lead: "Pilih berdasarkan pengalamanmu sekarang dan target kerja berikutnya. Kalau ragu, tanya admin dulu sebelum membayar apa pun.", align: "center" })}
     <div class="grid grid-2">
       <div class="info-card"><h3>Belum punya pengalaman departemen</h3><p>Ambil <a href="/program/kapal-pesiar/">program utama 12 minggu</a>, pilih jalur <a href="/program/food-beverage/">F&amp;B Service</a> atau <a href="/program/housekeeping/">Housekeeping</a>.</p></div>
       <div class="info-card"><h3>Sudah bekerja di hospitality</h3><p>Ambil <a href="/program/perhotelan/">Speaking for Hospitality Work</a> untuk speaking layanan tamu, atau <a href="/program/bahasa-inggris-hospitality/">Marlins &amp; Interview Sprint</a> bila targetmu seleksi agen.</p></div>
-      <div class="info-card"><h3>Belum yakin?</h3><p>Chat admin via WhatsApp. Ceritakan pendidikan terakhir, pengalaman, dan target kerjamu, nanti kami sarankan program yang sesuai.</p></div>
+      <div class="info-card"><h3>Belum yakin?</h3><p>Chat admin via WhatsApp. Ceritakan pendidikan terakhir, pengalaman, dan target kerjamu. Admin akan menyarankan program yang sesuai, tanpa kewajiban mendaftar.</p></div>
       <div class="info-card"><h3>Ingin tahu biaya dulu?</h3><p>Lihat <a href="/biaya/">rincian komponen biaya</a> dan perkiraan biaya hidup di Pare di <a href="/blog/biaya-hidup-di-kampung-inggris-pare/">artikel ini</a>.</p></div>
     </div>
   </div>
@@ -376,7 +381,7 @@ function programPage(p) {
 
 <section class="section section-sand">
   <div class="container">
-    ${chrome.sectionHead({ eyebrow: "Materi pelatihan", title: "Apa yang akan kamu pelajari", lead: "Materi disampaikan bertahap: pengenalan, praktik, lalu simulasi kerja dan persiapan seleksi." })}
+    ${chrome.sectionHead({ eyebrow: "Materi pelatihan", title: "Apa yang akan kamu pelajari", lead: "Materi dimulai dari pengenalan, dilanjutkan praktik berulang, lalu simulasi kerja dan persiapan seleksi." })}
     <div class="module-grid">
       ${p.modules
         .map((m) => `<article class="module-card"><span class="icon-badge">${icon(m.icon)}</span><h3>${chrome.esc(m.title)}</h3><p>${chrome.esc(m.desc)}</p></article>`)
@@ -400,7 +405,7 @@ function programPage(p) {
     <div class="inline-cta" style="margin:0">
       <div>
         <p class="inline-cta-title">Biaya ${chrome.esc(p.title)}</p>
-        <p>${p.slug === "kapal-pesiar" || p.slug === "food-beverage" || p.slug === "housekeeping" ? "Biaya program <strong>Rp9.990.000</strong> untuk 12 minggu, dibayar bertahap. Camp selama program offline di Pare sudah termasuk. Makan peserta individu hanya by request dengan biaya dan ketentuan yang dikonfirmasi tertulis; dokumen pelaut, medikal, dan visa belum termasuk. Tidak ada biaya penempatan." : "Lihat rincian biaya dan jadwal kelas pelengkap di halaman Biaya."}</p>
+        <p>${p.slug === "kapal-pesiar" || p.slug === "food-beverage" || p.slug === "housekeeping" ? "Biaya program <strong>Rp9.990.000</strong> untuk 12 minggu, dibayar bertahap. Camp selama program offline di Pare sudah termasuk. Makan peserta individu bisa ditambah bila diminta, dengan biaya dan ketentuan yang dikonfirmasi tertulis; dokumen pelaut, medikal, dan visa belum termasuk. Tidak ada biaya penempatan." : "Lihat rincian biaya dan jadwal kelas pelengkap di halaman Biaya."}</p>
       </div>
       <div class="inline-cta-actions">
         <a class="btn btn-primary" href="/biaya/">Lihat Semua Paket</a>
@@ -433,7 +438,7 @@ ${chrome.faqBlock(p.faq, { eyebrow: "FAQ", title: "Pertanyaan seputar " + p.titl
 
 ${chrome.ctaBand({
   title: "Tertarik dengan " + p.title + "?",
-  text: "Tanyakan jadwal, biaya, dan apakah program ini cocok dengan latar belakangmu. Admin akan menjawab apa adanya.",
+  text: "Tanyakan jadwal, biaya, dan apakah program ini cocok dengan latar belakangmu. Konsultasi lewat WhatsApp belum berbayar dan belum mewajibkanmu mendaftar.",
   waMsg: p.waMsg,
   primary: { href: "/pendaftaran/?program=" + p.slug, label: "Cek Kelayakan 1 Menit" },
 })}`;
@@ -460,11 +465,11 @@ const biayaFaq = [
   },
   {
     q: "Apa saja yang belum termasuk?",
-    a: "Camp selama program offline di Pare sudah termasuk. Makan peserta individu hanya by request dengan biaya dan ketentuan yang dikonfirmasi tertulis. Dokumen pelaut, medikal, visa, dan kebutuhan pribadi selama OJT belum termasuk dan dijelaskan sebelum pendaftaran agar tidak ada kejutan di tengah jalan.",
+    a: "Camp selama program offline di Pare sudah termasuk. Makan peserta individu bisa ditambah bila diminta, dengan biaya dan ketentuan yang dikonfirmasi tertulis. Dokumen pelaut, medikal, visa, dan kebutuhan pribadi selama OJT belum termasuk. Semuanya dijelaskan sebelum pendaftaran supaya kamu bisa menghitung total biayanya dari awal.",
   },
   {
     q: "Apakah camp dan makan termasuk?",
-    a: "Camp sudah termasuk untuk program utama dan pelengkap offline di Pare. Makan peserta individu hanya by request dengan biaya dan ketentuan yang dikonfirmasi tertulis. Untuk paket sekolah, camp rombongan offline yang relevan sudah termasuk dan makan mengikuti paket rombongan atau by request dalam proposal.",
+    a: "Camp sudah termasuk untuk program utama dan pelengkap offline di Pare. Makan peserta individu bisa ditambah bila diminta, dengan biaya dan ketentuan yang dikonfirmasi tertulis. Untuk paket sekolah, camp rombongan yang kegiatannya di Pare sudah termasuk; makan mengikuti paket rombongan atau ditambah bila diminta, sesuai proposal.",
   },
   {
     q: "Apakah ada biaya penempatan?",
@@ -489,7 +494,7 @@ function biayaPage() {
     crumbs,
     eyebrow: "Biaya program",
     h1: "Biaya Program SAIL Academy Pare",
-    lead: "Program utama 12 minggu biaya program Rp9.990.000, dibayar bertahap. Biaya di luar paket ditulis apa adanya di halaman ini.",
+    lead: "Program utama 12 minggu biayanya Rp9.990.000, bisa dibayar tiga tahap, dan camp di Pare sudah termasuk. Biaya yang belum termasuk juga dirinci di halaman ini, jadi kamu bisa menghitung totalnya sebelum mendaftar.",
   })}
 <section class="section section-white">
   <div class="container narrow">
@@ -526,10 +531,10 @@ function biayaPage() {
       <p>Semua program pelengkap mendapat sertifikat setelah peserta menyelesaikan program dan penilaian sesuai ketentuan.</p>
 
       <h2>Paket untuk sekolah</h2>
-      <p>Paket sekolah tampil sebagai harga mulai: Hotel Experience Day mulai Rp279.000 per siswa (minimal 30 siswa), One Day Edu-Trip mulai Rp349.000 per siswa, Hospitality Edu-Trip 2D1N mulai Rp749.000 per siswa, Hospitality English Camp mulai Rp1.250.000 per siswa, dan Career Day di Sekolah mulai Rp3.000.000 per rombongan. Camp untuk paket rombongan offline yang relevan sudah termasuk; makan mengikuti paket rombongan atau by request. Harga final berubah menurut durasi, hotel, kebutuhan makan rombongan/by request, transport, serta jumlah peserta, dan dikunci dalam proposal tertulis. Semua paket sekolah mendapat sertifikat setelah peserta menyelesaikan kegiatan dan penilaian sesuai ketentuan. Lihat <a href="/paket-sekolah/">paket rombongan sekolah</a> untuk rincian edu-trip, camp, dan Career Day.</p>
+      <p>Harga paket sekolah berikut adalah harga mulai: Hotel Experience Day mulai Rp279.000 per siswa (minimal 30 siswa), One Day Edu-Trip mulai Rp349.000 per siswa, Hospitality Edu-Trip 2D1N mulai Rp749.000 per siswa, Hospitality English Camp mulai Rp1.250.000 per siswa, dan Career Day di Sekolah mulai Rp3.000.000 per rombongan. Camp untuk paket rombongan yang kegiatannya di Pare sudah termasuk; makan mengikuti paket rombongan atau ditambah bila diminta. Harga final dipengaruhi durasi, hotel, kebutuhan makan, transport, dan jumlah peserta, lalu ditulis dalam proposal. Semua paket sekolah mendapat sertifikat setelah peserta menyelesaikan kegiatan dan penilaian sesuai ketentuan. Lihat <a href="/paket-sekolah/">paket rombongan sekolah</a> untuk rincian edu-trip, camp, dan Career Day.</p>
 
       <h2>Perkiraan biaya hidup di Pare</h2>
-      <p>Camp selama program offline di Pare sudah termasuk. Selain biaya program, siapkan anggaran makan (kecuali by request yang dikonfirmasi tertulis), transport, laundry, dan pulsa selama 12 minggu. Rinciannya ada di <a href="/blog/biaya-hidup-di-kampung-inggris-pare/">artikel biaya hidup di Kampung Inggris Pare</a>.</p>
+      <p>Camp selama program di Pare sudah termasuk. Selain biaya program, siapkan anggaran makan (kecuali makan tambahan yang kamu minta dan dikonfirmasi tertulis), transport, laundry, dan pulsa selama 12 minggu. Rinciannya ada di <a href="/blog/biaya-hidup-di-kampung-inggris-pare/">artikel biaya hidup di Kampung Inggris Pare</a>.</p>
     </div>
     <div class="inline-cta" style="margin-top:2rem">
       <div>
@@ -549,7 +554,7 @@ ${chrome.ctaBand({ waMsg: "Halo SAIL Academy Pare, saya ingin tanya biaya progra
   return chrome.layout({
     title: "Biaya Program 12 Minggu | SAIL Academy Pare",
     description:
-      "Biaya SAIL Academy Pare: 12 minggu, maks. 12 peserta, Rp9.990.000 bertahap, camp termasuk. Makan individu by request; dokumen dan visa belum termasuk.",
+      "Biaya SAIL Academy Pare: program 12 minggu, maks. 12 peserta, Rp9.990.000 dibayar bertahap, camp termasuk. Dokumen dan visa belum termasuk.",
     path: "/biaya/",
     active: "biaya",
     jsonLd: [schema.organization(), schema.breadcrumb(crumbs), schema.faqPage(biayaFaq)],
@@ -567,25 +572,25 @@ function tentangPage() {
   ];
   const values = [
     { icon: "target", title: "Jujur tentang peluang", text: "Kami tidak menjanjikan jaminan kerja. Kami menjelaskan apa yang bisa dibantu dan apa yang harus kamu usahakan sendiri." },
-    { icon: "book", title: "Praktik lebih banyak", text: "Materi dirancang agar kamu benar-benar bisa melakukan pekerjaan: merapikan kamar, menyiapkan meja, melayani tamu, dan berbahasa Inggris." },
-    { icon: "wallet", title: "Biaya transparan", text: "Komponen biaya dijelaskan di awal, tanpa biaya tersembunyi. Kamu tahu persis apa yang dibayar." },
+    { icon: "book", title: "Praktik langsung", text: "Peserta berlatih mengerjakan tugasnya: merapikan kamar, menyiapkan meja, melayani tamu, dan berbicara dalam bahasa Inggris." },
+    { icon: "wallet", title: "Biaya dirinci di awal", text: "Rincian biaya dijelaskan sebelum pendaftaran, termasuk bagian yang belum termasuk." },
   ];
 
   const body = `${pageHero({
     crumbs,
     eyebrow: "Tentang kami",
     h1: "SAIL Academy Pare — Sekolah Hospitality &amp; Kapal Pesiar",
-    lead: "SAIL Academy Pare adalah Sekolah Hospitality & Kapal Pesiar di Kampung Inggris Pare yang membantu pemula menyiapkan keterampilan hospitality, bahasa Inggris layanan tamu, dan kesiapan interview untuk hotel dan kapal pesiar.",
+    lead: "SAIL Academy Pare adalah Sekolah Hospitality & Kapal Pesiar di Kampung Inggris Pare. Programnya untuk pemula yang ingin menyiapkan diri bekerja di hotel atau kapal pesiar: latihan departemen, bahasa Inggris layanan tamu, dan latihan interview.",
   })}
 <section class="section section-white">
   <div class="container about-grid">
     <div class="prose">
-      <h2>Berawal dari satu pertanyaan sederhana</h2>
+      <h2>Kenapa SAIL dibuka di Pare</h2>
       <p>Banyak orang di sekitar Pare dan daerah lain ingin bekerja di kapal pesiar atau hotel, tetapi belum tahu harus mulai dari mana. Informasi berserakan, biaya tidak jelas, dan masih ada saja yang tertipu janji “dijamin berangkat”.</p>
-      <p>SAIL adalah singkatan dari <strong>School of Accommodation, Interview, and Language</strong>. Program utamanya fokus pada satu jalur persiapan: 12 minggu, maksimal 12 peserta, jalur F&amp;B Service atau Housekeeping.</p>
-      <h2>Sebagai lembaga baru, kami memilih transparan</h2>
+      <p>SAIL adalah singkatan dari <strong>School of Accommodation, Interview, and Language</strong>. Program utamanya berlangsung 12 minggu, maksimal 12 peserta, dengan jalur F&amp;B Service atau Housekeeping.</p>
+      <h2>Lembaga baru, batas programnya jelas</h2>
       <p>Kami tidak mengklaim alumni, mitra hotel, atau jalur agen yang belum tertulis. OJT dan interview mengikuti ketersediaan, penilaian peserta, dan kesepakatan resmi.</p>
-      <p>Yang bisa ditunjukkan sekarang adalah kurikulum, penilaian akhir kelas, rincian biaya, dan batasan program. Itu yang kami tulis di situs ini.</p>
+      <p>Yang sudah bisa kamu cek sekarang adalah kurikulum, cara penilaian akhir, rincian biaya, dan batas programnya. Semuanya ditulis di situs ini sebelum kamu mendaftar.</p>
       <h2>Cara kami mengajar</h2>
       <p>Minggu 1–4 fondasi layanan dan guest-service English. Minggu 5–8 praktik departemen. Minggu 9–12 CV, dokumen, mock interview, dan penilaian akhir sebelum OJT.</p>
     </div>
@@ -611,7 +616,7 @@ function tentangPage() {
 </section>
 <section class="section section-sand">
   <div class="container">
-    ${chrome.sectionHead({ eyebrow: "Prinsip kami", title: "Tiga hal yang selalu kami pegang", align: "center" })}
+    ${chrome.sectionHead({ eyebrow: "Prinsip kami", title: "Cara kami menjalankan program", align: "center" })}
     <div class="value-grid">
       ${values.map((v) => `<div class="value-card"><span class="icon-badge">${icon(v.icon)}</span><h3>${chrome.esc(v.title)}</h3><p>${chrome.esc(v.text)}</p></div>`).join("\n      ")}
     </div>
@@ -623,19 +628,19 @@ function tentangPage() {
     <p class="team-intro">SAIL Academy Pare adalah unit program di bawah LKP English Booster. Tiga profil berikut adalah tim penyelenggara lembaga.</p>
     <div class="team-grid">
       <article class="team-card">
-        <img src="/assets/tim-arif-kuswanto.jpg" alt="Arif Kuswanto, S.Pd, founder dan kepala penyelenggara LKP English Booster" width="472" height="491" loading="lazy" decoding="async">
+        <img src="/assets/tim-arif-kuswanto.jpg" alt="Arif Kuswanto, S.Pd, founder dan kepala penyelenggara LKP English Booster" width="480" height="600" loading="lazy" decoding="async">
         <h3>Arif Kuswanto, S.Pd</h3>
         <p class="team-role">Founder &amp; Chief Executive Officer</p>
         <p>Lulusan FKIP Bahasa Inggris UNISKA Universitas Islam Kadiri (2001–2005). Berpengalaman di pendidikan bahasa Inggris di Pare sejak 2001, dari pengajar hingga mendirikan English Booster pada 2024.</p>
       </article>
       <article class="team-card">
-        <img src="/assets/tim-titis-rizky-ade.jpg" alt="Titis Rizky Ade, Chief Financial Officer English Booster" width="472" height="492" loading="lazy" decoding="async">
+        <img src="/assets/tim-titis-rizky-ade.jpg" alt="Titis Rizky Ade, Chief Financial Officer English Booster" width="480" height="600" loading="lazy" decoding="async">
         <h3>Titis Rizky Ade</h3>
         <p class="team-role">Chief Financial Officer</p>
-        <p>Mengelola keuangan lembaga dan memastikan operasional berjalan lancar. Profesionalisme dan ketelitiannya membantu menjaga kepercayaan siswa dan mitra.</p>
+        <p>Mengelola keuangan lembaga, termasuk pencatatan pembayaran peserta dan biaya operasional.</p>
       </article>
       <article class="team-card">
-        <img src="/assets/tim-salsabila-maulida.jpg" alt="Salsabila Maulida, S.Pd, English Teacher English Booster" width="744" height="818" loading="lazy" decoding="async">
+        <img src="/assets/tim-salsabila-maulida.jpg" alt="Salsabila Maulida, S.Pd, English Teacher English Booster" width="480" height="600" loading="lazy" decoding="async">
         <h3>Salsabila Maulida, S.Pd</h3>
         <p class="team-role">English Teacher (Ms. Salsa)</p>
         <p>Tutor bahasa Inggris sejak 2019 di The Golden Institute, Mr. Noob English Course, SMK Islam Kunjang Kediri, dan Annajah Pare. Presenter pada International Conference on English Language Education for Undergraduate Students (ICS) di kampus UNISKA.</p>
@@ -643,7 +648,7 @@ function tentangPage() {
     </div>
   </div>
 </section>
-${chrome.ctaBand({ title: "Ingin melihat langsung suasana belajar?", text: "Silakan datang ke lokasi kami di Kampung Inggris Pare, atau hubungi admin untuk membuat janji terlebih dahulu.", waMsg: "Halo SAIL Academy Pare, saya ingin berkunjung ke lokasi." })}`;
+${chrome.ctaBand({ title: "Ingin datang dan melihat kelasnya?", text: "Datang langsung ke lokasi kami di Kampung Inggris Pare, atau chat admin dulu untuk membuat janji agar ada yang menyambut dan menjelaskan programnya.", waMsg: "Halo SAIL Academy Pare, saya ingin berkunjung ke lokasi." })}`;
 
   return chrome.layout({
     title: "Tentang SAIL — Sekolah Hospitality & Kapal Pesiar",
@@ -678,7 +683,7 @@ function kontakPage() {
       <p class="eyebrow">Kontak langsung</p>
       <h2>Chat WhatsApp atau buat janji kunjungan</h2>
       <ul class="contact-list" style="margin-top:1.2rem">
-        <li>${icon("whatsapp")}<div><strong>WhatsApp</strong><a href="${chrome.waLink()}" target="_blank" rel="noopener" data-track="whatsapp" data-track-location="kontak">${chrome.esc(site.contact.whatsappDisplay)}</a><br><span style="font-size:.84rem;color:var(--muted)">Respons tercepat pada jam kerja</span></div></li>
+        <li>${icon("whatsapp")}<div><strong>WhatsApp</strong><a href="${chrome.waLink()}" target="_blank" rel="noopener" data-track="whatsapp" data-track-location="kontak">${chrome.esc(site.contact.whatsappDisplay)}</a><br><span style="font-size:.84rem;color:var(--muted)">Dibalas pada jam kerja</span></div></li>
         ${site.contact.email ? `<li>${icon("mail")}<div><strong>Email</strong><a href="mailto:${chrome.esc(site.contact.email)}">${chrome.esc(site.contact.email)}</a></div></li>` : ""}
         <li>${icon("mapPin")}<div><strong>Alamat</strong>${chrome.esc(site.contact.address.street)}, ${chrome.esc(site.contact.address.city)}, ${chrome.esc(site.contact.address.region)}${site.contact.address.postalCode ? " " + chrome.esc(site.contact.address.postalCode) : ""}</div></li>
         ${site.contact.hours ? `<li>${icon("clock")}<div><strong>Jam operasional</strong>${chrome.esc(site.contact.hours)}</div></li>` : ""}
@@ -693,7 +698,7 @@ function kontakPage() {
       </div>
       <div class="info-card" style="margin-top:1.5rem">
         <h3>Cara menuju lokasi</h3>
-        <p>Kami berada di kawasan Kampung Inggris, Kecamatan Pare, Kabupaten Kediri. Dari pusat Kota Kediri atau stasiun, perjalanan ke Pare biasanya memakan waktu sekitar 30–45 menit dengan kendaraan. Gunakan tombol peta di samping untuk navigasi langsung.</p>
+        <p>Lokasi kami di kawasan Kampung Inggris, Kecamatan Pare, Kabupaten Kediri. Dari pusat Kota Kediri atau stasiun, perjalanan ke Pare sekitar 30–45 menit dengan kendaraan. Lihat peta di samping untuk rutenya.</p>
       </div>
     </div>
     <div class="map-wrap">
@@ -723,7 +728,7 @@ function pendaftaranPage() {
     crumbs,
     eyebrow: "Langkah pertama",
     h1: "Cek Kelayakan 1 Menit",
-    lead: "Jawab delapan hal singkat. Setelah itu lanjut konsultasi WhatsApp, tes speaking singkat, lalu pendaftaran bila programnya cocok. Belum ada pembayaran di tahap ini.",
+    lead: "Jawab delapan pertanyaan singkat tentang pendidikan, pengalaman, dan rencana mulai. Setelah itu admin menghubungimu lewat WhatsApp untuk konsultasi dan tes speaking singkat. Tahap ini belum berbayar dan belum mewajibkanmu mendaftar.",
   })}
 <section class="section section-white">
   <div class="container contact-grid">
@@ -746,7 +751,7 @@ function pendaftaranPage() {
     </form>
     <aside class="form-aside">
       <div class="info-card">
-        <h3>Alurnya</h3>
+        <h3>Urutan prosesnya</h3>
         <ol style="margin:0;padding-left:1.1em;font-size:.92rem;color:var(--muted)">
           <li>Cek kelayakan 1 menit.</li>
           <li>Konsultasi WhatsApp soal jalur, jadwal, dan biaya.</li>
@@ -761,7 +766,7 @@ function pendaftaranPage() {
       </div>
       <div class="info-card">
         <h3>Biaya program</h3>
-        <p>Lihat harga program reguler sebelum konsultasi agar pembahasannya lebih konkret.</p>
+        <p>Lihat rincian biayanya dulu sebelum konsultasi, termasuk yang sudah dan belum termasuk.</p>
         <p style="margin-bottom:0"><a href="/biaya/">Lihat rincian biaya →</a><br><a href="/program/">Lihat semua program →</a></p>
       </div>
     </aside>
@@ -824,7 +829,7 @@ const schoolPackages = [
     unit: "per siswa",
     description: "Dua hari untuk sekolah luar Kediri: Kampung Inggris, pengalaman hotel, praktik dasar, dan rekreasi Kediri.",
     includes: ["Kampung Inggris dan speaking challenge", "Hotel experience dan table manner", "Praktik dasar F&B/Housekeeping atau career session", "Rekreasi Kediri sesuai rundown", "Sertifikat setelah menyelesaikan kegiatan dan penilaian sesuai ketentuan, dokumentasi, dan laporan singkat"],
-    note: "Camp rombongan sudah termasuk. Makan mengikuti paket rombongan atau by request dan dirinci dalam proposal. Belum termasuk bus kota asal; harga final tergantung kebutuhan makan, tiket, dan transport lokal.",
+    note: "Camp rombongan sudah termasuk. Makan mengikuti paket rombongan atau ditambah bila diminta, dan dirinci dalam proposal. Belum termasuk bus kota asal; harga final tergantung kebutuhan makan, tiket, dan transport lokal.",
   },
   {
     id: "hospitality-english-camp",
@@ -837,7 +842,7 @@ const schoolPackages = [
     priceLabel: "Mulai Rp1.250.000",
     unit: "per siswa",
     description: "Camp lima hari untuk speaking hospitality, praktik departemen, grooming, interview dasar, dan final role-play.",
-    includes: ["Speaking hospitality setiap hari", "Praktik dasar F&B Service dan Housekeeping", "Grooming dan interview dasar", "Table manner dan hotel tour", "Final role-play", "Sertifikat setelah menyelesaikan kegiatan dan penilaian sesuai ketentuan", "Camp rombongan sudah termasuk", "Makan mengikuti paket rombongan atau by request dengan biaya dan ketentuan dalam proposal final", "Modul, dokumentasi, dan laporan"],
+    includes: ["Speaking hospitality setiap hari", "Praktik dasar F&B Service dan Housekeeping", "Grooming dan interview dasar", "Table manner dan hotel tour", "Final role-play", "Sertifikat setelah menyelesaikan kegiatan dan penilaian sesuai ketentuan", "Camp rombongan sudah termasuk", "Makan mengikuti paket rombongan atau ditambah bila diminta, dengan biaya dan ketentuan dalam proposal final", "Modul, dokumentasi, dan laporan"],
     note: "Belum termasuk transport dari sekolah.",
   },
   {
@@ -859,11 +864,12 @@ const schoolPackages = [
 const schoolFaq = [
   { q: "Apakah peserta mendapat sertifikat?", a: "Ya. Semua paket sekolah SAIL mendapat sertifikat setelah peserta menyelesaikan kegiatan dan penilaian sesuai ketentuan." },
   { q: "Sekolah apa saja yang cocok mengikuti paket ini?", a: "Terutama SMK Perhotelan, Kuliner/Tata Boga, dan Usaha Layanan Wisata. SMA juga bisa, terutama untuk Hotel Experience Day, edu-trip, dan Career Day." },
-  { q: "Apakah harga sudah termasuk bus dari sekolah?", a: "Belum, kecuali tertulis dalam proposal final. Harga di halaman ini belum termasuk bus dari kota asal agar sekolah bebas memakai transport sendiri atau meminta kami membantu mencarikan mitra transport." },
+  { q: "Apakah harga sudah termasuk bus dari sekolah?", a: "Belum, kecuali tertulis dalam proposal final. Sekolah bisa memakai transport sendiri. Bila perlu bantuan mencarikan transport, sampaikan saat meminta proposal." },
   { q: "Apakah guru pendamping membayar?", a: "Untuk Hotel Experience Day, guru pendamping gratis dengan rasio 1 per 20 siswa. Rasio paket lain mengikuti proposal final." },
-  { q: "Bagaimana dengan alergi makanan dan kondisi kesehatan siswa?", a: "Sekolah mengirim daftar alergi dan kondisi kesehatan penting sebelum kegiatan. Menu dan aktivitas disesuaikan sejauh memungkinkan dan dikonfirmasi dalam proposal." },
+  { q: "Bagaimana dengan alergi makanan dan kondisi kesehatan siswa?", a: "Sekolah mengirim daftar alergi dan kondisi kesehatan penting sebelum kegiatan. Menu dan aktivitas disesuaikan dengan daftar tersebut dan dikonfirmasi dalam proposal." },
   { q: "Apakah siswa boleh difoto dan divideo?", a: "Dokumentasi dilakukan mengikuti izin sekolah dan orang tua/wali. Sekolah menyampaikan batasan foto/video sebelum kegiatan dimulai." },
-  { q: "Kapan harga final dikunci?", a: "Setelah durasi, jumlah siswa, tanggal, rundown, hotel yang dipilih, kebutuhan makan rombongan atau by request, transport, dan tiket yang dibutuhkan jelas. Camp rombongan offline yang relevan sudah termasuk. Harga mulai di halaman ini adalah titik awal; harga dan fasilitas final dituangkan dalam proposal tertulis." },
+  { q: "Kapan harga final disepakati?", a: "Setelah durasi, jumlah siswa, tanggal, rundown, hotel yang dipilih, kebutuhan makan, transport, dan tiket jelas. Camp rombongan yang kegiatannya di Pare sudah termasuk. Harga di halaman ini adalah harga mulai; harga dan fasilitas final ditulis dalam proposal." },
+  { q: "Apakah sekolah harus langsung setuju setelah meminta proposal?", a: "Tidak. Proposal merinci rundown, fasilitas, dan harga final. Sekolah bisa memeriksanya dulu dan berdiskusi dengan guru atau orang tua sebelum memutuskan." },
 ];
 
 function paketSekolahPage() {
@@ -886,7 +892,7 @@ function paketSekolahPage() {
       ${stripHeroBreadcrumb(crumbs)}
       <p class="eyebrow">Untuk SMK &amp; SMA</p>
       <h1>Paket Hospitality untuk Rombongan Sekolah</h1>
-      <p class="lead">Table manner, hotel tour, English for guest service, dan pengenalan karier hospitality. Pilih kegiatan satu hari di Kediri, edu-trip, camp lima hari, atau Career Day di sekolah.</p>
+      <p class="lead">Siswa belajar langsung di hotel: table manner, hotel tour, English for guest service, dan pengenalan karier hospitality. Untuk kegiatan di Kediri dan Pare, guru menerima dokumentasi dan laporan singkat setelah kegiatan. Pilih kegiatan satu hari di Kediri, edu-trip, camp lima hari, atau Career Day di sekolah.</p>
       <div class="hero-actions">
         <a class="btn btn-wa btn-lg" href="#minta-proposal">${icon("whatsapp")} Minta Proposal</a>
         <a class="btn btn-outline-light btn-lg" href="#kalkulator">Hitung Estimasi</a>
@@ -898,9 +904,9 @@ function paketSekolahPage() {
 
 <section class="section">
   <div class="container">
-    ${chrome.sectionHead({ eyebrow: "Pilihan paket", title: "Lima format kegiatan", lead: "Harga berikut adalah harga mulai dari titik awal perhitungan, bukan rentang dan bukan harga all-in. Harga final berubah menurut durasi kegiatan, hotel dan table manner yang dipilih, kebutuhan makan rombongan atau by request, transport, serta jumlah peserta — lalu dikunci dalam proposal tertulis. Camp untuk paket rombongan offline yang relevan sudah termasuk.", align: "center" })}
+    ${chrome.sectionHead({ eyebrow: "Pilihan paket", title: "Lima format kegiatan", lead: "Harga di bawah ini adalah harga mulai per siswa, bukan harga final. Harga final dipengaruhi durasi, hotel yang dipilih, kebutuhan makan, transport, dan jumlah peserta, lalu kami tulis dalam proposal sebelum sekolah memutuskan. Camp rombongan yang kegiatannya di Pare sudah termasuk.", align: "center" })}
     <div class="school-packages">${cards}</div>
-    <p class="disclaimer-small">Faktor pembeda harga final: durasi, ketersediaan dan kelas hotel, kebutuhan makan rombongan atau by request, transport, tiket, dokumentasi, serta jumlah peserta. Camp untuk paket rombongan offline yang relevan sudah termasuk; makan mengikuti paket rombongan atau by request dan dirinci dalam proposal. Transport dan tiket hanya termasuk bila tertulis dalam proposal.</p>
+    <p class="disclaimer-small">Harga final dipengaruhi durasi, ketersediaan dan kelas hotel, kebutuhan makan, transport, tiket, dokumentasi, dan jumlah peserta. Camp rombongan yang kegiatannya di Pare sudah termasuk; makan mengikuti paket rombongan atau ditambah bila diminta, dan dirinci dalam proposal. Transport dan tiket hanya termasuk bila tertulis dalam proposal.</p>
   </div>
 </section>
 
@@ -909,7 +915,7 @@ function paketSekolahPage() {
     <div>
       <p class="eyebrow">Hotel Experience Day</p>
       <h2>Rundown satu hari, 08.00–13.00</h2>
-      <p class="lead" style="color:var(--muted)">Format ini paling sederhana untuk kunjungan industri SMK Perhotelan, Kuliner, Usaha Layanan Wisata, dan SMA.</p>
+      <p class="lead" style="color:var(--muted)">Format satu hari ini cocok untuk kunjungan industri SMK Perhotelan, Kuliner, Usaha Layanan Wisata, dan SMA. Siswa pulang dengan pengalaman table manner dan gambaran kerja di hotel.</p>
       <div class="photo-grid">
         <img class="feature-photo" src="/assets/fb-service.webp" alt="Peserta pelatihan Indonesia mempraktikkan table setup dan tray service di restoran hotel" width="1280" height="720" loading="lazy" decoding="async">
         <img class="feature-photo" src="/assets/housekeeping.webp" alt="Peserta pelatihan Indonesia merapikan tempat tidur dan memeriksa kamar hotel" width="1280" height="720" loading="lazy" decoding="async">
@@ -966,7 +972,7 @@ function paketSekolahPage() {
       <div class="form-actions">
         <a class="btn btn-wa btn-lg" id="calc-wa" href="${chrome.waLink("Halo SAIL Academy Pare, kami ingin meminta proposal Paket untuk Sekolah.")}" target="_blank" rel="noopener" data-track="whatsapp" data-track-location="school_calculator">${icon("whatsapp")} Kirim Estimasi via WhatsApp</a>
       </div>
-      <p class="disclaimer-small">Estimasi memakai harga mulai dan jumlah minimum paket. Camp rombongan offline yang relevan sudah termasuk. Harga final berubah menurut durasi, hotel, kebutuhan makan rombongan/by request, transport, dan jumlah peserta, lalu mengikuti proposal tertulis.</p>
+      <p class="disclaimer-small">Estimasi ini memakai harga mulai dan jumlah minimum paket. Camp rombongan yang kegiatannya di Pare sudah termasuk. Harga final dipengaruhi durasi, hotel, kebutuhan makan, transport, dan jumlah peserta, lalu ditulis dalam proposal.</p>
     </form>
 
     <form class="form-card" id="school-proposal-form">
@@ -990,7 +996,7 @@ function paketSekolahPage() {
 </section>
 
 ${chrome.faqBlock(schoolFaq, { eyebrow: "FAQ sekolah", title: "Pertanyaan dari guru dan sekolah", id: "faq-sekolah" })}
-${chrome.ctaBand({ title: "Mau kami hitungkan untuk sekolahmu?", text: "Kirim nama sekolah, kota, jumlah siswa, dan rencana tanggal. Proposal akan merinci rundown, fasilitas, dan harga final.", waMsg: "Halo SAIL Academy Pare, kami ingin meminta proposal Paket untuk Sekolah.", primary: { href: "#minta-proposal", label: "Minta Proposal" } })}`;
+${chrome.ctaBand({ title: "Mau dihitungkan untuk sekolah Anda?", text: "Kirim nama sekolah, kota, jumlah siswa, dan rencana tanggal lewat WhatsApp. Kami kirim proposal berisi rundown, fasilitas, dan harga final. Sekolah bisa memeriksanya dulu sebelum memutuskan.", waMsg: "Halo SAIL Academy Pare, kami ingin meminta proposal Paket untuk Sekolah.", primary: { href: "#minta-proposal", label: "Minta Proposal" } })}`;
 
   return chrome.layout({
     title: "Paket Sekolah Hospitality & Table Manner | SAIL Academy Pare",
@@ -1024,24 +1030,24 @@ function privacyPage() {
     <div class="prose">
       <p><em>Terakhir diperbarui: 24 Desember 2026</em></p>
       <h2>1. Data yang kami kumpulkan</h2>
-      <p>Saat kamu mengisi Cek Kelayakan atau formulir lama, data yang kamu kirim dapat mencakup nama, usia, pendidikan, domisili, pilihan jalur, pengalaman, kesiapan program, rencana mulai, nomor WhatsApp, dan pesan yang kamu tulis. Form Cek Kelayakan di situs ini menyusun pesan WhatsApp; data baru terkirim saat kamu menekan kirim di WhatsApp. Kami juga mencatat informasi atribusi seperti sumber kunjungan (UTM), halaman asal, dan perujuk (referrer) untuk memahami efektivitas informasi yang kami sampaikan.</p>
+      <p>Saat kamu mengisi Cek Kelayakan atau formulir lama, data yang kamu kirim dapat mencakup nama, usia, pendidikan, domisili, pilihan jalur, pengalaman, kesiapan program, rencana mulai, nomor WhatsApp, dan pesan yang kamu tulis. Form Cek Kelayakan di situs ini menyusun pesan WhatsApp; data baru terkirim saat kamu menekan kirim di WhatsApp. Kami juga mencatat informasi atribusi seperti sumber kunjungan (UTM), halaman asal, dan perujuk (referrer) untuk mengetahui dari mana pengunjung datang ke situs ini.</p>
       <h2>2. Cara kami menggunakan data</h2>
       <ul>
         <li>Menghubungi kamu terkait konsultasi, jadwal, biaya, pendaftaran, dan informasi program.</li>
         <li>Mengelola dan menindaklanjuti permintaan konsultasi.</li>
-        <li>Menyusun laporan statistik agregat tentang efektivitas kanal informasi, tanpa mengidentifikasi individu.</li>
+        <li>Melihat jumlah kunjungan dan pendaftaran secara keseluruhan, tanpa mengidentifikasi individu.</li>
       </ul>
       <p>Kami tidak menjual atau menyewakan data pribadimu kepada pihak ketiga.</p>
       <h2>3. Dasar hukum</h2>
       <p>Pengolahan data dilakukan berdasarkan persetujuan yang kamu berikan saat mengirim formulir dan ketentuan yang berlaku, termasuk Undang-Undang Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi.</p>
       <h2>4. Cookie, analitik, dan piksel iklan</h2>
-      <p>Kami dapat menggunakan cookie dan teknologi pelacakan dari layanan berikut untuk mengukur performa situs dan menampilkan informasi yang lebih relevan:</p>
+      <p>Kami dapat menggunakan cookie dan teknologi pelacakan dari layanan berikut untuk mengukur kunjungan situs dan hasil iklan:</p>
       <ul>
         <li><strong>Google</strong> (Analytics dan Google Ads): mengukur kunjungan dan konversi.</li>
-        <li><strong>Meta</strong> (Facebook dan Instagram): mengukur efektivitas iklan dan menampilkan iklan yang relevan.</li>
-        <li><strong>TikTok</strong>: mengukur efektivitas iklan dan konten.</li>
-        <li><strong>Pinterest</strong>: mengukur efektivitas iklan dan rekomendasi konten.</li>
-        <li><strong>LinkedIn</strong>: mengukur efektivitas iklan dan konversi.</li>
+        <li><strong>Meta</strong> (Facebook dan Instagram): mengukur hasil iklan dan menampilkan iklan ke orang yang pernah mengunjungi situs.</li>
+        <li><strong>TikTok</strong>: mengukur hasil iklan dan konten.</li>
+        <li><strong>Pinterest</strong>: mengukur hasil iklan dan rekomendasi konten.</li>
+        <li><strong>LinkedIn</strong>: mengukur hasil iklan dan pendaftaran.</li>
       </ul>
       <p>Pelacakan iklan dan analitik hanya aktif setelah kamu menekan tombol <strong>Terima</strong> pada banner persetujuan cookie. Jika kamu menolak, piksel tidak dimuat. Kamu dapat mengubah pilihan kapan saja melalui tautan <strong>Pengaturan Cookie</strong> di bagian bawah halaman.</p>
       <h2>5. Berapa lama data disimpan</h2>

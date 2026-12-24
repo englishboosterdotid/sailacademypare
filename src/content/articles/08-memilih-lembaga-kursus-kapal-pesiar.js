@@ -14,20 +14,20 @@ module.exports = {
   faq: [
     {
       q: "Apa yang harus dicek sebelum mendaftar lembaga kursus kapal pesiar?",
-      a: "Minimal lima hal: legalitas lembaga (NIB dan izin operasional LKP), kejelasan kurikulum dan durasi, kredibilitas pengajar, rincian biaya tertulis, dan kejujuran klaim tentang penyaluran kerja. Kunjungi lokasinya jika memungkinkan.",
+      a: "Cek lima hal ini: legalitas lembaga (NIB dan izin operasional LKP), kurikulum dan durasi, siapa pengajarnya, rincian biaya tertulis, dan apakah klaim penyaluran kerjanya jelas dasarnya. Kunjungi lokasinya kalau bisa.",
     },
     {
       q: "Apakah lembaga kursus boleh menjanjikan 'dijamin kerja'?",
-      a: "Sebaiknya berhati-hati. Keputusan penerimaan kerja ada di tangan perusahaan pelayaran. Lembaga yang etis akan menjelaskan bahwa mereka membekali keterampilan dan membimbing proses seleksi, bukan menjamin pekerjaan.",
+      a: "Sebaiknya berhati-hati. Keputusan penerimaan kerja ada di tangan perusahaan pelayaran. Lembaga pelatihan hanya bisa melatih keterampilan dan membimbing proses seleksi; mereka tidak bisa menjamin kamu diterima bekerja.",
     },
     {
       q: "Apakah LKP wajib punya izin?",
       a: "Ya. Lembaga kursus dan pelatihan yang beroperasi resmi memiliki NIB dan izin operasional dari dinas terkait. Kamu bisa meminta salinan dokumen atau menanyakan nomornya langsung saat berkunjung.",
     },
   ],
-  body: `Mencari lembaga kursus kapal pesiar di internet bisa membingungkan. Banyak penawaran menarik: "dijamin berangkat", "langsung kerja", atau "biaya murah". Padahal, industri ini juga rawan modus penipuan yang memanfaatkan keinginan bekerja di luar negeri.
+  body: `Mencari lembaga kursus kapal pesiar di internet bisa membingungkan. Banyak iklan menjanjikan "dijamin berangkat", "langsung kerja", atau "biaya murah". Di bidang ini juga ada penipuan yang memanfaatkan keinginan orang bekerja di luar negeri.
 
-Karena itu, sebelum mendaftar, lakukan pengecekan sederhana. Panduan ini membantu kamu menilai apakah sebuah lembaga kursus kapal pesiar layak dipercaya.
+Sebelum mendaftar dan membayar, cek hal-hal berikut ini.
 
 ## 1. Cek legalitas lembaga
 
@@ -41,7 +41,7 @@ Jangan ragu meminta nomor izin atau datang langsung ke lokasi. Lembaga yang bero
 
 ## 2. Pastikan kurikulumnya jelas
 
-Tanyakan materi apa yang dipelajari, berapa durasinya, dan bagaimana porsi teori versus praktik. Kurikulum yang baik untuk kelas kapal pesiar biasanya mencakup:
+Tanyakan materi apa yang dipelajari, berapa durasinya, dan bagaimana porsi teori versus praktik. Kurikulum kelas kapal pesiar biasanya mencakup:
 
 - Bahasa Inggris hospitality dan simulasi percakapan tamu.
 - Keterampilan teknis: housekeeping, food & beverage, atau front office.
@@ -49,17 +49,17 @@ Tanyakan materi apa yang dipelajari, berapa durasinya, dan bagaimana porsi teori
 - Penyusunan CV dan latihan interview.
 - Penjelasan alur dokumen dan rekrutmen.
 
-## 3. Nilai kualitas pengajarnya
+## 3. Cek siapa pengajarnya
 
 Cari tahu siapa yang mengajar dan apa pengalaman mereka di industri perhotelan atau kapal pesiar. Lembaga yang terbuka biasanya mencantumkan profil pengajar atau setidaknya menjelaskan pengalaman timnya saat kamu bertanya.
 
 ## 4. Minta rincian biaya secara tertulis
 
-Biaya kursus harus transparan: apa saja yang sudah termasuk (modul, sertifikat, praktik) dan apa yang belum (akomodasi, ujian, dokumen). Waspadai biaya yang tiba-tiba bertambah setelah kamu membayar pendaftaran.
+Minta rincian tertulis tentang yang sudah termasuk (modul, sertifikat, praktik) dan yang belum (akomodasi, ujian, dokumen). Waspadai biaya yang tiba-tiba bertambah setelah kamu membayar pendaftaran.
 
 ## 5. Waspadai janji "dijamin kerja"
 
-Ini red flag paling penting. Keputusan merekrut ada di tangan perusahaan pelayaran. Lembaga yang jujur akan mengatakan bahwa mereka membekali keterampilan dan membimbing proses seleksi, bukan menjamin diterima bekerja. Jika ada lembaga yang menjanjikan "dijamin berangkat" dengan biaya puluhan juta rupiah, sebaiknya hindari.
+Ini tanda bahaya yang paling jelas. Keputusan merekrut ada di tangan perusahaan pelayaran. Lembaga pelatihan hanya bisa melatih dan membimbing seleksi; mereka tidak bisa menjamin kamu diterima. Jika ada lembaga yang menjanjikan "dijamin berangkat" dengan biaya puluhan juta rupiah, sebaiknya hindari.
 
 ## 6. Cek apakah lembaga adalah agen penempatan resmi
 
@@ -67,11 +67,11 @@ Perhatikan perannya. LKP berfokus pada pelatihan. Penempatan kerja ke luar neger
 
 ## 7. Tanyakan rekam jejak dengan jujur
 
-Untuk lembaga baru, wajar jika belum ada alumni. Yang penting adalah kejujuran: apakah lembaga mengklaim hal yang tidak benar, atau terbuka tentang status dan rencana pengembangan programnya? Lembaga baru yang transparan bisa jadi pilihan yang baik selama kurikulum dan pengajarnya jelas.
+Untuk lembaga baru, wajar jika belum ada alumni. Cek apakah klaimnya sesuai kenyataan dan apakah status programnya dijelaskan terbuka. Lembaga baru tetap bisa dipilih selama kurikulum, pengajar, dan biayanya jelas.
 
 ## 8. Kunjungi lokasinya
 
-Jika memungkinkan, datang ke lokasi: lihat ruang kelas, fasilitas praktik, dan suasana belajar. Berbicara langsung dengan calon instruktur dan staf akan memberi gambaran yang lebih akurat daripada brosur.
+Kalau bisa, datang ke lokasi. Lihat ruang kelas dan fasilitas praktiknya, lalu tanya langsung ke instruktur dan staf. Itu lebih jelas daripada hanya membaca brosur.
 
 {{cta}}
 
@@ -97,8 +97,8 @@ Jika sebuah lembaga mengklaim bisa menerbitkan sertifikat kompetensi resmi, veri
 
 ## Penutup
 
-Memilih lembaga kursus kapal pesiar bukan soal mencari yang paling murah atau paling meyakinkan, melainkan yang paling jujur dan jelas. Semakin transparan informasinya, semakin kecil risikonya.
+Harga murah dan janji manis tidak cukup. Pilih lembaga yang informasinya jelas, tertulis, dan bisa kamu cek sendiri.
 
-Di [SAIL Academy Pare](/tentang/), kami membuka informasi tentang program, biaya, dan lokasi secara terbuka. Jika ada pertanyaan yang belum terjawab, silakan [hubungi kami](/kontak/). Kami akan menjawab apa adanya.
+Di [SAIL Academy Pare](/tentang/), program, biaya, dan lokasi kami tulis di situs ini. Kalau masih ada yang belum jelas, [hubungi admin](/kontak/) lewat WhatsApp dan tanya dulu sebelum mendaftar.
 `,
 };

@@ -29,9 +29,9 @@ module.exports = {
       a: "Umumnya 3–9 bulan, lalu diikuti masa libur sekitar 1–2 bulan sebelum penugasan berikutnya, tergantung kebijakan perusahaan.",
     },
   ],
-  body: `Pertanyaan yang paling sering muncul dari calon crew: berapa gaji crew kapal pesiar? Jawabannya bervariasi, mulai dari sekitar **USD 1.200 per bulan** untuk posisi utility sampai belasan ribu dolar untuk perwira dan manajer senior.
+  body: `Pertanyaan yang paling sering ditanyakan calon crew adalah berapa gaji di kapal pesiar. Kisaran untuk posisi utility mulai sekitar **USD 1.200 per bulan**, sedangkan perwira dan manajer senior bisa belasan ribu dolar.
 
-Artikel ini merangkum kisaran kompensasi untuk posisi-posisi yang paling relevan bagi lulusan SMA/SMK, menjelaskan perbedaan gaji pokok dan tips, serta memberi simulasi tabungan selama satu kontrak.
+Di artikel ini kamu bisa melihat kisaran gaji posisi yang umum dilamar lulusan SMA/SMK, perbedaan gaji pokok dan tips, serta contoh hitungan tabungan selama satu kontrak.
 
 > **Catatan penting:** angka di bawah adalah gambaran industri, bukan janji gaji. Kompensasi riil bergantung pada perusahaan pelayaran, posisi, pengalaman, rute, dan isi kontrak. Selalu minta rincian tertulis sebelum menandatangani kontrak.
 
@@ -61,7 +61,7 @@ Untuk posisi yang melayani tamu (waiter, bartender, cabin steward), **gaji pokok
 
 Sebaliknya, posisi utility seperti housekeeping utility, galley utility, dan laundry hampir tidak mendapat tips. Angka USD 1.200–2.500 untuk mereka praktis sudah angka final.
 
-Implikasinya: jangan membandingkan "gaji waiter USD 4.000" dengan "gaji utility USD 2.500" secara mentah. Selalu tanyakan tiga hal: **berapa gaji pokok, berapa perkiraan tips, dan bagaimana sistem pembagiannya**.
+Jadi, jangan membandingkan "gaji waiter USD 4.000" dengan "gaji utility USD 2.500" secara mentah. Selalu tanyakan tiga hal: **berapa gaji pokok, berapa perkiraan tips, dan bagaimana sistem pembagiannya**.
 
 ## Yang didapat selain gaji
 
@@ -89,17 +89,17 @@ Misalkan kamu bekerja sebagai housekeeping utility dengan total penghasilan USD 
 - Total selama 8 bulan: **USD 8.960**
 - Setara rupiah (kurs Rp16.000): sekitar **Rp143 juta**
 
-Tentu angka ini bukan jaminan. Pengeluaran saat singgah di pelabuhan dan kebutuhan pribadi tetap ada. Tapi ilustrasi ini menunjukkan bahwa kombinasi **gaji dolar, biaya hidup rendah selama kontrak, dan disiplin menabung** adalah alasan utama pekerjaan ini menarik.
+Angka ini bukan jaminan, karena pengeluaran saat singgah di pelabuhan dan kebutuhan pribadi tetap ada. Contoh ini hanya menunjukkan kenapa banyak crew bisa menabung: gajinya dalam dolar dan biaya hidup selama kontrak kecil.
 
 ## Cara menaikkan penghasilan
 
 - **Perkuat bahasa Inggris.** Posisi yang berhadapan langsung dengan tamu dan peluang promosi lebih terbuka.
 - **Mulai dari entry-level, lalu naik.** Jalur umum di departemen hotel: utility → steward/waiter → supervisor → manajer departemen.
-- **Tambah keterampilan.** Menguasai lebih dari satu departemen (misalnya housekeeping dan F&B) membuatmu lebih fleksibel saat penempatan.
-- **Kumpulkan pengalaman di darat.** Kerja di hotel atau restoran berbintang memberi nilai tambah saat seleksi dan negosiasi posisi.
+- **Tambah keterampilan.** Menguasai lebih dari satu departemen (misalnya housekeeping dan F&B) membuatmu bisa ditempatkan di departemen yang sedang membutuhkan.
+- **Kumpulkan pengalaman di darat.** Pengalaman kerja di hotel atau restoran membantu saat seleksi dan saat perusahaan menentukan posisi awalmu.
 
-## Jangan hanya mengejar angka gaji
+## Pertimbangkan juga beban kerjanya
 
-Gaji besar di kapal pesiar dibayar dengan jam kerja panjang dan jauh dari keluarga. Sebelum memutuskan, pastikan kamu siap dengan gaya hidupnya. Jika ya, mulailah dengan menyiapkan keterampilan dan bahasa Inggris. Lihat [Kelas Kapal Pesiar](/program/kapal-pesiar/) atau baca [cara jadi crew kapal pesiar](/blog/cara-jadi-crew-kapal-pesiar/) untuk gambaran prosesnya.
+Gaji besar di kapal pesiar dibayar dengan jam kerja panjang dan jauh dari keluarga. Sebelum memutuskan, pastikan kamu siap dengan gaya hidupnya. Jika ya, mulailah dengan menyiapkan keterampilan dan bahasa Inggris. Lihat [program utama 12 minggu SAIL Academy Pare](/program/kapal-pesiar/) atau baca [cara jadi crew kapal pesiar](/blog/cara-jadi-crew-kapal-pesiar/) untuk gambaran prosesnya.
 `,
 };

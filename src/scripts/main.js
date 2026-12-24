@@ -179,7 +179,7 @@
       });
       var age = Number(values.age);
       if (values.age && (!Number.isFinite(age) || age < 15 || age > 60)) {
-        markField(eligibilityForm.elements["age"], "Isi usia yang masuk akal.");
+        markField(eligibilityForm.elements["age"], "Periksa lagi usia yang kamu isi.");
         valid = false;
       }
       if (!valid) {
@@ -223,7 +223,7 @@
       var total = price * billable;
       calcTotal.textContent = rupiah(total);
       calcNote.textContent = unit === "rombongan" ? "Harga per rombongan, minimal " + min + " siswa." : "Minimal " + min + " siswa. Estimasi memakai " + billable + " siswa.";
-      calcDetail.textContent = opt.getAttribute("data-name") + " untuk " + (students || min) + " siswa. Belum termasuk fasilitas di luar proposal final.";
+      calcDetail.textContent = opt.getAttribute("data-name") + " untuk " + (students || min) + " siswa. Ini estimasi awal; harga final ditulis dalam proposal.";
       calcWa.href = waMessage("Halo SAIL Academy Pare, kami ingin meminta proposal " + opt.getAttribute("data-name") + " untuk " + (students || min) + " siswa. Estimasi awal di website: " + rupiah(total) + ".");
     };
     calcPackage.addEventListener("change", updateCalc);

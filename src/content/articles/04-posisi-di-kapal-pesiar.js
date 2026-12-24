@@ -25,15 +25,15 @@ module.exports = {
       a: "Posisi perwira deck dan mesin membutuhkan pendidikan pelayaran dan sertifikat kompetensi (STCW/CoC). Namun posisi rating seperti deckhand atau wiper/fitter bisa dimasuki dengan pelatihan pelaut dan sertifikat keselamatan yang sesuai.",
     },
   ],
-  body: `Kapal pesiar adalah kota kecil yang berlayar. Di dalamnya ada restoran, kafe, bar, hotel, laundry, spa, toko, hingga ruang mesin. Karena itu posisi di kapal pesiar sangat beragam, dan tidak semuanya membutuhkan latar belakang pelayaran.
+  body: `Kapal pesiar pada dasarnya hotel besar yang beroperasi di laut. Di dalamnya ada restoran, kafe, bar, laundry, spa, toko, sampai ruang mesin. Posisi kerjanya banyak, dan tidak semuanya membutuhkan latar belakang pelayaran.
 
-Bagi lulusan SMA/SMK, pintu masuk terbesar ada di **departemen hotel**. Artikel ini merangkum departemen dan posisi yang paling relevan, tugasnya, serta cara memilih posisi yang cocok.
+Untuk lulusan SMA/SMK, posisi yang paling banyak tersedia ada di **departemen hotel**. Artikel ini menjelaskan departemen dan posisi tersebut, tugasnya, dan cara memilih yang sesuai dengan pengalamanmu.
 
 ## Departemen utama di kapal pesiar
 
 ### Hotel Operations (departemen terbesar)
 
-Departemen ini mengurus kenyamanan tamu selama di kapal. Di dalamnya ada beberapa sub-departemen:
+Departemen ini mengurus layanan tamu selama di kapal. Di dalamnya ada beberapa sub-departemen:
 
 - **Housekeeping**: kabin tamu, koridor, area publik, dan laundry.
 - **Food & Beverage (F&B)**: restoran, bar, room service, dan banquet.
@@ -43,7 +43,7 @@ Departemen ini mengurus kenyamanan tamu selama di kapal. Di dalamnya ada beberap
 
 ### Entertainment & Activities
 
-Mengurus hiburan: pertunjukan panggung, aktivitas harian tamu, klub anak, dan olahraga. Posisi seperti cruise staff, youth counselor, dan activity host biasanya membutuhkan pengalaman dan kepribadian yang sangat komunikatif.
+Mengurus hiburan: pertunjukan panggung, aktivitas harian tamu, klub anak, dan olahraga. Posisi seperti cruise staff, youth counselor, dan activity host biasanya membutuhkan pengalaman dan keberanian tampil serta berbicara di depan tamu.
 
 ### Spa, Fitness & Retail
 
@@ -80,7 +80,7 @@ Setiap hari membersihkan kabin tamu: merapikan tempat tidur, mengganti linen, me
 
 ### Waiter dan Assistant Waiter
 
-Waiter melayani tamu di area restoran yang menjadi tanggung jawabnya: menyambut, mengambil pesanan, mengantar makanan, dan memastikan pengalaman makan yang menyenangkan. Assistant waiter membantu waiter, terutama saat jam sibuk. Keduanya bekerja dalam ritme yang cepat dan harus hafal menu.
+Waiter melayani tamu di area mejanya: menyambut tamu, mengambil pesanan, mengantar makanan, dan melayani sampai tamu selesai makan. Assistant waiter membantu waiter, terutama saat jam sibuk. Keduanya bekerja dalam ritme yang cepat dan harus hafal menu.
 
 ### Bartender
 
@@ -88,7 +88,7 @@ Menyajikan minuman, bercakap dengan tamu di bar, menjaga kebersihan area bar, da
 
 ### Guest Services
 
-Menjadi pusat informasi dan solusi bagi tamu: check-in, pertanyaan seputar fasilitas, reservasi restoran atau tur, hingga menangani keluhan. Posisi ini menuntut bahasa Inggris yang rapi dan kesabaran tinggi.
+Di posisi ini kamu membantu tamu check-in, menjawab pertanyaan fasilitas, mengurus reservasi restoran atau tur, dan menangani keluhan. Bahasa Inggrismu harus jelas dan kamu harus sabar menghadapi tamu yang sedang kesal.
 
 ## Cara memilih posisi yang cocok
 
@@ -101,7 +101,7 @@ Menjadi pusat informasi dan solusi bagi tamu: check-in, pertanyaan seputar fasil
 
 ## Jangan salah pilih jalur
 
-Kesalahan umum pelamar adalah langsung menargetkan posisi waiter atau guest services padahal bahasa Inggris dan pengalaman belum memadai. Lebih baik masuk lewat posisi entry-level yang peluangnya lebih besar, lalu naik setelah satu kontrak. Perusahaan kapal pesiar sangat menghargai crew yang mau belajar dan punya catatan kerja baik.
+Kesalahan umum pelamar adalah langsung menargetkan posisi waiter atau guest services padahal bahasa Inggris dan pengalaman belum memadai. Lebih baik masuk lewat posisi entry-level yang peluangnya lebih besar, lalu naik setelah satu kontrak. Catatan kerja yang baik selama kontrak pertama membantu saat kamu melamar posisi yang lebih tinggi.
 
 Untuk memahami apa yang perlu disiapkan, baca [cara jadi crew kapal pesiar](/blog/cara-jadi-crew-kapal-pesiar/) dan lihat [kisaran gajinya per posisi](/blog/gaji-crew-kapal-pesiar/).
 `,

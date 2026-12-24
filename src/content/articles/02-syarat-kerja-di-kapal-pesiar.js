@@ -29,13 +29,13 @@ module.exports = {
       a: "MCU untuk pelaut dan crew kapal pesiar harus dilakukan di klinik atau rumah sakit yang disetujui perusahaan atau memiliki dokter yang tersertifikasi untuk pemeriksaan kesehatan pelaut. Jangan melakukan MCU sendiri sebelum tahu fasilitas yang diminta.",
     },
   ],
-  body: `Salah satu penyebab pelamar gagal berangkat bukan karena tidak lolos interview, melainkan karena dokumen belum siap. Padahal perusahaan kapal pesiar biasanya butuh crew dalam waktu singkat setelah seleksi.
+  body: `Banyak pelamar sebenarnya lolos interview, tetapi gagal berangkat karena dokumennya belum siap. Padahal perusahaan kapal pesiar biasanya butuh crew dalam waktu singkat setelah seleksi.
 
-Karena itu, penting untuk memahami syarat kerja di kapal pesiar dan dokumen apa saja yang harus disiapkan: mana yang bisa diurus sekarang, mana yang menunggu setelah lolos seleksi.
+Jadi, pisahkan dokumen yang bisa diurus sekarang dari yang menunggu setelah lolos seleksi. Daftarnya ada di bawah ini.
 
 ## Syarat personal yang dicari perusahaan
 
-Sebelum berbicara dokumen, perusahaan menilai hal-hal mendasar berikut:
+Sebelum memeriksa dokumen, perusahaan menilai hal berikut:
 
 - **Usia.** Minimal 18 tahun, dan umumnya 21 tahun untuk posisi layanan tamu di perusahaan internasional.
 - **Pendidikan.** Minimal SMA/SMK sederajat.
@@ -102,8 +102,8 @@ Visa diurus oleh perusahaan atau agen resmi sesuai negara bendera kapal dan rute
 
 ## Jangan tertukar: pelatihan vs dokumen pelaut
 
-Banyak calon crew bingung membedakan keduanya. **Pelatihan hospitality** (housekeeping, F&B, front office, English) membekali keterampilan dan memperbesar peluang lolos seleksi. **Dokumen pelaut** (seaman book, BST/STCW) adalah persyaratan legal untuk bekerja di kapal dan diterbitkan oleh lembaga resmi. Ketentuan pokok pelatihan keselamatan pelaut mengacu pada konvensi STCW; ringkasannya tersedia di [situs resmi IMO](https://www.imo.org/en/OurWork/HumanElement/Pages/STCW-Convention.aspx).
+Banyak calon crew bingung membedakan keduanya. **Pelatihan hospitality** (housekeeping, F&B, front office, English) melatih keterampilan yang dinilai saat seleksi. **Dokumen pelaut** (seaman book, BST/STCW) adalah persyaratan legal untuk bekerja di kapal dan diterbitkan oleh lembaga resmi. Ketentuan pokok pelatihan keselamatan pelaut mengacu pada konvensi STCW; ringkasannya tersedia di [situs resmi IMO](https://www.imo.org/en/OurWork/HumanElement/Pages/STCW-Convention.aspx).
 
-SAIL Academy Pare berfokus pada pelatihan keterampilan dan kesiapan interview. Untuk dokumen pelaut, kami membantu menjelaskan alur dan persyaratannya agar kamu mengurusnya melalui jalur yang benar. Pelajari [program utama 12 minggu](/program/kapal-pesiar/) untuk melihat materi yang dipelajari.
+SAIL Academy Pare melatih keterampilan departemen dan kesiapan interview. Untuk dokumen pelaut, kami menjelaskan alur dan persyaratannya agar kamu mengurusnya melalui lembaga resmi. Pelajari [program utama 12 minggu](/program/kapal-pesiar/) untuk melihat materi yang dipelajari.
 `,
 };

@@ -29,11 +29,11 @@ module.exports = {
       a: "Tidak ada batas resmi. Banyak crew lolos setelah percobaan kedua atau ketiga. Evaluasi bagian yang kurang, biasanya bahasa Inggris atau pengalaman, lalu lamar lagi setelah ada perbaikan.",
     },
   ],
-  body: `Banyak pelamar sebenarnya punya keterampilan yang cukup, tetapi gugur di tahap interview. Penyebabnya beragam: bahasa Inggris yang kaku, jawaban yang terlalu singkat, atau kesan kurang percaya diri.
+  body: `Banyak pelamar keterampilannya cukup, tetapi gugur di interview karena bahasa Inggrisnya kaku, jawabannya terlalu singkat, atau terlihat kurang percaya diri.
 
-Interview kapal pesiar bisa dipersiapkan. Penguji tidak mencari kandidat yang sempurna, melainkan orang yang **komunikatif, ramah, bisa bekerja dalam tim, dan siap dengan gaya hidup di kapal**.
+Interview kapal pesiar bisa dilatih. Penguji mencari kandidat yang **komunikatif, ramah, bisa bekerja dalam tim, dan siap tinggal di kapal selama kontrak**.
 
-## Apa yang sebenarnya dinilai penguji?
+## Yang dinilai penguji
 
 - **Kemampuan bahasa Inggris**: seberapa jelas kamu memahami pertanyaan dan menjawabnya.
 - **Sikap dan keramahan**: senyum, kontak mata, energi, dan kesopanan.
@@ -57,7 +57,7 @@ Jangan menceritakan seluruh riwayat hidup. Sebutkan nama, latar belakang pendidi
 
 ### "Why do you want to work on a cruise ship?"
 
-Tunjukkan motivasi yang matang: ingin membangun karier di hospitality internasional, belajar bahasa Inggris, dan bekerja dalam tim multikultural. Hindari jawaban "ingin jalan-jalan gratis" atau "gaji besar".
+Sampaikan alasan yang jelas, misalnya ingin membangun karier di hospitality, memperbaiki bahasa Inggris, dan terbiasa bekerja dalam tim dari berbagai negara. Hindari jawaban "ingin jalan-jalan gratis" atau "gaji besar".
 
 ### "Do you have any experience?"
 
@@ -69,7 +69,7 @@ Jawab dengan jujur dan tegas. Penguji ingin memastikan kamu paham konsekuensinya
 
 ### "How do you handle a difficult guest?"
 
-Gunakan pola **Situasi, Tindakan, Hasil**. Contoh: mendengarkan keluhan tanpa memotong, meminta maaf atas ketidaknyamanan, menawarkan solusi sesuai kewenangan, dan melaporkan ke supervisor jika perlu.
+Gunakan pola **Situasi, Tindakan, Hasil**. Contoh: mendengarkan keluhan tanpa memotong, meminta maaf atas ketidaknyamanan, memberi jalan keluar sesuai kewenanganmu, dan melaporkan ke supervisor jika perlu.
 
 ### Pertanyaan teknis sesuai departemen
 
@@ -85,7 +85,7 @@ Untuk posisi housekeeping dan F&B, latihan praktik di rumah sangat membantu: mer
 ## Penampilan dan bahasa tubuh
 
 - Kenakan pakaian rapi dan sopan: kemeja, celana bahan, sepatu bersih. Hindari aksesori berlebihan.
-- Rambut tertata, kuku bersih, dan wangi badan yang netral.
+- Rambut tertata, kuku bersih, dan jangan memakai parfum yang menyengat.
 - Duduk tegak, tersenyum, dan tatap penguji saat berbicara.
 - Jangan mengunyah permen atau melihat ponsel.
 
@@ -111,6 +111,6 @@ Untuk posisi housekeeping dan F&B, latihan praktik di rumah sangat membantu: mer
 
 ## Latihan interview di SAIL Academy Pare
 
-Di [program utama 12 minggu](/program/kapal-pesiar/) dan [Marlins & Interview Sprint](/program/bahasa-inggris-hospitality/), peserta menjalani simulasi interview bahasa Inggris dan perbaikan CV. Semakin sering berlatih, semakin kecil kemungkinan gugur karena grogi. Untuk gambaran lengkap prosesnya, baca [cara jadi crew kapal pesiar](/blog/cara-jadi-crew-kapal-pesiar/).
+Di [program utama 12 minggu](/program/kapal-pesiar/) dan [Marlins & Interview Sprint](/program/bahasa-inggris-hospitality/), peserta berlatih simulasi interview bahasa Inggris dan memperbaiki CV. Kalau kamu sering grogi saat interview, latihan berulang seperti ini membantu. Konsultasi awalnya belum berbayar. Untuk gambaran lengkap prosesnya, baca [cara jadi crew kapal pesiar](/blog/cara-jadi-crew-kapal-pesiar/).
 `,
 };

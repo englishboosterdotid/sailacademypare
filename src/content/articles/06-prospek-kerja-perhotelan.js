@@ -29,15 +29,15 @@ module.exports = {
       a: "Umumnya 5–10 tahun bagi yang konsisten berprestasi, tergantung ukuran hotel dan kemauan mengambil tanggung jawab. Jalur yang umum: staf → senior staf → supervisor → asisten manajer → manajer departemen.",
     },
   ],
-  body: `Industri perhotelan adalah salah satu sektor yang paling banyak menyerap tenaga kerja dengan latar belakang pendidikan menengah. Hotel, resort, restoran, apartemen servis, hingga kapal pesiar membutuhkan staf layanan dalam jumlah besar, dan banyak posisi yang bisa dimasuki tanpa pengalaman sebelumnya.
+  body: `Hotel, resort, restoran, apartemen servis, dan kapal pesiar membutuhkan banyak staf layanan. Sebagian posisinya bisa dilamar lulusan SMA/SMK yang belum punya pengalaman kerja.
 
 Artikel ini membahas prospek kerja perhotelan, posisi apa saja yang tersedia, berapa kisaran gajinya, dan bagaimana jenjang kariernya.
 
-## Kenapa industri perhotelan menjanjikan?
+## Peluang kerja di perhotelan
 
-- **Banyak pintu masuk.** Hampir setiap departemen hotel punya posisi entry-level: housekeeping, F&B, front office, dapur, laundry.
+- **Banyak posisi untuk pemula.** Hampir setiap departemen hotel punya posisi entry-level: housekeeping, F&B, front office, dapur, laundry.
 - **Jenjang karier jelas.** Dari staf, senior, supervisor, asisten manajer, hingga manajer departemen.
-- **Keterampilan bisa dipakai lintas industri.** Layanan tamu dibutuhkan di kapal pesiar, rumah sakit, maskapai, hingga perusahaan teknologi.
+- **Keterampilan layanan tamu terpakai di tempat lain.** Misalnya di kapal pesiar, rumah sakit, dan maskapai.
 - **Peluang ke luar negeri.** Setelah punya pengalaman, kamu bisa melamar ke hotel di luar negeri atau kapal pesiar.
 
 ## Posisi entry-level yang bisa dilamar
@@ -82,24 +82,24 @@ Angka berikut adalah perkiraan umum, bukan patokan pasti. Gaji di hotel bintang 
 | Asisten manajer | 7 – 10 juta |
 | Manajer departemen | 10 – 20 juta |
 
-Jika kamu ingin penghasilan lebih tinggi dengan pengalaman yang sama, jalur kapal pesiar menawarkan kompensasi dalam dolar AS. Lihat [kisaran gaji crew kapal pesiar](/blog/gaji-crew-kapal-pesiar/) untuk perbandingannya.
+Jika kamu ingin penghasilan lebih tinggi dengan pengalaman yang sama, jalur kapal pesiar membayar gaji dalam dolar AS. Lihat [kisaran gaji crew kapal pesiar](/blog/gaji-crew-kapal-pesiar/) untuk perbandingannya.
 
 ## Keterampilan yang paling dicari
 
 1. **Bahasa Inggris komunikatif.** Ini yang membedakan kandidat untuk hotel berbintang dan tamu asing.
 2. **Standar layanan.** Memahami urutan pelayanan, kebersihan, dan etika tamu.
-3. **Komunikasi dan empati.** Mampu mendengarkan keluhan dan memberi solusi.
+3. **Komunikasi dan empati.** Mampu mendengarkan keluhan tamu dan menindaklanjutinya.
 4. **Grooming dan disiplin waktu.** Penampilan dan ketepatan waktu adalah bagian dari penilaian kerja.
 5. **Kemampuan kerja tim.** Hotel beroperasi 24 jam dengan shift yang saling bergantian.
 
 ## Sertifikasi yang relevan
 
-Untuk memperkuat kredibilitas, kamu bisa mengambil sertifikasi kompetensi berbasis SKKNI melalui LSP yang berizin BNSP. Skema yang umum antara lain front office, housekeeping, food & beverage service, dan food product/kitchen. Sertifikasi ini bukan pengganti pengalaman, tetapi memberi bukti kompetensi yang diakui industri.
+Sertifikat kompetensi berbasis SKKNI bisa membantu saat melamar. Sertifikasi ini diambil melalui LSP yang berizin BNSP, dengan skema seperti front office, housekeeping, food & beverage service, dan food product/kitchen. Sertifikat tidak menggantikan pengalaman, tetapi menunjukkan kompetensimu sesuai standar SKKNI.
 
-## Tips agar cepat diterima kerja
+## Tips saat melamar kerja hotel
 
 - Buat CV satu halaman yang fokus pada pengalaman layanan, pelatihan, dan kemampuan bahasa Inggris.
-- Mulai dari posisi entry-level, lalu tunjukkan performa untuk promosi.
+- Mulai dari posisi entry-level dan bekerja dengan baik agar berpeluang naik posisi.
 - Manfaatkan magang atau kerja paruh waktu di restoran dan kafe sebagai pengalaman awal.
 - Latih bahasa Inggris setiap hari. Tiga puluh menit yang konsisten lebih baik daripada belajar seminggu sekali.
 
@@ -107,6 +107,6 @@ Untuk memperkuat kredibilitas, kamu bisa mengambil sertifikasi kompetensi berbas
 
 ## Mulai dari mana?
 
-Jika kamu belum punya pengalaman, pelatihan perhotelan yang praktis bisa menjadi langkah awal yang masuk akal. Di [SAIL Academy Pare](/program/kapal-pesiar/), program utamanya fokus pada jalur F&B Service atau Housekeeping selama 12 minggu, ditambah bahasa Inggris layanan tamu dan latihan interview.
+Kalau belum punya pengalaman, pelatihan perhotelan bisa membantumu menyiapkan dasar kerjanya. Di [SAIL Academy Pare](/program/kapal-pesiar/), program utama 12 minggu melatih jalur F&B Service atau Housekeeping, bahasa Inggris layanan tamu, dan interview. Tanya admin dulu lewat WhatsApp untuk cek apakah programnya cocok; konsultasi awal belum berbayar.
 `,
 };

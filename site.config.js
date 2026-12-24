@@ -23,7 +23,7 @@ module.exports = {
   locale: "id_ID",
   language: "id",
   description:
-    "SAIL Academy Pare adalah Sekolah Hospitality & Kapal Pesiar di Kampung Inggris Pare, Kediri. Program 12 minggu jalur F&B Service dan Housekeeping, maksimal 12 peserta, praktik departemen, Marlins, dan mock interview. Siap Interview Kapal Pesiar.",
+    "SAIL Academy Pare, Sekolah Hospitality & Kapal Pesiar di Kampung Inggris Pare. Program 12 minggu F&B Service atau Housekeeping, maks. 12 peserta, dengan praktik departemen dan mock interview.",
 
   contact: {
     // [GANTI] Nomor WhatsApp format internasional tanpa + atau spasi, contoh: 6281234567890
@@ -87,10 +87,10 @@ module.exports = {
   // Untuk lembaga baru: jangan menulis klaim alumni/penyaluran kerja jika belum ada.
   // Sesuaikan dengan kondisi nyata (fasilitas, metode, siapa pengajarnya).
   highlights: [
-    { icon: "users", title: "Maksimal 12 peserta", text: "Satu angkatan kecil agar praktik departemen dan mock interview kebagian umpan balik per peserta." },
-    { icon: "target", title: "Dua jalur yang jelas", text: "F&B Service atau Housekeeping. Tidak melebar ke semua departemen sekaligus." },
-    { icon: "message", title: "Dinilai seperti seleksi", text: "Praktik departemen, percakapan layanan tanpa membaca teks, simulasi Marlins, dan mock interview." },
-    { icon: "wallet", title: "Biaya dibuka di awal", text: "Biaya program Rp9.990.000 bertahap, camp termasuk. Makan individu by request; dokumen, medikal, dan visa di luar paket." },
+    { icon: "users", title: "Maksimal 12 peserta", text: "Kelas kecil agar setiap peserta dapat giliran praktik dan umpan balik saat mock interview." },
+    { icon: "target", title: "Dua jalur yang jelas", text: "Peserta memilih satu jalur sejak awal: F&B Service atau Housekeeping." },
+    { icon: "message", title: "Latihan dan penilaian", text: "Praktik departemen, percakapan layanan tanpa membaca teks, simulasi Marlins, dan mock interview." },
+    { icon: "wallet", title: "Biaya dirinci di awal", text: "Biaya program Rp9.990.000, dibayar bertahap, camp termasuk. Makan bisa ditambah bila diminta; dokumen, medikal, dan visa belum termasuk." },
   ],
 
   // [OPSIONAL] Nomor izin / NIB lembaga (opsional, ditampilkan di halaman Tentang & footer)

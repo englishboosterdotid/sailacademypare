@@ -46,7 +46,7 @@ const pricing = {
     "Sertifikat setelah menyelesaikan program dan penilaian sesuai ketentuan",
   ],
   notIncluded: [
-    "Makan peserta individu selama di Pare, kecuali by request dengan biaya dan ketentuan yang dikonfirmasi tertulis",
+    "Makan peserta individu selama di Pare; bisa ditambah bila diminta, dengan biaya dan ketentuan yang dikonfirmasi tertulis",
     "Dokumen pelaut, medikal, dan visa",
     "Kebutuhan pribadi dan transport selama OJT",
     "Biaya hidup selama menunggu jadwal interview atau keberangkatan",
@@ -56,8 +56,8 @@ const pricing = {
     "Deposit kembali bila program dibatalkan atau OJT yang dijanjikan tidak tersedia.",
     "Tidak ada biaya penempatan.",
     "Semua program SAIL mendapat sertifikat setelah peserta menyelesaikan program dan penilaian sesuai ketentuan.",
-    "Program utama dan pelengkap offline di Pare sudah termasuk camp; makan hanya untuk rombongan atau by request dengan biaya dan ketentuan yang dikonfirmasi tertulis.",
-    "OJT hotel 3–6 bulan mengikuti ketersediaan, penilaian gate kelas, dan kesepakatan tertulis dengan hotel.",
+    "Program utama dan pelengkap offline di Pare sudah termasuk camp; makan rombongan mengikuti paketnya, sedangkan makan peserta individu hanya tersedia bila diminta dengan biaya dan ketentuan yang dikonfirmasi tertulis.",
+    "OJT hotel 3–6 bulan mengikuti ketersediaan, hasil penilaian akhir kelas, dan kesepakatan tertulis dengan hotel.",
   ],
 };
 

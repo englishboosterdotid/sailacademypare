@@ -1,9 +1,9 @@
 -- Seed 8 artikel bawaan ke tabel posts (opsional, aman dijalankan berulang).
 -- Jalankan: wrangler d1 execute sail-academy-db --remote --file=./seed.sql
 INSERT OR IGNORE INTO posts (slug, title, excerpt, content, category, status, meta_title, meta_description, published_at, created_at, updated_at)
-VALUES ('memilih-lembaga-kursus-kapal-pesiar', 'Cara Memilih Lembaga Kursus Kapal Pesiar yang Terpercaya', 'Panduan memilih lembaga kursus kapal pesiar: dokumen legalitas yang dicek, pertanyaan yang wajib diajukan, dan ciri-ciri lembaga yang perlu diwaspadai.', 'Mencari lembaga kursus kapal pesiar di internet bisa membingungkan. Banyak penawaran menarik: "dijamin berangkat", "langsung kerja", atau "biaya murah". Padahal, industri ini juga rawan modus penipuan yang memanfaatkan keinginan bekerja di luar negeri.
+VALUES ('memilih-lembaga-kursus-kapal-pesiar', 'Cara Memilih Lembaga Kursus Kapal Pesiar yang Terpercaya', 'Panduan memilih lembaga kursus kapal pesiar: dokumen legalitas yang dicek, pertanyaan yang wajib diajukan, dan ciri-ciri lembaga yang perlu diwaspadai.', 'Mencari lembaga kursus kapal pesiar di internet bisa membingungkan. Banyak iklan menjanjikan "dijamin berangkat", "langsung kerja", atau "biaya murah". Di bidang ini juga ada penipuan yang memanfaatkan keinginan orang bekerja di luar negeri.
 
-Karena itu, sebelum mendaftar, lakukan pengecekan sederhana. Panduan ini membantu kamu menilai apakah sebuah lembaga kursus kapal pesiar layak dipercaya.
+Sebelum mendaftar dan membayar, cek hal-hal berikut ini.
 
 ## 1. Cek legalitas lembaga
 
@@ -17,7 +17,7 @@ Jangan ragu meminta nomor izin atau datang langsung ke lokasi. Lembaga yang bero
 
 ## 2. Pastikan kurikulumnya jelas
 
-Tanyakan materi apa yang dipelajari, berapa durasinya, dan bagaimana porsi teori versus praktik. Kurikulum yang baik untuk kelas kapal pesiar biasanya mencakup:
+Tanyakan materi apa yang dipelajari, berapa durasinya, dan bagaimana porsi teori versus praktik. Kurikulum kelas kapal pesiar biasanya mencakup:
 
 - Bahasa Inggris hospitality dan simulasi percakapan tamu.
 - Keterampilan teknis: housekeeping, food & beverage, atau front office.
@@ -25,17 +25,17 @@ Tanyakan materi apa yang dipelajari, berapa durasinya, dan bagaimana porsi teori
 - Penyusunan CV dan latihan interview.
 - Penjelasan alur dokumen dan rekrutmen.
 
-## 3. Nilai kualitas pengajarnya
+## 3. Cek siapa pengajarnya
 
 Cari tahu siapa yang mengajar dan apa pengalaman mereka di industri perhotelan atau kapal pesiar. Lembaga yang terbuka biasanya mencantumkan profil pengajar atau setidaknya menjelaskan pengalaman timnya saat kamu bertanya.
 
 ## 4. Minta rincian biaya secara tertulis
 
-Biaya kursus harus transparan: apa saja yang sudah termasuk (modul, sertifikat, praktik) dan apa yang belum (akomodasi, ujian, dokumen). Waspadai biaya yang tiba-tiba bertambah setelah kamu membayar pendaftaran.
+Minta rincian tertulis tentang yang sudah termasuk (modul, sertifikat, praktik) dan yang belum (akomodasi, ujian, dokumen). Waspadai biaya yang tiba-tiba bertambah setelah kamu membayar pendaftaran.
 
 ## 5. Waspadai janji "dijamin kerja"
 
-Ini red flag paling penting. Keputusan merekrut ada di tangan perusahaan pelayaran. Lembaga yang jujur akan mengatakan bahwa mereka membekali keterampilan dan membimbing proses seleksi, bukan menjamin diterima bekerja. Jika ada lembaga yang menjanjikan "dijamin berangkat" dengan biaya puluhan juta rupiah, sebaiknya hindari.
+Ini tanda bahaya yang paling jelas. Keputusan merekrut ada di tangan perusahaan pelayaran. Lembaga pelatihan hanya bisa melatih dan membimbing seleksi; mereka tidak bisa menjamin kamu diterima. Jika ada lembaga yang menjanjikan "dijamin berangkat" dengan biaya puluhan juta rupiah, sebaiknya hindari.
 
 ## 6. Cek apakah lembaga adalah agen penempatan resmi
 
@@ -43,11 +43,11 @@ Perhatikan perannya. LKP berfokus pada pelatihan. Penempatan kerja ke luar neger
 
 ## 7. Tanyakan rekam jejak dengan jujur
 
-Untuk lembaga baru, wajar jika belum ada alumni. Yang penting adalah kejujuran: apakah lembaga mengklaim hal yang tidak benar, atau terbuka tentang status dan rencana pengembangan programnya? Lembaga baru yang transparan bisa jadi pilihan yang baik selama kurikulum dan pengajarnya jelas.
+Untuk lembaga baru, wajar jika belum ada alumni. Cek apakah klaimnya sesuai kenyataan dan apakah status programnya dijelaskan terbuka. Lembaga baru tetap bisa dipilih selama kurikulum, pengajar, dan biayanya jelas.
 
 ## 8. Kunjungi lokasinya
 
-Jika memungkinkan, datang ke lokasi: lihat ruang kelas, fasilitas praktik, dan suasana belajar. Berbicara langsung dengan calon instruktur dan staf akan memberi gambaran yang lebih akurat daripada brosur.
+Kalau bisa, datang ke lokasi. Lihat ruang kelas dan fasilitas praktiknya, lalu tanya langsung ke instruktur dan staf. Itu lebih jelas daripada hanya membaca brosur.
 
 {{cta}}
 
@@ -73,16 +73,16 @@ Jika sebuah lembaga mengklaim bisa menerbitkan sertifikat kompetensi resmi, veri
 
 ## Penutup
 
-Memilih lembaga kursus kapal pesiar bukan soal mencari yang paling murah atau paling meyakinkan, melainkan yang paling jujur dan jelas. Semakin transparan informasinya, semakin kecil risikonya.
+Harga murah dan janji manis tidak cukup. Pilih lembaga yang informasinya jelas, tertulis, dan bisa kamu cek sendiri.
 
-Di [SAIL Academy Pare](/tentang/), kami membuka informasi tentang program, biaya, dan lokasi secara terbuka. Jika ada pertanyaan yang belum terjawab, silakan [hubungi kami](/kontak/). Kami akan menjawab apa adanya.
+Di [SAIL Academy Pare](/tentang/), program, biaya, dan lokasi kami tulis di situs ini. Kalau masih ada yang belum jelas, [hubungi admin](/kontak/) lewat WhatsApp dan tanya dulu sebelum mendaftar.
 ', 'Info Kursus', 'published', 'Cara Memilih Lembaga Kursus Kapal Pesiar yang Terpercaya', 'Bingung memilih lembaga kursus kapal pesiar? Cek legalitas, kurikulum, biaya, dan klaim penyaluran kerja. Panduan lengkap plus daftar ciri lembaga bermasalah.', '2026-12-16T08:00:00.000Z', '2026-12-16T08:00:00.000Z', '2026-12-21T08:00:00.000Z');
 INSERT OR IGNORE INTO posts (slug, title, excerpt, content, category, status, meta_title, meta_description, published_at, created_at, updated_at)
-VALUES ('biaya-hidup-di-kampung-inggris-pare', 'Biaya Hidup di Kampung Inggris Pare: Estimasi & Tips Hemat', 'Berapa biaya hidup di Kampung Inggris Pare per bulan? Rincian kost, makan, transport, laundry, dan tips hemat sebelum memutuskan kursus di Pare.', 'Kampung Inggris Pare di Kabupaten Kediri dikenal sebagai pusat kursus bahasa Inggris dengan biaya yang jauh lebih terjangkau dibanding kota besar. Banyak pelajar dan pekerja datang dari berbagai daerah untuk kursus beberapa minggu hingga beberapa bulan.
+VALUES ('biaya-hidup-di-kampung-inggris-pare', 'Biaya Hidup di Kampung Inggris Pare: Estimasi & Tips Hemat', 'Berapa biaya hidup di Kampung Inggris Pare per bulan? Rincian kost, makan, transport, laundry, dan tips hemat sebelum memutuskan kursus di Pare.', 'Di Kampung Inggris Pare, Kabupaten Kediri, ada banyak kursus bahasa Inggris dengan biaya lebih rendah dibanding kota besar. Pelajar dan pekerja dari berbagai daerah datang untuk kursus beberapa minggu sampai beberapa bulan.
 
-Jika kamu berencana kursus di Pare, termasuk untuk program perhotelan atau kapal pesiar, memahami **biaya hidup di Kampung Inggris Pare** penting agar anggaranmu tidak meleset.
+Kalau kamu berencana kursus di Pare, termasuk program perhotelan atau kapal pesiar, hitung dulu **biaya hidup di Kampung Inggris Pare** agar anggaranmu tidak kurang.
 
-Berikut rincian perkiraan biaya hidup bulanan. Angka ini adalah kisaran umum di lapangan dan bisa berbeda tergantung pilihan tempat dan gaya hidup.
+Berikut perkiraan biaya hidup per bulan. Angkanya adalah kisaran yang umum ditemui dan bisa berbeda tergantung tempat tinggal dan gaya hidupmu.
 
 ## Rincian perkiraan biaya hidup per bulan
 
@@ -114,7 +114,7 @@ Warung dan rumah makan di sekitar Pare banyak tersedia dengan harga terjangkau. 
 
 ## 3. Transportasi
 
-Kampung Inggris relatif bisa dijelajahi dengan berjalan kaki atau bersepeda. Jika jarak kost ke tempat kursus cukup jauh, ojek langganan atau sewa sepeda bulanan bisa menjadi pilihan. Anggaran Rp50–150 ribu per bulan umumnya cukup.
+Di Kampung Inggris, banyak tempat bisa ditempuh dengan berjalan kaki atau bersepeda. Jika jarak kost ke tempat kursus cukup jauh, ojek langganan atau sewa sepeda bulanan bisa menjadi pilihan. Anggaran Rp50–150 ribu per bulan umumnya cukup.
 
 ## 4. Laundry, pulsa, dan kebutuhan lain
 
@@ -125,25 +125,25 @@ Laundry kiloan tersedia di banyak titik dengan tarif terjangkau. Untuk pulsa dan
 - **Pilih durasi yang realistis.** Kursus 1–2 bulan dengan fokus jelas sering lebih efektif daripada tinggal lama tanpa target.
 - **Masak atau makan di warung langganan.** Bisa menghemat Rp200–300 ribu per bulan.
 - **Cari teman sekamar.** Biaya kost turun signifikan dibanding kamar sendiri.
-- **Pastikan fasilitas camp.** Untuk SAIL, camp program offline di Pare sudah termasuk; tanyakan aturan camp dan apakah kamu ingin menambah makan by request.
+- **Pastikan fasilitas camp.** Untuk SAIL, camp selama program di Pare sudah termasuk. Tanyakan aturan camp dan biaya makan tambahan bila kamu ingin memintanya.
 - **Buat anggaran tertulis** sebelum berangkat dan siapkan dana darurat minimal 20%.
 
 ## Berapa total dana yang perlu disiapkan?
 
-Untuk program utama 12 minggu SAIL, camp selama program offline di Pare sudah termasuk biaya program Rp9.990.000 (dibayar bertahap). Siapkan anggaran makan, transport, laundry, dan kebutuhan pribadi; makan hanya tersedia by request dengan biaya dan ketentuan yang dikonfirmasi tertulis. Jangan lupa biaya transportasi dari kota asal ke Pare.
+Untuk program utama 12 minggu SAIL, camp selama program di Pare sudah termasuk biaya program Rp9.990.000 yang dibayar bertahap. Siapkan anggaran makan, transport, laundry, dan kebutuhan pribadi. Makan bisa ditambah bila diminta, dengan biaya dan ketentuan yang dikonfirmasi tertulis. Jangan lupa ongkos dari kota asal ke Pare.
 
 Untuk melihat program yang tersedia beserta komponen biayanya, kunjungi halaman [biaya kursus](/biaya/) atau [program pelatihan](/program/).
 ', 'Info Kampung Inggris', 'published', 'Biaya Hidup di Kampung Inggris Pare: Estimasi per Bulan', 'Estimasi biaya hidup di Kampung Inggris Pare: kost, makan, transport, laundry, dan kebutuhan belajar. Plus tips hemat untuk pelajar kursus.', '2026-12-10T08:00:00.000Z', '2026-12-10T08:00:00.000Z', '2026-12-20T08:00:00.000Z');
 INSERT OR IGNORE INTO posts (slug, title, excerpt, content, category, status, meta_title, meta_description, published_at, created_at, updated_at)
-VALUES ('prospek-kerja-perhotelan', 'Prospek Kerja Perhotelan & Jenjang Kariernya untuk Lulusan SMA/SMK', 'Mau kerja di hotel? Lihat prospek kerja perhotelan, posisi yang bisa dimasuki pemula, jalur karier dari staf ke manajer, dan keterampilan yang paling dicari.', 'Industri perhotelan adalah salah satu sektor yang paling banyak menyerap tenaga kerja dengan latar belakang pendidikan menengah. Hotel, resort, restoran, apartemen servis, hingga kapal pesiar membutuhkan staf layanan dalam jumlah besar, dan banyak posisi yang bisa dimasuki tanpa pengalaman sebelumnya.
+VALUES ('prospek-kerja-perhotelan', 'Prospek Kerja Perhotelan & Jenjang Kariernya untuk Lulusan SMA/SMK', 'Mau kerja di hotel? Lihat prospek kerja perhotelan, posisi yang bisa dimasuki pemula, jalur karier dari staf ke manajer, dan keterampilan yang paling dicari.', 'Hotel, resort, restoran, apartemen servis, dan kapal pesiar membutuhkan banyak staf layanan. Sebagian posisinya bisa dilamar lulusan SMA/SMK yang belum punya pengalaman kerja.
 
 Artikel ini membahas prospek kerja perhotelan, posisi apa saja yang tersedia, berapa kisaran gajinya, dan bagaimana jenjang kariernya.
 
-## Kenapa industri perhotelan menjanjikan?
+## Peluang kerja di perhotelan
 
-- **Banyak pintu masuk.** Hampir setiap departemen hotel punya posisi entry-level: housekeeping, F&B, front office, dapur, laundry.
+- **Banyak posisi untuk pemula.** Hampir setiap departemen hotel punya posisi entry-level: housekeeping, F&B, front office, dapur, laundry.
 - **Jenjang karier jelas.** Dari staf, senior, supervisor, asisten manajer, hingga manajer departemen.
-- **Keterampilan bisa dipakai lintas industri.** Layanan tamu dibutuhkan di kapal pesiar, rumah sakit, maskapai, hingga perusahaan teknologi.
+- **Keterampilan layanan tamu terpakai di tempat lain.** Misalnya di kapal pesiar, rumah sakit, dan maskapai.
 - **Peluang ke luar negeri.** Setelah punya pengalaman, kamu bisa melamar ke hotel di luar negeri atau kapal pesiar.
 
 ## Posisi entry-level yang bisa dilamar
@@ -188,24 +188,24 @@ Angka berikut adalah perkiraan umum, bukan patokan pasti. Gaji di hotel bintang 
 | Asisten manajer | 7 – 10 juta |
 | Manajer departemen | 10 – 20 juta |
 
-Jika kamu ingin penghasilan lebih tinggi dengan pengalaman yang sama, jalur kapal pesiar menawarkan kompensasi dalam dolar AS. Lihat [kisaran gaji crew kapal pesiar](/blog/gaji-crew-kapal-pesiar/) untuk perbandingannya.
+Jika kamu ingin penghasilan lebih tinggi dengan pengalaman yang sama, jalur kapal pesiar membayar gaji dalam dolar AS. Lihat [kisaran gaji crew kapal pesiar](/blog/gaji-crew-kapal-pesiar/) untuk perbandingannya.
 
 ## Keterampilan yang paling dicari
 
 1. **Bahasa Inggris komunikatif.** Ini yang membedakan kandidat untuk hotel berbintang dan tamu asing.
 2. **Standar layanan.** Memahami urutan pelayanan, kebersihan, dan etika tamu.
-3. **Komunikasi dan empati.** Mampu mendengarkan keluhan dan memberi solusi.
+3. **Komunikasi dan empati.** Mampu mendengarkan keluhan tamu dan menindaklanjutinya.
 4. **Grooming dan disiplin waktu.** Penampilan dan ketepatan waktu adalah bagian dari penilaian kerja.
 5. **Kemampuan kerja tim.** Hotel beroperasi 24 jam dengan shift yang saling bergantian.
 
 ## Sertifikasi yang relevan
 
-Untuk memperkuat kredibilitas, kamu bisa mengambil sertifikasi kompetensi berbasis SKKNI melalui LSP yang berizin BNSP. Skema yang umum antara lain front office, housekeeping, food & beverage service, dan food product/kitchen. Sertifikasi ini bukan pengganti pengalaman, tetapi memberi bukti kompetensi yang diakui industri.
+Sertifikat kompetensi berbasis SKKNI bisa membantu saat melamar. Sertifikasi ini diambil melalui LSP yang berizin BNSP, dengan skema seperti front office, housekeeping, food & beverage service, dan food product/kitchen. Sertifikat tidak menggantikan pengalaman, tetapi menunjukkan kompetensimu sesuai standar SKKNI.
 
-## Tips agar cepat diterima kerja
+## Tips saat melamar kerja hotel
 
 - Buat CV satu halaman yang fokus pada pengalaman layanan, pelatihan, dan kemampuan bahasa Inggris.
-- Mulai dari posisi entry-level, lalu tunjukkan performa untuk promosi.
+- Mulai dari posisi entry-level dan bekerja dengan baik agar berpeluang naik posisi.
 - Manfaatkan magang atau kerja paruh waktu di restoran dan kafe sebagai pengalaman awal.
 - Latih bahasa Inggris setiap hari. Tiga puluh menit yang konsisten lebih baik daripada belajar seminggu sekali.
 
@@ -213,14 +213,14 @@ Untuk memperkuat kredibilitas, kamu bisa mengambil sertifikasi kompetensi berbas
 
 ## Mulai dari mana?
 
-Jika kamu belum punya pengalaman, pelatihan perhotelan yang praktis bisa menjadi langkah awal yang masuk akal. Di [SAIL Academy Pare](/program/kapal-pesiar/), program utamanya fokus pada jalur F&B Service atau Housekeeping selama 12 minggu, ditambah bahasa Inggris layanan tamu dan latihan interview.
+Kalau belum punya pengalaman, pelatihan perhotelan bisa membantumu menyiapkan dasar kerjanya. Di [SAIL Academy Pare](/program/kapal-pesiar/), program utama 12 minggu melatih jalur F&B Service atau Housekeeping, bahasa Inggris layanan tamu, dan interview. Tanya admin dulu lewat WhatsApp untuk cek apakah programnya cocok; konsultasi awal belum berbayar.
 ', 'Karier Perhotelan', 'published', 'Prospek Kerja Perhotelan & Jenjang Karier (Lengkap)', 'Prospek kerja perhotelan untuk lulusan SMA/SMK: posisi entry-level, jenjang karier, kisaran gaji, keterampilan yang dicari, dan sertifikasi yang relevan.', '2026-12-05T08:00:00.000Z', '2026-12-05T08:00:00.000Z', '2026-12-15T08:00:00.000Z');
 INSERT OR IGNORE INTO posts (slug, title, excerpt, content, category, status, meta_title, meta_description, published_at, created_at, updated_at)
-VALUES ('tips-lolos-interview-kapal-pesiar', 'Tips Lolos Interview Kapal Pesiar untuk Pemula', 'Panduan menghadapi interview kapal pesiar: apa yang dinilai penguji, pertanyaan umum dalam bahasa Inggris, latihan tes praktik, dan tips penampilan.', 'Banyak pelamar sebenarnya punya keterampilan yang cukup, tetapi gugur di tahap interview. Penyebabnya beragam: bahasa Inggris yang kaku, jawaban yang terlalu singkat, atau kesan kurang percaya diri.
+VALUES ('tips-lolos-interview-kapal-pesiar', 'Tips Lolos Interview Kapal Pesiar untuk Pemula', 'Panduan menghadapi interview kapal pesiar: apa yang dinilai penguji, pertanyaan umum dalam bahasa Inggris, latihan tes praktik, dan tips penampilan.', 'Banyak pelamar keterampilannya cukup, tetapi gugur di interview karena bahasa Inggrisnya kaku, jawabannya terlalu singkat, atau terlihat kurang percaya diri.
 
-Interview kapal pesiar bisa dipersiapkan. Penguji tidak mencari kandidat yang sempurna, melainkan orang yang **komunikatif, ramah, bisa bekerja dalam tim, dan siap dengan gaya hidup di kapal**.
+Interview kapal pesiar bisa dilatih. Penguji mencari kandidat yang **komunikatif, ramah, bisa bekerja dalam tim, dan siap tinggal di kapal selama kontrak**.
 
-## Apa yang sebenarnya dinilai penguji?
+## Yang dinilai penguji
 
 - **Kemampuan bahasa Inggris**: seberapa jelas kamu memahami pertanyaan dan menjawabnya.
 - **Sikap dan keramahan**: senyum, kontak mata, energi, dan kesopanan.
@@ -244,7 +244,7 @@ Jangan menceritakan seluruh riwayat hidup. Sebutkan nama, latar belakang pendidi
 
 ### "Why do you want to work on a cruise ship?"
 
-Tunjukkan motivasi yang matang: ingin membangun karier di hospitality internasional, belajar bahasa Inggris, dan bekerja dalam tim multikultural. Hindari jawaban "ingin jalan-jalan gratis" atau "gaji besar".
+Sampaikan alasan yang jelas, misalnya ingin membangun karier di hospitality, memperbaiki bahasa Inggris, dan terbiasa bekerja dalam tim dari berbagai negara. Hindari jawaban "ingin jalan-jalan gratis" atau "gaji besar".
 
 ### "Do you have any experience?"
 
@@ -256,7 +256,7 @@ Jawab dengan jujur dan tegas. Penguji ingin memastikan kamu paham konsekuensinya
 
 ### "How do you handle a difficult guest?"
 
-Gunakan pola **Situasi, Tindakan, Hasil**. Contoh: mendengarkan keluhan tanpa memotong, meminta maaf atas ketidaknyamanan, menawarkan solusi sesuai kewenangan, dan melaporkan ke supervisor jika perlu.
+Gunakan pola **Situasi, Tindakan, Hasil**. Contoh: mendengarkan keluhan tanpa memotong, meminta maaf atas ketidaknyamanan, memberi jalan keluar sesuai kewenanganmu, dan melaporkan ke supervisor jika perlu.
 
 ### Pertanyaan teknis sesuai departemen
 
@@ -272,7 +272,7 @@ Untuk posisi housekeeping dan F&B, latihan praktik di rumah sangat membantu: mer
 ## Penampilan dan bahasa tubuh
 
 - Kenakan pakaian rapi dan sopan: kemeja, celana bahan, sepatu bersih. Hindari aksesori berlebihan.
-- Rambut tertata, kuku bersih, dan wangi badan yang netral.
+- Rambut tertata, kuku bersih, dan jangan memakai parfum yang menyengat.
 - Duduk tegak, tersenyum, dan tatap penguji saat berbicara.
 - Jangan mengunyah permen atau melihat ponsel.
 
@@ -298,18 +298,18 @@ Untuk posisi housekeeping dan F&B, latihan praktik di rumah sangat membantu: mer
 
 ## Latihan interview di SAIL Academy Pare
 
-Di [program utama 12 minggu](/program/kapal-pesiar/) dan [Marlins & Interview Sprint](/program/bahasa-inggris-hospitality/), peserta menjalani simulasi interview bahasa Inggris dan perbaikan CV. Semakin sering berlatih, semakin kecil kemungkinan gugur karena grogi. Untuk gambaran lengkap prosesnya, baca [cara jadi crew kapal pesiar](/blog/cara-jadi-crew-kapal-pesiar/).
+Di [program utama 12 minggu](/program/kapal-pesiar/) dan [Marlins & Interview Sprint](/program/bahasa-inggris-hospitality/), peserta berlatih simulasi interview bahasa Inggris dan memperbaiki CV. Kalau kamu sering grogi saat interview, latihan berulang seperti ini membantu. Konsultasi awalnya belum berbayar. Untuk gambaran lengkap prosesnya, baca [cara jadi crew kapal pesiar](/blog/cara-jadi-crew-kapal-pesiar/).
 ', 'Karier Kapal Pesiar', 'published', 'Tips Lolos Interview Kapal Pesiar: Pertanyaan & Jawaban', 'Persiapan interview kapal pesiar: format seleksi, pertanyaan yang sering muncul, contoh jawaban, tes praktik, dan kesalahan yang membuat gugur.', '2026-12-01T08:00:00.000Z', '2026-12-01T08:00:00.000Z', '2026-12-19T08:00:00.000Z');
 INSERT OR IGNORE INTO posts (slug, title, excerpt, content, category, status, meta_title, meta_description, published_at, created_at, updated_at)
-VALUES ('posisi-di-kapal-pesiar', 'Daftar Posisi di Kapal Pesiar dan Tugasnya (Lengkap)', 'Panduan memilih posisi di kapal pesiar: daftar departemen, posisi entry-level, tugas harian, dan cara menentukan posisi yang cocok dengan latar belakangmu.', 'Kapal pesiar adalah kota kecil yang berlayar. Di dalamnya ada restoran, kafe, bar, hotel, laundry, spa, toko, hingga ruang mesin. Karena itu posisi di kapal pesiar sangat beragam, dan tidak semuanya membutuhkan latar belakang pelayaran.
+VALUES ('posisi-di-kapal-pesiar', 'Daftar Posisi di Kapal Pesiar dan Tugasnya (Lengkap)', 'Panduan memilih posisi di kapal pesiar: daftar departemen, posisi entry-level, tugas harian, dan cara menentukan posisi yang cocok dengan latar belakangmu.', 'Kapal pesiar pada dasarnya hotel besar yang beroperasi di laut. Di dalamnya ada restoran, kafe, bar, laundry, spa, toko, sampai ruang mesin. Posisi kerjanya banyak, dan tidak semuanya membutuhkan latar belakang pelayaran.
 
-Bagi lulusan SMA/SMK, pintu masuk terbesar ada di **departemen hotel**. Artikel ini merangkum departemen dan posisi yang paling relevan, tugasnya, serta cara memilih posisi yang cocok.
+Untuk lulusan SMA/SMK, posisi yang paling banyak tersedia ada di **departemen hotel**. Artikel ini menjelaskan departemen dan posisi tersebut, tugasnya, dan cara memilih yang sesuai dengan pengalamanmu.
 
 ## Departemen utama di kapal pesiar
 
 ### Hotel Operations (departemen terbesar)
 
-Departemen ini mengurus kenyamanan tamu selama di kapal. Di dalamnya ada beberapa sub-departemen:
+Departemen ini mengurus layanan tamu selama di kapal. Di dalamnya ada beberapa sub-departemen:
 
 - **Housekeeping**: kabin tamu, koridor, area publik, dan laundry.
 - **Food & Beverage (F&B)**: restoran, bar, room service, dan banquet.
@@ -319,7 +319,7 @@ Departemen ini mengurus kenyamanan tamu selama di kapal. Di dalamnya ada beberap
 
 ### Entertainment & Activities
 
-Mengurus hiburan: pertunjukan panggung, aktivitas harian tamu, klub anak, dan olahraga. Posisi seperti cruise staff, youth counselor, dan activity host biasanya membutuhkan pengalaman dan kepribadian yang sangat komunikatif.
+Mengurus hiburan: pertunjukan panggung, aktivitas harian tamu, klub anak, dan olahraga. Posisi seperti cruise staff, youth counselor, dan activity host biasanya membutuhkan pengalaman dan keberanian tampil serta berbicara di depan tamu.
 
 ### Spa, Fitness & Retail
 
@@ -356,7 +356,7 @@ Setiap hari membersihkan kabin tamu: merapikan tempat tidur, mengganti linen, me
 
 ### Waiter dan Assistant Waiter
 
-Waiter melayani tamu di area restoran yang menjadi tanggung jawabnya: menyambut, mengambil pesanan, mengantar makanan, dan memastikan pengalaman makan yang menyenangkan. Assistant waiter membantu waiter, terutama saat jam sibuk. Keduanya bekerja dalam ritme yang cepat dan harus hafal menu.
+Waiter melayani tamu di area mejanya: menyambut tamu, mengambil pesanan, mengantar makanan, dan melayani sampai tamu selesai makan. Assistant waiter membantu waiter, terutama saat jam sibuk. Keduanya bekerja dalam ritme yang cepat dan harus hafal menu.
 
 ### Bartender
 
@@ -364,7 +364,7 @@ Menyajikan minuman, bercakap dengan tamu di bar, menjaga kebersihan area bar, da
 
 ### Guest Services
 
-Menjadi pusat informasi dan solusi bagi tamu: check-in, pertanyaan seputar fasilitas, reservasi restoran atau tur, hingga menangani keluhan. Posisi ini menuntut bahasa Inggris yang rapi dan kesabaran tinggi.
+Di posisi ini kamu membantu tamu check-in, menjawab pertanyaan fasilitas, mengurus reservasi restoran atau tur, dan menangani keluhan. Bahasa Inggrismu harus jelas dan kamu harus sabar menghadapi tamu yang sedang kesal.
 
 ## Cara memilih posisi yang cocok
 
@@ -377,14 +377,14 @@ Menjadi pusat informasi dan solusi bagi tamu: check-in, pertanyaan seputar fasil
 
 ## Jangan salah pilih jalur
 
-Kesalahan umum pelamar adalah langsung menargetkan posisi waiter atau guest services padahal bahasa Inggris dan pengalaman belum memadai. Lebih baik masuk lewat posisi entry-level yang peluangnya lebih besar, lalu naik setelah satu kontrak. Perusahaan kapal pesiar sangat menghargai crew yang mau belajar dan punya catatan kerja baik.
+Kesalahan umum pelamar adalah langsung menargetkan posisi waiter atau guest services padahal bahasa Inggris dan pengalaman belum memadai. Lebih baik masuk lewat posisi entry-level yang peluangnya lebih besar, lalu naik setelah satu kontrak. Catatan kerja yang baik selama kontrak pertama membantu saat kamu melamar posisi yang lebih tinggi.
 
 Untuk memahami apa yang perlu disiapkan, baca [cara jadi crew kapal pesiar](/blog/cara-jadi-crew-kapal-pesiar/) dan lihat [kisaran gajinya per posisi](/blog/gaji-crew-kapal-pesiar/).
 ', 'Karier Kapal Pesiar', 'published', 'Daftar Posisi di Kapal Pesiar & Tugasnya untuk Pemula', 'Kenali departemen dan posisi di kapal pesiar: housekeeping, waiter, bartender, cook, guest services, laundry, entertainment. Lengkap dengan tugas dan jalur masuknya.', '2026-11-26T08:00:00.000Z', '2026-11-26T08:00:00.000Z', '2026-12-08T08:00:00.000Z');
 INSERT OR IGNORE INTO posts (slug, title, excerpt, content, category, status, meta_title, meta_description, published_at, created_at, updated_at)
-VALUES ('gaji-crew-kapal-pesiar', 'Gaji Crew Kapal Pesiar per Posisi: Kisaran Terbaru & Cara Menabung', 'Berapa gaji crew kapal pesiar? Lihat kisaran per posisi, bedanya gaji pokok dan tips, faktor yang mempengaruhi, plus simulasi tabungan selama kontrak.', 'Pertanyaan yang paling sering muncul dari calon crew: berapa gaji crew kapal pesiar? Jawabannya bervariasi, mulai dari sekitar **USD 1.200 per bulan** untuk posisi utility sampai belasan ribu dolar untuk perwira dan manajer senior.
+VALUES ('gaji-crew-kapal-pesiar', 'Gaji Crew Kapal Pesiar per Posisi: Kisaran Terbaru & Cara Menabung', 'Berapa gaji crew kapal pesiar? Lihat kisaran per posisi, bedanya gaji pokok dan tips, faktor yang mempengaruhi, plus simulasi tabungan selama kontrak.', 'Pertanyaan yang paling sering ditanyakan calon crew adalah berapa gaji di kapal pesiar. Kisaran untuk posisi utility mulai sekitar **USD 1.200 per bulan**, sedangkan perwira dan manajer senior bisa belasan ribu dolar.
 
-Artikel ini merangkum kisaran kompensasi untuk posisi-posisi yang paling relevan bagi lulusan SMA/SMK, menjelaskan perbedaan gaji pokok dan tips, serta memberi simulasi tabungan selama satu kontrak.
+Di artikel ini kamu bisa melihat kisaran gaji posisi yang umum dilamar lulusan SMA/SMK, perbedaan gaji pokok dan tips, serta contoh hitungan tabungan selama satu kontrak.
 
 > **Catatan penting:** angka di bawah adalah gambaran industri, bukan janji gaji. Kompensasi riil bergantung pada perusahaan pelayaran, posisi, pengalaman, rute, dan isi kontrak. Selalu minta rincian tertulis sebelum menandatangani kontrak.
 
@@ -414,7 +414,7 @@ Untuk posisi yang melayani tamu (waiter, bartender, cabin steward), **gaji pokok
 
 Sebaliknya, posisi utility seperti housekeeping utility, galley utility, dan laundry hampir tidak mendapat tips. Angka USD 1.200–2.500 untuk mereka praktis sudah angka final.
 
-Implikasinya: jangan membandingkan "gaji waiter USD 4.000" dengan "gaji utility USD 2.500" secara mentah. Selalu tanyakan tiga hal: **berapa gaji pokok, berapa perkiraan tips, dan bagaimana sistem pembagiannya**.
+Jadi, jangan membandingkan "gaji waiter USD 4.000" dengan "gaji utility USD 2.500" secara mentah. Selalu tanyakan tiga hal: **berapa gaji pokok, berapa perkiraan tips, dan bagaimana sistem pembagiannya**.
 
 ## Yang didapat selain gaji
 
@@ -442,27 +442,27 @@ Misalkan kamu bekerja sebagai housekeeping utility dengan total penghasilan USD 
 - Total selama 8 bulan: **USD 8.960**
 - Setara rupiah (kurs Rp16.000): sekitar **Rp143 juta**
 
-Tentu angka ini bukan jaminan. Pengeluaran saat singgah di pelabuhan dan kebutuhan pribadi tetap ada. Tapi ilustrasi ini menunjukkan bahwa kombinasi **gaji dolar, biaya hidup rendah selama kontrak, dan disiplin menabung** adalah alasan utama pekerjaan ini menarik.
+Angka ini bukan jaminan, karena pengeluaran saat singgah di pelabuhan dan kebutuhan pribadi tetap ada. Contoh ini hanya menunjukkan kenapa banyak crew bisa menabung: gajinya dalam dolar dan biaya hidup selama kontrak kecil.
 
 ## Cara menaikkan penghasilan
 
 - **Perkuat bahasa Inggris.** Posisi yang berhadapan langsung dengan tamu dan peluang promosi lebih terbuka.
 - **Mulai dari entry-level, lalu naik.** Jalur umum di departemen hotel: utility → steward/waiter → supervisor → manajer departemen.
-- **Tambah keterampilan.** Menguasai lebih dari satu departemen (misalnya housekeeping dan F&B) membuatmu lebih fleksibel saat penempatan.
-- **Kumpulkan pengalaman di darat.** Kerja di hotel atau restoran berbintang memberi nilai tambah saat seleksi dan negosiasi posisi.
+- **Tambah keterampilan.** Menguasai lebih dari satu departemen (misalnya housekeeping dan F&B) membuatmu bisa ditempatkan di departemen yang sedang membutuhkan.
+- **Kumpulkan pengalaman di darat.** Pengalaman kerja di hotel atau restoran membantu saat seleksi dan saat perusahaan menentukan posisi awalmu.
 
-## Jangan hanya mengejar angka gaji
+## Pertimbangkan juga beban kerjanya
 
-Gaji besar di kapal pesiar dibayar dengan jam kerja panjang dan jauh dari keluarga. Sebelum memutuskan, pastikan kamu siap dengan gaya hidupnya. Jika ya, mulailah dengan menyiapkan keterampilan dan bahasa Inggris. Lihat [Kelas Kapal Pesiar](/program/kapal-pesiar/) atau baca [cara jadi crew kapal pesiar](/blog/cara-jadi-crew-kapal-pesiar/) untuk gambaran prosesnya.
+Gaji besar di kapal pesiar dibayar dengan jam kerja panjang dan jauh dari keluarga. Sebelum memutuskan, pastikan kamu siap dengan gaya hidupnya. Jika ya, mulailah dengan menyiapkan keterampilan dan bahasa Inggris. Lihat [program utama 12 minggu SAIL Academy Pare](/program/kapal-pesiar/) atau baca [cara jadi crew kapal pesiar](/blog/cara-jadi-crew-kapal-pesiar/) untuk gambaran prosesnya.
 ', 'Karier Kapal Pesiar', 'published', 'Gaji Crew Kapal Pesiar per Posisi 2026 (Kisaran USD)', 'Kisaran gaji crew kapal pesiar per posisi: waiter, cabin steward, bartender, utility, front office. Plus penjelasan gaji pokok vs tips dan simulasi tabungan.', '2026-11-21T08:00:00.000Z', '2026-11-21T08:00:00.000Z', '2026-12-22T08:00:00.000Z');
 INSERT OR IGNORE INTO posts (slug, title, excerpt, content, category, status, meta_title, meta_description, published_at, created_at, updated_at)
-VALUES ('syarat-kerja-di-kapal-pesiar', 'Syarat Kerja di Kapal Pesiar & Dokumen yang Wajib Disiapkan', 'Apa saja syarat jadi crew kapal pesiar dan dokumen apa yang perlu disiapkan? Panduan lengkap paspor, MCU, seaman book, BST/STCW, SKCK, sampai visa.', 'Salah satu penyebab pelamar gagal berangkat bukan karena tidak lolos interview, melainkan karena dokumen belum siap. Padahal perusahaan kapal pesiar biasanya butuh crew dalam waktu singkat setelah seleksi.
+VALUES ('syarat-kerja-di-kapal-pesiar', 'Syarat Kerja di Kapal Pesiar & Dokumen yang Wajib Disiapkan', 'Apa saja syarat jadi crew kapal pesiar dan dokumen apa yang perlu disiapkan? Panduan lengkap paspor, MCU, seaman book, BST/STCW, SKCK, sampai visa.', 'Banyak pelamar sebenarnya lolos interview, tetapi gagal berangkat karena dokumennya belum siap. Padahal perusahaan kapal pesiar biasanya butuh crew dalam waktu singkat setelah seleksi.
 
-Karena itu, penting untuk memahami syarat kerja di kapal pesiar dan dokumen apa saja yang harus disiapkan: mana yang bisa diurus sekarang, mana yang menunggu setelah lolos seleksi.
+Jadi, pisahkan dokumen yang bisa diurus sekarang dari yang menunggu setelah lolos seleksi. Daftarnya ada di bawah ini.
 
 ## Syarat personal yang dicari perusahaan
 
-Sebelum berbicara dokumen, perusahaan menilai hal-hal mendasar berikut:
+Sebelum memeriksa dokumen, perusahaan menilai hal berikut:
 
 - **Usia.** Minimal 18 tahun, dan umumnya 21 tahun untuk posisi layanan tamu di perusahaan internasional.
 - **Pendidikan.** Minimal SMA/SMK sederajat.
@@ -529,28 +529,28 @@ Visa diurus oleh perusahaan atau agen resmi sesuai negara bendera kapal dan rute
 
 ## Jangan tertukar: pelatihan vs dokumen pelaut
 
-Banyak calon crew bingung membedakan keduanya. **Pelatihan hospitality** (housekeeping, F&B, front office, English) membekali keterampilan dan memperbesar peluang lolos seleksi. **Dokumen pelaut** (seaman book, BST/STCW) adalah persyaratan legal untuk bekerja di kapal dan diterbitkan oleh lembaga resmi. Ketentuan pokok pelatihan keselamatan pelaut mengacu pada konvensi STCW; ringkasannya tersedia di [situs resmi IMO](https://www.imo.org/en/OurWork/HumanElement/Pages/STCW-Convention.aspx).
+Banyak calon crew bingung membedakan keduanya. **Pelatihan hospitality** (housekeeping, F&B, front office, English) melatih keterampilan yang dinilai saat seleksi. **Dokumen pelaut** (seaman book, BST/STCW) adalah persyaratan legal untuk bekerja di kapal dan diterbitkan oleh lembaga resmi. Ketentuan pokok pelatihan keselamatan pelaut mengacu pada konvensi STCW; ringkasannya tersedia di [situs resmi IMO](https://www.imo.org/en/OurWork/HumanElement/Pages/STCW-Convention.aspx).
 
-SAIL Academy Pare berfokus pada pelatihan keterampilan dan kesiapan interview. Untuk dokumen pelaut, kami membantu menjelaskan alur dan persyaratannya agar kamu mengurusnya melalui jalur yang benar. Pelajari [program utama 12 minggu](/program/kapal-pesiar/) untuk melihat materi yang dipelajari.
+SAIL Academy Pare melatih keterampilan departemen dan kesiapan interview. Untuk dokumen pelaut, kami menjelaskan alur dan persyaratannya agar kamu mengurusnya melalui lembaga resmi. Pelajari [program utama 12 minggu](/program/kapal-pesiar/) untuk melihat materi yang dipelajari.
 ', 'Karier Kapal Pesiar', 'published', 'Syarat Kerja di Kapal Pesiar & Dokumen Lengkap (2026)', 'Daftar syarat kerja di kapal pesiar dan dokumen yang harus disiapkan: paspor, MCU, seaman book, BST/STCW, SKCK, hingga visa. Plus urutan prosesnya.', '2026-11-14T08:00:00.000Z', '2026-11-14T08:00:00.000Z', '2026-12-12T08:00:00.000Z');
 INSERT OR IGNORE INTO posts (slug, title, excerpt, content, category, status, meta_title, meta_description, published_at, created_at, updated_at)
-VALUES ('cara-jadi-crew-kapal-pesiar', 'Cara Jadi Crew Kapal Pesiar: Panduan Lengkap untuk Pemula', 'Langkah demi langkah menjadi crew kapal pesiar: memilih departemen, bahasa Inggris, pelatihan, dokumen, CV, jalur melamar yang aman, sampai interview.', 'Bekerja di kapal pesiar banyak dipilih lulusan SMA/SMK karena gajinya dibayar dalam dolar, makan dan tempat tinggal ditanggung, dan kesempatan mengunjungi berbagai negara. Di balik itu, proses seleksinya cukup ketat dan tidak ada jalan pintas.
+VALUES ('cara-jadi-crew-kapal-pesiar', 'Cara Jadi Crew Kapal Pesiar: Panduan Lengkap untuk Pemula', 'Langkah demi langkah menjadi crew kapal pesiar: memilih departemen, bahasa Inggris, pelatihan, dokumen, CV, jalur melamar yang aman, sampai interview.', 'Banyak lulusan SMA/SMK ingin bekerja di kapal pesiar karena gajinya dibayar dalam dolar, makan dan tempat tinggal ditanggung selama kontrak, dan ada kesempatan singgah di berbagai negara. Namun seleksinya ketat dan tidak ada jalan pintas.
 
-Artikel ini menjelaskan cara jadi crew kapal pesiar secara runtut, dari memilih posisi sampai berangkat. Cocok untuk kamu yang baru lulus SMA/SMK dan belum tahu harus mulai dari mana.
+Artikel ini menjelaskan urutannya, dari memilih posisi sampai berangkat. Kalau kamu baru lulus SMA/SMK dan belum tahu mulai dari mana, baca dari langkah pertama.
 
 ## Apa itu pekerjaan crew kapal pesiar?
 
 Crew kapal pesiar adalah awak yang bekerja di kapal untuk melayani tamu selama perjalanan. Tidak semua crew adalah pelaut bersertifikat. Sebagian besar justru bekerja di **departemen hotel**: departemen yang sama seperti di hotel darat, hanya saja lokasinya di atas kapal dan tamunya berganti setiap beberapa hari.
 
-Departemen hotel meliputi housekeeping (kabin dan area publik), food & beverage (restoran, bar, room service), galley (dapur), front office/guest services, laundry, serta hiburan dan aktivitas tamu. Di sinilah peluang terbesar bagi lulusan SMA/SMK tanpa latar belakang pelayaran.
+Departemen hotel meliputi housekeeping (kabin dan area publik), food & beverage (restoran, bar, room service), galley (dapur), front office/guest services, laundry, serta hiburan dan aktivitas tamu. Departemen hotel adalah yang paling banyak membuka posisi untuk lulusan SMA/SMK tanpa latar belakang pelayaran.
 
 Kontrak kerja crew umumnya 3–9 bulan, diikuti masa libur sekitar 1–2 bulan sebelum penugasan berikutnya. Selama kontrak, jam kerja bisa mencapai 7 hari seminggu dengan 10–13 jam per hari. Karena itu perusahaan mencari orang yang bugar, disiplin, dan tahan tekanan.
 
 ## Kenapa banyak orang ingin kerja di kapal pesiar?
 
-Ada tiga alasan utama. Pertama, **kompensasi**: gaji dibayar dalam dolar AS dan tidak ada biaya sewa maupun makan selama kontrak, sehingga porsi tabungan bisa jauh lebih besar dibanding kerja di darat. Kedua, **pengalaman internasional**: kamu bekerja dengan kru dan tamu dari puluhan negara. Ketiga, **jenjang karier**: dari utility atau assistant waiter, jalurnya jelas menuju waiter, supervisor, hingga manajer departemen.
+Alasan yang paling sering disebut adalah gaji dalam dolar AS. Selama kontrak tidak ada biaya sewa dan makan, jadi bagian gaji yang bisa ditabung lebih besar dibanding kerja di darat. Kamu juga bekerja dengan kru dan tamu dari banyak negara. Jenjangnya pun ada: dari utility atau assistant waiter bisa naik menjadi waiter, supervisor, lalu manajer departemen.
 
-Yang perlu diketahui sejak awal: pekerjaan ini melelahkan secara fisik dan sosial. Kamu jauh dari keluarga selama berbulan-bulan dan harus siap dengan ritme kerja yang padat. Jika kamu siap dengan ritme itu, kapal pesiar layak dipertimbangkan sebagai karier hospitality jangka panjang.
+Yang perlu diketahui sejak awal: pekerjaan ini melelahkan secara fisik dan sosial. Kamu jauh dari keluarga selama berbulan-bulan dan harus siap dengan ritme kerja yang padat. Kalau kamu siap dengan ritme itu, pekerjaan ini layak dipertimbangkan.
 
 ## Syarat utama jadi crew kapal pesiar
 
@@ -571,19 +571,19 @@ Jangan melamar "apa saja". Pilih satu atau dua posisi yang paling sesuai dengan 
 
 ### 2. Perbaiki bahasa Inggris praktis
 
-Bahasa Inggris adalah faktor gugur nomor satu. Yang dinilai bukan nilai TOEFL, melainkan kemampuan **berbicara jelas dan memahami tamu**. Latih percakapan sehari-hari seputar permintaan tamu, keluhan, arah, menu, dan prosedur keselamatan. Membiasakan diri berbicara setiap hari, misalnya di lingkungan kursus seperti Kampung Inggris Pare, jauh lebih efektif daripada belajar grammar tanpa praktik.
+Bahasa Inggris adalah penyebab gugur yang paling sering. Nilai TOEFL bukan penentunya; penguji menilai kemampuanmu **berbicara dengan jelas dan memahami tamu**. Latih percakapan seputar permintaan tamu, keluhan, arah, menu, dan prosedur keselamatan. Berlatih berbicara setiap hari, misalnya selama kursus di Kampung Inggris Pare, membantu karena kamu terbiasa menjawab langsung.
 
 ### 3. Ikuti pelatihan hospitality
 
-Pelatihan memberi kamu kosakata operasional, urutan kerja standar, dan rasa percaya diri. Materi yang relevan meliputi housekeeping, food & beverage service, front office, grooming, serta latihan interview. Jika kamu belum pernah bekerja di hotel, pelatihan juga menjadi bukti keseriusan di CV.
+Di pelatihan kamu belajar kosakata kerja, urutan kerja standar, dan cara menjawab interview. Materinya bisa meliputi housekeeping, food & beverage service, front office, dan grooming. Kalau belum pernah bekerja di hotel, pelatihan yang relevan bisa kamu cantumkan di CV.
 
 ### 4. Siapkan dokumen sejak awal
 
-Dokumen yang biasanya diminta: paspor, KTP, ijazah, SKCK, hasil MCU, dan, setelah diterima, seaman book serta sertifikat Basic Safety Training (BST/STCW). Paspor sebaiknya sudah kamu urus sebelum melamar agar tidak kehilangan momentum saat lolos seleksi. Detail fungsi dan urutan pengurusannya dibahas di artikel [syarat kerja di kapal pesiar](/blog/syarat-kerja-di-kapal-pesiar/). Standar BST/STCW yang dipakai secara internasional dijelaskan di [situs resmi IMO](https://www.imo.org/en/OurWork/HumanElement/Pages/STCW-Convention.aspx).
+Dokumen yang biasanya diminta: paspor, KTP, ijazah, SKCK, hasil MCU, dan, setelah diterima, seaman book serta sertifikat Basic Safety Training (BST/STCW). Urus paspor sebelum melamar agar prosesmu tidak tertunda setelah lolos seleksi. Detail fungsi dan urutan pengurusannya dibahas di artikel [syarat kerja di kapal pesiar](/blog/syarat-kerja-di-kapal-pesiar/). Standar BST/STCW yang dipakai secara internasional dijelaskan di [situs resmi IMO](https://www.imo.org/en/OurWork/HumanElement/Pages/STCW-Convention.aspx).
 
 ### 5. Susun CV format cruise
 
-CV untuk kapal pesiar berbeda dari CV biasa. Perusahaan ingin melihat: data pribadi singkat, tinggi dan berat badan, status paspor, kemampuan bahasa, pengalaman kerja atau pelatihan yang relevan, dan foto profesional dengan penampilan rapi. Buat satu halaman, gunakan format terbalik (pengalaman terbaru di atas), dan sesuaikan urutan keterampilan dengan posisi yang dilamar.
+CV untuk kapal pesiar berbeda dari CV biasa. Perusahaan ingin melihat: data pribadi singkat, tinggi dan berat badan, status paspor, kemampuan bahasa, pengalaman kerja atau pelatihan yang relevan, dan foto profesional dengan penampilan rapi. Buat satu halaman, urutkan pengalaman dari yang terbaru, dan dahulukan keterampilan yang sesuai dengan posisi yang dilamar.
 
 ### 6. Lamar lewat jalur resmi
 
@@ -591,7 +591,7 @@ Ada beberapa jalur: portal karier resmi perusahaan pelayaran, agen crewing beriz
 
 ### 7. Latih interview
 
-Interview biasanya terdiri dari wawancara bahasa Inggris, wawancara teknis sesuai departemen, dan kadang tes praktik seperti merapikan tempat tidur atau membawa tray. Latihan simulasi dengan orang lain sangat membantu, terutama untuk pertanyaan seperti "ceritakan tentang diri kamu" dan "kenapa ingin bekerja di kapal pesiar". Baca panduan lengkapnya di [tips lolos interview kapal pesiar](/blog/tips-lolos-interview-kapal-pesiar/).
+Interview biasanya terdiri dari wawancara bahasa Inggris, wawancara teknis sesuai departemen, dan kadang tes praktik seperti merapikan tempat tidur atau membawa tray. Berlatih simulasi dengan orang lain membantu, terutama untuk pertanyaan seperti "ceritakan tentang diri kamu" dan "kenapa ingin bekerja di kapal pesiar". Baca panduan lengkapnya di [tips lolos interview kapal pesiar](/blog/tips-lolos-interview-kapal-pesiar/).
 
 ### 8. MCU dan keberangkatan
 
@@ -617,5 +617,5 @@ Modus penipuan yang paling umum adalah meminta biaya besar di muka untuk "kursus
 
 ## Langkah berikutnya
 
-Jika kamu serius ingin bekerja di kapal pesiar, mulailah dari tiga hal: perbaiki bahasa Inggris, ikuti pelatihan hospitality yang praktis, dan siapkan dokumen. Di [SAIL Academy Pare](/program/kapal-pesiar/), kamu bisa mempelajari materi hospitality dan latihan interview dalam satu program, dengan suasana belajar di Kampung Inggris Pare.
+Kalau targetmu bekerja di kapal pesiar, mulai dari bahasa Inggris, pelatihan hospitality, dan dokumen. Di [SAIL Academy Pare](/program/kapal-pesiar/), ketiganya disiapkan dalam program 12 minggu di Kampung Inggris Pare: praktik departemen, bahasa Inggris layanan tamu, dan latihan interview. Konsultasi awalnya belum berbayar, jadi kamu bisa tanya dulu apakah programnya cocok.
 ', 'Karier Kapal Pesiar', 'published', 'Cara Jadi Crew Kapal Pesiar: Panduan Lengkap 2026', 'Panduan cara jadi crew kapal pesiar dari nol: pilih posisi, kuasai bahasa Inggris, siapkan dokumen, CV, dan interview. Langkah praktis untuk pemula.', '2026-11-10T08:00:00.000Z', '2026-11-10T08:00:00.000Z', '2026-12-18T08:00:00.000Z');
