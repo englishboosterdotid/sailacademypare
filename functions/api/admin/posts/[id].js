@@ -1,7 +1,7 @@
 import { json, error, readJson, nowIso } from "../../../_lib/http.js";
 import { cleanPost } from "../../../_lib/posts.js";
 
-const EDITABLE = ["slug", "title", "excerpt", "content", "category", "icon", "status", "meta_title", "meta_description"];
+const EDITABLE = ["slug", "title", "excerpt", "content", "category", "icon", "image", "status", "meta_title", "meta_description"];
 
 export async function onRequestGet({ env, params }) {
   const id = Number(params.id);

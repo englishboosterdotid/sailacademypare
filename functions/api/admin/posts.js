@@ -3,7 +3,7 @@ import { cleanPost } from "../../_lib/posts.js";
 
 export async function onRequestGet({ env }) {
   const r = await env.DB.prepare(
-    "SELECT id, slug, title, excerpt, category, icon, status, published_at, created_at, updated_at FROM posts ORDER BY COALESCE(updated_at, created_at) DESC"
+    "SELECT id, slug, title, excerpt, image, category, icon, status, published_at, created_at, updated_at FROM posts ORDER BY COALESCE(updated_at, created_at) DESC"
   ).all();
   return json({ items: r.results || [] });
 }
@@ -32,8 +32,8 @@ export async function onRequestPost({ request, env }) {
   const publishedAt = data.status === "published" ? data.published_at || now : data.published_at || null;
 
   const res = await env.DB.prepare(
-    `INSERT INTO posts (slug, title, excerpt, content, category, icon, status, meta_title, meta_description, published_at, created_at, updated_at)
-     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`
+    `INSERT INTO posts (slug, title, excerpt, content, category, icon, image, status, meta_title, meta_description, published_at, created_at, updated_at)
+     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`
   )
     .bind(
       data.slug,
@@ -42,6 +42,7 @@ export async function onRequestPost({ request, env }) {
       data.content,
       data.category || "Artikel",
       data.icon || "",
+      data.image || "",
       data.status || "draft",
       data.meta_title || "",
       data.meta_description || "",

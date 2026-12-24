@@ -265,6 +265,27 @@ button, input, select, textarea { font-family: inherit; font-size: inherit; }
 .field .counter.over { color: var(--red); font-weight: 700; }
 .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0 16px; }
 
+/* Cover upload */
+.cover-box { display: grid; gap: 10px; }
+.cover-preview {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 420px;
+  aspect-ratio: 16 / 9;
+  border: 1px dashed var(--line);
+  border-radius: 10px;
+  background: var(--sand-50);
+  color: var(--muted);
+  font-size: 12.5px;
+  overflow: hidden;
+}
+.cover-preview.has-image { border-style: solid; background: var(--navy-900); }
+.cover-preview img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.cover-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.cover-actions .help.err { color: var(--red); font-weight: 600; }
+
 .table-wrap { overflow-x: auto; }
 table.tbl { width: 100%; border-collapse: collapse; font-size: 13.5px; }
 table.tbl th, table.tbl td { padding: 11px 14px; text-align: left; border-bottom: 1px solid var(--line); vertical-align: middle; }

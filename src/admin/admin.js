@@ -93,6 +93,8 @@
       search: '<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>',
       download: '<path d="M12 4v11"/><path d="m7 11 5 5 5-5"/><path d="M4 20h16"/>',
       trash: '<path d="M4 7h16"/><path d="M9 7V4h6v3"/><path d="M6 7l1 13h10l1-13"/>',
+      upload: '<path d="M12 16V5"/><path d="m7 10 5-5 5 5"/><path d="M4 19h16"/>',
+      image: '<rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8.5" cy="9.5" r="1.5"/><path d="m21 15-5-5L5 20"/>',
     };
     return '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + (p[name] || "") + "</svg>";
   }
@@ -375,7 +377,7 @@
 
   /* ---------------- blog editor ---------------- */
   function editorView(isNew) {
-    var p = isNew ? { title: "", slug: "", category: "Karier Kapal Pesiar", excerpt: "", content: "", status: "draft", meta_title: "", meta_description: "", icon: "" } : state.editing;
+    var p = isNew ? { title: "", slug: "", category: "Karier Kapal Pesiar", excerpt: "", content: "", status: "draft", meta_title: "", meta_description: "", icon: "", image: "" } : state.editing;
     if (!p) {
       return shell("Memuat artikel…", '<div class="card card-pad"><div class="empty">Memuat data artikel…</div></div>');
     }
@@ -387,6 +389,18 @@
       '<div class="field"><label for="f-slug">Slug URL</label><input class="input" id="f-slug" name="slug" value="' + esc(p.slug) + '" maxlength="90" placeholder="otomatis-dari-judul" data-slug-input><span class="help">Alamat artikel: /blog/<strong data-slug-preview>' + esc(p.slug || "…") + '</strong>/</span></div>' +
       '<div class="field"><label for="f-category">Kategori</label><select class="select" id="f-category" name="category">' + catOpts.map(function (c) { return '<option value="' + esc(c) + '"' + (c === p.category ? " selected" : "") + ">" + esc(c) + "</option>"; }).join("") + "</select></div>" +
       "</div>" +
+      '<div class="field"><label for="f-image">Gambar sampul (cover)</label>' +
+      '<div class="cover-box">' +
+      '<div class="cover-preview' + (p.image ? " has-image" : "") + '" data-cover-preview>' + (p.image ? '<img src="' + esc(p.image) + '" alt="">' : "<span>Belum ada gambar</span>") + "</div>" +
+      '<div class="cover-actions">' +
+      '<input type="file" id="f-image-file" accept="image/jpeg,image/png,image/webp,image/avif,image/gif" data-action="cover-file" hidden>' +
+      '<button type="button" class="btn btn-outline btn-sm" data-action="cover-pick">' + icon("upload") + " Unggah ke ImageKit</button>" +
+      '<button type="button" class="btn btn-danger btn-sm" data-action="cover-remove"' + (p.image ? "" : ' style="display:none"') + ">Hapus gambar</button>" +
+      '<span class="help" data-cover-status>JPG, PNG, WebP, AVIF, atau GIF. Maks. 5 MB.</span>' +
+      "</div>" +
+      '<input class="input" id="f-image" name="image" value="' + esc(p.image || "") + '" maxlength="600" placeholder="https://ik.imagekit.io/... (terisi otomatis setelah upload)" data-cover-url>' +
+      "</div>" +
+      '<span class="help">Tampil di kartu artikel /blog/, header halaman artikel, dan preview saat dibagikan ke media sosial. Bisa juga tempel URL gambar langsung.</span></div>' +
       '<div class="field"><label for="f-excerpt">Ringkasan (excerpt)</label><textarea class="textarea" id="f-excerpt" name="excerpt" maxlength="300" style="min-height:74px" placeholder="Ringkasan 1–2 kalimat yang tampil di kartu artikel dan meta description bila meta description kosong." data-count="300">' + esc(p.excerpt) + '</textarea><div class="counter" data-counter-for="f-excerpt">' + String(p.excerpt || "").length + "/300</div></div>" +
       '<div class="field"><label for="f-content">Konten artikel (Markdown) *</label><textarea class="textarea code" id="f-content" name="content" required data-count="60000">' + esc(p.content) + '</textarea><div class="row between"><span class="help">Mendukung Markdown. Lihat panduan di bawah.</span><span class="counter" data-counter-for="f-content">' + String(p.content || "").length + " karakter</span></div></div>" +
       '<div class="md-help"><strong>Panduan Markdown singkat</strong><ul>' +
@@ -467,6 +481,7 @@
       category: form.elements["category"].value,
       excerpt: form.elements["excerpt"].value.trim(),
       content: form.elements["content"].value,
+      image: form.elements["image"] ? form.elements["image"].value.trim() : "",
       status: form.elements["status"].value,
       meta_title: form.elements["meta_title"].value.trim(),
       meta_description: form.elements["meta_description"].value.trim(),
@@ -494,6 +509,71 @@
       .catch(function (e) {
         toast(e.message, "err");
         setBusy(false);
+      });
+  }
+
+  function setCoverStatus(msg, type) {
+    var el = document.querySelector("[data-cover-status]");
+    if (!el) return;
+    el.textContent = msg;
+    el.className = "help" + (type ? " " + type : "");
+  }
+
+  function setCover(url, statusText) {
+    var input = document.getElementById("f-image");
+    if (input) input.value = url || "";
+    var preview = document.querySelector("[data-cover-preview]");
+    if (preview) {
+      preview.classList.toggle("has-image", !!url);
+      preview.innerHTML = url ? '<img src="' + esc(url) + '" alt="">' : "<span>Belum ada gambar</span>";
+    }
+    var rm = document.querySelector('[data-action="cover-remove"]');
+    if (rm) rm.style.display = url ? "" : "none";
+    if (statusText) setCoverStatus(statusText, "");
+  }
+
+  function handleCoverFile(input) {
+    var file = input.files && input.files[0];
+    if (!file) return;
+    if (!/^image\/(jpeg|png|webp|avif|gif)$/.test(file.type)) {
+      toast("Format gambar harus JPG, PNG, WebP, AVIF, atau GIF.", "err");
+      input.value = "";
+      return;
+    }
+    if (file.size > 5 * 1024 * 1024) {
+      toast("Ukuran gambar maksimal 5 MB.", "err");
+      input.value = "";
+      return;
+    }
+    var btn = document.querySelector('[data-action="cover-pick"]');
+    if (btn) btn.disabled = true;
+    setCoverStatus("Mengunggah ke ImageKit…", "");
+    var fd = new FormData();
+    fd.append("file", file, file.name);
+    fetch("/api/admin/upload", { method: "POST", credentials: "same-origin", body: fd })
+      .then(function (res) {
+        return res.json().catch(function () { return {}; }).then(function (data) {
+          if (res.status === 401) {
+            state.user = false;
+            state.editing = null;
+            render();
+            throw new Error("Sesi berakhir. Silakan masuk kembali.");
+          }
+          if (!res.ok) throw new Error((data && data.error) || "Upload gagal (" + res.status + ").");
+          return data;
+        });
+      })
+      .then(function (data) {
+        setCover(data.url, "Terunggah. Klik Simpan Artikel untuk menyimpan perubahan.");
+        toast("Gambar berhasil diunggah.", "ok");
+      })
+      .catch(function (err) {
+        setCoverStatus(err.message, "err");
+        toast(err.message, "err");
+      })
+      .then(function () {
+        if (btn) btn.disabled = false;
+        input.value = "";
       });
   }
 
@@ -543,6 +623,11 @@
         })
         .then(render)
         .catch(function (err) { toast(err.message, "err"); });
+    } else if (action === "cover-pick") {
+      var picker = document.getElementById("f-image-file");
+      if (picker) picker.click();
+    } else if (action === "cover-remove") {
+      setCover("", "Gambar dihapus. Klik Simpan Artikel untuk menyimpan perubahan.");
     } else if (action === "post-delete") {
       var pid = el.getAttribute("data-id");
       var title = el.getAttribute("data-title") || "artikel ini";
@@ -562,6 +647,11 @@
   });
 
   document.addEventListener("change", function (e) {
+    var t = e.target;
+    if (t && t.getAttribute && t.getAttribute("data-action") === "cover-file") {
+      handleCoverFile(t);
+      return;
+    }
     var el = e.target.closest ? e.target.closest('[data-action="reg-status"]') : null;
     if (!el) return;
     var id = el.getAttribute("data-id");
@@ -631,6 +721,17 @@
       t.setAttribute("data-touched", t.value.trim() ? "1" : "");
       var prev2 = document.querySelector("[data-slug-preview]");
       if (prev2) prev2.textContent = slugify(t.value) || "…";
+    }
+    if (t.id === "f-image") {
+      var imgUrl = t.value.trim();
+      var imgOk = /^(https?:\/\/|\/)/.test(imgUrl);
+      var coverPrev = document.querySelector("[data-cover-preview]");
+      if (coverPrev) {
+        coverPrev.classList.toggle("has-image", imgOk);
+        coverPrev.innerHTML = imgOk ? '<img src="' + esc(imgUrl) + '" alt="">' : "<span>Belum ada gambar</span>";
+      }
+      var coverRm = document.querySelector('[data-action="cover-remove"]');
+      if (coverRm) coverRm.style.display = imgUrl ? "" : "none";
     }
   });
 

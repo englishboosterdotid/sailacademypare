@@ -1,6 +1,6 @@
 # Kebutuhan Landing Page & Company Profile — LKP Sail Academy Pare
 
-Dokumen kebutuhan untuk situs `sailacademypare.com`. Isinya: apa yang harus ada di situs, data apa yang perlu disiapkan pemilik lembaga, dan posisi tiap halaman saat ini.
+Dokumen kebutuhan untuk situs `sail.englishbooster.id`. Isinya: apa yang harus ada di situs, data apa yang perlu disiapkan pemilik lembaga, dan posisi tiap halaman saat ini.
 
 Terakhir diperbarui: 24 Desember 2026.
 
@@ -35,8 +35,8 @@ Prinsip konten: tidak menjanjikan "dijamin kerja" atau "pasti berangkat"; menyeb
 | Jam operasional | Senin–Sabtu, 08.00–20.00 WIB | **Perlu konfirmasi** |
 | Titik peta | `mapsQuery: Kampung Inggris Pare Kediri` | **Perlu link/koordinat lokasi tepat** |
 | Nomor izin LKP / NIB | kosong | **Perlu diisi** (`permit.number`) |
-| Domain | sailacademypare.com | **Perlu dipastikan** |
-| Sosial media | Instagram, TikTok, YouTube, Facebook masih kosong | **Perlu diisi** jika akun sudah ada |
+| Domain | sail.englishbooster.id (Cloudflare Pages) | Sudah |
+| Sosial media | Instagram, TikTok, Facebook, YouTube, LinkedIn, Pinterest masih kosong | **Perlu diisi URL akun**; ikon sudah tersedia di footer & halaman Kontak |
 
 Semua data di atas diatur di `site.config.js`.
 
@@ -53,7 +53,7 @@ Semua data di atas diatur di `site.config.js`.
 | **Tentang** `/tentang/` | Profil, visi-misi, nilai, legalitas, tim pengajar, fasilitas | Sudah; **perlu nama & pengalaman instruktur, foto** |
 | **Kontak** `/kontak/` | WhatsApp, email, alamat, peta, jam operasional | Sudah; **perlu titik peta & alamat lengkap** |
 | **Pendaftaran** `/pendaftaran/` | Formulir (nama, WhatsApp, email, program, pesan, persetujuan) | Sudah |
-| **Artikel** `/blog/` | Daftar artikel + 8 artikel bawaan + halaman artikel | Sudah; admin bisa menambah |
+| **Artikel** `/blog/` | Daftar artikel + 8 artikel bawaan + halaman artikel | Sudah; admin bisa menambah artikel dan gambar sampul |
 | **Kebijakan Privasi** `/kebijakan-privasi/` | Penggunaan data, cookie, platform iklan | Sudah |
 | **404** | Pesan singkat + tombol kembali | Sudah |
 
@@ -151,7 +151,7 @@ Status: **sudah dipublikasikan** di `/biaya/` dan ringkasannya di halaman tiap p
 | Fitur | Keterangan | Status |
 | --- | --- | --- |
 | Formulir pendaftaran | Validasi, honeypot, dedupe 5 menit, simpan ke D1, atribusi UTM | Sudah |
-| Admin panel `/admin/` | Login, daftar pendaftar, filter status, catatan, export CSV, kelola artikel | Sudah |
+| Admin panel `/admin/` | Login, daftar pendaftar, filter status, catatan, export CSV, kelola artikel + unggah gambar sampul ke ImageKit | Sudah |
 | WhatsApp | Tombol di topbar, hero, CTA, mengambang; klik dilacak | Sudah |
 | Blog dinamis | Artikel dari admin dirender server-side, masuk sitemap & RSS | Sudah |
 | SEO | Meta unik, canonical, Open Graph, JSON-LD, sitemap, RSS, robots | Sudah |

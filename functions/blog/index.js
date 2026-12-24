@@ -19,12 +19,13 @@ export async function onRequestGet(context) {
   if (env.DB) {
     try {
       const r = await env.DB.prepare(
-        "SELECT slug, title, excerpt, category, icon, published_at, updated_at, content FROM posts WHERE status = 'published' ORDER BY published_at DESC"
+        "SELECT slug, title, excerpt, image, category, icon, published_at, updated_at, content FROM posts WHERE status = 'published' ORDER BY published_at DESC"
       ).all();
       rows = (r.results || []).map((p) => ({
         slug: p.slug,
         title: p.title,
         excerpt: p.excerpt,
+        image: p.image || "",
         category: p.category,
         icon: p.icon || "",
         date: String(p.published_at || "").slice(0, 10),

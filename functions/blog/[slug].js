@@ -24,7 +24,7 @@ export async function onRequestGet(context) {
   if (env.DB) {
     try {
       const r = await env.DB.prepare(
-        "SELECT slug, title, excerpt, category, icon, published_at, updated_at, content FROM posts WHERE status = 'published' AND slug != ? ORDER BY published_at DESC LIMIT 3"
+        "SELECT slug, title, excerpt, image, category, icon, published_at, updated_at, content FROM posts WHERE status = 'published' AND slug != ? ORDER BY published_at DESC LIMIT 3"
       )
         .bind(slug)
         .all();

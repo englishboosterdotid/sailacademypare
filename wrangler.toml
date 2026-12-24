@@ -12,10 +12,12 @@ binding = "DB"
 database_name = "sail-academy-db"
 database_id = "GANTI_DENGAN_DATABASE_ID_DARI_WRANGLER"
 
-# [GANTI] Samakan dengan domain produksi (tanpa garis miring di akhir)
+# Samakan dengan domain aktif (tanpa garis miring di akhir)
 [vars]
-SITE_URL = "https://sailacademypare.com"
+SITE_URL = "https://sail.englishbooster.id"
 
 # Secrets (jangan ditulis di file ini):
 #   npx wrangler pages secret put ADMIN_PASSWORD --project-name sail-academy-pare
 #   npx wrangler pages secret put SESSION_SECRET --project-name sail-academy-pare
+#   npx wrangler pages secret put IMAGEKIT_PRIVATE_KEY --project-name sail-academy-pare
+# Opsional: IMAGEKIT_FOLDER = "/blog" di [vars] untuk mengganti folder upload.

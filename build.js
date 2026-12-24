@@ -775,6 +775,7 @@ function kontakPage() {
     { name: "Kontak" },
   ];
   const mapSrc = `https://www.google.com/maps?q=${encodeURIComponent(site.contact.mapsQuery)}&output=embed`;
+  const socialRow = chrome.socialLinks("social-link");
   const body = `${pageHero({
     crumbs,
     eyebrow: "Kontak & lokasi",
@@ -792,6 +793,7 @@ function kontakPage() {
         <li>${icon("mapPin")}<div><strong>Alamat</strong>${chrome.esc(site.contact.address.street)}, ${chrome.esc(site.contact.address.city)}, ${chrome.esc(site.contact.address.region)} ${chrome.esc(site.contact.address.postalCode)}</div></li>
         <li>${icon("clock")}<div><strong>Jam operasional</strong>${chrome.esc(site.contact.hours)}</div></li>
       </ul>
+      ${socialRow ? `<div class="contact-social"><p class="eyebrow">Media sosial</p><div class="social-row">${socialRow}</div></div>` : ""}
       <div class="hero-actions" style="margin-top:1.5rem">
         <a class="btn btn-wa" href="${chrome.waLink("Halo Sail Academy Pare, saya ingin bertanya.")}" target="_blank" rel="noopener" data-track="whatsapp" data-track-location="kontak_btn">${icon("whatsapp")} Chat WhatsApp</a>
         <a class="btn btn-outline" href="/pendaftaran/">Isi Formulir Pendaftaran</a>
@@ -1177,6 +1179,7 @@ function buildPostsManifest() {
       slug: a.slug,
       title: a.title,
       excerpt: a.excerpt,
+      image: a.image || "",
       category: a.category,
       icon: a.icon,
       date: a.date,

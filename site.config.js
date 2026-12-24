@@ -7,9 +7,9 @@
  */
 
 module.exports = {
-  // [GANTI] Domain produksi. Bisa juga dioverride saat build:
+  // Domain aktif (Cloudflare Pages custom domain). Bisa dioverride saat build:
   //   SITE_URL=https://xxx.pages.dev npm run build
-  siteUrl: "https://sailacademypare.com",
+  siteUrl: "https://sail.englishbooster.id",
 
   name: "Sail Academy Pare",
   shortName: "Sail Academy",
@@ -46,12 +46,15 @@ module.exports = {
     },
   },
 
-  // [GANTI] Isi jika akun sosial media sudah ada. Yang kosong tidak ditampilkan.
+  // Isi URL lengkap akun sosial media. Yang kosong tidak ditampilkan.
+  // Ikon tersedia untuk: instagram, tiktok, facebook, youtube, linkedin, pinterest.
   social: {
     instagram: "",
-    youtube: "",
     tiktok: "",
     facebook: "",
+    youtube: "",
+    linkedin: "",
+    pinterest: "",
   },
 
   // ============================================================

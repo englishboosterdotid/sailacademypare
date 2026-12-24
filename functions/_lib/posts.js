@@ -73,6 +73,15 @@ export function cleanPost(body, { partial = false } = {}) {
     data.icon = /^[a-zA-Z]+$/.test(icon) ? icon : "";
   }
 
+  if (has("image") || has("cover_image")) {
+    const image = String(body.image != null ? body.image : body.cover_image || "").trim();
+    if (image) {
+      if (image.length > 600) errors.push("URL gambar maksimal 600 karakter.");
+      if (!/^(https?:\/\/|\/)[^\s"'<>]+$/i.test(image)) errors.push("URL gambar harus diawali https:// atau /.");
+    }
+    data.image = image;
+  }
+
   if (!partial || has("status")) {
     const status = String(body.status || "draft");
     if (!["draft", "published"].includes(status)) errors.push("Status harus draft atau published.");
