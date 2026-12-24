@@ -109,8 +109,8 @@ Untuk posisi housekeeping dan F&B, latihan praktik di rumah sangat membantu: mer
 - [ ] Dokumen dan foto siap.
 - [ ] Paham rute, transportasi, dan waktu interview.
 
-## Latihan interview di Sail Academy Pare
+## Latihan interview di SAIL Academy Pare
 
-Di [Kelas Kapal Pesiar](/program/kapal-pesiar/) dan [English for Hospitality](/program/bahasa-inggris-hospitality/), peserta tidak hanya belajar materi teknis tetapi juga menjalani simulasi interview bahasa Inggris dan perbaikan CV. Semakin sering berlatih, semakin kecil kemungkinan gugur karena grogi. Untuk gambaran lengkap prosesnya, baca [cara jadi crew kapal pesiar](/blog/cara-jadi-crew-kapal-pesiar/).
+Di [program utama 12 minggu](/program/kapal-pesiar/) dan [Marlins & Interview Sprint](/program/bahasa-inggris-hospitality/), peserta menjalani simulasi interview bahasa Inggris dan perbaikan CV. Semakin sering berlatih, semakin kecil kemungkinan gugur karena grogi. Untuk gambaran lengkap prosesnya, baca [cara jadi crew kapal pesiar](/blog/cara-jadi-crew-kapal-pesiar/).
 `,
 };

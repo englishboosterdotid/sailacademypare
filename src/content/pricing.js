@@ -1,105 +1,79 @@
-// Paket & harga — satu sumber untuk halaman /biaya/, halaman program, FAQ, dan schema.
-// Pure data (no Node APIs) so it can be reused by build and Pages Functions.
-
+// Harga program SAIL Academy Pare — satu sumber untuk /biaya/, halaman program, FAQ, schema.
+// Sesuai hasil riset Sifa: program utama 12 minggu, maks. 12 peserta, harga pilot Rp9.990.000.
 function rp(n) {
   return "Rp" + String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ".");
 }
 
 const pricing = {
   updated: "24 Desember 2026",
-  registration: 150000,
-  programs: {
-    "kapal-pesiar": [
-      { duration: "1 bulan", price: 2000000 },
-      { duration: "2 bulan", price: 3600000 },
-      { duration: "3 bulan", price: 5000000 },
+  main: {
+    name: "Program Utama Hospitality & Kapal Pesiar",
+    duration: "12 minggu kelas intensif di Pare",
+    capacity: "Maksimal 12 peserta per angkatan",
+    pilotPrice: 9990000,
+    normalPrice: 11990000,
+    stages: [
+      { label: "Deposit setelah lolos konsultasi dan tes speaking", amount: 1000000 },
+      { label: "Sebelum kelas dimulai", amount: 4500000 },
+      { label: "Sebelum OJT", amount: 4490000 },
     ],
-    perhotelan: [
-      { duration: "1 bulan", price: 1750000 },
-      { duration: "2 bulan", price: 3200000 },
-      { duration: "3 bulan", price: 4500000 },
-    ],
-    housekeeping: [
-      { duration: "1 bulan", price: 1500000 },
-      { duration: "2 bulan", price: 2600000 },
-    ],
-    "food-beverage": [
-      { duration: "1 bulan", price: 1500000 },
-      { duration: "2 bulan", price: 2600000 },
-    ],
-    "front-office": [
-      { duration: "1 bulan", price: 1500000 },
-      { duration: "2 bulan", price: 2600000 },
-    ],
-    "bahasa-inggris-hospitality": [
-      { duration: "1 bulan", price: 1250000 },
-      { duration: "2 bulan", price: 2200000 },
-    ],
+    refund:
+      "Deposit kembali bila program dibatalkan atau OJT yang dijanjikan tidak tersedia.",
   },
-  bundles: [
+  supporting: [
     {
-      name: "Kapal Pesiar + English",
-      content: "Kelas Kapal Pesiar 2 bulan + English for Hospitality 1 bulan",
-      price: 4500000,
-      save: 300000,
+      slug: "perhotelan",
+      name: "Speaking for Hospitality Work",
+      duration: "4 minggu",
+      priceLabel: "Rp1.490.000–1.990.000",
+      priceFrom: 1490000,
     },
     {
-      name: "Perhotelan + English",
-      content: "Kelas Perhotelan 2 bulan + English for Hospitality 1 bulan",
-      price: 4100000,
-      save: 300000,
-    },
-    {
-      name: "Spesialisasi + English",
-      content: "Satu kelas spesialisasi 1 bulan + English for Hospitality 1 bulan",
-      price: 2500000,
-      save: 250000,
+      slug: "bahasa-inggris-hospitality",
+      name: "Marlins & Interview Sprint",
+      duration: "2–4 minggu",
+      priceLabel: "Rp999.000–1.490.000",
+      priceFrom: 999000,
     },
   ],
   included: [
-    "Modul cetak dan file latihan",
-    "Sertifikat pelatihan dari lembaga",
-    "Praktik langsung: bed making, table setting, tray handling, simulasi resepsionis",
-    "Latihan CV format cruise/hotel dan 2–3 sesi simulasi interview bahasa Inggris",
-    "Grup WhatsApp peserta untuk info lowongan dan tanya jawab setelah kelas",
-    "Akses ruang praktik selama masa belajar",
-  ],
-  optional: [
-    { item: "Seragam (polo + name tag)", price: "Rp175.000", note: "Tidak wajib" },
-    { item: "Kos via mitra", price: "Rp500.000–700.000/bulan", note: "Lembaga tidak menyediakan kos sendiri" },
-    { item: "Kelas privat tambahan", price: "Rp150.000/sesi (90 menit)", note: "Untuk peserta yang tertinggal" },
-    { item: "Uji kompetensi BNSP via LSP", price: "Sesuai biaya LSP", note: "Lembaga hanya mengarahkan" },
+    "Kelas intensif 12 minggu di Pare, maksimal 12 peserta",
+    "Praktik F&B Service atau Housekeeping sesuai jalur",
+    "Latihan guest-service English, grooming, dan etiket layanan",
+    "Simulasi Marlins Test dan mock interview",
+    "Perbaikan CV dan panduan menyiapkan dokumen",
+    "Pendampingan interview setelah kelas dan OJT",
+    "Sertifikat pelatihan lembaga",
   ],
   notIncluded: [
-    "Jaminan kerja atau penyaluran langsung ke perusahaan",
-    "Tiket, visa, MCU, seaman book, dan BST/STCW",
-  ],
-  promos: [
-    "Lunas di awal: potongan Rp200.000.",
-    "Harga perkenalan batch 1–2: potongan 25% dengan syarat bersedia memberi masukan atau testimoni jujur.",
-    "Referral: Rp250.000 untuk peserta yang mengajak pendaftar baru sampai lunas.",
-    "Alumni: potongan 15% untuk kelas berikutnya.",
+    "Asrama/kos dan makan selama di Pare",
+    "Dokumen pelaut, medikal, dan visa",
+    "Kebutuhan pribadi dan transport selama OJT",
+    "Biaya hidup selama menunggu jadwal interview atau keberangkatan",
   ],
   terms: [
-    "Biaya pendaftaran Rp150.000 dibayar sekali di awal dan tidak dapat dikembalikan. Gratis untuk dua angkatan pertama.",
-    "DP 30% saat mendaftar untuk mengunci kursi, pelunasan paling lambat hari pertama kelas.",
-    "Batal sebelum kelas dimulai: biaya pelatihan dikembalikan penuh. Setelah kelas berjalan, biaya pelatihan tidak dapat dikembalikan.",
+    "Harga pilot Rp9.990.000 dibayar bertahap: deposit Rp1.000.000 setelah lolos konsultasi dan tes speaking, Rp4.500.000 sebelum kelas, Rp4.490.000 sebelum OJT.",
+    "Harga normal setelah masa pilot adalah Rp11.990.000.",
+    "Deposit kembali bila program dibatalkan atau OJT yang dijanjikan tidak tersedia.",
+    "Tidak ada biaya penempatan.",
+    "OJT hotel 3–6 bulan mengikuti ketersediaan, penilaian gate kelas, dan kesepakatan tertulis dengan hotel.",
   ],
 };
 
+// Kompatibilitas dengan pemanggil lama di build.js.
 function programPrice(slug) {
-  return pricing.programs[slug] || [];
+  if (slug === "kapal-pesiar" || slug === "food-beverage" || slug === "housekeeping") {
+    return [{ duration: "12 minggu, harga pilot", price: pricing.main.pilotPrice }];
+  }
+  const s = pricing.supporting.find((x) => x.slug === slug);
+  return s ? [{ duration: s.duration, price: s.priceFrom }] : [];
 }
-
-function priceSummary(slug) {
-  return programPrice(slug)
-    .map((p) => `${p.duration} ${rp(p.price)}`)
-    .join(" · ");
-}
-
 function priceMin(slug) {
   const list = programPrice(slug);
-  return list.length ? Math.min(...list.map((p) => p.price)) : 0;
+  return list.length ? Math.min(...list.map((x) => x.price)) : 0;
+}
+function priceSummary() {
+  return "Program utama 12 minggu harga pilot " + rp(pricing.main.pilotPrice) + ", dibayar bertahap.";
 }
 
 module.exports = { pricing, rp, programPrice, priceSummary, priceMin };

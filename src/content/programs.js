@@ -1,595 +1,605 @@
-// Program data — single source for program pages, cards, schema, footer, and form dropdown.
-// Pure data module (no Node APIs) so it can also be used by Pages Functions.
-
+// Program SAIL Academy Pare — satu sumber untuk kartu, halaman detail, schema, footer, dropdown.
+// Positioning hasil riset: program utama 12 minggu F&B Service/Housekeeping + program pelengkap.
 const programs = [
   {
-    slug: "kapal-pesiar",
-    icon: "ship",
-    badge: "Paling diminati",
-    title: "Kelas Kapal Pesiar",
-    navTitle: "Kapal Pesiar",
-    h1: "Kursus Kapal Pesiar di Kampung Inggris Pare",
-    eyebrow: "Program unggulan",
-    lead: "Pelatihan crew kapal pesiar untuk pemula: bahasa Inggris hospitality, housekeeping, food & beverage, grooming, sampai simulasi interview. Belajar di Kampung Inggris Pare, Kediri.",
-    cardDesc: "Pelatihan kesiapan kerja sebagai crew kapal pesiar: hospitality, English for cruise, grooming, CV, dan latihan interview.",
-    metaTitle: "Kursus Kapal Pesiar di Pare | Pelatihan Crew Kapal Pesiar",
-    metaDescription:
-      "Kursus kapal pesiar di Kampung Inggris Pare: pelatihan housekeeping, F&B, English for cruise, grooming, dan latihan interview. Lihat materi, durasi, dan biaya.",
-    metaDuration: "1–3 bulan",
-    metaMode: "Kampung Inggris, Pare",
-    level: "Pemula",
-    workload: "PT60H",
-    facts: [
-      { icon: "clock", label: "Durasi", value: "1–3 bulan (sesuai paket)" },
-      { icon: "users", label: "Format", value: "Tatap muka, kelas kecil" },
-      { icon: "mapPin", label: "Lokasi", value: "Kampung Inggris, Pare, Kediri" },
-      { icon: "file", label: "Sertifikat", value: "Sertifikat pelatihan lembaga" },
-      { icon: "target", label: "Cocok untuk", value: "Usia 18+ dan lulusan SMA/SMK" },
+    "slug": "kapal-pesiar",
+    "icon": "ship",
+    "badge": "Program utama",
+    "title": "Program Utama Hospitality & Kapal Pesiar",
+    "navTitle": "Program Utama",
+    "h1": "Siap Interview Kapal Pesiar: Program 12 Minggu di Pare",
+    "eyebrow": "Program utama · F&B Service & Housekeeping",
+    "lead": "12 minggu kelas intensif di Kampung Inggris Pare, maksimal 12 peserta. Pilih jalur F&B Service atau Housekeeping, latih bahasa Inggris layanan tamu, lalu lanjut OJT hotel dan pendampingan interview.",
+    "cardDesc": "Program utama 12 minggu, maks. 12 peserta. Jalur F&B Service atau Housekeeping, praktik departemen, Marlins, dan mock interview.",
+    "metaTitle": "Kursus Kapal Pesiar di Pare | Program 12 Minggu SAIL Academy",
+    "metaDescription": "Program persiapan hospitality dan kapal pesiar 12 minggu di Pare, maks. 12 peserta. Jalur F&B Service dan Housekeeping, harga pilot Rp9.990.000 bertahap.",
+    "metaDuration": "12 minggu",
+    "metaMode": "Kampung Inggris, Pare",
+    "level": "Pemula",
+    "workload": "PT240H",
+    "image": "/assets/hero-kapal-pesiar.webp",
+    "thumb": "/assets/hero-kapal-pesiar-thumb.webp",
+    "imageAlt": "Peserta pelatihan hospitality Indonesia mengenakan seragam navy dan merah di dek kapal pesiar",
+    "facts": [
+      {
+        "icon": "clock",
+        "label": "Durasi",
+        "value": "12 minggu kelas intensif"
+      },
+      {
+        "icon": "users",
+        "label": "Kuota",
+        "value": "Maksimal 12 peserta"
+      },
+      {
+        "icon": "mapPin",
+        "label": "Lokasi",
+        "value": "Kampung Inggris, Pare, Kediri"
+      },
+      {
+        "icon": "wallet",
+        "label": "Harga pilot",
+        "value": "Rp9.990.000, bertahap"
+      },
+      {
+        "icon": "target",
+        "label": "Jalur",
+        "value": "F&B Service atau Housekeeping"
+      }
     ],
-    intro: [
-      "Bekerja di kapal pesiar berarti melayani tamu dari berbagai negara selama kontrak 3–9 bulan, dengan standar layanan internasional. Karena itu, perusahaan pelayaran mencari kandidat yang percaya diri berbahasa Inggris, terampil di departemen hotel, dan siap mengikuti seleksi ketat.",
-      "Kelas Kapal Pesiar di Sail Academy Pare menyiapkan tiga hal sekaligus: keterampilan operasional (housekeeping, food & beverage, front office), bahasa Inggris praktis untuk tamu, dan kesiapan menghadapi rekrutmen, mulai dari CV, dokumen, sampai simulasi interview.",
+    "intro": [
+      "Bukan sekadar bisa bahasa Inggris. Siap dinilai agen. Interview kapal pesiar menilai tiga hal sekaligus: keterampilan departemen, bahasa Inggris layanan tamu, dan penampilan serta sikap kerja. Program ini melatih ketiganya dalam satu angkatan kecil.",
+      "Minggu 1–4 fondasi layanan, grooming, guest-service English, dan simulasi Marlins awal. Minggu 5–8 keterampilan departemen sesuai jalur. Minggu 9–12 CV, dokumen, mock interview dengan penilai berpengalaman, dan penilaian akhir. Peserta yang lulus gate melanjutkan OJT hotel 3–6 bulan mengikuti ketersediaan dan kesepakatan tertulis."
     ],
-    audience: [
-      "Lulusan SMA/SMK yang ingin memulai karier di kapal pesiar dan belum punya pengalaman kerja.",
-      "Pekerja hotel, restoran, atau cafe yang ingin pindah jalur ke industri kapal pesiar.",
-      "Kamu yang sudah pernah melamar tetapi sering gugur di interview bahasa Inggris atau tes praktik.",
-      "Siapa pun yang ingin membangun dasar hospitality dan bahasa Inggris sebelum melamar kerja ke luar negeri.",
+    "audience": [
+      "Lulusan SMA/SMK yang ingin menyiapkan diri untuk kerja hospitality atau kapal pesiar.",
+      "Pekerja hotel, restoran, atau kafe yang ingin naik standar dan berani interview dalam bahasa Inggris.",
+      "Kamu yang pernah gagal interview atau Marlins dan ingin memperbaiki titik lemahnya.",
+      "Kamu yang siap tinggal di Pare selama 12 minggu dan mengikuti OJT setelah kelas."
     ],
-    modules: [
+    "modules": [
       {
-        icon: "globe",
-        title: "English for Cruise & Hospitality",
-        desc: "Percakapan sehari-hari di atas kapal: menyapa tamu, menerima permintaan, menjelaskan fasilitas, dan instruksi keselamatan dasar.",
+        "icon": "globe",
+        "title": "Minggu 1–4: Fondasi layanan",
+        "desc": "Grooming, etiket kerja, guest-service English, kosakata F&B dan Housekeeping, instruksi keselamatan dasar, dan simulasi Marlins awal."
       },
       {
-        icon: "bed",
-        title: "Housekeeping & Cabin Service",
-        desc: "Standar kebersihan kabin dan area publik, urutan membersihkan kamar, bed making, amenities, serta penggunaan bahan kimia dengan aman.",
+        "icon": "utensils",
+        "title": "Minggu 5–8: Jalur F&B Service",
+        "desc": "Table setup, table manner, mengambil pesanan, menjelaskan menu dan alergi, tray service, clearing dan resetting, buffet, room service, dan menangani keluhan tamu."
       },
       {
-        icon: "utensils",
-        title: "Food & Beverage Service",
-        desc: "Sequence of service, table setting, tray handling, pengetahuan menu, dan etika melayani tamu di restoran kapal.",
+        "icon": "bed",
+        "title": "Minggu 5–8: Jalur Housekeeping",
+        "desc": "Urutan membersihkan kamar dan kamar mandi, making bed, linen dan amenities, trolley, lost and found, privasi tamu, keselamatan bahan kimia, dan inspeksi kamar."
       },
       {
-        icon: "sparkles",
-        title: "Grooming, Etiquette & Attitude",
-        desc: "Standar penampilan crew, postur, senyum, komunikasi, kerja tim, dan disiplin yang dinilai penguji saat seleksi.",
+        "icon": "message",
+        "title": "Minggu 9–12: Interview",
+        "desc": "CV bahasa Inggris, jawaban interview posisi dan perilaku, mock interview terekam, dan umpan balik per peserta."
       },
       {
-        icon: "message",
-        title: "CV & Interview Preparation",
-        desc: "Menyusun CV format cruise, menjawab pertanyaan interview yang sering muncul, dan simulasi interview bahasa Inggris.",
+        "icon": "file",
+        "title": "Dokumen dan alur resmi",
+        "desc": "Paspor, Seaman Book, BST, SAT, CCM, SKCK, medikal, dan visa: fungsi, urutan, dan biaya yang perlu disiapkan sendiri."
       },
       {
-        icon: "file",
-        title: "Dokumen & Alur Rekrutmen",
-        desc: "Mengenal paspor, MCU, seaman book, BST/STCW, dan SKCK: fungsinya, kapan diurus, serta ciri lowongan atau agen yang perlu diwaspadai.",
-      },
+        "icon": "target",
+        "title": "Penilaian akhir (gate)",
+        "desc": "Kehadiran minimal 85%, praktik departemen, percakapan layanan tanpa membaca teks, simulasi Marlins, mock interview, grooming, dan sikap kerja."
+      }
     ],
-    careers: [
-      { title: "Cabin Steward / Assistant Steward", desc: "Departemen housekeeping: merawat kabin tamu dan area publik." },
-      { title: "Waiter / Assistant Waiter", desc: "Departemen food & beverage: melayani makan malam dan permintaan tamu." },
-      { title: "Bartender", desc: "Departemen bar: minuman, percakapan tamu, dan kontrol stok." },
-      { title: "Commis / Assistant Cook", desc: "Departemen galley: membantu persiapan dan penyajian makanan." },
-      { title: "Housekeeping / Galley Utility", desc: "Posisi entry-level untuk pintu masuk ke industri kapal pesiar." },
-      { title: "Guest Services / Receptionist", desc: "Front office kapal: check-in tamu, informasi, dan penanganan keluhan." },
-      { title: "Laundry Attendant", desc: "Mengelola linen dan seragam kru sesuai standar operasional." },
-      { title: "Cruise Staff", desc: "Aktivitas dan hiburan tamu, biasanya untuk yang sudah berpengalaman." },
+    "careers": [
+      {
+        "title": "Assistant Waiter / F&B Service",
+        "desc": "Jalur masuk departemen restoran hotel dan kapal pesiar."
+      },
+      {
+        "title": "Housekeeping Attendant",
+        "desc": "Merawat kamar tamu dan area publik sesuai standar."
+      },
+      {
+        "title": "Cabin Steward Assistant",
+        "desc": "Membantu perawatan kabin tamu di kapal pesiar."
+      },
+      {
+        "title": "Hotel F&B / Housekeeping Staff",
+        "desc": "Posisi entry-level hotel sambil membangun pengalaman."
+      }
     ],
-    faq: [
+    "faq": [
       {
-        q: "Apakah lulusan kursus dijamin langsung bekerja di kapal pesiar?",
-        a: "Tidak. Tidak ada lembaga pelatihan yang bisa menjamin seseorang diterima bekerja; keputusan seleksi ada di tangan perusahaan pelayaran. Yang kami lakukan adalah membekali keterampilan, bahasa Inggris, CV, dan latihan interview agar peluangmu lebih besar. Waspadai pihak yang menjanjikan 'dijamin kerja' dengan biaya besar.",
+        "q": "Apakah lulusan dijamin diterima bekerja di kapal pesiar?",
+        "a": "Tidak. Penerimaan, jadwal berangkat, dan penempatan adalah keputusan perusahaan kapal pesiar dan agen resmi. Program ini menyiapkan keterampilan, bahasa Inggris, CV, dan latihan interview agar kamu siap dinilai. Tidak ada biaya penempatan."
       },
       {
-        q: "Berapa lama kursus kapal pesiar di Sail Academy Pare?",
-        a: "Umumnya 1–3 bulan, tergantung paket dan jadwal yang dipilih. Paket intensif cocok untuk yang ingin cepat siap melamar; paket reguler lebih longgar untuk yang sedang bekerja atau kuliah. Silakan tanyakan jadwal terbaru ke admin.",
+        "q": "Berapa lama program utamanya?",
+        "a": "12 minggu kelas intensif di Pare, maksimal 12 peserta. Setelah lulus penilaian akhir kelas, peserta melanjutkan OJT hotel 3–6 bulan mengikuti ketersediaan dan kesepakatan tertulis, lalu pendampingan interview."
       },
       {
-        q: "Apakah harus sudah mahir bahasa Inggris?",
-        a: "Tidak harus. Kelas dimulai dari bahasa Inggris praktis yang dipakai sehari-hari di kapal. Jika dasarmu masih lemah, kamu bisa mengambil Kelas English for Hospitality terlebih dahulu atau menggabungkannya dengan program ini.",
+        "q": "Berapa biayanya?",
+        "a": "Harga pilot Rp9.990.000, dibayar bertahap: deposit Rp1.000.000 setelah lolos konsultasi dan tes speaking, Rp4.500.000 sebelum kelas, dan Rp4.490.000 sebelum OJT. Harga normal setelah masa pilot Rp11.990.000. Asrama/kos, makan, dokumen pelaut, medikal, dan visa belum termasuk."
       },
       {
-        q: "Apa syarat usia untuk bekerja di kapal pesiar?",
-        a: "Sebagian besar perusahaan pelayaran internasional mensyaratkan usia minimal 21 tahun untuk posisi layanan tamu (karena aturan penyajian alkohol), meskipun ada beberapa posisi yang menerima usia 18+. Syarat lengkap selalu mengikuti kebijakan masing-masing perusahaan.",
+        "q": "Apakah harus sudah mahir bahasa Inggris?",
+        "a": "Tidak harus mahir. Kamu perlu dasar yang cukup untuk mengikuti latihan layanan tamu. Itu sebabnya ada tes speaking singkat sebelum pendaftaran, supaya jalurnya tidak salah."
       },
       {
-        q: "Apakah kursus ini menerbitkan sertifikat STCW atau seaman book?",
-        a: "Kursus ini fokus pada pelatihan hospitality dan kesiapan kerja, dan kamu mendapat sertifikat pelatihan lembaga. Dokumen pelaut seperti BST/STCW dan seaman book diterbitkan melalui lembaga atau balai pelatihan pelaut resmi. Kami membantu menjelaskan urutan dan persyaratannya agar kamu tidak salah langkah.",
-      },
-      {
-        q: "Berapa biaya kursus kapal pesiar?",
-        a: "Paket 1 bulan Rp2.000.000, 2 bulan Rp3.600.000, 3 bulan Rp5.000.000, ditambah biaya pendaftaran Rp150.000 yang gratis untuk dua angkatan pertama. Modul, sertifikat, praktik, dan latihan interview sudah termasuk. Rincian lengkap ada di halaman Biaya.",
-      },
+        "q": "Apa syarat lulus kelas sebelum OJT?",
+        "a": "Kehadiran minimal 85%, lulus praktik departemen, mampu percakapan layanan tamu tanpa membaca teks, mencapai target simulasi Marlins, dinilai siap pada mock interview, serta grooming dan sikap kerja sesuai standar hotel."
+      }
     ],
-    related: ["cara-jadi-crew-kapal-pesiar", "syarat-kerja-di-kapal-pesiar", "gaji-crew-kapal-pesiar", "tips-lolos-interview-kapal-pesiar"],
-    teaches: [
-      "English for cruise and hospitality",
-      "Housekeeping and cabin service",
-      "Food and beverage service",
-      "Grooming and interview preparation",
+    "related": [
+      "cara-jadi-crew-kapal-pesiar",
+      "syarat-kerja-di-kapal-pesiar",
+      "tips-lolos-interview-kapal-pesiar"
     ],
-    waMsg: "Halo Sail Academy Pare, saya ingin bertanya tentang Kelas Kapal Pesiar.",
+    "teaches": [
+      "F&B Service",
+      "Housekeeping",
+      "Guest-service English",
+      "Marlins Test preparation",
+      "Cruise interview preparation"
+    ],
+    "waMsg": "Halo SAIL Academy Pare, saya ingin tanya Program Utama 12 minggu. Jalur yang saya minati: "
   },
-
   {
-    slug: "perhotelan",
-    icon: "hotel",
-    badge: "Program inti",
-    title: "Kelas Perhotelan",
-    navTitle: "Perhotelan",
-    h1: "Kursus Perhotelan di Kampung Inggris Pare",
-    eyebrow: "Program inti",
-    lead: "Pelatihan dasar perhotelan untuk siap kerja di hotel: front office, housekeeping, food & beverage, dan bahasa Inggris hospitality, ditambah praktik dan latihan interview.",
-    cardDesc: "Pelatihan perhotelan menyeluruh: front office, housekeeping, F&B, English for hospitality, dan kesiapan kerja.",
-    metaTitle: "Kursus Perhotelan di Pare | Pelatihan Hotel & Prospek Kerja",
-    metaDescription:
-      "Kursus perhotelan di Kampung Inggris Pare: front office, housekeeping, F&B, English for hospitality, dan latihan interview. Untuk lulusan SMA/SMK dan pemula.",
-    metaDuration: "1–3 bulan",
-    metaMode: "Kampung Inggris, Pare",
-    level: "Pemula",
-    workload: "PT60H",
-    facts: [
-      { icon: "clock", label: "Durasi", value: "1–3 bulan (sesuai paket)" },
-      { icon: "users", label: "Format", value: "Tatap muka, kelas kecil" },
-      { icon: "mapPin", label: "Lokasi", value: "Kampung Inggris, Pare, Kediri" },
-      { icon: "file", label: "Sertifikat", value: "Sertifikat pelatihan lembaga" },
-      { icon: "target", label: "Cocok untuk", value: "Lulusan SMA/SMK dan pemula" },
+    "slug": "food-beverage",
+    "icon": "utensils",
+    "badge": "Jalur program utama",
+    "title": "Jalur F&B Service",
+    "navTitle": "F&B Service",
+    "h1": "Jalur F&B Service dalam Program 12 Minggu",
+    "eyebrow": "Jalur program utama",
+    "lead": "Untuk kamu yang ingin masuk departemen restoran: table setup, table manner, tray service, menu knowledge, dan bahasa Inggris saat melayani tamu.",
+    "cardDesc": "Jalur restoran dalam program utama: table setup, table manner, tray service, dan English for guest service.",
+    "metaTitle": "Pelatihan F&B Service di Pare | SAIL Academy Pare",
+    "metaDescription": "Jalur F&B Service dalam program utama 12 minggu SAIL Academy Pare: table manner, tray service, menu knowledge, dan latihan interview.",
+    "metaDuration": "12 minggu",
+    "metaMode": "Kampung Inggris, Pare",
+    "level": "Pemula",
+    "workload": "PT240H",
+    "image": "/assets/fb-service.webp",
+    "thumb": "/assets/fb-service-thumb.webp",
+    "imageAlt": "Peserta pelatihan Indonesia praktik table setup dan tray service di restoran hotel",
+    "facts": [
+      {
+        "icon": "clock",
+        "label": "Durasi",
+        "value": "12 minggu kelas intensif"
+      },
+      {
+        "icon": "users",
+        "label": "Kuota",
+        "value": "Maksimal 12 peserta"
+      },
+      {
+        "icon": "wallet",
+        "label": "Harga pilot",
+        "value": "Rp9.990.000, bertahap"
+      },
+      {
+        "icon": "target",
+        "label": "Fokus",
+        "value": "Restoran dan layanan makanan"
+      }
     ],
-    intro: [
-      "Hotel dan restoran membutuhkan staf yang paham standar layanan sejak hari pertama: tahu cara menyambut tamu, merapikan kamar, melayani makanan, dan berkomunikasi dalam bahasa Inggris. Keterampilan ini bisa dipelajari siapa saja, termasuk yang belum pernah bekerja di industri hospitality.",
-      "Kelas Perhotelan di Sail Academy Pare mengajarkan empat departemen inti hotel (front office, housekeeping, food & beverage, dan dapur) dengan pendekatan praktik. Kamu juga berlatih menulis CV dan menghadapi interview kerja hotel.",
+    "intro": [
+      "F&B Service dinilai dari hal yang terlihat sederhana: cara menyiapkan meja, membawa tray, menjelaskan menu, dan menjawab permintaan tamu tanpa panik. Semua itu dilatih berulang, bukan hanya dijelaskan.",
+      "Jalur ini bagian dari program utama 12 minggu. Setelah penilaian akhir kelas, peserta melanjutkan OJT hotel 3–6 bulan mengikuti ketersediaan dan kesepakatan tertulis, lalu pendampingan interview."
     ],
-    audience: [
-      "Lulusan SMA/SMK yang ingin bekerja di hotel, restoran, atau industri hospitality.",
-      "Kamu yang belum punya pengalaman kerja dan ingin mulai dari posisi entry-level yang punya jalur karier jelas.",
-      "Karyawan yang ingin menambah keterampilan untuk naik jabatan atau pindah ke hotel berbintang.",
-      "Mereka yang ingin punya bekal sebelum mengambil Kelas Kapal Pesiar.",
+    "audience": [
+      "Lulusan SMA/SMK, terutama Kuliner dan Perhotelan.",
+      "Pekerja restoran atau kafe yang ingin standar layanan hotel.",
+      "Kamu yang ingin melamar posisi assistant waiter atau F&B service."
     ],
-    modules: [
+    "modules": [
       {
-        icon: "bell",
-        title: "Front Office Operations",
-        desc: "Prosedur check-in dan check-out, reservasi, penanganan telepon, informasi tamu, dan pengenalan sistem hotel.",
+        "icon": "utensils",
+        "title": "Table setup & table manner",
+        "desc": "Menyiapkan meja, urutan alat makan, dan etiket makan formal."
       },
       {
-        icon: "bed",
-        title: "Housekeeping & Laundry",
-        desc: "Standar kamar bersih, urutan pembersihan, bed making, linen, amenities, dan keselamatan kerja.",
+        "icon": "bell",
+        "title": "Sequence of service",
+        "desc": "Menyambut tamu, mengambil pesanan, menyajikan, clearing, dan resetting."
       },
       {
-        icon: "utensils",
-        title: "Food & Beverage Service",
-        desc: "Table setting, sequence of service, tray handling, pengetahuan menu, dan etika melayani tamu.",
+        "icon": "book",
+        "title": "Menu & alergi",
+        "desc": "Menjelaskan menu, bahan, dan pilihan untuk tamu dengan alergi."
       },
       {
-        icon: "book",
-        title: "Kitchen & Food Safety",
-        desc: "Dasar-dasar dapur profesional, higiene, penyimpanan bahan, dan alur kerja komisi dapur.",
+        "icon": "globe",
+        "title": "English for guest service",
+        "desc": "Percakapan tamu, keluhan, dan permintaan khusus dalam bahasa Inggris."
       },
       {
-        icon: "globe",
-        title: "English for Hospitality",
-        desc: "Percakapan tamu, istilah operasional hotel, dan latihan berbicara di lingkungan Kampung Inggris.",
-      },
-      {
-        icon: "message",
-        title: "Grooming & Interview",
-        desc: "Standar penampilan, komunikasi, CV kerja hotel, dan simulasi interview bahasa Inggris.",
-      },
+        "icon": "message",
+        "title": "Mock interview",
+        "desc": "Latihan menjawab pertanyaan interview posisi F&B."
+      }
     ],
-    careers: [
-      { title: "Front Office / Receptionist", desc: "Wajah pertama hotel: check-in, informasi, dan pelayanan tamu." },
-      { title: "Housekeeping Attendant", desc: "Menjaga kebersihan dan kenyamanan kamar serta area publik." },
-      { title: "Waiter / Waitress", desc: "Melayani tamu di restoran hotel, room service, atau banquet." },
-      { title: "Commis / Kitchen Assistant", desc: "Membantu tim dapur dalam persiapan dan penyajian makanan." },
-      { title: "Bellboy / Concierge", desc: "Membantu tamu dengan bagasi, informasi, dan kebutuhan selama menginap." },
-      { title: "Laundry Attendant", desc: "Mengelola cucian linen, seragam, dan kebutuhan operasional hotel." },
+    "careers": [
+      {
+        "title": "Assistant Waiter",
+        "desc": "Mendukung waiter dan menyiapkan area meja."
+      },
+      {
+        "title": "F&B Service Staff",
+        "desc": "Layanan restoran hotel dan banquet."
+      },
+      {
+        "title": "Room Service Attendant",
+        "desc": "Mengantar pesanan dan melayani tamu di kamar."
+      }
     ],
-    faq: [
+    "faq": [
       {
-        q: "Apakah kursus perhotelan bisa diikuti tanpa pengalaman?",
-        a: "Bisa. Kelas dirancang untuk pemula. Materi dimulai dari dasar: etika, penampilan, bahasa Inggris praktis, lalu keterampilan teknis tiap departemen.",
+        "q": "Apakah lulusan dijamin diterima bekerja di kapal pesiar?",
+        "a": "Tidak. Penerimaan, jadwal berangkat, dan penempatan adalah keputusan perusahaan kapal pesiar dan agen resmi. Program ini menyiapkan keterampilan, bahasa Inggris, CV, dan latihan interview agar kamu siap dinilai. Tidak ada biaya penempatan."
       },
       {
-        q: "Apakah lulusan dijamin bekerja?",
-        a: "Tidak ada jaminan kerja otomatis. Kami membekali keterampilan, CV, dan latihan interview; hasil seleksi bergantung pada kesiapan peserta dan kebutuhan hotel. Kami juga mengajarkan cara melamar yang aman dan menghindari penipuan lowongan.",
+        "q": "Berapa lama program utamanya?",
+        "a": "12 minggu kelas intensif di Pare, maksimal 12 peserta. Setelah lulus penilaian akhir kelas, peserta melanjutkan OJT hotel 3–6 bulan mengikuti ketersediaan dan kesepakatan tertulis, lalu pendampingan interview."
       },
       {
-        q: "Lebih baik kursus perhotelan atau langsung melamar kerja?",
-        a: "Jika belum punya pengalaman dan bahasa Inggris masih terbatas, pelatihan biasanya memperbesar peluang lolos seleksi. Jika sudah berpengalaman di dunia layanan, kamu bisa mengambil kelas spesialisasi seperti housekeeping atau front office.",
+        "q": "Berapa biayanya?",
+        "a": "Harga pilot Rp9.990.000, dibayar bertahap: deposit Rp1.000.000 setelah lolos konsultasi dan tes speaking, Rp4.500.000 sebelum kelas, dan Rp4.490.000 sebelum OJT. Harga normal setelah masa pilot Rp11.990.000. Asrama/kos, makan, dokumen pelaut, medikal, dan visa belum termasuk."
       },
       {
-        q: "Apakah bisa dilanjutkan ke kapal pesiar?",
-        a: "Bisa. Dasar perhotelan adalah fondasi utama pekerjaan di kapal pesiar. Setelah Kelas Perhotelan, kamu bisa lanjut ke Kelas Kapal Pesiar untuk menyesuaikan materi dengan standar industri cruise.",
+        "q": "Apakah harus sudah mahir bahasa Inggris?",
+        "a": "Tidak harus mahir. Kamu perlu dasar yang cukup untuk mengikuti latihan layanan tamu. Itu sebabnya ada tes speaking singkat sebelum pendaftaran, supaya jalurnya tidak salah."
       },
       {
-        q: "Berapa lama durasi pelatihannya?",
-        a: "Umumnya 1–3 bulan tergantung paket dan jadwal. Hubungi admin untuk jadwal angkatan terbaru.",
-      },
+        "q": "Apa syarat lulus kelas sebelum OJT?",
+        "a": "Kehadiran minimal 85%, lulus praktik departemen, mampu percakapan layanan tamu tanpa membaca teks, mencapai target simulasi Marlins, dinilai siap pada mock interview, serta grooming dan sikap kerja sesuai standar hotel."
+      }
     ],
-    related: ["prospek-kerja-perhotelan", "cara-jadi-crew-kapal-pesiar", "biaya-hidup-di-kampung-inggris-pare", "tips-lolos-interview-kapal-pesiar"],
-    teaches: [
-      "Front office operations",
-      "Housekeeping and laundry",
-      "Food and beverage service",
-      "English for hospitality",
+    "related": [
+      "posisi-di-kapal-pesiar",
+      "tips-lolos-interview-kapal-pesiar",
+      "prospek-kerja-perhotelan"
     ],
-    waMsg: "Halo Sail Academy Pare, saya ingin bertanya tentang Kelas Perhotelan.",
+    "teaches": [
+      "Table setup",
+      "Table manner",
+      "Tray service",
+      "Menu knowledge",
+      "Guest-service English"
+    ],
+    "waMsg": "Halo SAIL Academy Pare, saya ingin tanya jalur F&B Service."
   },
-
   {
-    slug: "housekeeping",
-    icon: "bed",
-    badge: "Spesialisasi",
-    title: "Housekeeping & Cabin Service",
-    navTitle: "Housekeeping",
-    h1: "Kursus Housekeeping Hotel & Kapal Pesiar",
-    eyebrow: "Spesialisasi",
-    lead: "Pelatihan tata graha untuk hotel dan kabin kapal pesiar: standar kebersihan, urutan pembersihan kamar, teknik merapikan tempat tidur, penggunaan chemical, hingga komunikasi tamu dalam bahasa Inggris.",
-    cardDesc: "Spesialisasi tata graha: standar kamar hotel dan kabin, bed making, chemical & safety, dan English for housekeeping.",
-    metaTitle: "Kursus Housekeeping Hotel & Kapal Pesiar | Sail Academy",
-    metaDescription:
-      "Pelatihan housekeeping dan cabin service di Kampung Inggris Pare: standar kamar hotel, teknik merapikan kabin, chemical & safety, English for housekeeping.",
-    metaDuration: "1–2 bulan",
-    metaMode: "Kampung Inggris, Pare",
-    level: "Pemula",
-    workload: "PT40H",
-    facts: [
-      { icon: "clock", label: "Durasi", value: "1–2 bulan (sesuai paket)" },
-      { icon: "users", label: "Format", value: "Tatap muka, praktik intensif" },
-      { icon: "mapPin", label: "Lokasi", value: "Kampung Inggris, Pare, Kediri" },
-      { icon: "file", label: "Sertifikat", value: "Sertifikat pelatihan lembaga" },
-      { icon: "target", label: "Cocok untuk", value: "Pemula, pelamar hotel & cruise" },
+    "slug": "housekeeping",
+    "icon": "bed",
+    "badge": "Jalur program utama",
+    "title": "Jalur Housekeeping",
+    "navTitle": "Housekeeping",
+    "h1": "Jalur Housekeeping dalam Program 12 Minggu",
+    "eyebrow": "Jalur program utama",
+    "lead": "Untuk kamu yang ingin masuk departemen tata graha: membersihkan kamar sesuai urutan, making bed, amenities, privasi tamu, dan bahasa Inggris layanan.",
+    "cardDesc": "Jalur tata graha dalam program utama: standar kamar, making bed, trolley, dan English for housekeeping.",
+    "metaTitle": "Pelatihan Housekeeping di Pare | SAIL Academy Pare",
+    "metaDescription": "Jalur Housekeeping dalam program utama 12 minggu SAIL Academy Pare: standar kamar hotel, making bed, amenities, dan latihan interview.",
+    "metaDuration": "12 minggu",
+    "metaMode": "Kampung Inggris, Pare",
+    "level": "Pemula",
+    "workload": "PT240H",
+    "image": "/assets/housekeeping.webp",
+    "thumb": "/assets/housekeeping-thumb.webp",
+    "imageAlt": "Peserta pelatihan Indonesia praktik merapikan tempat tidur dan memeriksa kamar hotel",
+    "facts": [
+      {
+        "icon": "clock",
+        "label": "Durasi",
+        "value": "12 minggu kelas intensif"
+      },
+      {
+        "icon": "users",
+        "label": "Kuota",
+        "value": "Maksimal 12 peserta"
+      },
+      {
+        "icon": "wallet",
+        "label": "Harga pilot",
+        "value": "Rp9.990.000, bertahap"
+      },
+      {
+        "icon": "target",
+        "label": "Fokus",
+        "value": "Kamar tamu dan area publik"
+      }
     ],
-    intro: [
-      "Housekeeping adalah salah satu pintu masuk paling realistis ke industri perhotelan dan kapal pesiar. Posisinya banyak dibutuhkan, tidak selalu mensyaratkan pengalaman, dan punya jalur promosi jelas dari room attendant ke supervisor.",
-      "Program ini berfokus pada keterampilan praktis: cara membersihkan kamar secara sistematis dan cepat, standar bed making, mengenali bahan kimia dan risikonya, sampai berkomunikasi dengan tamu saat mereka meminta bantuan.",
+    "intro": [
+      "Housekeeping adalah pintu masuk yang realistis ke hotel dan kapal pesiar, tetapi standarnya ketat: urutan kerja, detail kamar, kecepatan, dan cara menghormati privasi tamu.",
+      "Jalur ini bagian dari program utama 12 minggu. Setelah penilaian akhir kelas, peserta melanjutkan OJT hotel 3–6 bulan mengikuti ketersediaan dan kesepakatan tertulis, lalu pendampingan interview."
     ],
-    audience: [
-      "Calon pelamar housekeeping hotel atau cabin steward kapal pesiar tanpa pengalaman.",
-      "Staf yang sudah bekerja di rumah sakit, apartemen, atau jasa kebersihan dan ingin naik ke standar hotel.",
-      "Kamu yang ingin menguasai satu spesialisasi secara mendalam sebelum melamar kerja.",
+    "audience": [
+      "Lulusan SMA/SMK yang ingin mulai dari departemen tata graha.",
+      "Pekerja cleaning service atau hotel yang ingin naik standar.",
+      "Kamu yang ingin melamar housekeeping attendant atau cabin steward assistant."
     ],
-    modules: [
+    "modules": [
       {
-        icon: "bed",
-        title: "Standar Kamar & Kabin",
-        desc: "Urutan pembersihan room occupied, vacant, dan check-out; area prioritas; serta standar inspeksi kamar.",
+        "icon": "bed",
+        "title": "Standar kamar",
+        "desc": "Urutan membersihkan kamar dan kamar mandi, making bed, linen, dan amenities."
       },
       {
-        icon: "checkCircle",
-        title: "Bed Making & Amenities",
-        desc: "Teknik merapikan tempat tidur dengan cepat dan rapi, penataan amenities, handuk, dan perlengkapan tamu.",
+        "icon": "shield",
+        "title": "Keselamatan & bahan kimia",
+        "desc": "Penggunaan chemical, alat pelindung, dan pelaporan kerusakan."
       },
       {
-        icon: "sparkles",
-        title: "Cleaning & Chemical Safety",
-        desc: "Jenis bahan pembersih, pengenceran, alat pelindung diri, dan cara menghindari kerusakan permukaan.",
+        "icon": "users",
+        "title": "Privasi tamu",
+        "desc": "Prosedur mengetuk pintu, lost and found, dan etika masuk kamar."
       },
       {
-        icon: "file",
-        title: "Laundry & Linen",
-        desc: "Alur linen kotor ke bersih, pemilahan, mesin cuci, setrika, dan kontrol stok.",
+        "icon": "globe",
+        "title": "English for housekeeping",
+        "desc": "Menjawab permintaan tamu dan melaporkan status kamar."
       },
       {
-        icon: "globe",
-        title: "English for Housekeeping",
-        desc: "Kalimat yang sering dipakai saat tamu meminta handuk, membersihkan kamar, atau melaporkan kerusakan.",
-      },
-      {
-        icon: "message",
-        title: "Grooming & Interview",
-        desc: "Penampilan, sikap, dan latihan pertanyaan interview posisi housekeeping.",
-      },
+        "icon": "message",
+        "title": "Mock interview",
+        "desc": "Latihan menjawab pertanyaan interview posisi housekeeping."
+      }
     ],
-    careers: [
-      { title: "Housekeeping Attendant", desc: "Merawat kamar tamu sesuai standar hotel." },
-      { title: "Cabin Steward / Assistant Steward", desc: "Posisi housekeeping di kapal pesiar dengan kompensasi lebih tinggi." },
-      { title: "Laundry Attendant", desc: "Mengelola linen dan seragam di hotel atau kapal." },
-      { title: "Public Area Attendant", desc: "Menjaga kebersihan lobi, koridor, dan fasilitas umum." },
-      { title: "Floor Supervisor", desc: "Jenjang setelah punya pengalaman: memeriksa kualitas kerja tim." },
-      { title: "Room Attendant (Resort)", desc: "Housekeeping di resort, vila, atau apartemen servis." },
+    "careers": [
+      {
+        "title": "Housekeeping Attendant",
+        "desc": "Merawat kamar tamu dan area publik hotel."
+      },
+      {
+        "title": "Cabin Steward Assistant",
+        "desc": "Membantu perawatan kabin tamu kapal pesiar."
+      },
+      {
+        "title": "Laundry Attendant",
+        "desc": "Mengelola linen dan seragam sesuai prosedur."
+      }
     ],
-    faq: [
+    "faq": [
       {
-        q: "Apakah housekeeping cocok untuk laki-laki dan perempuan?",
-        a: "Ya, posisi housekeeping terbuka untuk keduanya. Perusahaan menilai keterampilan, ketelitian, kebugaran, dan kemampuan komunikasi.",
+        "q": "Apakah lulusan dijamin diterima bekerja di kapal pesiar?",
+        "a": "Tidak. Penerimaan, jadwal berangkat, dan penempatan adalah keputusan perusahaan kapal pesiar dan agen resmi. Program ini menyiapkan keterampilan, bahasa Inggris, CV, dan latihan interview agar kamu siap dinilai. Tidak ada biaya penempatan."
       },
       {
-        q: "Apakah perlu pengalaman sebelumnya?",
-        a: "Tidak. Program dimulai dari dasar dan memberi porsi praktik yang cukup agar kamu terbiasa dengan urutan kerja standar hotel.",
+        "q": "Berapa lama program utamanya?",
+        "a": "12 minggu kelas intensif di Pare, maksimal 12 peserta. Setelah lulus penilaian akhir kelas, peserta melanjutkan OJT hotel 3–6 bulan mengikuti ketersediaan dan kesepakatan tertulis, lalu pendampingan interview."
       },
       {
-        q: "Apakah kelas ini sekaligus menyiapkan untuk kapal pesiar?",
-        a: "Materi dasarnya sama dengan standar kabin kapal pesiar. Untuk jalur cruise, sebaiknya lanjutkan dengan Kelas Kapal Pesiar agar terbiasa dengan bahasa Inggris dan proses seleksinya.",
+        "q": "Berapa biayanya?",
+        "a": "Harga pilot Rp9.990.000, dibayar bertahap: deposit Rp1.000.000 setelah lolos konsultasi dan tes speaking, Rp4.500.000 sebelum kelas, dan Rp4.490.000 sebelum OJT. Harga normal setelah masa pilot Rp11.990.000. Asrama/kos, makan, dokumen pelaut, medikal, dan visa belum termasuk."
       },
+      {
+        "q": "Apakah harus sudah mahir bahasa Inggris?",
+        "a": "Tidak harus mahir. Kamu perlu dasar yang cukup untuk mengikuti latihan layanan tamu. Itu sebabnya ada tes speaking singkat sebelum pendaftaran, supaya jalurnya tidak salah."
+      },
+      {
+        "q": "Apa syarat lulus kelas sebelum OJT?",
+        "a": "Kehadiran minimal 85%, lulus praktik departemen, mampu percakapan layanan tamu tanpa membaca teks, mencapai target simulasi Marlins, dinilai siap pada mock interview, serta grooming dan sikap kerja sesuai standar hotel."
+      }
     ],
-    related: ["cara-jadi-crew-kapal-pesiar", "gaji-crew-kapal-pesiar", "prospek-kerja-perhotelan"],
-    teaches: ["Housekeeping standards", "Bed making and amenities", "Cleaning and chemical safety", "English for housekeeping"],
-    waMsg: "Halo Sail Academy Pare, saya ingin bertanya tentang kelas Housekeeping & Cabin Service.",
+    "related": [
+      "posisi-di-kapal-pesiar",
+      "prospek-kerja-perhotelan",
+      "tips-lolos-interview-kapal-pesiar"
+    ],
+    "teaches": [
+      "Room cleaning sequence",
+      "Making bed",
+      "Amenities",
+      "Guest privacy",
+      "Housekeeping English"
+    ],
+    "waMsg": "Halo SAIL Academy Pare, saya ingin tanya jalur Housekeeping."
   },
-
   {
-    slug: "food-beverage",
-    icon: "utensils",
-    badge: "Spesialisasi",
-    title: "Food & Beverage Service",
-    navTitle: "Food & Beverage",
-    h1: "Kursus Food & Beverage Service (Waiter) di Pare",
-    eyebrow: "Spesialisasi",
-    lead: "Pelatihan F&B service untuk restoran, hotel, dan kapal pesiar: sequence of service, table setting, tray handling, pengetahuan menu, dan percakapan bahasa Inggris dengan tamu.",
-    cardDesc: "Pelatihan waiter & F&B service: table setting, sequence of service, tray handling, menu knowledge, dan English for restaurant.",
-    metaTitle: "Kursus Food & Beverage Service | Pelatihan Waiter di Pare",
-    metaDescription:
-      "Kursus F&B service di Kampung Inggris Pare: table setting, sequence of service, tray handling, English for restaurant, dan latihan interview kerja hotel.",
-    metaDuration: "1–2 bulan",
-    metaMode: "Kampung Inggris, Pare",
-    level: "Pemula",
-    workload: "PT40H",
-    facts: [
-      { icon: "clock", label: "Durasi", value: "1–2 bulan (sesuai paket)" },
-      { icon: "users", label: "Format", value: "Tatap muka, praktik intensif" },
-      { icon: "mapPin", label: "Lokasi", value: "Kampung Inggris, Pare, Kediri" },
-      { icon: "file", label: "Sertifikat", value: "Sertifikat pelatihan lembaga" },
-      { icon: "target", label: "Cocok untuk", value: "Pemula, pelamar hotel & cruise" },
+    "slug": "perhotelan",
+    "icon": "hotel",
+    "badge": "Program pelengkap",
+    "title": "Speaking for Hospitality Work",
+    "navTitle": "Speaking Hospitality",
+    "h1": "Speaking for Hospitality Work, 4 Minggu",
+    "eyebrow": "Program pelengkap",
+    "lead": "Kelas speaking 4 minggu untuk pekerja dan calon pekerja hotel, restoran, kafe, dan front office yang perlu berani melayani tamu dalam bahasa Inggris.",
+    "cardDesc": "Program pelengkap 4 minggu: menyapa tamu, menjelaskan menu/fasilitas, keluhan, telepon, dan interview kerja.",
+    "metaTitle": "Speaking for Hospitality Work di Pare | SAIL Academy Pare",
+    "metaDescription": "Kelas speaking hospitality 4 minggu di Pare untuk pekerja hotel, restoran, kafe, dan front office. Biaya Rp1.490.000–1.990.000.",
+    "metaDuration": "4 minggu",
+    "metaMode": "Kampung Inggris, Pare",
+    "level": "Pemula–menengah",
+    "workload": "PT40H",
+    "image": "/assets/front-office.webp",
+    "thumb": "/assets/front-office-thumb.webp",
+    "imageAlt": "Staf hospitality Indonesia menyambut tamu di meja front office hotel",
+    "facts": [
+      {
+        "icon": "clock",
+        "label": "Durasi",
+        "value": "4 minggu"
+      },
+      {
+        "icon": "wallet",
+        "label": "Biaya",
+        "value": "Rp1.490.000–1.990.000"
+      },
+      {
+        "icon": "target",
+        "label": "Cocok untuk",
+        "value": "Pekerja hospitality dan front office"
+      }
     ],
-    intro: [
-      "Waiter yang baik tidak hanya membawa pesanan. Ia memahami urutan pelayanan, hafal menu, bisa membaca kebutuhan tamu, dan tetap tenang saat restoran sedang ramai. Keterampilan ini dicari di restoran, hotel, kafe, hingga restoran kapal pesiar.",
-      "Kelas ini menekankan praktik: table setting, membawa tray, urutan service dari menyambut tamu sampai penutupan, serta percakapan bahasa Inggris yang paling sering dipakai di lapangan.",
+    "intro": [
+      "Banyak pekerja hospitality sebenarnya bisa bekerja, tetapi berhenti saat tamu bertanya dalam bahasa Inggris. Kelas ini melatih percakapan yang benar-benar dipakai di tempat kerja.",
+      "Ini program pelengkap, bukan pengganti program utama 12 minggu. Cocok sebagai pintu masuk sebelum memutuskan jalur F&B Service atau Housekeeping."
     ],
-    audience: [
-      "Calon waiter/waitress untuk restoran, hotel, atau kapal pesiar.",
-      "Kamu yang sudah bekerja di kafe/rumah makan dan ingin naik ke hotel atau restoran formal.",
-      "Pelamar cruise yang ingin memperkuat posisi food & beverage.",
+    "audience": [
+      "Staf hotel, restoran, kafe, dan front office.",
+      "Calon pekerja yang sedang menyiapkan interview.",
+      "Peserta yang ingin menguatkan speaking sebelum program utama."
     ],
-    modules: [
+    "modules": [
       {
-        icon: "utensils",
-        title: "Sequence of Service",
-        desc: "Dari greeting, seating, taking order, serving, hingga clearing: urutan yang benar dan alasan di baliknya.",
+        "icon": "bell",
+        "title": "Menyambut tamu",
+        "desc": "Sapaan, check-in sederhana, dan memberi informasi fasilitas."
       },
       {
-        icon: "sparkles",
-        title: "Table Setting & Napkin Folding",
-        desc: "Basic, informal, dan formal cover; lipatan serbet; penempatan cutlery dan glassware.",
+        "icon": "utensils",
+        "title": "Menu & fasilitas",
+        "desc": "Menjelaskan menu, harga, jam operasional, dan pilihan layanan."
       },
       {
-        icon: "briefcase",
-        title: "Tray Handling & Carrying",
-        desc: "Teknik membawa tray, membawa beberapa piring, dan menjaga keseimbangan saat sibuk.",
+        "icon": "message",
+        "title": "Keluhan & telepon",
+        "desc": "Menangani keluhan dengan sopan dan menjawab telepon kerja."
       },
       {
-        icon: "book",
-        title: "Menu & Beverage Knowledge",
-        desc: "Mengenal jenis menu, bahan, cara menjelaskan ke tamu, serta dasar-dasar minuman dan penyajiannya.",
-      },
-      {
-        icon: "message",
-        title: "Guest Handling & Complaint",
-        desc: "Menangani permintaan khusus dan keluhan tamu dengan sopan serta sesuai prosedur eskalasi.",
-      },
-      {
-        icon: "globe",
-        title: "English for F&B",
-        desc: "Kalimat percakapan restoran, istilah menu, dan latihan menghadapi tamu berbahasa Inggris.",
-      },
+        "icon": "target",
+        "title": "Interview kerja",
+        "desc": "Perkenalan diri dan jawaban pertanyaan interview yang umum."
+      }
     ],
-    careers: [
-      { title: "Waiter / Waitress", desc: "Melayani tamu di restoran hotel, kafe, atau restoran kapal pesiar." },
-      { title: "Assistant Waiter", desc: "Posisi entry-level di kapal pesiar, jalur cepat menuju waiter." },
-      { title: "F&B Host / Hostess", desc: "Menyambut tamu, mengatur tempat duduk, dan mengelola antrean." },
-      { title: "Room Service Attendant", desc: "Melayani pesanan makanan dan minuman ke kamar tamu." },
-      { title: "Banquet Attendant", desc: "Melayani acara, seminar, dan pernikahan di hotel." },
-      { title: "Bartender (dasar)", desc: "Dasar-dasar bar, minuman, dan kebersihan area bar." },
+    "careers": [
+      {
+        "title": "Front Office Staff",
+        "desc": "Menyambut dan membantu tamu hotel."
+      },
+      {
+        "title": "Restaurant / Cafe Staff",
+        "desc": "Melayani tamu dan menjelaskan menu."
+      },
+      {
+        "title": "Guest Service Staff",
+        "desc": "Menjawab pertanyaan dan keluhan tamu."
+      }
     ],
-    faq: [
+    "faq": [
       {
-        q: "Apakah kelas ini mengajarkan bartender secara mendalam?",
-        a: "Kelas ini berfokus pada food & beverage service secara umum, termasuk dasar-dasar minuman dan penyajiannya. Untuk menjadi bartender profesional, kamu perlu latihan tambahan di lapangan.",
+        "q": "Apakah ini program utama kapal pesiar?",
+        "a": "Bukan. Ini kelas speaking pelengkap selama 4 minggu. Program utama hospitality dan kapal pesiar berlangsung 12 minggu dengan jalur F&B Service atau Housekeeping."
       },
       {
-        q: "Apakah ada praktik langsung atau hanya teori?",
-        a: "Porsi praktik besar: table setting, tray handling, simulasi melayani tamu, dan role play percakapan bahasa Inggris.",
-      },
-      {
-        q: "Apakah lulusan bisa langsung melamar ke kapal pesiar?",
-        a: "Bisa, terutama untuk posisi assistant waiter atau waiter. Untuk meningkatkan peluang, gabungkan dengan Kelas Kapal Pesiar agar kamu memahami alur rekrutmen dan dokumennya.",
-      },
+        "q": "Berapa biayanya?",
+        "a": "Rp1.490.000–1.990.000, mengikuti format kelas yang dibuka. Admin akan mengonfirmasi jadwal dan harga final sebelum pendaftaran."
+      }
     ],
-    related: ["cara-jadi-crew-kapal-pesiar", "gaji-crew-kapal-pesiar", "tips-lolos-interview-kapal-pesiar"],
-    teaches: ["Sequence of service", "Table setting", "Tray handling", "English for food and beverage"],
-    waMsg: "Halo Sail Academy Pare, saya ingin bertanya tentang kelas Food & Beverage Service.",
+    "related": [
+      "prospek-kerja-perhotelan",
+      "tips-lolos-interview-kapal-pesiar"
+    ],
+    "teaches": [
+      "Guest greeting",
+      "Menu explanation",
+      "Complaint handling",
+      "Job interview English"
+    ],
+    "waMsg": "Halo SAIL Academy Pare, saya ingin tanya Speaking for Hospitality Work."
   },
-
   {
-    slug: "front-office",
-    icon: "bell",
-    badge: "Spesialisasi",
-    title: "Front Office & Receptionist",
-    navTitle: "Front Office",
-    h1: "Kursus Front Office / Resepsionis Hotel di Pare",
-    eyebrow: "Spesialisasi",
-    lead: "Pelatihan front office untuk hotel dan kapal pesiar: prosedur check-in & check-out, reservasi, telepon dan email profesional, serta bahasa Inggris resepsionis.",
-    cardDesc: "Pelatihan resepsionis hotel: guest cycle, reservasi, komunikasi tamu, English for front office, dan interview.",
-    metaTitle: "Kursus Front Office & Resepsionis di Pare | Sail Academy",
-    metaDescription:
-      "Kursus front office di Kampung Inggris Pare: check-in/check-out, reservasi, komunikasi tamu, English for receptionist, dan latihan interview hotel.",
-    metaDuration: "1–2 bulan",
-    metaMode: "Kampung Inggris, Pare",
-    level: "Pemula",
-    workload: "PT40H",
-    facts: [
-      { icon: "clock", label: "Durasi", value: "1–2 bulan (sesuai paket)" },
-      { icon: "users", label: "Format", value: "Tatap muka, kelas kecil" },
-      { icon: "mapPin", label: "Lokasi", value: "Kampung Inggris, Pare, Kediri" },
-      { icon: "file", label: "Sertifikat", value: "Sertifikat pelatihan lembaga" },
-      { icon: "target", label: "Cocok untuk", value: "Pemula, pelamar hotel & cruise" },
+    "slug": "bahasa-inggris-hospitality",
+    "icon": "globe",
+    "badge": "Program pelengkap",
+    "title": "Marlins & Interview Sprint",
+    "navTitle": "Marlins & Interview",
+    "h1": "Marlins & Interview Sprint, 2–4 Minggu",
+    "eyebrow": "Program pelengkap",
+    "lead": "Kelas singkat untuk kamu yang sudah punya pengalaman hotel atau pernah gagal Marlins/interview dan perlu memperbaiki titik lemahnya.",
+    "cardDesc": "Program pelengkap 2–4 minggu: simulasi Marlins, jawaban interview, CV, dan mock interview terekam.",
+    "metaTitle": "Marlins & Interview Sprint | SAIL Academy Pare",
+    "metaDescription": "Kelas Marlins dan interview 2–4 minggu di Pare untuk yang berpengalaman hotel atau pernah gagal seleksi. Biaya Rp999.000–1.490.000.",
+    "metaDuration": "2–4 minggu",
+    "metaMode": "Pare / hybrid sesuai jadwal",
+    "level": "Berpengalaman",
+    "workload": "PT30H",
+    "image": "/assets/simulasi-interview.webp",
+    "thumb": "/assets/simulasi-interview-thumb.webp",
+    "imageAlt": "Peserta Indonesia mengikuti simulasi interview hospitality dalam bahasa Inggris",
+    "facts": [
+      {
+        "icon": "clock",
+        "label": "Durasi",
+        "value": "2–4 minggu"
+      },
+      {
+        "icon": "wallet",
+        "label": "Biaya",
+        "value": "Rp999.000–1.490.000"
+      },
+      {
+        "icon": "target",
+        "label": "Cocok untuk",
+        "value": "Berpengalaman hotel / pernah gagal seleksi"
+      }
     ],
-    intro: [
-      "Front office adalah pusat komunikasi hotel: menerima reservasi, menyambut tamu saat check-in, menjawab telepon, menangani keluhan, dan memastikan tamu pulang dengan kesan baik. Posisi ini menuntut bahasa Inggris yang rapi, penampilan profesional, dan ketenangan.",
-      "Kelas Front Office di Sail Academy Pare melatih alur kerja resepsionis dari awal sampai akhir, termasuk simulasi percakapan dengan tamu asing dan latihan interview untuk posisi front desk maupun guest services di kapal pesiar.",
+    "intro": [
+      "Kalau pengalaman kerja sudah ada, yang sering menggagalkan adalah Marlins Test dan cara menjawab interview. Sprint ini fokus ke dua hal itu, tanpa mengulang materi dasar yang sudah kamu kuasai.",
+      "Ini program pelengkap. Untuk pemula tanpa pengalaman departemen, program utama 12 minggu lebih tepat."
     ],
-    audience: [
-      "Calon resepsionis hotel atau guest service agent.",
-      "Kamu yang percaya diri berkomunikasi dan ingin bekerja di bagian depan hotel.",
-      "Pelamar kapal pesiar untuk posisi guest services atau receptionist.",
-      "Karyawan hotel yang ingin pindah dari back office ke front office.",
+    "audience": [
+      "Pekerja hotel/restoran yang ingin melamar ke kapal pesiar.",
+      "Kamu yang pernah gagal Marlins Test atau interview agen.",
+      "Alumni pelatihan lain yang perlu remedial personal."
     ],
-    modules: [
+    "modules": [
       {
-        icon: "bell",
-        title: "Guest Cycle & Check-in/out",
-        desc: "Tahap kedatangan, menginap, hingga keberangkatan tamu; prosedur identitas, deposit, kunci, dan penutupan tagihan.",
+        "icon": "file",
+        "title": "Simulasi Marlins",
+        "desc": "Latihan soal dan strategi waktu, lalu pembahasan titik lemah."
       },
       {
-        icon: "phone",
-        title: "Reservation & Telephone Handling",
-        desc: "Menerima reservasi, mencatat permintaan khusus, etika menjawab telepon, dan menulis email profesional.",
+        "icon": "message",
+        "title": "Jawaban interview",
+        "desc": "Pertanyaan posisi dan perilaku, dijawab dengan pengalamanmu sendiri."
       },
       {
-        icon: "globe",
-        title: "English for Front Office",
-        desc: "Percakapan check-in, memberi informasi fasilitas, menangani keluhan, dan berbicara dengan aksen yang jelas.",
+        "icon": "book",
+        "title": "CV bahasa Inggris",
+        "desc": "Merapi CV agar pengalaman departemen terbaca jelas."
       },
       {
-        icon: "sparkles",
-        title: "Grooming & Etiquette",
-        desc: "Standar penampilan resepsionis, postur, senyum, dan etika komunikasi dengan tamu.",
-      },
-      {
-        icon: "message",
-        title: "Handling Complaints & Situations",
-        desc: "Menangani tamu kecewa, permintaan di luar standar, dan situasi darurat sesuai prosedur.",
-      },
-      {
-        icon: "file",
-        title: "CV & Interview Preparation",
-        desc: "CV untuk posisi front office, pertanyaan interview yang umum, dan simulasi interview bahasa Inggris.",
-      },
+        "icon": "target",
+        "title": "Mock interview terekam",
+        "desc": "Simulasi penuh dan umpan balik yang bisa kamu tonton ulang."
+      }
     ],
-    careers: [
-      { title: "Front Office Agent / Receptionist", desc: "Melayani check-in, check-out, dan informasi tamu." },
-      { title: "Guest Service Agent", desc: "Menangani kebutuhan tamu selama menginap." },
-      { title: "Reservations Agent", desc: "Mengelola pemesanan kamar melalui telepon, email, dan channel online." },
-      { title: "Concierge / Bellboy", desc: "Membantu tamu dengan bagasi, transportasi, dan rekomendasi." },
-      { title: "Hotel Telephone Operator", desc: "Menjawab dan menghubungkan panggilan tamu dan antar departemen." },
-      { title: "Guest Services (Cruise)", desc: "Front office di kapal pesiar, biasanya dengan kompensasi lebih tinggi daripada hotel darat." },
+    "careers": [
+      {
+        "title": "F&B Service",
+        "desc": "Melamar dengan CV dan interview yang lebih siap."
+      },
+      {
+        "title": "Housekeeping",
+        "desc": "Menonjolkan pengalaman kamar dan standar kerja."
+      }
     ],
-    faq: [
+    "faq": [
       {
-        q: "Apakah harus mahir bahasa Inggris untuk ikut kelas front office?",
-        a: "Tidak harus mahir sejak awal. Kelas dimulai dari percakapan resepsionis yang praktis dan paling sering dipakai. Jika masih ragu, ambil English for Hospitality lebih dulu.",
+        "q": "Apakah sprint ini menjamin lulus Marlins atau interview?",
+        "a": "Tidak. Hasil seleksi tetap keputusan penguji dan agen resmi. Sprint ini melatih soal, jawaban, dan cara menyampaikan pengalamanmu."
       },
       {
-        q: "Apakah diajarkan menggunakan software hotel (PMS)?",
-        a: "Kelas mengenalkan konsep dan alur kerja sistem front office. Praktik langsung dengan PMS tertentu biasanya didapat saat kerja atau magang di hotel.",
-      },
-      {
-        q: "Posisi mana yang paling cocok setelah kelas ini?",
-        a: "Paling langsung adalah receptionist atau guest service agent. Banyak juga yang mulai dari bellboy atau operator lalu naik ke front desk.",
-      },
+        "q": "Berapa biayanya?",
+        "a": "Rp999.000–1.490.000 untuk 2–4 minggu, mengikuti format dan kebutuhan remedial. Admin mengonfirmasi sebelum pendaftaran."
+      }
     ],
-    related: ["prospek-kerja-perhotelan", "tips-lolos-interview-kapal-pesiar", "cara-jadi-crew-kapal-pesiar"],
-    teaches: ["Guest cycle", "Reservations and telephone handling", "English for front office", "Interview preparation"],
-    waMsg: "Halo Sail Academy Pare, saya ingin bertanya tentang kelas Front Office.",
-  },
-
-  {
-    slug: "bahasa-inggris-hospitality",
-    icon: "globe",
-    badge: "Pendukung",
-    title: "English for Hospitality",
-    navTitle: "English Hospitality",
-    h1: "Kursus English for Hospitality di Kampung Inggris Pare",
-    eyebrow: "Kelas pendukung",
-    lead: "Kelas bahasa Inggris khusus untuk dunia perhotelan dan kapal pesiar: percakapan tamu, istilah operasional, simulasi interview, dan latihan berbicara intensif di lingkungan Kampung Inggris.",
-    cardDesc: "Bahasa Inggris praktis untuk hotel & kapal pesiar: percakapan tamu, istilah operasional, dan simulasi interview.",
-    metaTitle: "Kursus English for Hospitality di Pare | Sail Academy",
-    metaDescription:
-      "Kelas English for Hospitality di Kampung Inggris Pare: percakapan tamu, istilah hotel dan kapal pesiar, simulasi interview bahasa Inggris, speaking intensif.",
-    metaDuration: "1–2 bulan",
-    metaMode: "Kampung Inggris, Pare",
-    level: "Dasar–Menengah",
-    workload: "PT40H",
-    facts: [
-      { icon: "clock", label: "Durasi", value: "1–2 bulan (sesuai paket)" },
-      { icon: "users", label: "Format", value: "Kelas kecil, speaking intensif" },
-      { icon: "mapPin", label: "Lokasi", value: "Kampung Inggris, Pare, Kediri" },
-      { icon: "file", label: "Sertifikat", value: "Sertifikat pelatihan lembaga" },
-      { icon: "target", label: "Cocok untuk", value: "Pelamar hotel & cruise" },
+    "related": [
+      "tips-lolos-interview-kapal-pesiar",
+      "syarat-kerja-di-kapal-pesiar"
     ],
-    intro: [
-      "Banyak pelamar sebenarnya paham materi teknis, tetapi gugur karena tidak percaya diri berbicara bahasa Inggris. Di industri hospitality, kemampuan menjelaskan, menawarkan bantuan, dan menangani keluhan dengan kalimat yang tepat sering menjadi penentu.",
-      "Kelas English for Hospitality di Sail Academy Pare berfokus pada speaking dan listening praktis, dengan topik yang dekat dengan pekerjaan sehari-hari di hotel dan kapal pesiar. Tata bahasa diajarkan sebatas yang dipakai di lapangan.",
+    "teaches": [
+      "Marlins Test simulation",
+      "Interview answers",
+      "English CV",
+      "Mock interview"
     ],
-    audience: [
-      "Pelamar hotel atau kapal pesiar yang ingin meningkatkan kemampuan interview bahasa Inggris.",
-      "Staf hotel/restoran yang ingin lebih percaya diri melayani tamu asing.",
-      "Peserta Kelas Kapal Pesiar atau Perhotelan yang ingin memperkuat bahasa Inggrisnya.",
-    ],
-    modules: [
-      {
-        icon: "message",
-        title: "Speaking & Pronunciation",
-        desc: "Latihan berbicara setiap sesi dengan koreksi pengucapan dan intonasi agar mudah dipahami tamu.",
-      },
-      {
-        icon: "book",
-        title: "Hotel & Cruise Vocabulary",
-        desc: "Istilah departemen, fasilitas, prosedur, dan kosakata menu yang sering muncul di lapangan.",
-      },
-      {
-        icon: "users",
-        title: "Guest Conversation Practice",
-        desc: "Role play menyambut tamu, menerima permintaan, memberi arah, dan menangani keluhan.",
-      },
-      {
-        icon: "target",
-        title: "Interview English",
-        desc: "Pertanyaan interview yang paling sering ditanyakan, cara menjawab dengan runtut, dan latihan simulasi.",
-      },
-      {
-        icon: "globe",
-        title: "Listening & Accent",
-        desc: "Berlatih memahami tamu dengan berbagai logat dan berbicara dengan tempo yang jelas.",
-      },
-      {
-        icon: "mail",
-        title: "Email & Telephone English",
-        desc: "Menulis balasan email tamu/reservasi dan percakapan telepon profesional.",
-      },
-    ],
-    careers: [
-      { title: "Mendukung semua posisi hotel", desc: "Front office, housekeeping, F&B, dan kitchen." },
-      { title: "Guest services kapal pesiar", desc: "Komunikasi sehari-hari dengan tamu internasional." },
-      { title: "Interview bahasa Inggris", desc: "Persiapan menghadapi seleksi kerja hotel dan cruise." },
-      { title: "Kenaikan jenjang karier", desc: "Komunikasi Inggris yang baik membuka promosi ke posisi supervisor." },
-    ],
-    faq: [
-      {
-        q: "Apakah kelas ini untuk pemula?",
-        a: "Kelas terbuka untuk level dasar hingga menengah. Peserta akan dikelompokkan sesuai kemampuan agar latihan berbicara tetap efektif.",
-      },
-      {
-        q: "Apakah bisa digabung dengan Kelas Kapal Pesiar atau Perhotelan?",
-        a: "Bisa. Banyak peserta mengambil English for Hospitality lebih dulu, lalu melanjutkan ke program keahlian. Tanyakan paket kombinasi ke admin.",
-      },
-      {
-        q: "Apakah diajarkan grammar secara detail?",
-        a: "Grammar diajarkan secukupnya, sebatas yang dibutuhkan untuk berbicara dan menulis pesan profesional. Fokus utama kelas adalah praktik berbicara.",
-      },
-    ],
-    related: ["tips-lolos-interview-kapal-pesiar", "cara-jadi-crew-kapal-pesiar", "biaya-hidup-di-kampung-inggris-pare"],
-    teaches: ["Hospitality English speaking", "Hotel and cruise vocabulary", "Interview English", "Professional email and telephone English"],
-    waMsg: "Halo Sail Academy Pare, saya ingin bertanya tentang kelas English for Hospitality.",
-  },
+    "waMsg": "Halo SAIL Academy Pare, saya ingin tanya Marlins & Interview Sprint."
+  }
 ];
 
-function bySlug(slug) {
-  return programs.find((p) => p.slug === slug);
-}
-
-module.exports = { programs, bySlug };
+function bySlug(slug){return programs.find((p)=>p.slug===slug);}
+module.exports={programs,bySlug};

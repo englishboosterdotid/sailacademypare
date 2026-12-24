@@ -11,11 +11,29 @@ const raw = [
   require("./08-memilih-lembaga-kursus-kapal-pesiar.js"),
 ];
 
+// Thumbnail per artikel: foto relevan, bukan ikon generik.
+const THUMBS = {
+  "cara-jadi-crew-kapal-pesiar": ["hero-kapal-pesiar", "Peserta pelatihan hospitality Indonesia di dek kapal pesiar"],
+  "syarat-kerja-di-kapal-pesiar": ["simulasi-interview", "Simulasi interview hospitality dalam bahasa Inggris"],
+  "gaji-crew-kapal-pesiar": ["layanan-tamu", "Staf hospitality Indonesia melayani tamu hotel"],
+  "posisi-di-kapal-pesiar": ["fb-service", "Praktik F&B Service dan table setup di restoran hotel"],
+  "tips-lolos-interview-kapal-pesiar": ["simulasi-interview", "Latihan menjawab pertanyaan interview kapal pesiar"],
+  "prospek-kerja-perhotelan": ["front-office", "Staf front office Indonesia menyambut tamu hotel"],
+  "biaya-hidup-di-kampung-inggris-pare": ["kelas-english", "Kelas bahasa Inggris hospitality untuk peserta Indonesia"],
+  "memilih-lembaga-kursus-kapal-pesiar": ["housekeeping", "Praktik housekeeping merapikan kamar hotel"],
+};
+
 const articles = raw
-  .map((a) => ({
-    ...a,
-    readingTime: readingTime(a.body),
-  }))
+  .map((a) => {
+    const t = THUMBS[a.slug] || ["hero-kapal-pesiar", a.title];
+    return {
+      ...a,
+      image: a.image || `/assets/${t[0]}.webp`,
+      thumb: `/assets/${t[0]}-thumb.webp`,
+      imageAlt: t[1],
+      readingTime: readingTime(a.body),
+    };
+  })
   .sort((a, b) => (a.date < b.date ? 1 : -1));
 
 function articleBySlug(slug) {

@@ -1,4 +1,4 @@
-/* Sail Academy Pare — main interactions (no dependencies) */
+/* SAIL Academy Pare — main interactions (no dependencies) */
 (function () {
   "use strict";
 
@@ -354,7 +354,7 @@
       var base = wa ? wa.getAttribute("href") : "https://wa.me/";
       if (!name) return base;
       var url = new URL(base);
-      url.searchParams.set("text", "Halo Sail Academy Pare, saya " + name + " sudah mengisi formulir pendaftaran dan ingin konfirmasi.");
+      url.searchParams.set("text", "Halo SAIL Academy Pare, saya " + name + " sudah mengisi formulir pendaftaran dan ingin konfirmasi.");
       return url.toString();
     }
   }

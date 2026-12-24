@@ -49,7 +49,7 @@ Semua data di atas diatur di `site.config.js`.
 | **Beranda** `/` | Hero (judul + subjudul + 2 tombol), 4 poin kepercayaan, daftar 6 program, 4 langkah belajar, 4 alasan memilih, artikel terbaru, FAQ, CTA WhatsApp | Sudah |
 | **Program** `/program/` | Daftar 6 program + panduan memilih | Sudah |
 | **Detail program** (6 halaman) | Deskripsi, untuk siapa, materi, durasi, format, fasilitas, prospek karier, FAQ, CTA | Sudah; harga mulai sudah tampil; jadwal batch belum |
-| **Biaya** `/biaya/` | Tabel paket + fasilitas termasuk + biaya pendaftaran + biaya opsional + promo + FAQ | Sudah terbit (24 Desember 2026) |
+| **Biaya** `/biaya/` | Harga pilot bertahap, termasuk/tidak termasuk, program pelengkap, FAQ | Sudah |
 | **Tentang** `/tentang/` | Profil, visi-misi, nilai, legalitas, tim pengajar, fasilitas | Sudah; **perlu nama & pengalaman instruktur, foto** |
 | **Kontak** `/kontak/` | WhatsApp, email, alamat, peta, jam operasional | Sudah; **perlu titik peta & alamat lengkap** |
 | **Paket Sekolah** `/paket-sekolah/` | 5 paket, rundown, kalkulator, form proposal WhatsApp, FAQ | Sudah |
@@ -60,64 +60,52 @@ Semua data di atas diatur di `site.config.js`.
 
 ---
 
-## 4. Paket & harga (usulan untuk dipublikasikan)
+## 4. Paket & harga (hasil riset Sifa)
 
-### Program inti
+Brand: **SAIL Academy Pare — School of Accommodation, Interview, and Language**.
+Tagline: **Siap Interview Kapal Pesiar**. Pendukung: *Bukan sekadar bisa bahasa Inggris. Siap dinilai agen.*
 
-| Program | 1 bulan | 2 bulan | 3 bulan |
-| --- | --- | --- | --- |
-| Kelas Kapal Pesiar | Rp2.000.000 | Rp3.600.000 | Rp5.000.000 |
-| Kelas Perhotelan | Rp1.750.000 | Rp3.200.000 | Rp4.500.000 |
+### Program utama
 
-### Spesialisasi & bahasa Inggris
+12 minggu kelas intensif di Pare, maksimal 12 peserta, jalur F&B Service atau Housekeeping.
+Setelah lulus penilaian akhir kelas: OJT hotel 3–6 bulan mengikuti ketersediaan dan kesepakatan tertulis, lalu pendampingan interview.
 
-| Program | 1 bulan | 2 bulan |
+| Tahap | Jumlah |
+| --- | --- |
+| Deposit setelah lolos konsultasi dan tes speaking | Rp1.000.000 |
+| Sebelum kelas | Rp4.500.000 |
+| Sebelum OJT | Rp4.490.000 |
+| **Total harga pilot** | **Rp9.990.000** |
+
+Harga normal setelah masa pilot: Rp11.990.000.
+Deposit kembali bila program dibatalkan atau OJT yang dijanjikan tidak tersedia.
+Tidak ada biaya penempatan.
+
+### Program pelengkap
+
+| Program | Durasi | Biaya |
 | --- | --- | --- |
-| Housekeeping & Cabin Service | Rp1.500.000 | Rp2.600.000 |
-| Food & Beverage Service | Rp1.500.000 | Rp2.600.000 |
-| Front Office & Receptionist | Rp1.500.000 | Rp2.600.000 |
-| English for Hospitality | Rp1.250.000 | Rp2.200.000 |
+| Speaking for Hospitality Work | 4 minggu | Rp1.490.000–1.990.000 |
+| Marlins & Interview Sprint | 2–4 minggu | Rp999.000–1.490.000 |
+| Paket untuk Sekolah | 1 hari–5 hari / Career Day | Lihat `/paket-sekolah/` |
 
-### Paket kombinasi
+### Di luar paket program utama
 
-| Paket | Isi | Harga | Hemat |
-| --- | --- | --- | --- |
-| Kapal Pesiar + English | Kapal Pesiar 2 bulan + English 1 bulan | Rp4.500.000 | Rp300.000 |
-| Perhotelan + English | Perhotelan 2 bulan + English 1 bulan | Rp4.100.000 | Rp300.000 |
-| Spesialisasi + English | Spesialisasi 1 bulan + English 1 bulan | Rp2.500.000 | Rp250.000 |
+Asrama/kos, makan, dokumen pelaut, medikal, visa, dan kebutuhan pribadi selama OJT.
 
-### Ketentuan umum
-
-- **Biaya pendaftaran:** Rp150.000 (sekali bayar, tidak dikembalikan). Gratis untuk 2 angkatan pertama.
-- **Lunas di awal:** potongan Rp200.000.
-- **Harga perkenalan batch 1–2:** potongan 25% dengan syarat bersedia memberi masukan/testimoni jujur.
-- **Referral:** Rp250.000 per pendaftar yang lunas.
-- **Alumni:** potongan 15% untuk kelas berikutnya.
-- **Kebijakan pembayaran & pengembalian dana:** perlu ditulis (mis. DP 30% untuk mengunci kursi, pelunasan hari pertama, refund jika batal sebelum kelas dimulai).
-
-Status: **sudah dipublikasikan** di `/biaya/` dan ringkasannya di halaman tiap program (data di `src/content/pricing.js`). Harga dan kebijakan pembatalan di atas adalah usulan yang dipakai sampai ada perubahan dari pemilik.
+Status: **sudah dipublikasikan** di `/biaya/` dan halaman program (data di `src/content/pricing.js` dan `src/content/programs.js`).
 
 ---
 
 ## 5. Fasilitas
 
-### Sudah termasuk di semua kelas
+### Sudah termasuk program utama
 
-- Modul cetak + file latihan.
-- Sertifikat pelatihan dari lembaga.
-- Praktik langsung: bed making, table setting, tray handling, simulasi resepsionis/telepon.
-- Latihan CV format cruise/hotel + simulasi interview bahasa Inggris (2–3 sesi).
-- Grup WhatsApp peserta untuk info lowongan dan tanya jawab setelah kelas.
-- Akses ruang praktik selama masa belajar.
-
-### Opsional (biaya terpisah, disebutkan terbuka)
-
-| Item | Harga | Catatan |
-| --- | --- | --- |
-| Seragam (polo + name tag) | Rp175.000 | Tidak wajib |
-| Kos via mitra | Rp500.000–700.000/bulan | Lembaga tidak menyediakan kos sendiri |
-| Kelas privat tambahan | Rp150.000/sesi (90 menit) | Untuk peserta yang tertinggal |
-| Uji kompetensi BNSP via LSP | Sesuai biaya LSP | Lembaga hanya mengarahkan |
+- Kelas intensif 12 minggu, maksimal 12 peserta.
+- Praktik F&B Service atau Housekeeping sesuai jalur.
+- Guest-service English, grooming, simulasi Marlins, mock interview.
+- Perbaikan CV, panduan dokumen, pendampingan interview.
+- Sertifikat pelatihan lembaga.
 
 ### Tidak dijanjikan
 
@@ -187,4 +175,4 @@ Panduan teknis: `README.md` (build, admin, deploy) dan `ADS-SETUP.md` (ID iklan,
 
 ## Konflik model harga yang harus diputuskan
 
-Repo saat ini memakai harga program reguler tim SEO sekitar Rp2–5 juta untuk 1–3 bulan. Konsep SAIL Academy Pare lain yang pernah disusun adalah 12 minggu, maksimal 12 peserta, harga pilot Rp9,99 juta. Salah satu harus dipilih sebelum iklan dan penjualan dibuka.
+Isi program/harga mengikuti hasil riset Sifa. Tim SEO mempertahankan struktur teknis/SEO repo saja.

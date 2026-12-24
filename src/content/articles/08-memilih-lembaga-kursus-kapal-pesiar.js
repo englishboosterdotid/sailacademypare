@@ -99,6 +99,6 @@ Jika sebuah lembaga mengklaim bisa menerbitkan sertifikat kompetensi resmi, veri
 
 Memilih lembaga kursus kapal pesiar bukan soal mencari yang paling murah atau paling meyakinkan, melainkan yang paling jujur dan jelas. Semakin transparan informasinya, semakin kecil risikonya.
 
-Di [Sail Academy Pare](/tentang/), kami membuka informasi tentang program, biaya, dan lokasi secara terbuka. Jika ada pertanyaan yang belum terjawab, silakan [hubungi kami](/kontak/). Kami akan menjawab apa adanya.
+Di [SAIL Academy Pare](/tentang/), kami membuka informasi tentang program, biaya, dan lokasi secara terbuka. Jika ada pertanyaan yang belum terjawab, silakan [hubungi kami](/kontak/). Kami akan menjawab apa adanya.
 `,
 };

@@ -153,31 +153,31 @@ Semua copy mengikuti aturan yang sama dengan situs: tidak ada "dijamin kerja", "
 ### Google Search — headline (maks. 30 karakter per headline)
 
 - "Kursus Kapal Pesiar di Pare"
-- "LKP Kapal Pesiar & Perhotelan"
-- "Kelas Kecil, Banyak Praktik"
+- "Siap Interview Kapal Pesiar"
+- "12 Minggu, Maks. 12 Peserta"
 - "Latihan Interview Bahasa Inggris"
 - "Tanya Biaya & Jadwal via WA"
 
 Deskripsi:
-- "Pelatihan housekeeping, F&B, front office, dan English for hospitality untuk pemula. Di Kampung Inggris, Pare."
-- "Belajar 1–3 bulan. Latihan CV dan simulasi interview. Biaya dijelaskan di awal, tanpa biaya tersembunyi."
+- "Program 12 minggu jalur F&B Service atau Housekeeping di Kampung Inggris Pare. Maksimal 12 peserta."
+- "Harga pilot Rp9.990.000 bertahap. Praktik departemen, Marlins, dan mock interview."
 
 ### Meta / Instagram — primary text
 
 > Mau kerja di kapal pesiar atau hotel, tapi bingung mulai dari mana?
 >
-> Di Sail Academy Pare kamu belajar keterampilan yang dipakai saat melamar: housekeeping, F&B service, front office, dan bahasa Inggris untuk tamu. Ditambah latihan menulis CV dan simulasi interview.
+> Di SAIL Academy Pare kamu memilih jalur F&B Service atau Housekeeping, berlatih bahasa Inggris layanan tamu, lalu mock interview.
 >
-> Kelas 1–3 bulan di Kampung Inggris, Pare, Kediri. Untuk pemula, lulusan SMA/SMK.
+> Program 12 minggu di Kampung Inggris, Pare, Kediri. Maksimal 12 peserta, harga pilot Rp9.990.000 bertahap.
 >
 > Kami tidak menjanjikan "dijamin kerja" — keputusan seleksi ada di perusahaan. Yang kami siapkan: keterampilan, bahasa Inggris, dan kesiapan interview.
 
-Headline: "Kursus Kapal Pesiar & Perhotelan di Pare"
-Description: "Kelas kecil, banyak praktik. Tanya biaya & jadwal via WhatsApp."
+Headline: "Siap Interview Kapal Pesiar"
+Description: "12 minggu, maks. 12 peserta. Cek kelayakan 1 menit via WhatsApp."
 
 ### TikTok — caption
 
-> Latihan interview bahasa Inggris buat calon crew. "Tell me about yourself." — jawabannya bukan hafalan, tapi latihan. Kelas 1–3 bulan di Pare. #kapalpesiar #kursuspare #kampunginggris
+> Latihan interview bahasa Inggris buat calon crew. "Tell me about yourself." — jawabannya bukan hafalan, tapi latihan. Program 12 minggu di Pare, maks. 12 peserta. #kapalpesiar #kursuspare #kampunginggris
 
 ### Retargeting (Meta)
 

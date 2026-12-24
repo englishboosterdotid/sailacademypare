@@ -112,6 +112,6 @@ Modus penipuan yang paling umum adalah meminta biaya besar di muka untuk "kursus
 
 ## Langkah berikutnya
 
-Jika kamu serius ingin bekerja di kapal pesiar, mulailah dari tiga hal: perbaiki bahasa Inggris, ikuti pelatihan hospitality yang praktis, dan siapkan dokumen. Di [Sail Academy Pare](/program/kapal-pesiar/), kamu bisa mempelajari materi hospitality dan latihan interview dalam satu program, dengan suasana belajar di Kampung Inggris Pare.
+Jika kamu serius ingin bekerja di kapal pesiar, mulailah dari tiga hal: perbaiki bahasa Inggris, ikuti pelatihan hospitality yang praktis, dan siapkan dokumen. Di [SAIL Academy Pare](/program/kapal-pesiar/), kamu bisa mempelajari materi hospitality dan latihan interview dalam satu program, dengan suasana belajar di Kampung Inggris Pare.
 `,
 };

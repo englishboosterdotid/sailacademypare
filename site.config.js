@@ -14,12 +14,12 @@ module.exports = {
 
   name: "SAIL Academy Pare",
   shortName: "SAIL Academy",
-  legalName: "SAIL Academy Pare",
-  tagline: "Dari Pare, Berlayar ke Dunia",
+  legalName: "SAIL Academy Pare — School of Accommodation, Interview, and Language",
+  tagline: "Siap Interview Kapal Pesiar",
   locale: "id_ID",
   language: "id",
   description:
-    "Program persiapan hospitality dan kapal pesiar di Kampung Inggris, Pare, Kediri: F&B Service, Housekeeping, English for hospitality, latihan interview, dan paket kegiatan untuk sekolah.",
+    "School of Accommodation, Interview, and Language di Kampung Inggris Pare, Kediri. Program 12 minggu jalur F&B Service dan Housekeeping, maksimal 12 peserta, praktik departemen, Marlins, dan mock interview. Bukan sekadar bisa bahasa Inggris. Siap dinilai agen.",
 
   contact: {
     // [GANTI] Nomor WhatsApp format internasional tanpa + atau spasi, contoh: 6281234567890
@@ -83,26 +83,10 @@ module.exports = {
   // Untuk lembaga baru: jangan menulis klaim alumni/penyaluran kerja jika belum ada.
   // Sesuaikan dengan kondisi nyata (fasilitas, metode, siapa pengajarnya).
   highlights: [
-    {
-      icon: "target",
-      title: "Kurikulum berbasis kebutuhan industri",
-      text: "Materi disusun mengikuti kebutuhan nyata departemen hotel dan kapal pesiar: housekeeping, food & beverage, front office, dan bahasa Inggris.",
-    },
-    {
-      icon: "users",
-      title: "Kelas kecil, banyak praktik",
-      text: "Belajar dalam kelompok kecil dengan porsi praktik langsung, bukan hanya teori di kelas.",
-    },
-    {
-      icon: "message",
-      title: "Latihan interview & perbaikan CV",
-      text: "Simulasi interview bahasa Inggris, perapian CV format cruise dan hotel, serta panduan menyiapkan dokumen.",
-    },
-    {
-      icon: "mapPin",
-      title: "Belajar di Kampung Inggris Pare",
-      text: "Lingkungan kursus di Pare, Kediri, dengan suasana berbahasa Inggris yang mendukung latihan setiap hari.",
-    },
+    { icon: "users", title: "Maksimal 12 peserta", text: "Satu angkatan kecil agar praktik departemen dan mock interview kebagian umpan balik per peserta." },
+    { icon: "target", title: "Dua jalur yang jelas", text: "F&B Service atau Housekeeping. Tidak melebar ke semua departemen sekaligus." },
+    { icon: "message", title: "Dinilai seperti seleksi", text: "Praktik departemen, percakapan layanan tanpa membaca teks, simulasi Marlins, dan mock interview." },
+    { icon: "wallet", title: "Biaya dibuka di awal", text: "Harga pilot Rp9.990.000 bertahap. Kos, makan, dokumen, medikal, dan visa di luar paket." },
   ],
 
   // [OPSIONAL] Nomor izin / NIB lembaga (opsional, ditampilkan di halaman Tentang & footer)

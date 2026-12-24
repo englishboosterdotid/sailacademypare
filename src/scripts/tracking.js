@@ -1,4 +1,4 @@
-/* Sail Academy Pare — advertising & analytics loader with consent gating.
+/* SAIL Academy Pare — advertising & analytics loader with consent gating.
    Pixels only load for platforms configured in site.config.js (window.SAIL_ADS)
    and only after the visitor accepts the cookie banner. */
 (function () {

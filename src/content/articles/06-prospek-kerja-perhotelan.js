@@ -107,6 +107,6 @@ Untuk memperkuat kredibilitas, kamu bisa mengambil sertifikasi kompetensi berbas
 
 ## Mulai dari mana?
 
-Jika kamu belum punya pengalaman, pelatihan perhotelan yang praktis bisa menjadi langkah awal yang masuk akal. Di [Sail Academy Pare](/program/perhotelan/), kamu mempelajari empat departemen inti hotel, bahasa Inggris hospitality, dan latihan interview, dengan suasana belajar di Kampung Inggris Pare.
+Jika kamu belum punya pengalaman, pelatihan perhotelan yang praktis bisa menjadi langkah awal yang masuk akal. Di [SAIL Academy Pare](/program/kapal-pesiar/), program utamanya fokus pada jalur F&B Service atau Housekeeping selama 12 minggu, ditambah bahasa Inggris layanan tamu dan latihan interview.
 `,
 };

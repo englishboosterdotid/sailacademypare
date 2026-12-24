@@ -1,4 +1,4 @@
-/* Admin panel — Sail Academy Pare (vanilla JS SPA, hash routing) */
+/* Admin panel — SAIL Academy Pare (vanilla JS SPA, hash routing) */
 (function () {
   "use strict";
 
@@ -80,7 +80,7 @@
     return "Langsung";
   }
   function waLink(r) {
-    var text = "Halo " + r.name + ", terima kasih sudah mendaftar di Sail Academy Pare. Saya admin yang akan membantu info jadwal dan biaya.";
+    var text = "Halo " + r.name + ", terima kasih sudah mendaftar di SAIL Academy Pare. Saya admin yang akan membantu info jadwal dan biaya.";
     return "https://wa.me/" + String(r.whatsapp).replace(/\D/g, "") + "?text=" + encodeURIComponent(text);
   }
   function icon(name) {
@@ -199,7 +199,7 @@
   /* ---------------- login ---------------- */
   function loginView() {
     return '<div class="login-wrap"><div class="login-card">' +
-      '<div class="login-brand"><img src="/assets/favicon.svg" width="40" height="40" alt=""><div><strong>Sail Academy Pare</strong><span>Panel Admin</span></div></div>' +
+      '<div class="login-brand"><img src="/assets/favicon.svg" width="40" height="40" alt=""><div><strong>SAIL Academy Pare</strong><span>Panel Admin</span></div></div>' +
       '<h1>Masuk ke panel admin</h1>' +
       '<p class="sub">Kelola pendaftar dan artikel blog.</p>' +
       '<div class="login-err" id="login-err"></div>' +
@@ -223,7 +223,7 @@
     var postCount = state.posts.items.length;
     return '<div class="shell">' +
       '<aside class="sidebar">' +
-      '<a class="side-brand" href="#/dashboard"><img src="/assets/favicon.svg" width="34" height="34" alt=""><div><strong>Sail Academy</strong><span>Admin Panel</span></div></a>' +
+      '<a class="side-brand" href="#/dashboard"><img src="/assets/favicon.svg" width="34" height="34" alt=""><div><strong>SAIL Academy</strong><span>Admin Panel</span></div></a>' +
       '<nav class="side-nav" aria-label="Navigasi admin">' +
       navItem("#/dashboard", "Dashboard", "grid", r === "dashboard", null) +
       navItem("#/pendaftaran", "Pendaftaran", "inbox", r === "pendaftaran", newCount, newCount === 0) +
@@ -236,7 +236,7 @@
       "</div>" +
       "</aside>" +
       '<div class="main">' +
-      '<div class="topbar"><h1>' + esc(title) + '</h1><div class="spacer"></div><span class="who">Admin · Sail Academy Pare</span></div>' +
+      '<div class="topbar"><h1>' + esc(title) + '</h1><div class="spacer"></div><span class="who">Admin · SAIL Academy Pare</span></div>' +
       '<div class="content">' + content + "</div>" +
       "</div></div>";
   }
@@ -429,7 +429,7 @@
       '<li><code>&gt; catatan</code> untuk kotak highlight, <code>{{cta}}</code> untuk menyisipkan tombol konsultasi WhatsApp</li>' +
       "</ul></div>" +
       '<div class="grid-2 mt-16">' +
-      '<div class="field"><label for="f-mt">Meta title (SEO)</label><input class="input" id="f-mt" name="meta_title" value="' + esc(p.meta_title || "") + '" maxlength="70" placeholder="Kosongkan = judul + | Sail Academy Pare" data-count="70"><div class="counter" data-counter-for="f-mt">' + String(p.meta_title || "").length + "/70</div><span class=\"help\">Idealnya 50–60 karakter.</span></div>" +
+      '<div class="field"><label for="f-mt">Meta title (SEO)</label><input class="input" id="f-mt" name="meta_title" value="' + esc(p.meta_title || "") + '" maxlength="70" placeholder="Kosongkan = judul + | SAIL Academy Pare" data-count="70"><div class="counter" data-counter-for="f-mt">' + String(p.meta_title || "").length + "/70</div><span class=\"help\">Idealnya 50–60 karakter.</span></div>" +
       '<div class="field"><label for="f-status">Status</label><select class="select" id="f-status" name="status"><option value="draft"' + (p.status !== "published" ? " selected" : "") + '>Draft (belum tampil)</option><option value="published"' + (p.status === "published" ? " selected" : "") + '>Terbit (tampil di blog)</option></select><span class="help">Saat pertama kali diterbitkan, tanggal publish diisi otomatis.</span></div>' +
       "</div>" +
       '<div class="field"><label for="f-md">Meta description (SEO)</label><textarea class="textarea" id="f-md" name="meta_description" maxlength="180" style="min-height:70px" placeholder="Kosongkan = memakai ringkasan. Idealnya 140–155 karakter." data-count="180">' + esc(p.meta_description || "") + '</textarea><div class="counter" data-counter-for="f-md">' + String(p.meta_description || "").length + "/180</div></div>" +

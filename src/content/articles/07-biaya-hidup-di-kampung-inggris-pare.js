@@ -77,7 +77,7 @@ Laundry kiloan tersedia di banyak titik dengan tarif terjangkau. Untuk pulsa dan
 
 ## Berapa total dana yang perlu disiapkan?
 
-Untuk kursus satu bulan, siapkan perkiraan biaya hidup **Rp1,2–2,5 juta** ditambah biaya kursus sesuai program. Jika mengambil program 2–3 bulan, kalikan biaya hidup bulanan dan tambahkan biaya kursus. Jangan lupa biaya transportasi dari kota asal ke Pare.
+Untuk program utama 12 minggu, siapkan perkiraan biaya hidup sekitar **Rp1,2–2,5 juta per bulan** di luar biaya program Rp9.990.000 (harga pilot, bertahap). Jangan lupa biaya transportasi dari kota asal ke Pare.
 
 Untuk melihat program yang tersedia beserta komponen biayanya, kunjungi halaman [biaya kursus](/biaya/) atau [program pelatihan](/program/).
 `,

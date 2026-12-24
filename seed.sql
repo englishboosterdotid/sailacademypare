@@ -75,7 +75,7 @@ Jika sebuah lembaga mengklaim bisa menerbitkan sertifikat kompetensi resmi, veri
 
 Memilih lembaga kursus kapal pesiar bukan soal mencari yang paling murah atau paling meyakinkan, melainkan yang paling jujur dan jelas. Semakin transparan informasinya, semakin kecil risikonya.
 
-Di [Sail Academy Pare](/tentang/), kami membuka informasi tentang program, biaya, dan lokasi secara terbuka. Jika ada pertanyaan yang belum terjawab, silakan [hubungi kami](/kontak/). Kami akan menjawab apa adanya.
+Di [SAIL Academy Pare](/tentang/), kami membuka informasi tentang program, biaya, dan lokasi secara terbuka. Jika ada pertanyaan yang belum terjawab, silakan [hubungi kami](/kontak/). Kami akan menjawab apa adanya.
 ', 'Info Kursus', 'published', 'Cara Memilih Lembaga Kursus Kapal Pesiar yang Terpercaya', 'Bingung memilih lembaga kursus kapal pesiar? Cek legalitas, kurikulum, biaya, dan klaim penyaluran kerja. Panduan lengkap plus daftar ciri lembaga bermasalah.', '2026-12-16T08:00:00.000Z', '2026-12-16T08:00:00.000Z', '2026-12-21T08:00:00.000Z');
 INSERT OR IGNORE INTO posts (slug, title, excerpt, content, category, status, meta_title, meta_description, published_at, created_at, updated_at)
 VALUES ('biaya-hidup-di-kampung-inggris-pare', 'Biaya Hidup di Kampung Inggris Pare: Estimasi & Tips Hemat', 'Berapa biaya hidup di Kampung Inggris Pare per bulan? Rincian kost, makan, transport, laundry, dan tips hemat sebelum memutuskan kursus di Pare.', 'Kampung Inggris Pare di Kabupaten Kediri dikenal sebagai pusat kursus bahasa Inggris dengan biaya yang jauh lebih terjangkau dibanding kota besar. Banyak pelajar dan pekerja datang dari berbagai daerah untuk kursus beberapa minggu hingga beberapa bulan.
@@ -130,7 +130,7 @@ Laundry kiloan tersedia di banyak titik dengan tarif terjangkau. Untuk pulsa dan
 
 ## Berapa total dana yang perlu disiapkan?
 
-Untuk kursus satu bulan, siapkan perkiraan biaya hidup **Rp1,2–2,5 juta** ditambah biaya kursus sesuai program. Jika mengambil program 2–3 bulan, kalikan biaya hidup bulanan dan tambahkan biaya kursus. Jangan lupa biaya transportasi dari kota asal ke Pare.
+Untuk program utama 12 minggu, siapkan perkiraan biaya hidup sekitar **Rp1,2–2,5 juta per bulan** di luar biaya program Rp9.990.000 (harga pilot, bertahap). Jangan lupa biaya transportasi dari kota asal ke Pare.
 
 Untuk melihat program yang tersedia beserta komponen biayanya, kunjungi halaman [biaya kursus](/biaya/) atau [program pelatihan](/program/).
 ', 'Info Kampung Inggris', 'published', 'Biaya Hidup di Kampung Inggris Pare: Estimasi per Bulan', 'Estimasi biaya hidup di Kampung Inggris Pare: kost, makan, transport, laundry, dan kebutuhan belajar. Plus tips hemat untuk pelajar kursus.', '2026-12-10T08:00:00.000Z', '2026-12-10T08:00:00.000Z', '2026-12-20T08:00:00.000Z');
@@ -213,7 +213,7 @@ Untuk memperkuat kredibilitas, kamu bisa mengambil sertifikasi kompetensi berbas
 
 ## Mulai dari mana?
 
-Jika kamu belum punya pengalaman, pelatihan perhotelan yang praktis bisa menjadi langkah awal yang masuk akal. Di [Sail Academy Pare](/program/perhotelan/), kamu mempelajari empat departemen inti hotel, bahasa Inggris hospitality, dan latihan interview, dengan suasana belajar di Kampung Inggris Pare.
+Jika kamu belum punya pengalaman, pelatihan perhotelan yang praktis bisa menjadi langkah awal yang masuk akal. Di [SAIL Academy Pare](/program/kapal-pesiar/), program utamanya fokus pada jalur F&B Service atau Housekeeping selama 12 minggu, ditambah bahasa Inggris layanan tamu dan latihan interview.
 ', 'Karier Perhotelan', 'published', 'Prospek Kerja Perhotelan & Jenjang Karier (Lengkap)', 'Prospek kerja perhotelan untuk lulusan SMA/SMK: posisi entry-level, jenjang karier, kisaran gaji, keterampilan yang dicari, dan sertifikasi yang relevan.', '2026-12-05T08:00:00.000Z', '2026-12-05T08:00:00.000Z', '2026-12-15T08:00:00.000Z');
 INSERT OR IGNORE INTO posts (slug, title, excerpt, content, category, status, meta_title, meta_description, published_at, created_at, updated_at)
 VALUES ('tips-lolos-interview-kapal-pesiar', 'Tips Lolos Interview Kapal Pesiar untuk Pemula', 'Panduan menghadapi interview kapal pesiar: apa yang dinilai penguji, pertanyaan umum dalam bahasa Inggris, latihan tes praktik, dan tips penampilan.', 'Banyak pelamar sebenarnya punya keterampilan yang cukup, tetapi gugur di tahap interview. Penyebabnya beragam: bahasa Inggris yang kaku, jawaban yang terlalu singkat, atau kesan kurang percaya diri.
@@ -296,9 +296,9 @@ Untuk posisi housekeeping dan F&B, latihan praktik di rumah sangat membantu: mer
 - [ ] Dokumen dan foto siap.
 - [ ] Paham rute, transportasi, dan waktu interview.
 
-## Latihan interview di Sail Academy Pare
+## Latihan interview di SAIL Academy Pare
 
-Di [Kelas Kapal Pesiar](/program/kapal-pesiar/) dan [English for Hospitality](/program/bahasa-inggris-hospitality/), peserta tidak hanya belajar materi teknis tetapi juga menjalani simulasi interview bahasa Inggris dan perbaikan CV. Semakin sering berlatih, semakin kecil kemungkinan gugur karena grogi. Untuk gambaran lengkap prosesnya, baca [cara jadi crew kapal pesiar](/blog/cara-jadi-crew-kapal-pesiar/).
+Di [program utama 12 minggu](/program/kapal-pesiar/) dan [Marlins & Interview Sprint](/program/bahasa-inggris-hospitality/), peserta menjalani simulasi interview bahasa Inggris dan perbaikan CV. Semakin sering berlatih, semakin kecil kemungkinan gugur karena grogi. Untuk gambaran lengkap prosesnya, baca [cara jadi crew kapal pesiar](/blog/cara-jadi-crew-kapal-pesiar/).
 ', 'Karier Kapal Pesiar', 'published', 'Tips Lolos Interview Kapal Pesiar: Pertanyaan & Jawaban', 'Persiapan interview kapal pesiar: format seleksi, pertanyaan yang sering muncul, contoh jawaban, tes praktik, dan kesalahan yang membuat gugur.', '2026-12-01T08:00:00.000Z', '2026-12-01T08:00:00.000Z', '2026-12-19T08:00:00.000Z');
 INSERT OR IGNORE INTO posts (slug, title, excerpt, content, category, status, meta_title, meta_description, published_at, created_at, updated_at)
 VALUES ('posisi-di-kapal-pesiar', 'Daftar Posisi di Kapal Pesiar dan Tugasnya (Lengkap)', 'Panduan memilih posisi di kapal pesiar: daftar departemen, posisi entry-level, tugas harian, dan cara menentukan posisi yang cocok dengan latar belakangmu.', 'Kapal pesiar adalah kota kecil yang berlayar. Di dalamnya ada restoran, kafe, bar, hotel, laundry, spa, toko, hingga ruang mesin. Karena itu posisi di kapal pesiar sangat beragam, dan tidak semuanya membutuhkan latar belakang pelayaran.
@@ -531,7 +531,7 @@ Visa diurus oleh perusahaan atau agen resmi sesuai negara bendera kapal dan rute
 
 Banyak calon crew bingung membedakan keduanya. **Pelatihan hospitality** (housekeeping, F&B, front office, English) membekali keterampilan dan memperbesar peluang lolos seleksi. **Dokumen pelaut** (seaman book, BST/STCW) adalah persyaratan legal untuk bekerja di kapal dan diterbitkan oleh lembaga resmi. Ketentuan pokok pelatihan keselamatan pelaut mengacu pada konvensi STCW; ringkasannya tersedia di [situs resmi IMO](https://www.imo.org/en/OurWork/HumanElement/Pages/STCW-Convention.aspx).
 
-LKP seperti Sail Academy Pare berfokus pada pelatihan keterampilan dan kesiapan kerja. Untuk dokumen pelaut, kami membantu menjelaskan alur dan persyaratannya agar kamu mengurusnya melalui jalur yang benar. Pelajari [program Kelas Kapal Pesiar](/program/kapal-pesiar/) untuk melihat materi yang dipelajari.
+SAIL Academy Pare berfokus pada pelatihan keterampilan dan kesiapan interview. Untuk dokumen pelaut, kami membantu menjelaskan alur dan persyaratannya agar kamu mengurusnya melalui jalur yang benar. Pelajari [program utama 12 minggu](/program/kapal-pesiar/) untuk melihat materi yang dipelajari.
 ', 'Karier Kapal Pesiar', 'published', 'Syarat Kerja di Kapal Pesiar & Dokumen Lengkap (2026)', 'Daftar syarat kerja di kapal pesiar dan dokumen yang harus disiapkan: paspor, MCU, seaman book, BST/STCW, SKCK, hingga visa. Plus urutan prosesnya.', '2026-11-14T08:00:00.000Z', '2026-11-14T08:00:00.000Z', '2026-12-12T08:00:00.000Z');
 INSERT OR IGNORE INTO posts (slug, title, excerpt, content, category, status, meta_title, meta_description, published_at, created_at, updated_at)
 VALUES ('cara-jadi-crew-kapal-pesiar', 'Cara Jadi Crew Kapal Pesiar: Panduan Lengkap untuk Pemula', 'Langkah demi langkah menjadi crew kapal pesiar: memilih departemen, bahasa Inggris, pelatihan, dokumen, CV, jalur melamar yang aman, sampai interview.', 'Bekerja di kapal pesiar banyak dipilih lulusan SMA/SMK karena gajinya dibayar dalam dolar, makan dan tempat tinggal ditanggung, dan kesempatan mengunjungi berbagai negara. Di balik itu, proses seleksinya cukup ketat dan tidak ada jalan pintas.
@@ -617,5 +617,5 @@ Modus penipuan yang paling umum adalah meminta biaya besar di muka untuk "kursus
 
 ## Langkah berikutnya
 
-Jika kamu serius ingin bekerja di kapal pesiar, mulailah dari tiga hal: perbaiki bahasa Inggris, ikuti pelatihan hospitality yang praktis, dan siapkan dokumen. Di [Sail Academy Pare](/program/kapal-pesiar/), kamu bisa mempelajari materi hospitality dan latihan interview dalam satu program, dengan suasana belajar di Kampung Inggris Pare.
+Jika kamu serius ingin bekerja di kapal pesiar, mulailah dari tiga hal: perbaiki bahasa Inggris, ikuti pelatihan hospitality yang praktis, dan siapkan dokumen. Di [SAIL Academy Pare](/program/kapal-pesiar/), kamu bisa mempelajari materi hospitality dan latihan interview dalam satu program, dengan suasana belajar di Kampung Inggris Pare.
 ', 'Karier Kapal Pesiar', 'published', 'Cara Jadi Crew Kapal Pesiar: Panduan Lengkap 2026', 'Panduan cara jadi crew kapal pesiar dari nol: pilih posisi, kuasai bahasa Inggris, siapkan dokumen, CV, dan interview. Langkah praktis untuk pemula.', '2026-11-10T08:00:00.000Z', '2026-11-10T08:00:00.000Z', '2026-12-18T08:00:00.000Z');
