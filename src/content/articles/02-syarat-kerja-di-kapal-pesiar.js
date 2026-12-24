@@ -102,7 +102,7 @@ Visa diurus oleh perusahaan atau agen resmi sesuai negara bendera kapal dan rute
 
 ## Jangan tertukar: pelatihan vs dokumen pelaut
 
-Banyak calon crew bingung membedakan keduanya. **Pelatihan hospitality** (housekeeping, F&B, front office, English) membekali keterampilan dan memperbesar peluang lolos seleksi. **Dokumen pelaut** (seaman book, BST/STCW) adalah persyaratan legal untuk bekerja di kapal dan diterbitkan oleh lembaga resmi.
+Banyak calon crew bingung membedakan keduanya. **Pelatihan hospitality** (housekeeping, F&B, front office, English) membekali keterampilan dan memperbesar peluang lolos seleksi. **Dokumen pelaut** (seaman book, BST/STCW) adalah persyaratan legal untuk bekerja di kapal dan diterbitkan oleh lembaga resmi. Ketentuan pokok pelatihan keselamatan pelaut mengacu pada konvensi STCW; ringkasannya tersedia di [situs resmi IMO](https://www.imo.org/en/OurWork/HumanElement/Pages/STCW-Convention.aspx).
 
 LKP seperti Sail Academy Pare berfokus pada pelatihan keterampilan dan kesiapan kerja. Untuk dokumen pelaut, kami membantu menjelaskan alur dan persyaratannya agar kamu mengurusnya melalui jalur yang benar. Pelajari [program Kelas Kapal Pesiar](/program/kapal-pesiar/) untuk melihat materi yang dipelajari.
 `,

@@ -69,6 +69,8 @@ Jika memungkinkan, datang ke lokasi: lihat ruang kelas, fasilitas praktik, dan s
 6. Bagaimana lembaga membantu peserta memahami dokumen pelaut?
 7. Apakah lembaga menyediakan paket akomodasi?
 
+Jika sebuah lembaga mengklaim bisa menerbitkan sertifikat kompetensi resmi, verifikasi skema dan lembaga sertifikasinya di [BNSP](https://bnsp.go.id/). Untuk informasi pembinaan kursus dan pelatihan kerja, rujukannya ada di [Kemnaker](https://kemnaker.go.id/).
+
 ## Penutup
 
 Memilih lembaga kursus kapal pesiar bukan soal mencari yang paling murah atau paling meyakinkan, melainkan yang paling jujur dan jelas. Semakin transparan informasinya, semakin kecil risikonya.
@@ -527,7 +529,7 @@ Visa diurus oleh perusahaan atau agen resmi sesuai negara bendera kapal dan rute
 
 ## Jangan tertukar: pelatihan vs dokumen pelaut
 
-Banyak calon crew bingung membedakan keduanya. **Pelatihan hospitality** (housekeeping, F&B, front office, English) membekali keterampilan dan memperbesar peluang lolos seleksi. **Dokumen pelaut** (seaman book, BST/STCW) adalah persyaratan legal untuk bekerja di kapal dan diterbitkan oleh lembaga resmi.
+Banyak calon crew bingung membedakan keduanya. **Pelatihan hospitality** (housekeeping, F&B, front office, English) membekali keterampilan dan memperbesar peluang lolos seleksi. **Dokumen pelaut** (seaman book, BST/STCW) adalah persyaratan legal untuk bekerja di kapal dan diterbitkan oleh lembaga resmi. Ketentuan pokok pelatihan keselamatan pelaut mengacu pada konvensi STCW; ringkasannya tersedia di [situs resmi IMO](https://www.imo.org/en/OurWork/HumanElement/Pages/STCW-Convention.aspx).
 
 LKP seperti Sail Academy Pare berfokus pada pelatihan keterampilan dan kesiapan kerja. Untuk dokumen pelaut, kami membantu menjelaskan alur dan persyaratannya agar kamu mengurusnya melalui jalur yang benar. Pelajari [program Kelas Kapal Pesiar](/program/kapal-pesiar/) untuk melihat materi yang dipelajari.
 ', 'Karier Kapal Pesiar', 'published', 'Syarat Kerja di Kapal Pesiar & Dokumen Lengkap (2026)', 'Daftar syarat kerja di kapal pesiar dan dokumen yang harus disiapkan: paspor, MCU, seaman book, BST/STCW, SKCK, hingga visa. Plus urutan prosesnya.', '2026-11-14T08:00:00.000Z', '2026-11-14T08:00:00.000Z', '2026-12-12T08:00:00.000Z');
@@ -577,7 +579,7 @@ Pelatihan memberi kamu kosakata operasional, urutan kerja standar, dan rasa perc
 
 ### 4. Siapkan dokumen sejak awal
 
-Dokumen yang biasanya diminta: paspor, KTP, ijazah, SKCK, hasil MCU, dan, setelah diterima, seaman book serta sertifikat Basic Safety Training (BST/STCW). Paspor sebaiknya sudah kamu urus sebelum melamar agar tidak kehilangan momentum saat lolos seleksi. Detail fungsi dan urutan pengurusannya dibahas di artikel [syarat kerja di kapal pesiar](/blog/syarat-kerja-di-kapal-pesiar/).
+Dokumen yang biasanya diminta: paspor, KTP, ijazah, SKCK, hasil MCU, dan, setelah diterima, seaman book serta sertifikat Basic Safety Training (BST/STCW). Paspor sebaiknya sudah kamu urus sebelum melamar agar tidak kehilangan momentum saat lolos seleksi. Detail fungsi dan urutan pengurusannya dibahas di artikel [syarat kerja di kapal pesiar](/blog/syarat-kerja-di-kapal-pesiar/). Standar BST/STCW yang dipakai secara internasional dijelaskan di [situs resmi IMO](https://www.imo.org/en/OurWork/HumanElement/Pages/STCW-Convention.aspx).
 
 ### 5. Susun CV format cruise
 
@@ -585,7 +587,7 @@ CV untuk kapal pesiar berbeda dari CV biasa. Perusahaan ingin melihat: data prib
 
 ### 6. Lamar lewat jalur resmi
 
-Ada beberapa jalur: portal karier resmi perusahaan pelayaran, agen crewing berizin, atau event rekrutmen yang diumumkan resmi. Sebelum mengirim data, cek legalitas dan alamat kantor pihak yang mengiklankan lowongan. Jangan pernah mentransfer sejumlah besar uang untuk "biaya jaminan lowongan".
+Ada beberapa jalur: portal karier resmi perusahaan pelayaran, agen crewing berizin, atau event rekrutmen yang diumumkan resmi. Sebagai gambaran, [Royal Caribbean Group](https://careers.royalcaribbeangroup.com/) dan [Carnival Corporation](https://www.carnivalcorp.com/careers) membuka lowongan lewat portal karier resmi masing-masing. Sebelum mengirim data, cek legalitas dan alamat kantor pihak yang mengiklankan lowongan. Jangan pernah mentransfer sejumlah besar uang untuk "biaya jaminan lowongan".
 
 ### 7. Latih interview
 

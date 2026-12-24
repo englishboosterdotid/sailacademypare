@@ -79,7 +79,7 @@ Semua ada di **`site.config.js`** (cari penanda `[GANTI]`):
 
 | Bagian | Yang perlu diisi |
 | --- | --- |
-| `siteUrl` | Domain aktif, saat ini `https://sail.englishbooster.id` (samakan dengan `[vars] SITE_URL` di `wrangler.toml`) |
+| `siteUrl` | Domain aktif, saat ini `https://englishbooster.id` (samakan dengan `[vars] SITE_URL` di `wrangler.toml`) |
 | `contact.whatsapp` | Nomor WA format internasional tanpa `+`, mis. `6281234567890` |
 | `contact.whatsappDisplay` | Nomor untuk ditampilkan |
 | `contact.email` | Email resmi |
@@ -102,7 +102,7 @@ Setelah mengubah config: `npm run build`.
 
 ### Token yang dibutuhkan (API token, bukan tunnel token)
 
-Token tunnel (`cloudflared`) hanya untuk menghubungkan server lewat tunnel dan **tidak bisa** dipakai untuk deploy Pages/D1. Situs ini tidak memakai tunnel: Cloudflare Pages men-host langsung domain `sail.englishbooster.id`.
+Token tunnel (`cloudflared`) hanya untuk menghubungkan server lewat tunnel dan **tidak bisa** dipakai untuk deploy Pages/D1. Situs ini tidak memakai tunnel: Cloudflare Pages men-host langsung domain `englishbooster.id`.
 
 Buat **API Token** di Cloudflare Dashboard → *My Profile → API Tokens → Create Token → Custom token*:
 
@@ -113,7 +113,7 @@ Buat **API Token** di Cloudflare Dashboard → *My Profile → API Tokens → Cr
 | Account | **D1: Edit** | buat database + jalankan migrasi |
 | Account | **Account Settings: Read** | membaca Account ID |
 | Zone `englishbooster.id` | **Zone: Read** | membaca zona domain |
-| Zone `englishbooster.id` | **DNS: Edit** | mengarahkan `sail.englishbooster.id` ke Pages |
+| Zone `englishbooster.id` | **DNS: Edit** | mengarahkan `englishbooster.id` ke Pages |
 
 Simpan token dan Account ID (Dashboard → Workers & Pages, terlihat di kolom kanan), lalu set sebagai environment variable:
 
@@ -129,7 +129,7 @@ $env:CLOUDFLARE_API_TOKEN = "token_anda"
 $env:CLOUDFLARE_ACCOUNT_ID = "account_id_anda"
 ```
 
-> Jika `sail.englishbooster.id` sebelumnya sudah punya record DNS (misalnya mengarah ke tunnel), hapus record tersebut dulu di **DNS → Records** agar tidak bentrok dengan custom domain Pages.
+> Jika `englishbooster.id` sebelumnya sudah punya record DNS (misalnya mengarah ke tunnel), hapus record tersebut dulu di **DNS → Records** agar tidak bentrok dengan custom domain Pages.
 
 ### Langkah deploy
 
@@ -156,9 +156,10 @@ npx wrangler pages secret put IMAGEKIT_PRIVATE_KEY --project-name sail-academy-p
 npm run build
 npx wrangler pages deploy dist --project-name sail-academy-pare
 
-# 6) Pasang domain sail.englishbooster.id
+# 6) Pasang domain englishbooster.id + www.englishbooster.id
 #    Dashboard → Workers & Pages → sail-academy-pare → Custom domains → Set up a custom domain
-#    lalu buat DNS record CNAME: sail → sail-academy-pare.pages.dev (Proxied) bila belum dibuat otomatis.
+#    DNS: CNAME @ → sail-academy-pare.pages.dev dan CNAME www → sail-academy-pare.pages.dev (Proxied).
+#    Subdomain sail.englishbooster.id tetap berfungsi sebagai alias.
 ```
 
 `SESSION_SECRET` bebas: string acak panjang (mis. hasil `openssl rand -hex 32`).
@@ -168,10 +169,10 @@ npx wrangler pages deploy dist --project-name sail-academy-pare
 1. Push project ini ke GitHub/GitLab.
 2. Cloudflare Dashboard → **Workers & Pages → Create → Pages → Connect to Git**.
 3. Build command: `npm run build` · Output directory: `dist`.
-4. Environment variables: `SITE_URL=https://sail.englishbooster.id`.
+4. Environment variables: `SITE_URL=https://englishbooster.id`.
 5. Settings → Functions → **D1 bindings**: variable `DB` → database `sail-academy-db`.
 6. Secrets: `ADMIN_PASSWORD`, `SESSION_SECRET`, `IMAGEKIT_PRIVATE_KEY` di Settings → Variables and Secrets.
-7. Setelah deploy pertama, tambahkan **Custom domain** `sail.englishbooster.id`.
+7. Setelah deploy pertama, tambahkan **Custom domain** `englishbooster.id`.
 
 > Jangan lupa: setiap kali membuat D1 baru, jalankan `migrations/0001_init.sql`, `migrations/0002_post_image.sql` (dan opsional `seed.sql`) ke database tersebut.
 
@@ -192,14 +193,14 @@ Menu **Pengaturan → Media sosial** menyimpan URL Instagram, TikTok, Facebook, 
 
 ## 5. Admin panel (`/admin/`)
 
-Login memakai password `ADMIN_PASSWORD` (cookie HttpOnly, berlaku 7 hari, tidak diindeks Google).
+Login memakai secret `ADMIN_PASSWORD` (awal) atau password yang diganti dari panel (hash PBKDF2 di tabel `settings`). Cookie HttpOnly, berlaku 7 hari, tidak diindeks Google.
 
 | Menu | Fungsi |
 | --- | --- |
 | **Dashboard** | Ringkasan jumlah pendaftar baru, total pendaftar, artikel terbit, draft |
 | **Pendaftaran** | Daftar pendaftar + filter status (Baru / Dihubungi / Selesai), pencarian, detail (pesan, sumber iklan/UTM, referrer), ubah status, chat WhatsApp sekali klik, hapus, **Export CSV** |
 | **Artikel** | Daftar artikel (Terbit/Draft), tulis artikel baru, edit, hapus, lihat di situs, unggah gambar sampul ke ImageKit |
-| **Pengaturan** | Form private key + folder ImageKit, dan form URL Instagram, TikTok, Facebook, YouTube, LinkedIn, Pinterest |
+| **Pengaturan** | Form private key + folder ImageKit, form URL Instagram, TikTok, Facebook, YouTube, LinkedIn, Pinterest, dan form **Password admin** (password saat ini, password baru, konfirmasi) |
 
 ### Menulis artikel
 
@@ -212,9 +213,15 @@ Login memakai password `ADMIN_PASSWORD` (cookie HttpOnly, berlaku 7 hari, tidak 
 
 ### Ganti password admin
 
+Buka **Pengaturan → Password admin** di panel, isi password saat ini, password baru (minimal 8 karakter), dan konfirmasinya. Password disimpan sebagai hash PBKDF2-SHA256 di tabel `settings` D1. Setiap perubahan menaikkan versi sesi sehingga semua cookie login lain otomatis tidak berlaku.
+
+Lupa password: hapus hash di D1, lalu masuk memakai secret `ADMIN_PASSWORD`:
+
 ```bash
-npx wrangler pages secret put ADMIN_PASSWORD --project-name sail-academy-pare
+npx wrangler d1 execute sail-academy-db --remote --command "DELETE FROM settings WHERE key IN ('admin_password_hash','admin_session_version')"
 ```
+
+Untuk mengganti secret cadangan: `npx wrangler pages secret put ADMIN_PASSWORD --project-name sail-academy-pare`.
 
 ### Melihat data langsung via D1
 
@@ -246,7 +253,7 @@ Formulir /pendaftaran/  →  POST /api/registrations  →  D1 tabel registration
 - [ ] `database_id` di `wrangler.toml` sudah diganti
 - [ ] Migrasi `0001_init.sql`, `0002_post_image.sql`, `0003_settings.sql` (dan seed) dijalankan ke D1 **remote**
 - [ ] Secrets `ADMIN_PASSWORD`, `SESSION_SECRET`, dan `IMAGEKIT_PRIVATE_KEY` sudah diatur
-- [ ] Custom domain `sail.englishbooster.id` aktif (record DNS lama ke tunnel sudah dihapus)
+- [ ] Custom domain `englishbooster.id` aktif (record DNS lama ke tunnel sudah dihapus)
 - [ ] `npm run build && npm run check` lolos tanpa error
 - [ ] Tes manual: daftar via `/pendaftaran/` → muncul di admin → ubah status → Export CSV
 - [ ] Tes manual: tulis artikel + unggah gambar sampul → Terbit → buka `/blog/<slug>/` → cek `/sitemap.xml`

@@ -30,18 +30,18 @@ export function getSecret(env) {
   return "";
 }
 
-export async function createToken(secret, ttlSeconds = 7 * 24 * 3600) {
+export async function createToken(secret, ttlSeconds = 7 * 24 * 3600, version = "0") {
   const exp = Math.floor(Date.now() / 1000) + ttlSeconds;
-  const sig = await sign("admin:" + exp, secret);
+  const sig = await sign("admin:" + exp + ":" + String(version || "0"), secret);
   return exp + "." + sig;
 }
 
-export async function verifyToken(token, secret) {
+export async function verifyToken(token, secret, version = "0") {
   if (!token || !secret) return false;
   const parts = String(token).split(".");
   if (parts.length !== 2) return false;
   const exp = Number(parts[0]);
   if (!exp || exp < Math.floor(Date.now() / 1000)) return false;
-  const expected = await sign("admin:" + exp, secret);
+  const expected = await sign("admin:" + exp + ":" + String(version || "0"), secret);
   return timingSafeEqual(parts[1], expected);
 }

@@ -9,7 +9,7 @@
 module.exports = {
   // Domain aktif (Cloudflare Pages custom domain). Bisa dioverride saat build:
   //   SITE_URL=https://xxx.pages.dev npm run build
-  siteUrl: "https://sail.englishbooster.id",
+  siteUrl: "https://englishbooster.id",
 
   name: "Sail Academy Pare",
   shortName: "Sail Academy",

@@ -74,7 +74,7 @@ Pelatihan memberi kamu kosakata operasional, urutan kerja standar, dan rasa perc
 
 ### 4. Siapkan dokumen sejak awal
 
-Dokumen yang biasanya diminta: paspor, KTP, ijazah, SKCK, hasil MCU, dan, setelah diterima, seaman book serta sertifikat Basic Safety Training (BST/STCW). Paspor sebaiknya sudah kamu urus sebelum melamar agar tidak kehilangan momentum saat lolos seleksi. Detail fungsi dan urutan pengurusannya dibahas di artikel [syarat kerja di kapal pesiar](/blog/syarat-kerja-di-kapal-pesiar/).
+Dokumen yang biasanya diminta: paspor, KTP, ijazah, SKCK, hasil MCU, dan, setelah diterima, seaman book serta sertifikat Basic Safety Training (BST/STCW). Paspor sebaiknya sudah kamu urus sebelum melamar agar tidak kehilangan momentum saat lolos seleksi. Detail fungsi dan urutan pengurusannya dibahas di artikel [syarat kerja di kapal pesiar](/blog/syarat-kerja-di-kapal-pesiar/). Standar BST/STCW yang dipakai secara internasional dijelaskan di [situs resmi IMO](https://www.imo.org/en/OurWork/HumanElement/Pages/STCW-Convention.aspx).
 
 ### 5. Susun CV format cruise
 
@@ -82,7 +82,7 @@ CV untuk kapal pesiar berbeda dari CV biasa. Perusahaan ingin melihat: data prib
 
 ### 6. Lamar lewat jalur resmi
 
-Ada beberapa jalur: portal karier resmi perusahaan pelayaran, agen crewing berizin, atau event rekrutmen yang diumumkan resmi. Sebelum mengirim data, cek legalitas dan alamat kantor pihak yang mengiklankan lowongan. Jangan pernah mentransfer sejumlah besar uang untuk "biaya jaminan lowongan".
+Ada beberapa jalur: portal karier resmi perusahaan pelayaran, agen crewing berizin, atau event rekrutmen yang diumumkan resmi. Sebagai gambaran, [Royal Caribbean Group](https://careers.royalcaribbeangroup.com/) dan [Carnival Corporation](https://www.carnivalcorp.com/careers) membuka lowongan lewat portal karier resmi masing-masing. Sebelum mengirim data, cek legalitas dan alamat kantor pihak yang mengiklankan lowongan. Jangan pernah mentransfer sejumlah besar uang untuk "biaya jaminan lowongan".
 
 ### 7. Latih interview
 

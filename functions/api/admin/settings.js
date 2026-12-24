@@ -21,6 +21,7 @@ export async function onRequestGet({ env }) {
       imagekit_private_key_source: dbKey ? "panel" : envKey ? "env" : "",
       imagekit_private_key_masked: mask(activeKey),
       imagekit_folder: String(s.imagekit_folder || (env && env.IMAGEKIT_FOLDER) || "/blog"),
+      admin_password_source: s.admin_password_hash ? "panel" : (env && env.ADMIN_PASSWORD) ? "env" : "",
       social,
     },
   });

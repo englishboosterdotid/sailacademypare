@@ -207,7 +207,7 @@
       '<div class="field"><label for="pw">Password admin</label><input class="input" id="pw" name="password" type="password" autocomplete="current-password" required autofocus></div>' +
       '<button class="btn btn-primary" type="submit" style="width:100%;padding:11px">Masuk</button>' +
       "</form>" +
-      '<p class="login-foot">Halaman ini tidak diindeks mesin pencari. Lupa password? Atur ulang lewat <code>wrangler pages secret put ADMIN_PASSWORD</code>.</p>' +
+      '<p class="login-foot">Halaman ini tidak diindeks mesin pencari. Lupa password? Hapus key <code>admin_password_hash</code> di tabel <code>settings</code> D1, lalu masuk memakai secret <code>ADMIN_PASSWORD</code>.</p>' +
       "</div></div>";
   }
 
@@ -483,12 +483,45 @@
       }).join("") +
       "</div>" +
       '<div class="row" style="margin-top:6px"><button class="btn btn-primary" type="submit">Simpan Media Sosial</button></div>' +
+      "</form>" +
+      '<form class="card card-pad mt-16" data-action="settings-password">' +
+      '<h2 style="margin-bottom:4px">Password admin</h2>' +
+      '<p class="small muted" style="margin-bottom:14px">Password untuk masuk ke panel admin. Saat ini memakai ' +
+      (s.admin_password_source === "panel" ? "password yang disimpan di panel" : "secret <code>ADMIN_PASSWORD</code> di Cloudflare") +
+      ". Setelah disimpan di sini, password panel menggantikan secret tersebut. Semua sesi login lain otomatis keluar.</p>" +
+      '<div class="grid-2">' +
+      '<div class="field"><label for="s-pw-cur">Password saat ini</label><input class="input" id="s-pw-cur" name="current" type="password" autocomplete="current-password" required></div>' +
+      '<div class="field"><label for="s-pw-new">Password baru</label><input class="input" id="s-pw-new" name="next" type="password" autocomplete="new-password" minlength="8" required><span class="help">Minimal 8 karakter. Kombinasikan huruf, angka, dan simbol.</span></div>' +
+      '<div class="field"><label for="s-pw-confirm">Ulangi password baru</label><input class="input" id="s-pw-confirm" name="confirm" type="password" autocomplete="new-password" minlength="8" required></div>' +
+      "</div>" +
+      '<div class="row" style="margin-top:6px"><button class="btn btn-primary" type="submit">Simpan Password</button></div>' +
       "</form>"
     );
   }
 
   function handleSettingsForm(form) {
     var action = form.getAttribute("data-action");
+    if (action === "settings-password") {
+      var cur = form.elements["current"].value;
+      var nxt = form.elements["next"].value;
+      var conf = form.elements["confirm"].value;
+      if (!cur) { toast("Password saat ini wajib diisi.", "err"); return; }
+      if (nxt.length < 8) { toast("Password baru minimal 8 karakter.", "err"); return; }
+      if (nxt !== conf) { toast("Ulangi password baru tidak sama.", "err"); return; }
+      var pbtn = form.querySelector('button[type="submit"]');
+      if (pbtn) pbtn.disabled = true;
+      api("/api/admin/password", { method: "PUT", body: { current: cur, next: nxt } })
+        .then(function () {
+          toast("Password admin berhasil diubah. Sesi login lain otomatis keluar.", "ok");
+          return loadSettings();
+        })
+        .then(function () { render(); })
+        .catch(function (e) {
+          toast(e.message, "err");
+          if (pbtn) pbtn.disabled = false;
+        });
+      return;
+    }
     var body;
     if (action === "settings-imagekit") {
       body = {
@@ -676,7 +709,7 @@
     var action = form.getAttribute("data-action");
     if (action === "login-form") handleLogin(form);
     else if (action === "post-form") handlePostForm(form);
-    else if (action === "settings-imagekit" || action === "settings-social") handleSettingsForm(form);
+    else if (action === "settings-imagekit" || action === "settings-social" || action === "settings-password") handleSettingsForm(form);
   });
 
   document.addEventListener("click", function (e) {

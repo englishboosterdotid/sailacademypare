@@ -93,6 +93,8 @@ Jika memungkinkan, datang ke lokasi: lihat ruang kelas, fasilitas praktik, dan s
 6. Bagaimana lembaga membantu peserta memahami dokumen pelaut?
 7. Apakah lembaga menyediakan paket akomodasi?
 
+Jika sebuah lembaga mengklaim bisa menerbitkan sertifikat kompetensi resmi, verifikasi skema dan lembaga sertifikasinya di [BNSP](https://bnsp.go.id/). Untuk informasi pembinaan kursus dan pelatihan kerja, rujukannya ada di [Kemnaker](https://kemnaker.go.id/).
+
 ## Penutup
 
 Memilih lembaga kursus kapal pesiar bukan soal mencari yang paling murah atau paling meyakinkan, melainkan yang paling jujur dan jelas. Semakin transparan informasinya, semakin kecil risikonya.
