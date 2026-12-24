@@ -108,7 +108,7 @@ const homeFaq = [
 function heroArt() {
   return `<div class="hero-art reveal">
   <div class="hero-art-frame">
-    <img class="hero-photo" src="/assets/hero-kapal-pesiar.webp" alt="Peserta pelatihan hospitality Indonesia mengenakan seragam navy dan merah di dek kapal pesiar" width="1600" height="900" fetchpriority="high" decoding="async">
+    <img class="hero-photo" src="/assets/hero-kapal-pesiar.webp" srcset="/assets/hero-kapal-pesiar-thumb.webp 800w, /assets/hero-kapal-pesiar.webp 1600w" sizes="(max-width:760px) 100vw, 540px" alt="Peserta pelatihan hospitality Indonesia mengenakan seragam navy dan merah di dek kapal pesiar" width="1600" height="900" fetchpriority="high" decoding="async">
   </div>
   <div class="float-card fc-1">${icon("mapPin")}<span>Kampung Inggris, Pare<small>Kediri, Jawa Timur</small></span></div>
   <div class="float-card fc-2">${icon("message")}<span>Latihan interview<small>CV, simulasi, persiapan dokumen</small></span></div>
@@ -238,7 +238,7 @@ ${(site.testimonials || []).length ? `<section class="section section-sand" id="
         <a class="btn btn-wa" href="${chrome.waLink("Halo SAIL Academy Pare, kami ingin meminta proposal Paket untuk Sekolah.")}" target="_blank" rel="noopener" data-track="whatsapp" data-track-location="home_school">${icon("whatsapp")} Minta Proposal</a>
       </div>
     </div>
-    <img class="feature-photo" src="/assets/paket-sekolah.webp" alt="Rombongan siswa Indonesia belajar table manner bersama instruktur hospitality" width="1280" height="720" loading="lazy" decoding="async">
+    <img class="feature-photo" src="/assets/paket-sekolah.webp" srcset="/assets/paket-sekolah-thumb.webp 800w, /assets/paket-sekolah.webp 1280w" sizes="(max-width:760px) 100vw, 640px" alt="Rombongan siswa Indonesia belajar table manner bersama instruktur hospitality" width="1280" height="720" loading="lazy" decoding="async">
   </div>
 </section>
 
@@ -898,7 +898,7 @@ function paketSekolahPage() {
         <a class="btn btn-outline-light btn-lg" href="#kalkulator">Hitung Estimasi</a>
       </div>
     </div>
-    <img class="feature-photo" src="/assets/paket-sekolah.webp" alt="Rombongan siswa Indonesia belajar table manner bersama instruktur hospitality" width="1280" height="720" fetchpriority="high" decoding="async">
+    <img class="feature-photo" src="/assets/paket-sekolah.webp" srcset="/assets/paket-sekolah-thumb.webp 800w, /assets/paket-sekolah.webp 1280w" sizes="(max-width:760px) 100vw, 640px" alt="Rombongan siswa Indonesia belajar table manner bersama instruktur hospitality" width="1280" height="720" fetchpriority="high" decoding="async">
   </div>
 </section>
 
@@ -917,8 +917,8 @@ function paketSekolahPage() {
       <h2>Rundown satu hari, 08.00–13.00</h2>
       <p class="lead" style="color:var(--muted)">Format satu hari ini cocok untuk kunjungan industri SMK Perhotelan, Kuliner, Usaha Layanan Wisata, dan SMA. Siswa pulang dengan pengalaman table manner dan gambaran kerja di hotel.</p>
       <div class="photo-grid">
-        <img class="feature-photo" src="/assets/fb-service.webp" alt="Peserta pelatihan Indonesia mempraktikkan table setup dan tray service di restoran hotel" width="1280" height="720" loading="lazy" decoding="async">
-        <img class="feature-photo" src="/assets/housekeeping.webp" alt="Peserta pelatihan Indonesia merapikan tempat tidur dan memeriksa kamar hotel" width="1280" height="720" loading="lazy" decoding="async">
+        <img class="feature-photo" src="/assets/fb-service.webp" srcset="/assets/fb-service-thumb.webp 800w, /assets/fb-service.webp 1280w" sizes="(max-width:760px) 100vw, 640px" alt="Peserta pelatihan Indonesia mempraktikkan table setup dan tray service di restoran hotel" width="1280" height="720" loading="lazy" decoding="async">
+        <img class="feature-photo" src="/assets/housekeeping.webp" srcset="/assets/housekeeping-thumb.webp 800w, /assets/housekeeping.webp 1280w" sizes="(max-width:760px) 100vw, 640px" alt="Peserta pelatihan Indonesia merapikan tempat tidur dan memeriksa kamar hotel" width="1280" height="720" loading="lazy" decoding="async">
       </div>
     </div>
     <div>
