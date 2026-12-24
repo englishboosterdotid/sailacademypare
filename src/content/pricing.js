@@ -42,7 +42,7 @@ const pricing = {
     "Simulasi Marlins Test dan mock interview",
     "Perbaikan CV dan panduan menyiapkan dokumen",
     "Pendampingan interview setelah kelas dan OJT",
-    "Sertifikat pelatihan lembaga",
+    "Sertifikat setelah menyelesaikan program dan penilaian sesuai ketentuan",
   ],
   notIncluded: [
     "Asrama/kos dan makan selama di Pare",
@@ -54,6 +54,7 @@ const pricing = {
     "Biaya program Rp9.990.000 dibayar bertahap: deposit Rp1.000.000 setelah lolos konsultasi dan tes speaking, Rp4.500.000 sebelum kelas, Rp4.490.000 sebelum OJT.",
     "Deposit kembali bila program dibatalkan atau OJT yang dijanjikan tidak tersedia.",
     "Tidak ada biaya penempatan.",
+    "Semua program SAIL mendapat sertifikat setelah peserta menyelesaikan program dan penilaian sesuai ketentuan.",
     "OJT hotel 3–6 bulan mengikuti ketersediaan, penilaian gate kelas, dan kesepakatan tertulis dengan hotel.",
   ],
 };

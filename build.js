@@ -77,7 +77,7 @@ const homeFaq = [
   },
   {
     q: "Program apa saja yang tersedia?",
-    a: "Program utamanya 12 minggu dengan jalur F&B Service atau Housekeeping, maksimal 12 peserta. Pelengkapnya Speaking for Hospitality Work 4 minggu, Marlins & Interview Sprint 2–4 minggu, dan paket kegiatan untuk sekolah.",
+    a: "Program utamanya 12 minggu dengan jalur F&B Service atau Housekeeping, maksimal 12 peserta. Pelengkapnya Speaking for Hospitality Work 4 minggu, Marlins & Interview Sprint 2–4 minggu, dan paket kegiatan untuk sekolah. Semua program mendapat sertifikat setelah peserta menyelesaikan program dan penilaian sesuai ketentuan.",
   },
   {
     q: "Apakah lulusan dijamin langsung bekerja?",
@@ -225,7 +225,7 @@ ${(site.testimonials || []).length ? `<section class="section section-sand" id="
       <p class="lead" style="color:var(--muted)">Satu hari belajar table manner, hotel tour, service etiquette, dan English for guest service. Minimal 30 siswa, mulai Rp279.000 per siswa, belum termasuk transport dari sekolah.</p>
       <ul class="check-list dark">
         <li>${icon("checkCircle")} Cocok untuk SMK Perhotelan, Kuliner, Usaha Layanan Wisata, dan SMA</li>
-        <li>${icon("checkCircle")} Sertifikat, dokumentasi, dan laporan singkat untuk sekolah</li>
+        <li>${icon("checkCircle")} Sertifikat setelah menyelesaikan kegiatan dan penilaian sesuai ketentuan, dokumentasi, dan laporan singkat untuk sekolah</li>
         <li>${icon("checkCircle")} Guru pendamping gratis 1 per 20 siswa</li>
       </ul>
       <div class="hero-actions" style="margin-top:1.2rem">
@@ -472,7 +472,7 @@ const biayaFaq = [
   },
   {
     q: "Berapa biaya program pelengkap?",
-    a: "Speaking for Hospitality Work 4 minggu Rp1.490.000–1.990.000. Marlins & Interview Sprint 2–4 minggu Rp999.000–1.490.000. Harga final mengikuti format kelas yang dibuka.",
+    a: "Speaking for Hospitality Work 4 minggu Rp1.490.000–1.990.000. Marlins & Interview Sprint 2–4 minggu Rp999.000–1.490.000. Harga final mengikuti format kelas yang dibuka. Semua program mendapat sertifikat setelah peserta menyelesaikan program dan penilaian sesuai ketentuan.",
   },
 ];
 
@@ -519,9 +519,10 @@ function biayaPage() {
           ${pricing.supporting.map((x) => `<tr><th scope="row"><a href="/program/${x.slug}/">${chrome.esc(x.name)}</a></th><td>${chrome.esc(x.duration)}</td><td>${chrome.esc(x.priceLabel)}</td></tr>`).join("\n          ")}
         </tbody>
       </table></div>
+      <p>Semua program pelengkap mendapat sertifikat setelah peserta menyelesaikan program dan penilaian sesuai ketentuan.</p>
 
       <h2>Paket untuk sekolah</h2>
-      <p>Paket sekolah tampil sebagai harga mulai: Hotel Experience Day mulai Rp279.000 per siswa (minimal 30 siswa), One Day Edu-Trip mulai Rp349.000 per siswa, Hospitality Edu-Trip 2D1N mulai Rp749.000 per siswa, Hospitality English Camp mulai Rp1.250.000 per siswa, dan Career Day di Sekolah mulai Rp3.000.000 per rombongan. Harga final berubah menurut durasi, hotel, camp/asrama dan makan, transport, serta jumlah peserta, dan dikunci dalam proposal tertulis. Lihat <a href="/paket-sekolah/">paket rombongan sekolah</a> untuk rincian edu-trip, camp, dan Career Day.</p>
+      <p>Paket sekolah tampil sebagai harga mulai: Hotel Experience Day mulai Rp279.000 per siswa (minimal 30 siswa), One Day Edu-Trip mulai Rp349.000 per siswa, Hospitality Edu-Trip 2D1N mulai Rp749.000 per siswa, Hospitality English Camp mulai Rp1.250.000 per siswa, dan Career Day di Sekolah mulai Rp3.000.000 per rombongan. Harga final berubah menurut durasi, hotel, camp/asrama dan makan, transport, serta jumlah peserta, dan dikunci dalam proposal tertulis. Semua paket sekolah mendapat sertifikat setelah peserta menyelesaikan kegiatan dan penilaian sesuai ketentuan. Lihat <a href="/paket-sekolah/">paket rombongan sekolah</a> untuk rincian edu-trip, camp, dan Career Day.</p>
 
       <h2>Perkiraan biaya hidup di Pare</h2>
       <p>Selain biaya program, siapkan anggaran kos, makan, transport, laundry, dan pulsa selama 12 minggu. Rinciannya ada di <a href="/blog/biaya-hidup-di-kampung-inggris-pare/">artikel biaya hidup di Kampung Inggris Pare</a>.</p>
@@ -592,7 +593,7 @@ function tentangPage() {
           <li>${icon("mapPin")}<span>${chrome.esc(site.contact.address.street)}, ${chrome.esc(site.contact.address.city)}, ${chrome.esc(site.contact.address.region)}</span></li>
           ${site.contact.hours ? `<li>${icon("clock")}<span>${chrome.esc(site.contact.hours)}</span></li>` : ""}
           <li>${icon("users")}<span>Program utama maks. 12 peserta</span></li>
-          <li>${icon("file")}<span>Sertifikat pelatihan lembaga</span></li>
+          <li>${icon("file")}<span>Sertifikat setelah menyelesaikan program dan penilaian sesuai ketentuan</span></li>
         </ul>
       </div>
       <div class="info-card">
@@ -764,7 +765,7 @@ const schoolPackages = [
     unit: "per siswa",
     featured: true,
     description: "Table manner menu bertahap, hotel tour, service etiquette, grooming, dan English for guest service dalam satu hari.",
-    includes: ["Table manner dengan menu bertahap", "Hotel tour sesuai izin dan area yang tersedia", "Service etiquette dan grooming", "English for guest service", "Sertifikat, dokumentasi, dan laporan singkat", "Guru pendamping gratis 1 per 20 siswa"],
+    includes: ["Table manner dengan menu bertahap", "Hotel tour sesuai izin dan area yang tersedia", "Service etiquette dan grooming", "English for guest service", "Sertifikat setelah menyelesaikan kegiatan dan penilaian sesuai ketentuan, dokumentasi, dan laporan singkat", "Guru pendamping gratis 1 per 20 siswa"],
     note: "Belum termasuk transport dari sekolah.",
   },
   {
@@ -778,7 +779,7 @@ const schoolPackages = [
     priceLabel: "Mulai Rp349.000",
     unit: "per siswa",
     description: "Hotel Experience Day ditambah Kampung Inggris, trial speaking, dan rekreasi ringan di Kediri bila waktu cukup.",
-    includes: ["Seluruh isi Hotel Experience Day", "Tur Kampung Inggris Pare", "Trial speaking class", "Simpang Lima Gumul untuk foto/rekreasi ringan bila waktu", "Sertifikat, dokumentasi, dan laporan singkat"],
+    includes: ["Seluruh isi Hotel Experience Day", "Tur Kampung Inggris Pare", "Trial speaking class", "Simpang Lima Gumul untuk foto/rekreasi ringan bila waktu", "Sertifikat setelah menyelesaikan kegiatan dan penilaian sesuai ketentuan, dokumentasi, dan laporan singkat"],
     note: "Belum termasuk bus dari kota asal.",
   },
   {
@@ -792,7 +793,7 @@ const schoolPackages = [
     priceLabel: "Mulai Rp749.000",
     unit: "per siswa",
     description: "Dua hari untuk sekolah luar Kediri: Kampung Inggris, pengalaman hotel, praktik dasar, dan rekreasi Kediri.",
-    includes: ["Kampung Inggris dan speaking challenge", "Hotel experience dan table manner", "Praktik dasar F&B/Housekeeping atau career session", "Rekreasi Kediri sesuai rundown", "Sertifikat, dokumentasi, dan laporan singkat"],
+    includes: ["Kampung Inggris dan speaking challenge", "Hotel experience dan table manner", "Praktik dasar F&B/Housekeeping atau career session", "Rekreasi Kediri sesuai rundown", "Sertifikat setelah menyelesaikan kegiatan dan penilaian sesuai ketentuan, dokumentasi, dan laporan singkat"],
     note: "Belum termasuk bus kota asal. Harga final tergantung penginapan, makan, tiket, dan transport lokal.",
   },
   {
@@ -806,7 +807,7 @@ const schoolPackages = [
     priceLabel: "Mulai Rp1.250.000",
     unit: "per siswa",
     description: "Camp lima hari untuk speaking hospitality, praktik departemen, grooming, interview dasar, dan final role-play.",
-    includes: ["Speaking hospitality setiap hari", "Praktik dasar F&B Service dan Housekeeping", "Grooming dan interview dasar", "Table manner dan hotel tour", "Final role-play", "Camp, makan, modul, kaos, sertifikat, dokumentasi, dan laporan bila tertulis dalam proposal final"],
+    includes: ["Speaking hospitality setiap hari", "Praktik dasar F&B Service dan Housekeeping", "Grooming dan interview dasar", "Table manner dan hotel tour", "Final role-play", "Sertifikat setelah menyelesaikan kegiatan dan penilaian sesuai ketentuan", "Camp, makan, modul, dokumentasi, dan laporan bila tertulis dalam proposal final"],
     note: "Belum termasuk transport dari sekolah.",
   },
   {
@@ -820,12 +821,13 @@ const schoolPackages = [
     priceLabel: "Mulai Rp3.000.000",
     unit: "per rombongan",
     description: "Tim datang ke sekolah untuk mengenalkan karier hotel dan kapal pesiar, English interview dasar, dan simulasi layanan tamu.",
-    includes: ["Pengenalan karier hotel dan kapal pesiar", "English interview dasar", "Simulasi menyapa dan melayani tamu", "Table setting sederhana", "Sesi tanya jawab untuk siswa dan guru"],
+    includes: ["Pengenalan karier hotel dan kapal pesiar", "English interview dasar", "Simulasi menyapa dan melayani tamu", "Table setting sederhana", "Sesi tanya jawab untuk siswa dan guru", "Sertifikat setelah menyelesaikan kegiatan dan penilaian sesuai ketentuan"],
     note: "Belum termasuk transport tim ke sekolah.",
   },
 ];
 
 const schoolFaq = [
+  { q: "Apakah peserta mendapat sertifikat?", a: "Ya. Semua paket sekolah SAIL mendapat sertifikat setelah peserta menyelesaikan kegiatan dan penilaian sesuai ketentuan." },
   { q: "Sekolah apa saja yang cocok mengikuti paket ini?", a: "Terutama SMK Perhotelan, Kuliner/Tata Boga, dan Usaha Layanan Wisata. SMA juga bisa, terutama untuk Hotel Experience Day, edu-trip, dan Career Day." },
   { q: "Apakah harga sudah termasuk bus dari sekolah?", a: "Belum, kecuali tertulis dalam proposal final. Harga di halaman ini belum termasuk bus dari kota asal agar sekolah bebas memakai transport sendiri atau meminta kami membantu mencarikan mitra transport." },
   { q: "Apakah guru pendamping membayar?", a: "Untuk Hotel Experience Day, guru pendamping gratis dengan rasio 1 per 20 siswa. Rasio paket lain mengikuti proposal final." },
