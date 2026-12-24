@@ -85,7 +85,7 @@ const homeFaq = [
   },
   {
     q: "Berapa biaya kursusnya?",
-    a: "Program utama 12 minggu harga pilot Rp9.990.000, dibayar bertahap: deposit Rp1.000.000 setelah lolos konsultasi dan tes speaking, Rp4.500.000 sebelum kelas, Rp4.490.000 sebelum OJT. Asrama/kos, makan, dokumen pelaut, medikal, dan visa belum termasuk.",
+    a: "Program utama 12 minggu biaya program Rp9.990.000, dibayar bertahap: deposit Rp1.000.000 setelah lolos konsultasi dan tes speaking, Rp4.500.000 sebelum kelas, Rp4.490.000 sebelum OJT. Asrama/kos, makan, dokumen pelaut, medikal, dan visa belum termasuk.",
   },
   {
     q: "Apakah harus sudah bisa bahasa Inggris?",
@@ -134,7 +134,7 @@ function homePage() {
       <ul class="hero-points">
         <li>${icon("checkCircle")} 12 minggu, maks. 12 peserta</li>
         <li>${icon("checkCircle")} Praktik departemen + mock interview</li>
-        <li>${icon("checkCircle")} Harga pilot Rp9.990.000 bertahap</li>
+        <li>${icon("checkCircle")} Biaya program Rp9.990.000 bertahap</li>
       </ul>
     </div>
     ${heroArt()}
@@ -400,7 +400,7 @@ function programPage(p) {
     <div class="inline-cta" style="margin:0">
       <div>
         <p class="inline-cta-title">Biaya ${chrome.esc(p.title)}</p>
-        <p>${p.slug === "kapal-pesiar" || p.slug === "food-beverage" || p.slug === "housekeeping" ? "Harga pilot <strong>Rp9.990.000</strong> untuk 12 minggu, dibayar bertahap. Asrama/kos, makan, dokumen pelaut, medikal, dan visa belum termasuk. Tidak ada biaya penempatan." : "Lihat rincian biaya dan jadwal kelas pelengkap di halaman Biaya."}</p>
+        <p>${p.slug === "kapal-pesiar" || p.slug === "food-beverage" || p.slug === "housekeeping" ? "Biaya program <strong>Rp9.990.000</strong> untuk 12 minggu, dibayar bertahap. Asrama/kos, makan, dokumen pelaut, medikal, dan visa belum termasuk. Tidak ada biaya penempatan." : "Lihat rincian biaya dan jadwal kelas pelengkap di halaman Biaya."}</p>
       </div>
       <div class="inline-cta-actions">
         <a class="btn btn-primary" href="/biaya/">Lihat Semua Paket</a>
@@ -456,7 +456,7 @@ ${chrome.ctaBand({
 const biayaFaq = [
   {
     q: "Berapa biaya program utama di SAIL Academy Pare?",
-    a: "Harga pilot Rp9.990.000 untuk 12 minggu kelas intensif, maksimal 12 peserta. Dibayar bertahap: deposit Rp1.000.000 setelah lolos konsultasi dan tes speaking, Rp4.500.000 sebelum kelas, Rp4.490.000 sebelum OJT. Harga normal setelah masa pilot Rp11.990.000.",
+    a: "Biaya program Rp9.990.000 untuk 12 minggu kelas intensif, maksimal 12 peserta. Dibayar bertahap: deposit Rp1.000.000 setelah lolos konsultasi dan tes speaking, Rp4.500.000 sebelum kelas, Rp4.490.000 sebelum OJT.",
   },
   {
     q: "Apa saja yang belum termasuk?",
@@ -485,7 +485,7 @@ function biayaPage() {
     crumbs,
     eyebrow: "Biaya program",
     h1: "Biaya Program SAIL Academy Pare",
-    lead: "Program utama 12 minggu harga pilot Rp9.990.000, dibayar bertahap. Biaya di luar paket ditulis apa adanya di halaman ini.",
+    lead: "Program utama 12 minggu biaya program Rp9.990.000, dibayar bertahap. Biaya di luar paket ditulis apa adanya di halaman ini.",
   })}
 <section class="section section-white">
   <div class="container narrow">
@@ -496,10 +496,10 @@ function biayaPage() {
         <thead><tr><th scope="col">Tahap pembayaran</th><th scope="col">Jumlah</th></tr></thead>
         <tbody>
           ${pricing.main.stages.map((x) => `<tr><th scope="row">${chrome.esc(x.label)}</th><td>${rp(x.amount)}</td></tr>`).join("\n          ")}
-          <tr><th scope="row">Total harga pilot</th><td><strong>${rp(pricing.main.pilotPrice)}</strong></td></tr>
+          <tr><th scope="row">Total biaya program</th><td><strong>${rp(pricing.main.programPrice)}</strong></td></tr>
         </tbody>
       </table></div>
-      <p>Harga normal setelah masa pilot adalah ${rp(pricing.main.normalPrice)}. Deposit kembali bila program dibatalkan atau OJT yang dijanjikan tidak tersedia.</p>
+      <p>Deposit kembali bila program dibatalkan atau OJT yang dijanjikan tidak tersedia.</p>
 
       <h2>Yang sudah termasuk</h2>
       <ul>
@@ -544,7 +544,7 @@ ${chrome.ctaBand({ waMsg: "Halo SAIL Academy Pare, saya ingin tanya biaya progra
   return chrome.layout({
     title: "Biaya Program 12 Minggu | SAIL Academy Pare",
     description:
-      "Biaya program utama SAIL Academy Pare: 12 minggu, maks. 12 peserta, harga pilot Rp9.990.000 bertahap. Kos, makan, dokumen, medikal, dan visa belum termasuk.",
+      "Biaya program utama SAIL Academy Pare: 12 minggu, maks. 12 peserta, biaya program Rp9.990.000 bertahap. Kos, makan, dokumen, medikal, dan visa belum termasuk.",
     path: "/biaya/",
     active: "biaya",
     jsonLd: [schema.organization(), schema.breadcrumb(crumbs), schema.faqPage(biayaFaq)],

@@ -90,7 +90,7 @@ module.exports = {
     { icon: "users", title: "Maksimal 12 peserta", text: "Satu angkatan kecil agar praktik departemen dan mock interview kebagian umpan balik per peserta." },
     { icon: "target", title: "Dua jalur yang jelas", text: "F&B Service atau Housekeeping. Tidak melebar ke semua departemen sekaligus." },
     { icon: "message", title: "Dinilai seperti seleksi", text: "Praktik departemen, percakapan layanan tanpa membaca teks, simulasi Marlins, dan mock interview." },
-    { icon: "wallet", title: "Biaya dibuka di awal", text: "Harga pilot Rp9.990.000 bertahap. Kos, makan, dokumen, medikal, dan visa di luar paket." },
+    { icon: "wallet", title: "Biaya dibuka di awal", text: "Biaya program Rp9.990.000 bertahap. Kos, makan, dokumen, medikal, dan visa di luar paket." },
   ],
 
   // [OPSIONAL] Nomor izin / NIB lembaga (opsional, ditampilkan di halaman Tentang & footer)

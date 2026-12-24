@@ -130,7 +130,7 @@ Laundry kiloan tersedia di banyak titik dengan tarif terjangkau. Untuk pulsa dan
 
 ## Berapa total dana yang perlu disiapkan?
 
-Untuk program utama 12 minggu, siapkan perkiraan biaya hidup sekitar **Rp1,2–2,5 juta per bulan** di luar biaya program Rp9.990.000 (harga pilot, bertahap). Jangan lupa biaya transportasi dari kota asal ke Pare.
+Untuk program utama 12 minggu, siapkan perkiraan biaya hidup sekitar **Rp1,2–2,5 juta per bulan** di luar biaya program Rp9.990.000 (dibayar bertahap). Jangan lupa biaya transportasi dari kota asal ke Pare.
 
 Untuk melihat program yang tersedia beserta komponen biayanya, kunjungi halaman [biaya kursus](/biaya/) atau [program pelatihan](/program/).
 ', 'Info Kampung Inggris', 'published', 'Biaya Hidup di Kampung Inggris Pare: Estimasi per Bulan', 'Estimasi biaya hidup di Kampung Inggris Pare: kost, makan, transport, laundry, dan kebutuhan belajar. Plus tips hemat untuk pelajar kursus.', '2026-12-10T08:00:00.000Z', '2026-12-10T08:00:00.000Z', '2026-12-20T08:00:00.000Z');

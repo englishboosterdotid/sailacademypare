@@ -264,6 +264,6 @@ Dokumen terkait: **`KEBUTUHAN-LANDING-PAGE.md`** (daftar kebutuhan situs, data y
 
 ## Catatan keputusan yang masih terbuka
 
-- Isi program/harga mengikuti hasil riset Sifa: program utama 12 minggu, maks. 12 peserta, jalur F&B Service/Housekeeping, harga pilot Rp9.990.000 bertahap. Tim SEO mempertahankan struktur teknis/SEO saja.
+- Isi program/harga mengikuti hasil riset Sifa: program utama 12 minggu, maks. 12 peserta, jalur F&B Service/Housekeeping, biaya program Rp9.990.000 bertahap. Tim SEO mempertahankan struktur teknis/SEO saja.
 - Email resmi, alamat rinci, jam operasional, nomor izin, akun sosial media, dan domain resmi belum terkonfirmasi; situs tidak menampilkannya sebagai fakta.
 - Nama hotel/mitra untuk Paket Sekolah tidak disebut sebelum ada izin tertulis.

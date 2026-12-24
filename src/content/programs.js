@@ -12,7 +12,7 @@ const programs = [
     "lead": "12 minggu kelas intensif di Kampung Inggris Pare, maksimal 12 peserta. Pilih jalur F&B Service atau Housekeeping, latih bahasa Inggris layanan tamu, lalu lanjut OJT hotel dan pendampingan interview.",
     "cardDesc": "Program utama 12 minggu, maks. 12 peserta. Jalur F&B Service atau Housekeeping, praktik departemen, Marlins, dan mock interview.",
     "metaTitle": "Kursus Kapal Pesiar di Pare | Program 12 Minggu SAIL Academy",
-    "metaDescription": "Program persiapan hospitality dan kapal pesiar 12 minggu di Pare, maks. 12 peserta. Jalur F&B Service dan Housekeeping, harga pilot Rp9.990.000 bertahap.",
+    "metaDescription": "Program persiapan hospitality dan kapal pesiar 12 minggu di Pare, maks. 12 peserta. Jalur F&B Service dan Housekeeping, biaya program Rp9.990.000 bertahap.",
     "metaDuration": "12 minggu",
     "metaMode": "Kampung Inggris, Pare",
     "level": "Pemula",
@@ -38,7 +38,7 @@ const programs = [
       },
       {
         "icon": "wallet",
-        "label": "Harga pilot",
+        "label": "Biaya program",
         "value": "Rp9.990.000, bertahap"
       },
       {
@@ -118,7 +118,7 @@ const programs = [
       },
       {
         "q": "Berapa biayanya?",
-        "a": "Harga pilot Rp9.990.000, dibayar bertahap: deposit Rp1.000.000 setelah lolos konsultasi dan tes speaking, Rp4.500.000 sebelum kelas, dan Rp4.490.000 sebelum OJT. Harga normal setelah masa pilot Rp11.990.000. Asrama/kos, makan, dokumen pelaut, medikal, dan visa belum termasuk."
+        "a": "Biaya program Rp9.990.000, dibayar bertahap: deposit Rp1.000.000 setelah lolos konsultasi dan tes speaking, Rp4.500.000 sebelum kelas, dan Rp4.490.000 sebelum OJT. Asrama/kos, makan, dokumen pelaut, medikal, dan visa belum termasuk."
       },
       {
         "q": "Apakah harus sudah mahir bahasa Inggris?",
@@ -175,7 +175,7 @@ const programs = [
       },
       {
         "icon": "wallet",
-        "label": "Harga pilot",
+        "label": "Biaya program",
         "value": "Rp9.990.000, bertahap"
       },
       {
@@ -245,7 +245,7 @@ const programs = [
       },
       {
         "q": "Berapa biayanya?",
-        "a": "Harga pilot Rp9.990.000, dibayar bertahap: deposit Rp1.000.000 setelah lolos konsultasi dan tes speaking, Rp4.500.000 sebelum kelas, dan Rp4.490.000 sebelum OJT. Harga normal setelah masa pilot Rp11.990.000. Asrama/kos, makan, dokumen pelaut, medikal, dan visa belum termasuk."
+        "a": "Biaya program Rp9.990.000, dibayar bertahap: deposit Rp1.000.000 setelah lolos konsultasi dan tes speaking, Rp4.500.000 sebelum kelas, dan Rp4.490.000 sebelum OJT. Asrama/kos, makan, dokumen pelaut, medikal, dan visa belum termasuk."
       },
       {
         "q": "Apakah harus sudah mahir bahasa Inggris?",
@@ -302,7 +302,7 @@ const programs = [
       },
       {
         "icon": "wallet",
-        "label": "Harga pilot",
+        "label": "Biaya program",
         "value": "Rp9.990.000, bertahap"
       },
       {
@@ -372,7 +372,7 @@ const programs = [
       },
       {
         "q": "Berapa biayanya?",
-        "a": "Harga pilot Rp9.990.000, dibayar bertahap: deposit Rp1.000.000 setelah lolos konsultasi dan tes speaking, Rp4.500.000 sebelum kelas, dan Rp4.490.000 sebelum OJT. Harga normal setelah masa pilot Rp11.990.000. Asrama/kos, makan, dokumen pelaut, medikal, dan visa belum termasuk."
+        "a": "Biaya program Rp9.990.000, dibayar bertahap: deposit Rp1.000.000 setelah lolos konsultasi dan tes speaking, Rp4.500.000 sebelum kelas, dan Rp4.490.000 sebelum OJT. Asrama/kos, makan, dokumen pelaut, medikal, dan visa belum termasuk."
       },
       {
         "q": "Apakah harus sudah mahir bahasa Inggris?",

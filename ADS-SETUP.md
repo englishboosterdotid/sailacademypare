@@ -160,7 +160,7 @@ Semua copy mengikuti aturan yang sama dengan situs: tidak ada "dijamin kerja", "
 
 Deskripsi:
 - "Program 12 minggu jalur F&B Service atau Housekeeping di Kampung Inggris Pare. Maksimal 12 peserta."
-- "Harga pilot Rp9.990.000 bertahap. Praktik departemen, Marlins, dan mock interview."
+- "Biaya program Rp9.990.000 bertahap. Praktik departemen, Marlins, dan mock interview."
 
 ### Meta / Instagram — primary text
 
@@ -168,7 +168,7 @@ Deskripsi:
 >
 > Di SAIL Academy Pare kamu memilih jalur F&B Service atau Housekeeping, berlatih bahasa Inggris layanan tamu, lalu mock interview.
 >
-> Program 12 minggu di Kampung Inggris, Pare, Kediri. Maksimal 12 peserta, harga pilot Rp9.990.000 bertahap.
+> Program 12 minggu di Kampung Inggris, Pare, Kediri. Maksimal 12 peserta, biaya program Rp9.990.000 bertahap.
 >
 > Kami tidak menjanjikan "dijamin kerja" — keputusan seleksi ada di perusahaan. Yang kami siapkan: keterampilan, bahasa Inggris, dan kesiapan interview.
 

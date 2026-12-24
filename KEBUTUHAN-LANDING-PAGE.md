@@ -49,7 +49,7 @@ Semua data di atas diatur di `site.config.js`.
 | **Beranda** `/` | Hero (judul + subjudul + 2 tombol), 4 poin kepercayaan, daftar 6 program, 4 langkah belajar, 4 alasan memilih, artikel terbaru, FAQ, CTA WhatsApp | Sudah |
 | **Program** `/program/` | Daftar 6 program + panduan memilih | Sudah |
 | **Detail program** (6 halaman) | Deskripsi, untuk siapa, materi, durasi, format, fasilitas, prospek karier, FAQ, CTA | Sudah; harga mulai sudah tampil; jadwal batch belum |
-| **Biaya** `/biaya/` | Harga pilot bertahap, termasuk/tidak termasuk, program pelengkap, FAQ | Sudah |
+| **Biaya** `/biaya/` | Biaya program bertahap, termasuk/tidak termasuk, program pelengkap, FAQ | Sudah |
 | **Tentang** `/tentang/` | Profil, visi-misi, nilai, legalitas, tim pengajar, fasilitas | Sudah; **perlu nama & pengalaman instruktur, foto** |
 | **Kontak** `/kontak/` | WhatsApp, email, alamat, peta, jam operasional | Sudah; **perlu titik peta & alamat lengkap** |
 | **Paket Sekolah** `/paket-sekolah/` | 5 paket, rundown, kalkulator, form proposal WhatsApp, FAQ | Sudah |
@@ -75,9 +75,8 @@ Setelah lulus penilaian akhir kelas: OJT hotel 3–6 bulan mengikuti ketersediaa
 | Deposit setelah lolos konsultasi dan tes speaking | Rp1.000.000 |
 | Sebelum kelas | Rp4.500.000 |
 | Sebelum OJT | Rp4.490.000 |
-| **Total harga pilot** | **Rp9.990.000** |
+| **Total biaya program** | **Rp9.990.000** |
 
-Harga normal setelah masa pilot: Rp11.990.000.
 Deposit kembali bila program dibatalkan atau OJT yang dijanjikan tidak tersedia.
 Tidak ada biaya penempatan.
 

@@ -1,5 +1,5 @@
 // Harga program SAIL Academy Pare — satu sumber untuk /biaya/, halaman program, FAQ, schema.
-// Sesuai hasil riset Sifa: program utama 12 minggu, maks. 12 peserta, harga pilot Rp9.990.000.
+// Program utama 12 minggu, maks. 12 peserta, biaya program Rp9.990.000.
 function rp(n) {
   return "Rp" + String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ".");
 }
@@ -10,8 +10,7 @@ const pricing = {
     name: "Program Utama Hospitality & Kapal Pesiar",
     duration: "12 minggu kelas intensif di Pare",
     capacity: "Maksimal 12 peserta per angkatan",
-    pilotPrice: 9990000,
-    normalPrice: 11990000,
+    programPrice: 9990000,
     stages: [
       { label: "Deposit setelah lolos konsultasi dan tes speaking", amount: 1000000 },
       { label: "Sebelum kelas dimulai", amount: 4500000 },
@@ -52,8 +51,7 @@ const pricing = {
     "Biaya hidup selama menunggu jadwal interview atau keberangkatan",
   ],
   terms: [
-    "Harga pilot Rp9.990.000 dibayar bertahap: deposit Rp1.000.000 setelah lolos konsultasi dan tes speaking, Rp4.500.000 sebelum kelas, Rp4.490.000 sebelum OJT.",
-    "Harga normal setelah masa pilot adalah Rp11.990.000.",
+    "Biaya program Rp9.990.000 dibayar bertahap: deposit Rp1.000.000 setelah lolos konsultasi dan tes speaking, Rp4.500.000 sebelum kelas, Rp4.490.000 sebelum OJT.",
     "Deposit kembali bila program dibatalkan atau OJT yang dijanjikan tidak tersedia.",
     "Tidak ada biaya penempatan.",
     "OJT hotel 3–6 bulan mengikuti ketersediaan, penilaian gate kelas, dan kesepakatan tertulis dengan hotel.",
@@ -63,7 +61,7 @@ const pricing = {
 // Kompatibilitas dengan pemanggil lama di build.js.
 function programPrice(slug) {
   if (slug === "kapal-pesiar" || slug === "food-beverage" || slug === "housekeeping") {
-    return [{ duration: "12 minggu, harga pilot", price: pricing.main.pilotPrice }];
+    return [{ duration: "12 minggu", price: pricing.main.programPrice }];
   }
   const s = pricing.supporting.find((x) => x.slug === slug);
   return s ? [{ duration: s.duration, price: s.priceFrom }] : [];
@@ -73,7 +71,7 @@ function priceMin(slug) {
   return list.length ? Math.min(...list.map((x) => x.price)) : 0;
 }
 function priceSummary() {
-  return "Program utama 12 minggu harga pilot " + rp(pricing.main.pilotPrice) + ", dibayar bertahap.";
+  return "Program utama 12 minggu: biaya program " + rp(pricing.main.programPrice) + ", dibayar bertahap.";
 }
 
 module.exports = { pricing, rp, programPrice, priceSummary, priceMin };
