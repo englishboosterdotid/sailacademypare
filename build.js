@@ -222,7 +222,7 @@ ${(site.testimonials || []).length ? `<section class="section section-sand" id="
     <div>
       <p class="eyebrow">Untuk sekolah</p>
       <h2>Hotel Experience Day untuk rombongan siswa</h2>
-      <p class="lead" style="color:var(--muted)">Satu hari belajar table manner, hotel tour, service etiquette, dan English for guest service. Minimal 30 siswa, Rp279.000 per siswa, belum termasuk transport dari sekolah.</p>
+      <p class="lead" style="color:var(--muted)">Satu hari belajar table manner, hotel tour, service etiquette, dan English for guest service. Minimal 30 siswa, mulai Rp279.000 per siswa, belum termasuk transport dari sekolah.</p>
       <ul class="check-list dark">
         <li>${icon("checkCircle")} Cocok untuk SMK Perhotelan, Kuliner, Usaha Layanan Wisata, dan SMA</li>
         <li>${icon("checkCircle")} Sertifikat, dokumentasi, dan laporan singkat untuk sekolah</li>
@@ -521,7 +521,7 @@ function biayaPage() {
       </table></div>
 
       <h2>Paket untuk sekolah</h2>
-      <p>Hotel Experience Day mulai Rp279.000 per siswa, minimal 30 siswa, belum termasuk transport dari sekolah. Lihat <a href="/paket-sekolah/">paket rombongan sekolah</a> untuk edu-trip, camp, dan Career Day.</p>
+      <p>Paket sekolah tampil sebagai harga mulai: Hotel Experience Day mulai Rp279.000 per siswa (minimal 30 siswa), One Day Edu-Trip mulai Rp349.000 per siswa, Hospitality Edu-Trip 2D1N mulai Rp749.000 per siswa, Hospitality English Camp mulai Rp1.250.000 per siswa, dan Career Day di Sekolah mulai Rp3.000.000 per rombongan. Harga final berubah menurut durasi, hotel, camp/asrama dan makan, transport, serta jumlah peserta, dan dikunci dalam proposal tertulis. Lihat <a href="/paket-sekolah/">paket rombongan sekolah</a> untuk rincian edu-trip, camp, dan Career Day.</p>
 
       <h2>Perkiraan biaya hidup di Pare</h2>
       <p>Selain biaya program, siapkan anggaran kos, makan, transport, laundry, dan pulsa selama 12 minggu. Rinciannya ada di <a href="/blog/biaya-hidup-di-kampung-inggris-pare/">artikel biaya hidup di Kampung Inggris Pare</a>.</p>
@@ -760,7 +760,7 @@ const schoolPackages = [
     duration: "1 hari",
     minimum: 30,
     priceFrom: 279000,
-    priceLabel: "Rp279.000",
+    priceLabel: "Mulai Rp279.000",
     unit: "per siswa",
     featured: true,
     description: "Table manner menu bertahap, hotel tour, service etiquette, grooming, dan English for guest service dalam satu hari.",
@@ -775,7 +775,7 @@ const schoolPackages = [
     duration: "1 hari",
     minimum: 35,
     priceFrom: 349000,
-    priceLabel: "Rp349.000–399.000",
+    priceLabel: "Mulai Rp349.000",
     unit: "per siswa",
     description: "Hotel Experience Day ditambah Kampung Inggris, trial speaking, dan rekreasi ringan di Kediri bila waktu cukup.",
     includes: ["Seluruh isi Hotel Experience Day", "Tur Kampung Inggris Pare", "Trial speaking class", "Simpang Lima Gumul untuk foto/rekreasi ringan bila waktu", "Sertifikat, dokumentasi, dan laporan singkat"],
@@ -789,7 +789,7 @@ const schoolPackages = [
     duration: "2 hari 1 malam",
     minimum: 35,
     priceFrom: 749000,
-    priceLabel: "Rp749.000–899.000",
+    priceLabel: "Mulai Rp749.000",
     unit: "per siswa",
     description: "Dua hari untuk sekolah luar Kediri: Kampung Inggris, pengalaman hotel, praktik dasar, dan rekreasi Kediri.",
     includes: ["Kampung Inggris dan speaking challenge", "Hotel experience dan table manner", "Praktik dasar F&B/Housekeeping atau career session", "Rekreasi Kediri sesuai rundown", "Sertifikat, dokumentasi, dan laporan singkat"],
@@ -803,7 +803,7 @@ const schoolPackages = [
     duration: "5 hari",
     minimum: 25,
     priceFrom: 1250000,
-    priceLabel: "Rp1.250.000–1.490.000",
+    priceLabel: "Mulai Rp1.250.000",
     unit: "per siswa",
     description: "Camp lima hari untuk speaking hospitality, praktik departemen, grooming, interview dasar, dan final role-play.",
     includes: ["Speaking hospitality setiap hari", "Praktik dasar F&B Service dan Housekeeping", "Grooming dan interview dasar", "Table manner dan hotel tour", "Final role-play", "Camp, makan, modul, kaos, sertifikat, dokumentasi, dan laporan bila tertulis dalam proposal final"],
@@ -817,7 +817,7 @@ const schoolPackages = [
     duration: "Setengah hari",
     minimum: 50,
     priceFrom: 3000000,
-    priceLabel: "Rp3–5 juta",
+    priceLabel: "Mulai Rp3.000.000",
     unit: "per rombongan",
     description: "Tim datang ke sekolah untuk mengenalkan karier hotel dan kapal pesiar, English interview dasar, dan simulasi layanan tamu.",
     includes: ["Pengenalan karier hotel dan kapal pesiar", "English interview dasar", "Simulasi menyapa dan melayani tamu", "Table setting sederhana", "Sesi tanya jawab untuk siswa dan guru"],
@@ -831,7 +831,7 @@ const schoolFaq = [
   { q: "Apakah guru pendamping membayar?", a: "Untuk Hotel Experience Day, guru pendamping gratis dengan rasio 1 per 20 siswa. Rasio paket lain mengikuti proposal final." },
   { q: "Bagaimana dengan alergi makanan dan kondisi kesehatan siswa?", a: "Sekolah mengirim daftar alergi dan kondisi kesehatan penting sebelum kegiatan. Menu dan aktivitas disesuaikan sejauh memungkinkan dan dikonfirmasi dalam proposal." },
   { q: "Apakah siswa boleh difoto dan divideo?", a: "Dokumentasi dilakukan mengikuti izin sekolah dan orang tua/wali. Sekolah menyampaikan batasan foto/video sebelum kegiatan dimulai." },
-  { q: "Kapan harga final dikunci?", a: "Setelah jumlah siswa, tanggal, rundown, transport, penginapan, makan, dan tiket yang dibutuhkan jelas. Harga dan fasilitas final dituangkan dalam proposal tertulis." },
+  { q: "Kapan harga final dikunci?", a: "Setelah durasi, jumlah siswa, tanggal, rundown, hotel yang dipilih, camp/asrama dan makan, transport, dan tiket yang dibutuhkan jelas. Harga mulai di halaman ini adalah titik awal; harga dan fasilitas final dituangkan dalam proposal tertulis." },
 ];
 
 function paketSekolahPage() {
@@ -866,9 +866,9 @@ function paketSekolahPage() {
 
 <section class="section">
   <div class="container">
-    ${chrome.sectionHead({ eyebrow: "Pilihan paket", title: "Lima format kegiatan", lead: "Harga berikut adalah titik awal perhitungan. Rincian final mengikuti jumlah siswa, tanggal, dan fasilitas yang disepakati tertulis.", align: "center" })}
+    ${chrome.sectionHead({ eyebrow: "Pilihan paket", title: "Lima format kegiatan", lead: "Harga berikut adalah harga mulai dari titik awal perhitungan, bukan rentang dan bukan harga all-in. Harga final berubah menurut durasi kegiatan, hotel dan table manner yang dipilih, camp/asrama dan makan, transport, serta jumlah peserta — lalu dikunci dalam proposal tertulis.", align: "center" })}
     <div class="school-packages">${cards}</div>
-    <p class="disclaimer-small">Harga dan rundown final mengikuti ketersediaan hotel, jumlah peserta, dan kesepakatan tertulis. Transport, penginapan, makan, dan tiket hanya termasuk bila tertulis dalam proposal.</p>
+    <p class="disclaimer-small">Faktor pembeda harga final: durasi, ketersediaan dan kelas hotel, camp/asrama dan makan, transport, tiket, dokumentasi, serta jumlah peserta. Transport, penginapan/camp, makan, dan tiket hanya termasuk bila tertulis dalam proposal.</p>
   </div>
 </section>
 
@@ -918,7 +918,7 @@ function paketSekolahPage() {
         <div class="field field-full">
           <label for="calc-package">Paket</label>
           <select id="calc-package" name="package">
-            ${schoolPackages.map((pkg) => `<option value="${pkg.id}" data-name="${chrome.esc(pkg.name)}" data-min="${pkg.minimum}" data-price="${pkg.priceFrom}" data-unit="${pkg.id === "career-day" ? "rombongan" : "siswa"}">${chrome.esc(pkg.name)} — mulai ${chrome.esc(pkg.priceLabel)} ${chrome.esc(pkg.unit)}</option>`).join("")}
+            ${schoolPackages.map((pkg) => `<option value="${pkg.id}" data-name="${chrome.esc(pkg.name)}" data-min="${pkg.minimum}" data-price="${pkg.priceFrom}" data-unit="${pkg.id === "career-day" ? "rombongan" : "siswa"}">${chrome.esc(pkg.name)} — ${chrome.esc(pkg.priceLabel)} ${chrome.esc(pkg.unit)}</option>`).join("")}
           </select>
         </div>
         <div class="field field-full">
@@ -928,13 +928,13 @@ function paketSekolahPage() {
         </div>
       </div>
       <div class="calc-result" aria-live="polite">
-        <span>Estimasi mulai</span><br><strong id="calc-total">Rp0</strong>
+        <span>Estimasi mulai</span><br><strong id="calc-total">Rp11.160.000</strong>
         <p id="calc-detail"></p>
       </div>
       <div class="form-actions">
         <a class="btn btn-wa btn-lg" id="calc-wa" href="${chrome.waLink("Halo SAIL Academy Pare, kami ingin meminta proposal Paket untuk Sekolah.")}" target="_blank" rel="noopener" data-track="whatsapp" data-track-location="school_calculator">${icon("whatsapp")} Kirim Estimasi via WhatsApp</a>
       </div>
-      <p class="disclaimer-small">Estimasi memakai harga mulai dan jumlah minimum paket. Harga final mengikuti proposal tertulis.</p>
+      <p class="disclaimer-small">Estimasi memakai harga mulai dan jumlah minimum paket. Harga final berubah menurut durasi, hotel, camp/makan, transport, dan jumlah peserta, lalu mengikuti proposal tertulis.</p>
     </form>
 
     <form class="form-card" id="school-proposal-form">
@@ -962,7 +962,7 @@ ${chrome.ctaBand({ title: "Mau kami hitungkan untuk sekolahmu?", text: "Kirim na
 
   return chrome.layout({
     title: "Paket Sekolah Hospitality & Table Manner | SAIL Academy Pare",
-    description: "Paket rombongan sekolah di Kediri dan Kampung Inggris Pare: Hotel Experience Day Rp279.000/siswa, edu-trip, Hospitality English Camp, dan Career Day untuk SMK/SMA.",
+    description: "Paket rombongan sekolah di Kediri dan Kampung Inggris Pare: Hotel Experience Day mulai Rp279.000/siswa, edu-trip, Hospitality English Camp, dan Career Day untuk SMK/SMA.",
     path: "/paket-sekolah/",
     active: "sekolah",
     image: "/assets/paket-sekolah.webp",
