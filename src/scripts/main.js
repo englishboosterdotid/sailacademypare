@@ -92,7 +92,131 @@
     }
   });
 
-  /* ---------- Registration form ---------- */
+  /* ---------- WhatsApp form helpers ---------- */
+  function waBase() {
+    var wa = $(".wa-float");
+    return wa ? wa.getAttribute("href").split("?")[0] : "https://wa.me/6282231050400";
+  }
+  function waMessage(text) {
+    return waBase() + "?text=" + encodeURIComponent(text);
+  }
+  function markField(input, msg) {
+    if (!input) return false;
+    var field = input.closest(".field");
+    if (field) {
+      field.classList.toggle("has-error", Boolean(msg));
+      var err = field.querySelector(".error-msg");
+      if (err) err.textContent = msg || "";
+    }
+    if (msg) input.setAttribute("aria-invalid", "true");
+    else input.removeAttribute("aria-invalid");
+    return !msg;
+  }
+
+  /* ---------- Cek Kelayakan 1 Menit ---------- */
+  var eligibilityForm = $("#eligibility-form");
+  if (eligibilityForm) {
+    var presetTrack = new URLSearchParams(window.location.search).get("program");
+    var trackSelect = eligibilityForm.elements["track"];
+    if (presetTrack === "food-beverage") trackSelect.value = "F&B Service";
+    if (presetTrack === "housekeeping") trackSelect.value = "Housekeeping";
+    eligibilityForm.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var fields = ["name", "age", "education", "domicile", "track", "experience", "readiness", "start"];
+      var values = {};
+      var valid = true;
+      fields.forEach(function (name) {
+        var input = eligibilityForm.elements[name];
+        values[name] = input.value.trim();
+        if (!markField(input, values[name] ? "" : "Bagian ini perlu diisi.")) valid = false;
+      });
+      var age = Number(values.age);
+      if (values.age && (!Number.isFinite(age) || age < 15 || age > 60)) {
+        markField(eligibilityForm.elements["age"], "Isi usia yang masuk akal.");
+        valid = false;
+      }
+      if (!valid) {
+        var first = eligibilityForm.querySelector(".has-error input, .has-error select");
+        if (first) first.focus();
+        return;
+      }
+      var text = [
+        "Halo SAIL Academy Pare, saya ingin Cek Kelayakan 1 Menit.",
+        "Nama: " + values.name,
+        "Usia: " + values.age,
+        "Pendidikan terakhir: " + values.education,
+        "Domisili: " + values.domicile,
+        "Pilihan jalur: " + values.track,
+        "Pengalaman hotel/restoran: " + values.experience,
+        "Kesiapan program 12 minggu di Pare: " + values.readiness,
+        "Rencana mulai: " + values.start
+      ].join("\n");
+      if (typeof window.sailTrack === "function") window.sailTrack("eligibility_whatsapp", { track: values.track });
+      window.open(waMessage(text), "_blank", "noopener");
+    });
+  }
+
+  /* ---------- School calculator + proposal ---------- */
+  var calc = $("#school-calculator");
+  if (calc) {
+    var calcPackage = calc.elements["package"];
+    var calcStudents = calc.elements["students"];
+    var calcTotal = $("#calc-total");
+    var calcDetail = $("#calc-detail");
+    var calcNote = $("#calc-note");
+    var calcWa = $("#calc-wa");
+    var rupiah = function (n) { return "Rp" + Math.round(n).toLocaleString("id-ID"); };
+    var updateCalc = function () {
+      var opt = calcPackage.options[calcPackage.selectedIndex];
+      var min = Number(opt.getAttribute("data-min"));
+      var price = Number(opt.getAttribute("data-price"));
+      var unit = opt.getAttribute("data-unit");
+      var students = Math.max(0, Number(calcStudents.value) || 0);
+      var billable = unit === "rombongan" ? 1 : Math.max(students, min);
+      var total = price * billable;
+      calcTotal.textContent = rupiah(total);
+      calcNote.textContent = unit === "rombongan" ? "Harga per rombongan, minimal " + min + " siswa." : "Minimal " + min + " siswa. Estimasi memakai " + billable + " siswa.";
+      calcDetail.textContent = opt.getAttribute("data-name") + " untuk " + (students || min) + " siswa. Belum termasuk fasilitas di luar proposal final.";
+      calcWa.href = waMessage("Halo SAIL Academy Pare, kami ingin meminta proposal " + opt.getAttribute("data-name") + " untuk " + (students || min) + " siswa. Estimasi awal di website: " + rupiah(total) + ".");
+    };
+    calcPackage.addEventListener("change", updateCalc);
+    calcStudents.addEventListener("input", updateCalc);
+    updateCalc();
+  }
+
+  var schoolForm = $("#school-proposal-form");
+  if (schoolForm) {
+    schoolForm.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var required = ["school", "city", "pic", "students"];
+      var values = {};
+      var valid = true;
+      ["school", "city", "pic", "students", "package", "date"].forEach(function (name) {
+        values[name] = schoolForm.elements[name].value.trim();
+      });
+      required.forEach(function (name) {
+        if (!markField(schoolForm.elements[name], values[name] ? "" : "Bagian ini perlu diisi.")) valid = false;
+      });
+      if (!valid) {
+        var first = schoolForm.querySelector(".has-error input, .has-error select");
+        if (first) first.focus();
+        return;
+      }
+      var text = [
+        "Halo SAIL Academy Pare, kami ingin meminta proposal Paket untuk Sekolah.",
+        "Nama sekolah: " + values.school,
+        "Kota/kabupaten: " + values.city,
+        "PIC: " + values.pic,
+        "Jumlah siswa: " + values.students,
+        "Paket: " + values.package,
+        "Rencana tanggal: " + (values.date || "belum ditentukan")
+      ].join("\n");
+      if (typeof window.sailTrack === "function") window.sailTrack("school_proposal_whatsapp", { package: values.package });
+      window.open(waMessage(text), "_blank", "noopener");
+    });
+  }
+
+  /* ---------- Registration form (legacy API, kept intact) ---------- */
   var form = $("#registration-form");
   if (form) {
     var programSelect = form.querySelector('[name="program"]');

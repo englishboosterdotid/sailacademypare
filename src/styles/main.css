@@ -2333,3 +2333,80 @@ strong {
     background: #fff;
   }
 }
+
+/* SAIL Academy Pare — palet navy/merah, emas detail kecil, hijau khusus WhatsApp */
+:root{
+  --ink-950:#07182d;--ink-900:#0b2341;--ink-800:#102a43;--ink-700:#173a5e;--ink-600:#244e78;
+  --teal-700:#0b2341;--teal-600:#173a5e;--teal-100:#e8edf3;
+  --red-700:#a50d26;--red-600:#c8102e;--red-100:#fbe9ed;
+  --gold-600:#8f6b1f;--gold-500:#c9a227;--gold-400:#e6c26a;--gold-100:#f7efda;
+  --wa-600:#0b6e36;--wa-500:#0e8544;
+  --paper:#f7f5f0;--paper-2:#efeae0;--paper-3:#fffdf8;--line:#ddd8cc;--line-strong:#c9c0ae;
+}
+a{color:var(--ink-800)} a:hover{color:var(--red-700)}
+:focus-visible{outline-color:var(--red-600)} ::selection{background:var(--red-100);color:var(--ink-900)}
+.skip-link{background:var(--red-600);color:#fff}
+.btn-primary{background:var(--red-600);color:#fff;box-shadow:0 8px 20px rgba(200,16,46,.18)}
+.btn-primary:hover{background:var(--red-700);color:#fff}
+.btn-wa{background:var(--wa-500);color:#fff;box-shadow:0 8px 20px rgba(14,133,68,.24)}
+.btn-wa:hover{background:var(--wa-600);color:#fff}
+.link-arrow{color:var(--red-700)} .link-arrow:hover{color:var(--ink-900)}
+.topbar-link:hover{color:#fff;text-decoration:underline}
+.brand-text span{color:var(--red-700)}
+.nav{align-items:center}
+.nav-item{position:relative}
+.nav>a,.nav-item>a{position:relative;display:inline-flex;align-items:center;gap:.25rem;padding:.55rem .72rem;font-size:.92rem;font-weight:650;color:var(--ink-800);text-decoration:none;border-radius:999px}
+.nav>a:hover,.nav-item>a:hover{background:var(--red-100);color:var(--red-700)}
+.nav>a.is-active,.nav-item>a.is-active{background:var(--red-600);color:#fff}
+.nav>a.is-active::after{display:none}
+.nav-caret{font-size:.72rem;line-height:1}
+.nav-dropdown{position:absolute;top:calc(100% + 10px);left:0;min-width:230px;padding:.45rem;background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 18px 42px rgba(11,35,65,.16);opacity:0;visibility:hidden;transform:translateY(4px);transition:.16s ease;z-index:120}
+.nav-item:hover .nav-dropdown,.nav-item:focus-within .nav-dropdown{opacity:1;visibility:visible;transform:none}
+.nav-dropdown a{display:block;padding:.58rem .7rem;border-radius:8px;color:var(--ink-800);text-decoration:none;font-size:.9rem;font-weight:600}
+.nav-dropdown a:hover{background:var(--paper);color:var(--red-700)}
+.hero::after{background:var(--red-600)} .hero h1 em{color:#fff;text-decoration:underline;text-decoration-color:var(--gold-400);text-decoration-thickness:3px;text-underline-offset:6px}
+.eyebrow{color:var(--red-700)} .eyebrow::before{background:var(--gold-500)}
+.hero .eyebrow,.page-hero .eyebrow,.eyebrow-light{color:var(--gold-400)}
+.hero-points svg{color:var(--gold-400)}
+.hero-photo{width:100%;height:100%;min-height:360px;object-fit:cover;object-position:center}
+.feature-photo{width:100%;height:100%;min-height:280px;object-fit:cover;border-radius:12px;border:1px solid var(--line)}
+.photo-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.school-hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center}
+.school-packages{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.school-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.35rem;display:flex;flex-direction:column}
+.school-card.featured{border-top:4px solid var(--red-600)}
+.school-card h3{font-size:1.35rem;margin-bottom:.35rem}
+.school-price{font-size:1.25rem;font-weight:800;color:var(--ink-900);margin:.65rem 0 .15rem}
+.school-price small{font-size:.82rem;font-weight:600;color:var(--muted)}
+.school-meta{display:flex;flex-wrap:wrap;gap:.45rem;margin:.8rem 0}
+.school-meta span{background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:.28rem .65rem;font-size:.78rem;font-weight:700;color:var(--ink-800)}
+.school-card ul{padding-left:1.15rem;color:var(--muted);font-size:.92rem}
+.school-card .btn{margin-top:auto;align-self:flex-start}
+.rundown{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line)}
+.rundown th,.rundown td{padding:.8rem 1rem;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.rundown th{width:150px;color:var(--red-700);white-space:nowrap}
+.calc-result{background:var(--ink-900);color:#fff;border-radius:12px;padding:1.1rem 1.2rem;margin-top:1rem}
+.calc-result strong{color:#fff;font-size:1.35rem}
+.calc-result p{color:rgba(255,255,255,.78);margin:.25rem 0 0}
+.disclaimer-small{font-size:.78rem;line-height:1.55;color:var(--muted);margin-top:1rem}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--red-600);box-shadow:0 0 0 3px rgba(200,16,46,.12)}
+.consent-check input{accent-color:var(--red-600)}
+.contact-list svg{color:var(--red-700)}
+.footer-links a:hover,.footer-contact a:hover,.social-link:hover{color:var(--gold-400)}
+.wa-float{background:var(--wa-500)!important;color:#fff!important;box-shadow:0 14px 34px rgba(14,133,68,.38)!important;border:2px solid #fff}
+.wa-float:hover{background:var(--wa-600)!important}
+@media(max-width:900px){
+  .nav-item{width:100%}
+  .nav>a,.nav-item>a{width:100%;justify-content:space-between;border-radius:8px}
+  .nav-dropdown{position:static;opacity:1;visibility:visible;transform:none;box-shadow:none;border:0;background:transparent;padding:.15rem 0 .45rem .8rem;min-width:0}
+  .nav-dropdown a{padding:.45rem .6rem}
+  .school-hero-grid,.school-packages{grid-template-columns:1fr}
+  .hero-photo{min-height:260px}
+}
+@media(max-width:640px){
+  .photo-grid{grid-template-columns:1fr}
+  .rundown th{width:105px;white-space:normal}
+  .rundown th,.rundown td{padding:.7rem}
+  .form-actions .btn{width:100%}
+}
+@media(max-width:900px){.nav .nav-cta{background:var(--red-600);color:#fff}.nav>a.is-active{color:#fff}}

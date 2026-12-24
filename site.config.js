@@ -7,18 +7,19 @@
  */
 
 module.exports = {
-  // Domain aktif (Cloudflare Pages custom domain). Bisa dioverride saat build:
-  //   SITE_URL=https://xxx.pages.dev npm run build
-  siteUrl: "https://englishbooster.id",
+  // Domain ujicoba aktif. Saat domain resmi siap, ganti nilai ini dan SITE_URL
+  // di wrangler.toml ke domain resmi yang sama, lalu build/deploy ulang.
+  // Bisa juga dioverride saat build: SITE_URL=https://domain-resmi.example npm run build
+  siteUrl: "https://sail-academy-pare.pages.dev",
 
-  name: "Sail Academy Pare",
-  shortName: "Sail Academy",
-  legalName: "LKP Sail Academy Pare",
+  name: "SAIL Academy Pare",
+  shortName: "SAIL Academy",
+  legalName: "SAIL Academy Pare",
   tagline: "Dari Pare, Berlayar ke Dunia",
   locale: "id_ID",
   language: "id",
   description:
-    "LKP kapal pesiar dan perhotelan di Kampung Inggris Pare, Kediri. Pelatihan crew kapal pesiar, housekeeping, F&B, front office, dan English for hospitality dengan bimbingan sampai interview.",
+    "Program persiapan hospitality dan kapal pesiar di Kampung Inggris, Pare, Kediri: F&B Service, Housekeeping, English for hospitality, latihan interview, dan paket kegiatan untuk sekolah.",
 
   contact: {
     // [GANTI] Nomor WhatsApp format internasional tanpa + atau spasi, contoh: 6281234567890
@@ -26,24 +27,20 @@ module.exports = {
     // [GANTI] Nomor yang ditampilkan
     whatsappDisplay: "+62 822-3105-0400",
     // [GANTI] Email resmi
-    email: "info@sailacademypare.com",
+    email: "", // kosongkan sampai alamat resmi terkonfirmasi aktif
     address: {
       // [GANTI] Alamat lengkap (nama jalan, RT/RW, patokan)
-      street: "Kampung Inggris, Desa Tulungrejo, Kec. Pare",
+      street: "Kampung Inggris, Pare",
       city: "Kediri",
       region: "Jawa Timur",
-      postalCode: "64291",
+      postalCode: "",
       country: "ID",
     },
     mapsQuery: "Kampung Inggris Pare Kediri",
     // [GANTI] Jam operasional (tampilan)
-    hours: "Senin–Sabtu, 08.00–20.00 WIB",
+    hours: "", // kosongkan sampai jam layanan terkonfirmasi
     // [GANTI] Jam operasional (untuk structured data)
-    openingHours: {
-      days: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-      opens: "08:00",
-      closes: "20:00",
-    },
+    openingHours: null,
   },
 
   // Isi URL lengkap akun sosial media. Yang kosong tidak ditampilkan.
@@ -111,7 +108,7 @@ module.exports = {
   // [OPSIONAL] Nomor izin / NIB lembaga (opsional, ditampilkan di halaman Tentang & footer)
   // Jika sudah ada, isi dan bagian ini akan tampil sebagai bukti legalitas.
   permit: {
-    label: "Terdaftar resmi sebagai Lembaga Kursus dan Pelatihan (LKP)",
+    label: "Nomor izin lembaga",
     number: "",
   },
 

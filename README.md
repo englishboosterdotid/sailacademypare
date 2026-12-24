@@ -1,10 +1,10 @@
-# Sail Academy Pare — Website + Admin Panel
+# SAIL Academy Pare — Website + Admin Panel
 
-Situs resmi **LKP Sail Academy Pare** (kursus kapal pesiar & perhotelan, Kampung Inggris Pare, Kediri) yang dioptimasi untuk SEO dan siap deploy ke **Cloudflare Pages** lengkap dengan:
+Situs ujicoba **SAIL Academy Pare** (kursus kapal pesiar & perhotelan, Kampung Inggris Pare, Kediri) yang dioptimasi untuk SEO dan siap deploy ke **Cloudflare Pages** lengkap dengan:
 
-- 24 halaman statis (beranda, 6 program, biaya, tentang, kontak, pendaftaran, 8 artikel, kebijakan privasi, 404)
+- Halaman statis termasuk beranda, 6 program, biaya, **Paket untuk Sekolah** (`/paket-sekolah/`), tentang, kontak, Cek Kelayakan 1 Menit (`/pendaftaran/`), 8 artikel, kebijakan privasi, 404
 - **Admin panel** di `/admin/` untuk mengelola **pendaftaran**, **artikel blog** (termasuk unggah gambar sampul ke **ImageKit**), dan **Pengaturan** (private key ImageKit + URL sosial media)
-- **Formulir pendaftaran** publik di `/pendaftaran/` yang tersimpan ke database D1
+- **Cek Kelayakan 1 Menit** di `/pendaftaran/` yang menyusun pesan WhatsApp; API pendaftaran lama tetap dipertahankan untuk kompatibilitas admin
 - **Ikon sosial media** (Instagram, TikTok, Facebook, YouTube, LinkedIn, Pinterest) di footer & halaman Kontak, aktif otomatis begitu URL di `site.config.js` diisi
 - Blog dinamis: artikel dari admin dirender server-side di `/blog/<slug>/`, otomatis masuk `sitemap.xml` & `rss.xml`
 - Kesiapan iklan: pelacakan Meta, Google, TikTok, Pinterest, LinkedIn + banner persetujuan cookie + atribusi UTM (lihat `ADS-SETUP.md`)
@@ -79,7 +79,7 @@ Semua ada di **`site.config.js`** (cari penanda `[GANTI]`):
 
 | Bagian | Yang perlu diisi |
 | --- | --- |
-| `siteUrl` | Domain aktif, saat ini `https://englishbooster.id` (samakan dengan `[vars] SITE_URL` di `wrangler.toml`) |
+| `siteUrl` | Domain ujicoba aktif `https://sail-academy-pare.pages.dev`; samakan dengan `[vars] SITE_URL` di `wrangler.toml` |
 | `contact.whatsapp` | Nomor WA format internasional tanpa `+`, mis. `6281234567890` |
 | `contact.whatsappDisplay` | Nomor untuk ditampilkan |
 | `contact.email` | Email resmi |
@@ -102,7 +102,7 @@ Setelah mengubah config: `npm run build`.
 
 ### Token yang dibutuhkan (API token, bukan tunnel token)
 
-Token tunnel (`cloudflared`) hanya untuk menghubungkan server lewat tunnel dan **tidak bisa** dipakai untuk deploy Pages/D1. Situs ini tidak memakai tunnel: Cloudflare Pages men-host langsung domain `englishbooster.id`.
+Token tunnel (`cloudflared`) hanya untuk menghubungkan server lewat tunnel dan **tidak bisa** dipakai untuk deploy Pages/D1. Situs ujicoba ini di-host Cloudflare Pages di `sail-academy-pare.pages.dev`.
 
 Buat **API Token** di Cloudflare Dashboard → *My Profile → API Tokens → Create Token → Custom token*:
 
@@ -112,8 +112,8 @@ Buat **API Token** di Cloudflare Dashboard → *My Profile → API Tokens → Cr
 | Account | **Workers Scripts: Edit** | unggah Pages Functions (`functions/`) |
 | Account | **D1: Edit** | buat database + jalankan migrasi |
 | Account | **Account Settings: Read** | membaca Account ID |
-| Zone `englishbooster.id` | **Zone: Read** | membaca zona domain |
-| Zone `englishbooster.id` | **DNS: Edit** | mengarahkan `englishbooster.id` ke Pages |
+| Zone domain resmi (nanti) | **Zone: Read** | membaca zona domain |
+| Zone domain resmi (nanti) | **DNS: Edit** | mengarahkan domain resmi ke Pages |
 
 Simpan token dan Account ID (Dashboard → Workers & Pages, terlihat di kolom kanan), lalu set sebagai environment variable:
 
@@ -129,7 +129,7 @@ $env:CLOUDFLARE_API_TOKEN = "token_anda"
 $env:CLOUDFLARE_ACCOUNT_ID = "account_id_anda"
 ```
 
-> Jika `englishbooster.id` sebelumnya sudah punya record DNS (misalnya mengarah ke tunnel), hapus record tersebut dulu di **DNS → Records** agar tidak bentrok dengan custom domain Pages.
+> Jika `sail-academy-pare.pages.dev` sebelumnya sudah punya record DNS (misalnya mengarah ke tunnel), hapus record tersebut dulu di **DNS → Records** agar tidak bentrok dengan custom domain Pages.
 
 ### Langkah deploy
 
@@ -156,10 +156,8 @@ npx wrangler pages secret put IMAGEKIT_PRIVATE_KEY --project-name sail-academy-p
 npm run build
 npx wrangler pages deploy dist --project-name sail-academy-pare
 
-# 6) Pasang domain englishbooster.id + www.englishbooster.id
-#    Dashboard → Workers & Pages → sail-academy-pare → Custom domains → Set up a custom domain
-#    DNS: CNAME @ → sail-academy-pare.pages.dev dan CNAME www → sail-academy-pare.pages.dev (Proxied).
-#    Subdomain sail.englishbooster.id tetap berfungsi sebagai alias.
+# 6) Nanti, setelah domain resmi dipilih: pasang custom domain di Dashboard,
+#    lalu ganti siteUrl + SITE_URL ke domain resmi yang sama dan deploy ulang.
 ```
 
 `SESSION_SECRET` bebas: string acak panjang (mis. hasil `openssl rand -hex 32`).
@@ -169,10 +167,10 @@ npx wrangler pages deploy dist --project-name sail-academy-pare
 1. Push project ini ke GitHub/GitLab.
 2. Cloudflare Dashboard → **Workers & Pages → Create → Pages → Connect to Git**.
 3. Build command: `npm run build` · Output directory: `dist`.
-4. Environment variables: `SITE_URL=https://englishbooster.id`.
+4. Environment variables: `SITE_URL=https://sail-academy-pare.pages.dev`.
 5. Settings → Functions → **D1 bindings**: variable `DB` → database `sail-academy-db`.
 6. Secrets: `ADMIN_PASSWORD`, `SESSION_SECRET`, `IMAGEKIT_PRIVATE_KEY` di Settings → Variables and Secrets.
-7. Setelah deploy pertama, tambahkan **Custom domain** `englishbooster.id`.
+7. Domain ujicoba memakai `sail-academy-pare.pages.dev`; custom domain ditambahkan setelah domain resmi diputuskan.
 
 > Jangan lupa: setiap kali membuat D1 baru, jalankan `migrations/0001_init.sql`, `migrations/0002_post_image.sql` (dan opsional `seed.sql`) ke database tersebut.
 
@@ -253,7 +251,7 @@ Formulir /pendaftaran/  →  POST /api/registrations  →  D1 tabel registration
 - [ ] `database_id` di `wrangler.toml` sudah diganti
 - [ ] Migrasi `0001_init.sql`, `0002_post_image.sql`, `0003_settings.sql` (dan seed) dijalankan ke D1 **remote**
 - [ ] Secrets `ADMIN_PASSWORD`, `SESSION_SECRET`, dan `IMAGEKIT_PRIVATE_KEY` sudah diatur
-- [ ] Custom domain `englishbooster.id` aktif (record DNS lama ke tunnel sudah dihapus)
+- [ ] Custom domain `sail-academy-pare.pages.dev` aktif (record DNS lama ke tunnel sudah dihapus)
 - [ ] `npm run build && npm run check` lolos tanpa error
 - [ ] Tes manual: daftar via `/pendaftaran/` → muncul di admin → ubah status → Export CSV
 - [ ] Tes manual: tulis artikel + unggah gambar sampul → Terbit → buka `/blog/<slug>/` → cek `/sitemap.xml`
@@ -262,3 +260,10 @@ Formulir /pendaftaran/  →  POST /api/registrations  →  D1 tabel registration
 - [ ] Ganti password admin dari nilai lokal
 
 Dokumen terkait: **`KEBUTUHAN-LANDING-PAGE.md`** (daftar kebutuhan situs, data yang harus diisi, usulan paket & fasilitas) dan **`ADS-SETUP.md`** (setup iklan Meta/Google/TikTok/Pinterest/LinkedIn + copy).
+
+
+## Catatan keputusan yang masih terbuka
+
+- Harga program reguler di repo masih model tim SEO (sekitar Rp2–5 juta). Konsep lain yang pernah dibahas adalah program 12 minggu maksimal 12 peserta dengan harga pilot Rp9,99 juta. **Jangan menjalankan iklan sebelum Sifa memilih model harga/durasi final**, agar website, admin, dan materi iklan konsisten.
+- Email resmi, alamat rinci, jam operasional, nomor izin, akun sosial media, dan domain resmi belum terkonfirmasi; situs tidak menampilkannya sebagai fakta.
+- Nama hotel/mitra untuk Paket Sekolah tidak disebut sebelum ada izin tertulis.

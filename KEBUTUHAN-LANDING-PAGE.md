@@ -1,6 +1,6 @@
-# Kebutuhan Landing Page & Company Profile — LKP Sail Academy Pare
+# Kebutuhan Landing Page & Company Profile — SAIL Academy Pare
 
-Dokumen kebutuhan untuk situs `englishbooster.id`. Isinya: apa yang harus ada di situs, data apa yang perlu disiapkan pemilik lembaga, dan posisi tiap halaman saat ini.
+Dokumen kebutuhan untuk situs `sail-academy-pare.pages.dev`. Isinya: apa yang harus ada di situs, data apa yang perlu disiapkan pemilik lembaga, dan posisi tiap halaman saat ini.
 
 Terakhir diperbarui: 24 Desember 2026.
 
@@ -10,7 +10,7 @@ Terakhir diperbarui: 24 Desember 2026.
 
 Situs menjalankan dua peran sekaligus:
 
-1. **Company profile** — meyakinkan calon peserta (dan orang tua yang membiayai) bahwa Sail Academy Pare adalah LKP yang jelas, legal, dan jujur soal batasan.
+1. **Company profile** — meyakinkan calon peserta (dan orang tua yang membiayai) bahwa SAIL Academy Pare jelas dan jujur soal batasan.
 2. **Landing page konversi** — mengarahkan pengunjung ke satu dari dua aksi: **isi formulir pendaftaran** di `/pendaftaran/` atau **chat WhatsApp** ke admin.
 
 Target pengunjung:
@@ -26,16 +26,16 @@ Prinsip konten: tidak menjanjikan "dijamin kerja" atau "pasti berangkat"; menyeb
 
 | Data | Nilai sekarang | Status |
 | --- | --- | --- |
-| Nama lembaga | LKP Sail Academy Pare | Sudah |
-| Nama merek | Sail Academy Pare | Sudah |
+| Nama lembaga | SAIL Academy Pare | Sudah |
+| Nama merek | SAIL Academy Pare | Sudah |
 | Tagline | Dari Pare, Berlayar ke Dunia | Sudah |
-| Alamat | Kampung Inggris, Desa Tulungrejo, Kec. Pare, Kediri, Jawa Timur 64291 | **Perlu alamat lengkap** (nama jalan/patokan, RT/RW) |
+| Alamat | Kampung Inggris, Pare, Kediri, Jawa Timur | **Perlu alamat lengkap** sebelum ditampilkan rinci |
 | Nomor WhatsApp | 0822-3105-0400 (`6282231050400`) | Sudah |
-| Email | info@sailacademypare.com | **Perlu dipastikan aktif** |
-| Jam operasional | Senin–Sabtu, 08.00–20.00 WIB | **Perlu konfirmasi** |
+| Email | kosong | **Perlu dipastikan aktif** sebelum ditampilkan |
+| Jam operasional | kosong | **Perlu konfirmasi** sebelum ditampilkan |
 | Titik peta | `mapsQuery: Kampung Inggris Pare Kediri` | **Perlu link/koordinat lokasi tepat** |
 | Nomor izin LKP / NIB | kosong | **Perlu diisi** (`permit.number`) |
-| Domain | englishbooster.id (Cloudflare Pages) | Sudah |
+| Domain | sail-academy-pare.pages.dev (ujicoba Cloudflare Pages) | Domain resmi belum diputuskan |
 | Sosial media | Instagram, TikTok, Facebook, YouTube, LinkedIn, Pinterest masih kosong | **Perlu diisi URL akun**; ikon sudah tersedia di footer & halaman Kontak |
 
 Semua data di atas diatur di `site.config.js`.
@@ -52,7 +52,8 @@ Semua data di atas diatur di `site.config.js`.
 | **Biaya** `/biaya/` | Tabel paket + fasilitas termasuk + biaya pendaftaran + biaya opsional + promo + FAQ | Sudah terbit (24 Desember 2026) |
 | **Tentang** `/tentang/` | Profil, visi-misi, nilai, legalitas, tim pengajar, fasilitas | Sudah; **perlu nama & pengalaman instruktur, foto** |
 | **Kontak** `/kontak/` | WhatsApp, email, alamat, peta, jam operasional | Sudah; **perlu titik peta & alamat lengkap** |
-| **Pendaftaran** `/pendaftaran/` | Formulir (nama, WhatsApp, email, program, pesan, persetujuan) | Sudah |
+| **Paket Sekolah** `/paket-sekolah/` | 5 paket, rundown, kalkulator, form proposal WhatsApp, FAQ | Sudah |
+| **Cek Kelayakan** `/pendaftaran/` | 8 pertanyaan singkat lalu WhatsApp | Sudah |
 | **Artikel** `/blog/` | Daftar artikel + 8 artikel bawaan + halaman artikel | Sudah; admin bisa menambah artikel dan gambar sampul |
 | **Kebijakan Privasi** `/kebijakan-privasi/` | Penggunaan data, cookie, platform iklan | Sudah |
 | **404** | Pesan singkat + tombol kembali | Sudah |
@@ -182,3 +183,8 @@ Panduan teknis: `README.md` (build, admin, deploy) dan `ADS-SETUP.md` (ID iklan,
 1. Konfirmasi harga final, fasilitas, dan data di bagian 2 (harga usulan sudah tayang di `/biaya/`).
 2. Isi aset di bagian 8 ke `site.config.js` lalu `npm run build`.
 3. Deploy ke Cloudflare Pages (lihat `README.md` bagian 4).
+
+
+## Konflik model harga yang harus diputuskan
+
+Repo saat ini memakai harga program reguler tim SEO sekitar Rp2–5 juta untuk 1–3 bulan. Konsep SAIL Academy Pare lain yang pernah disusun adalah 12 minggu, maksimal 12 peserta, harga pilot Rp9,99 juta. Salah satu harus dipilih sebelum iklan dan penjualan dibuka.

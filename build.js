@@ -73,7 +73,7 @@ function pageHero({ crumbs, eyebrow, h1, lead, extra = "" }) {
 const homeFaq = [
   {
     q: "Apa itu Sail Academy Pare?",
-    a: "Sail Academy Pare adalah Lembaga Kursus dan Pelatihan (LKP) di Kampung Inggris Pare, Kediri, yang fokus pada pelatihan kesiapan kerja untuk industri kapal pesiar dan perhotelan.",
+    a: "SAIL Academy Pare adalah program persiapan hospitality dan kapal pesiar di Kampung Inggris, Pare, Kediri, dengan fokus F&B Service, Housekeeping, bahasa Inggris layanan tamu, dan latihan interview.",
   },
   {
     q: "Program apa saja yang tersedia?",
@@ -93,128 +93,21 @@ const homeFaq = [
   },
   {
     q: "Di mana lokasi Sail Academy Pare?",
-    a: "Di Kampung Inggris, Desa Tulungrejo, Kecamatan Pare, Kabupaten Kediri, Jawa Timur. Kawasan ini dikenal sebagai pusat kursus bahasa Inggris.",
+    a: "Di Kampung Inggris, Pare, Kabupaten Kediri, Jawa Timur.",
   },
   {
     q: "Bagaimana cara mendaftar?",
-    a: "Isi formulir di halaman Pendaftaran, lalu admin akan menghubungi kamu via WhatsApp dalam 1×24 jam kerja. Kamu juga bisa langsung chat admin untuk konsultasi sebelum mendaftar.",
+    a: "Mulai dari Cek Kelayakan 1 Menit, lanjut konsultasi WhatsApp, tes speaking singkat, lalu pendaftaran bila programnya cocok.",
   },
 ];
 
 function heroArt() {
   return `<div class="hero-art reveal">
   <div class="hero-art-frame">
-    <svg viewBox="0 0 560 480" role="img" aria-label="Ilustrasi kapal pesiar berlayar saat matahari terbenam">
-      <defs>
-        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0" stop-color="#0f3352"/>
-          <stop offset="0.55" stop-color="#1a4c6e"/>
-          <stop offset="1" stop-color="#2a6d84"/>
-        </linearGradient>
-        <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0" stop-color="#f6cf7e"/>
-          <stop offset="1" stop-color="#e8a13c"/>
-        </linearGradient>
-        <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0" stop-color="#12405f"/>
-          <stop offset="1" stop-color="#081b2e"/>
-        </linearGradient>
-        <linearGradient id="hull" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0" stop-color="#ffffff"/>
-          <stop offset="1" stop-color="#dfe9ef"/>
-        </linearGradient>
-      </defs>
-      <rect width="560" height="480" fill="url(#sky)"/>
-      <circle cx="405" cy="150" r="104" fill="#f6cf7e" opacity="0.10"/>
-      <circle cx="405" cy="150" r="74" fill="#f6cf7e" opacity="0.16"/>
-      <circle cx="405" cy="150" r="46" fill="url(#sun)"/>
-      <g fill="#ffffff" opacity="0.12">
-        <ellipse cx="120" cy="96" rx="58" ry="12"/>
-        <ellipse cx="152" cy="84" rx="34" ry="10"/>
-        <ellipse cx="478" cy="214" rx="46" ry="9"/>
-      </g>
-      <g stroke="#ffffff" stroke-opacity="0.5" stroke-width="1.6" fill="none" stroke-linecap="round">
-        <path d="M64 168c8-6 16-6 24 0M92 154c6-5 13-5 19 0"/>
-        <path d="M468 92c7-5 14-5 21 0M490 104c5-4 10-4 15 0"/>
-      </g>
-      <!-- sun reflection -->
-      <g fill="#f1c36c" opacity="0.45">
-        <rect x="384" y="330" width="42" height="4" rx="2"/>
-        <rect x="390" y="342" width="30" height="4" rx="2"/>
-        <rect x="396" y="354" width="18" height="3" rx="1.5"/>
-      </g>
-      <!-- sea -->
-      <rect y="318" width="560" height="162" fill="url(#sea)"/>
-      <g fill="none" stroke="#7fd1d6" stroke-linecap="round">
-        <path d="M0 356c22 0 22-8 44-8s22 8 44 8 22-8 44-8 22 8 44 8 22-8 44-8 22 8 44 8 22-8 44-8 22 8 44 8 22-8 44-8 22 8 44 8 22-8 44-8 22 8 44 8" stroke-opacity="0.22" stroke-width="2"/>
-        <path d="M0 392c22 0 22-9 44-9s22 9 44 9 22-9 44-9 22 9 44 9 22-9 44-9 22 9 44 9 22-9 44-9 22 9 44 9 22-9 44-9 22 9 44 9 22-9 44-9 22 9 44 9" stroke-opacity="0.16" stroke-width="2"/>
-        <path d="M0 430c22 0 22-9 44-9s22 9 44 9 22-9 44-9 22 9 44 9 22-9 44-9 22 9 44 9 22-9 44-9 22 9 44 9 22-9 44-9 22 9 44 9 22-9 44-9 22 9 44 9" stroke-opacity="0.12" stroke-width="2"/>
-      </g>
-      <!-- ship -->
-      <g>
-        <path d="M228 196V162" stroke="#f7f4ee" stroke-width="3" stroke-linecap="round"/>
-        <path d="M231 166l26 8-26 8z" fill="#e8b04b"/>
-        <!-- funnel -->
-        <rect x="318" y="196" width="40" height="56" rx="5" fill="#e8b04b"/>
-        <rect x="318" y="208" width="40" height="10" fill="#0a1f33"/>
-        <rect x="322" y="188" width="32" height="10" rx="3" fill="#f7f4ee"/>
-        <!-- upper decks -->
-        <rect x="196" y="222" width="132" height="26" rx="3" fill="#f2f6f8"/>
-        <rect x="212" y="228" width="14" height="12" rx="2" fill="#123b5c"/>
-        <rect x="232" y="228" width="14" height="12" rx="2" fill="#123b5c"/>
-        <rect x="252" y="228" width="14" height="12" rx="2" fill="#123b5c"/>
-        <rect x="272" y="228" width="14" height="12" rx="2" fill="#123b5c"/>
-        <rect x="292" y="228" width="14" height="12" rx="2" fill="#123b5c"/>
-        <rect x="172" y="246" width="250" height="30" rx="3" fill="#f7f4ee"/>
-        <g fill="#16456b">
-          <rect x="186" y="254" width="13" height="13" rx="2"/>
-          <rect x="206" y="254" width="13" height="13" rx="2"/>
-          <rect x="226" y="254" width="13" height="13" rx="2"/>
-          <rect x="246" y="254" width="13" height="13" rx="2"/>
-          <rect x="266" y="254" width="13" height="13" rx="2"/>
-          <rect x="286" y="254" width="13" height="13" rx="2"/>
-          <rect x="306" y="254" width="13" height="13" rx="2"/>
-          <rect x="326" y="254" width="13" height="13" rx="2"/>
-          <rect x="346" y="254" width="13" height="13" rx="2"/>
-          <rect x="366" y="254" width="13" height="13" rx="2"/>
-          <rect x="386" y="254" width="13" height="13" rx="2"/>
-        </g>
-        <rect x="148" y="274" width="304" height="34" rx="3" fill="url(#hull)"/>
-        <g fill="#16456b" opacity="0.85">
-          <rect x="162" y="284" width="15" height="14" rx="2"/>
-          <rect x="184" y="284" width="15" height="14" rx="2"/>
-          <rect x="206" y="284" width="15" height="14" rx="2"/>
-          <rect x="228" y="284" width="15" height="14" rx="2"/>
-          <rect x="250" y="284" width="15" height="14" rx="2"/>
-          <rect x="272" y="284" width="15" height="14" rx="2"/>
-          <rect x="294" y="284" width="15" height="14" rx="2"/>
-          <rect x="316" y="284" width="15" height="14" rx="2"/>
-          <rect x="338" y="284" width="15" height="14" rx="2"/>
-          <rect x="360" y="284" width="15" height="14" rx="2"/>
-          <rect x="382" y="284" width="15" height="14" rx="2"/>
-          <rect x="404" y="284" width="15" height="14" rx="2"/>
-        </g>
-        <!-- hull -->
-        <path d="M118 308h360l-26 38c-4 6-10 9-18 9H162c-8 0-14-3-18-9z" fill="#f7f4ee"/>
-        <path d="M126 316h344l-4 6H130z" fill="#e8b04b"/>
-        <g fill="#123b5c" opacity="0.55">
-          <circle cx="164" cy="334" r="4"/>
-          <circle cx="196" cy="334" r="4"/>
-          <circle cx="228" cy="334" r="4"/>
-          <circle cx="260" cy="334" r="4"/>
-          <circle cx="292" cy="334" r="4"/>
-          <circle cx="324" cy="334" r="4"/>
-          <circle cx="356" cy="334" r="4"/>
-          <circle cx="388" cy="334" r="4"/>
-          <circle cx="420" cy="334" r="4"/>
-        </g>
-        <!-- bow wave -->
-        <path d="M96 352c14-8 26-10 40-8M440 352c12 0 22-4 30-10" fill="none" stroke="#ffffff" stroke-opacity="0.7" stroke-width="3" stroke-linecap="round"/>
-      </g>
-    </svg>
+    <img class="hero-photo" src="/assets/hero-kapal-pesiar.webp" alt="Peserta pelatihan hospitality Indonesia mengenakan seragam navy dan merah di dek kapal pesiar" width="1600" height="900" fetchpriority="high" decoding="async">
   </div>
   <div class="float-card fc-1">${icon("mapPin")}<span>Kampung Inggris, Pare<small>Kediri, Jawa Timur</small></span></div>
-  <div class="float-card fc-2">${icon("message")}<span>Bimbingan sampai interview<small>CV, simulasi, persiapan dokumen</small></span></div>
+  <div class="float-card fc-2">${icon("message")}<span>Latihan interview<small>CV, simulasi, persiapan dokumen</small></span></div>
 </div>`;
 }
 
@@ -224,18 +117,18 @@ function homePage() {
   const trust = [
     { label: "Metode", title: "Kelas kecil, banyak praktik", desc: "Materi mengikuti urutan kerja nyata di hotel dan kapal pesiar." },
     { label: "Persiapan seleksi", title: "CV dan simulasi interview", desc: "Latihan menjawab pertanyaan penguji dalam bahasa Inggris." },
-    { label: "Legalitas", title: "LKP di Kampung Inggris", desc: "Beroperasi sebagai lembaga kursus dan pelatihan di Pare, Kediri." },
+    { label: "Untuk sekolah", title: "Hotel Experience Day", desc: "Table manner, hotel tour, dan English for guest service untuk rombongan siswa." },
     { label: "Lokasi", title: "Pare, Kabupaten Kediri", desc: "Suasana belajar yang mendukung latihan bahasa Inggris setiap hari." },
   ];
 
   const body = `<section class="hero">
   <div class="container hero-grid">
     <div class="hero-copy">
-      <p class="eyebrow">LKP Kapal Pesiar &amp; Perhotelan · Kampung Inggris Pare</p>
+      <p class="eyebrow">Hospitality &amp; Kapal Pesiar · Kampung Inggris Pare</p>
       <h1>Kursus Kapal Pesiar &amp; Perhotelan di <em>Kampung Inggris Pare</em></h1>
       <p class="hero-lead">Pelatihan praktis untuk pemula: bahasa Inggris hospitality, housekeeping, food &amp; beverage, front office, sampai latihan interview. Siapkan karier di kapal pesiar atau hotel, dimulai dari Pare.</p>
       <div class="hero-actions">
-        <a class="btn btn-wa btn-lg" href="${chrome.waLink("Halo Sail Academy Pare, saya ingin bertanya soal biaya dan jadwal kursus kapal pesiar/perhotelan.")}" target="_blank" rel="noopener" data-track="whatsapp" data-track-location="hero">${icon("whatsapp")} Tanya Biaya &amp; Jadwal</a>
+        <a class="btn btn-primary btn-lg" href="/pendaftaran/">Cek Kelayakan 1 Menit ${icon("arrowRight")}</a>
         <a class="btn btn-outline-light btn-lg" href="/program/">Lihat Program ${icon("arrowRight")}</a>
       </div>
       <ul class="hero-points">
@@ -313,7 +206,7 @@ function homePage() {
       align: "center",
     })}
     <ol class="steps">
-      <li class="step"><span class="step-num">1</span><h3>Konsultasi &amp; daftar</h3><p>Ceritakan latar belakang dan target kariermu. Admin membantu memilih program yang paling sesuai.</p></li>
+      <li class="step"><span class="step-num">1</span><h3>Cek kelayakan 1 menit</h3><p>Isi usia, pendidikan, domisili, pengalaman, dan rencana mulai. Lanjut konsultasi WhatsApp.</p></li>
       <li class="step"><span class="step-num">2</span><h3>Belajar keterampilan inti</h3><p>Housekeeping, F&amp;B, front office, atau bahasa Inggris hospitality, dengan porsi praktik langsung.</p></li>
       <li class="step"><span class="step-num">3</span><h3>Latihan bahasa Inggris</h3><p>Percakapan tamu, istilah operasional, dan simulasi situasi kerja sehari-hari.</p></li>
       <li class="step"><span class="step-num">4</span><h3>CV &amp; simulasi interview</h3><p>Menulis CV format cruise/hotel dan berlatih menjawab pertanyaan interview yang sering muncul.</p></li>
@@ -323,6 +216,26 @@ function homePage() {
 </section>
 
 ${(site.testimonials || []).length ? `<section class="section section-sand" id="testimoni"><div class="container">${chrome.sectionHead({ eyebrow: "Kata alumni", title: "Cerita dari mereka yang sudah melangkah", align: "center" })}<div class="grid grid-3">${site.testimonials.map((t) => `<figure class="value-card" style="margin:0"><blockquote style="margin:0 0 .8rem;font-size:.95rem">“${chrome.esc(t.quote)}”</blockquote><figcaption><strong>${chrome.esc(t.name)}</strong><br><span style="font-size:.82rem;color:var(--muted)">${chrome.esc(t.role || t.program || "")}</span></figcaption></figure>`).join("")}</div></div></section>` : ""}
+
+<section class="section" id="paket-sekolah">
+  <div class="container school-hero-grid">
+    <div>
+      <p class="eyebrow">Untuk sekolah</p>
+      <h2>Hotel Experience Day untuk rombongan siswa</h2>
+      <p class="lead" style="color:var(--muted)">Satu hari belajar table manner, hotel tour, service etiquette, dan English for guest service. Minimal 30 siswa, Rp279.000 per siswa, belum termasuk transport dari sekolah.</p>
+      <ul class="check-list dark">
+        <li>${icon("checkCircle")} Cocok untuk SMK Perhotelan, Kuliner, Usaha Layanan Wisata, dan SMA</li>
+        <li>${icon("checkCircle")} Sertifikat, dokumentasi, dan laporan singkat untuk sekolah</li>
+        <li>${icon("checkCircle")} Guru pendamping gratis 1 per 20 siswa</li>
+      </ul>
+      <div class="hero-actions" style="margin-top:1.2rem">
+        <a class="btn btn-primary" href="/paket-sekolah/">Lihat Paket Sekolah ${icon("arrowRight")}</a>
+        <a class="btn btn-wa" href="${chrome.waLink("Halo SAIL Academy Pare, kami ingin meminta proposal Paket untuk Sekolah.")}" target="_blank" rel="noopener" data-track="whatsapp" data-track-location="home_school">${icon("whatsapp")} Minta Proposal</a>
+      </div>
+    </div>
+    <img class="feature-photo" src="/assets/paket-sekolah.webp" alt="Rombongan siswa Indonesia belajar table manner bersama instruktur hospitality" width="1280" height="960" loading="lazy" decoding="async">
+  </div>
+</section>
 
 <section class="section section-sand" id="artikel">
   <div class="container">
@@ -351,7 +264,7 @@ ${chrome.ctaBand({
   return chrome.layout({
     title: "Kursus Kapal Pesiar & Perhotelan di Pare | Sail Academy",
     description:
-      "LKP kapal pesiar & perhotelan di Kampung Inggris Pare. Pelatihan crew kapal pesiar, housekeeping, F&B, front office, dan English for hospitality.",
+      "Program hospitality dan kapal pesiar di Kampung Inggris, Pare. F&B Service, Housekeeping, English for hospitality, latihan interview, dan paket untuk sekolah.",
     path: "/",
     active: "home",
     jsonLd: [schema.organization(), schema.website(), schema.faqPage(homeFaq)],
@@ -430,8 +343,8 @@ function programPage(p) {
         <h1>${chrome.esc(p.h1)}</h1>
         <p class="lead">${chrome.esc(p.lead)}</p>
         <div class="program-hero-actions">
-          <a class="btn btn-wa btn-lg" href="${chrome.waLink(p.waMsg)}" target="_blank" rel="noopener" data-track="whatsapp" data-track-location="program_hero">${icon("whatsapp")} Tanya Biaya &amp; Jadwal</a>
-          <a class="btn btn-primary btn-lg" href="/pendaftaran/?program=${p.slug}">Daftar Program Ini ${icon("arrowRight")}</a>
+          <a class="btn btn-wa btn-lg" href="${chrome.waLink(p.waMsg)}" target="_blank" rel="noopener" data-track="whatsapp" data-track-location="program_hero">${icon("whatsapp")} Tanya via WhatsApp</a>
+          <a class="btn btn-primary btn-lg" href="/pendaftaran/?program=${p.slug}">Cek Kelayakan 1 Menit ${icon("arrowRight")}</a>
         </div>
       </div>
       <aside class="facts-card" aria-label="Ringkasan program">
@@ -523,7 +436,7 @@ ${chrome.ctaBand({
   title: "Tertarik dengan " + p.title + "?",
   text: "Tanyakan jadwal, biaya, dan apakah program ini cocok dengan latar belakangmu. Admin akan menjawab apa adanya.",
   waMsg: p.waMsg,
-  primary: { href: "/pendaftaran/?program=" + p.slug, label: "Daftar Sekarang" },
+  primary: { href: "/pendaftaran/?program=" + p.slug, label: "Cek Kelayakan 1 Menit" },
 })}`;
 
   return chrome.layout({
@@ -706,8 +619,8 @@ function tentangPage() {
   const body = `${pageHero({
     crumbs,
     eyebrow: "Tentang kami",
-    h1: "Lembaga Kursus Kapal Pesiar &amp; Perhotelan di Kampung Inggris Pare",
-    lead: "Sail Academy Pare adalah Lembaga Kursus dan Pelatihan (LKP) yang membantu pemula menyiapkan diri bekerja di industri kapal pesiar dan perhotelan.",
+    h1: "Program Hospitality &amp; Kapal Pesiar di Kampung Inggris Pare",
+    lead: "SAIL Academy Pare membantu pemula menyiapkan keterampilan hospitality, bahasa Inggris layanan tamu, dan kesiapan interview untuk hotel dan kapal pesiar.",
   })}
 <section class="section section-white">
   <div class="container about-grid">
@@ -722,16 +635,12 @@ function tentangPage() {
       <p>Setiap kelas menggabungkan tiga hal: keterampilan operasional, bahasa Inggris yang dipakai sehari-hari, dan kesiapan menghadapi seleksi kerja. Peserta berlatih melalui simulasi, role play, dan praktik langsung, lalu mendapat umpan balik atas CV dan penampilan saat interview.</p>
     </div>
     <aside class="form-aside">
-      <div class="legal-box">
-        <h3>Legalitas &amp; identitas</h3>
-        <p>${chrome.esc(site.permit.label)}${site.permit.number ? ` dengan Nomor Izin ${chrome.esc(site.permit.number)}` : ""}.</p>
-        <p>Dokumen legalitas dapat ditunjukkan saat kunjungan ke kantor. Jika kamu membutuhkan salinan untuk keperluan verifikasi, silakan <a href="/kontak/">hubungi kami</a>.</p>
-      </div>
+      ${site.permit.number ? `<div class="legal-box"><h3>Legalitas</h3><p>${chrome.esc(site.permit.label)}: ${chrome.esc(site.permit.number)}.</p></div>` : `<div class="info-card"><h3>Untuk rombongan sekolah</h3><p>Hotel Experience Day, edu-trip, camp, dan Career Day untuk SMK/SMA.</p><p><a href="/paket-sekolah/">Lihat Paket untuk Sekolah →</a></p></div>`}
       <div class="info-card">
         <h3>Informasi singkat</h3>
         <ul class="check-list dark">
           <li>${icon("mapPin")}<span>${chrome.esc(site.contact.address.street)}, ${chrome.esc(site.contact.address.city)}, ${chrome.esc(site.contact.address.region)}</span></li>
-          <li>${icon("clock")}<span>${chrome.esc(site.contact.hours)}</span></li>
+          ${site.contact.hours ? `<li>${icon("clock")}<span>${chrome.esc(site.contact.hours)}</span></li>` : ""}
           <li>${icon("users")}<span>Kelas kecil untuk pemula</span></li>
           <li>${icon("file")}<span>Sertifikat pelatihan lembaga</span></li>
         </ul>
@@ -756,9 +665,9 @@ function tentangPage() {
 ${chrome.ctaBand({ title: "Ingin melihat langsung suasana belajar?", text: "Silakan datang ke lokasi kami di Kampung Inggris Pare, atau hubungi admin untuk membuat janji terlebih dahulu.", waMsg: "Halo Sail Academy Pare, saya ingin berkunjung ke lokasi." })}`;
 
   return chrome.layout({
-    title: "Tentang Sail Academy Pare | LKP Kapal Pesiar & Perhotelan",
+    title: "Tentang SAIL Academy Pare | Hospitality & Kapal Pesiar",
     description:
-      "Sail Academy Pare adalah LKP kapal pesiar dan perhotelan di Kampung Inggris Pare, Kediri. Kenali cara kami mengajar, prinsip, dan legalitas lembaga.",
+      "Kenali SAIL Academy Pare di Kampung Inggris, Pare, Kediri: cara mengajar, prinsip, program hospitality, dan paket kegiatan untuk sekolah.",
     path: "/tentang/",
     active: "tentang",
     jsonLd: [schema.organization(), schema.breadcrumb(crumbs)],
@@ -779,27 +688,27 @@ function kontakPage() {
   const body = `${pageHero({
     crumbs,
     eyebrow: "Kontak & lokasi",
-    h1: "Hubungi Sail Academy Pare",
-    lead: "Ada pertanyaan tentang program, biaya, atau jadwal? Chat WhatsApp untuk respons tercepat, atau kirim email. Kamu juga bisa datang langsung ke lokasi kami.",
+    h1: "Hubungi SAIL Academy Pare",
+    lead: "Tanya program, biaya, jadwal, atau paket sekolah lewat WhatsApp. Untuk kunjungan, buat janji dulu agar admin bisa menyiapkan waktu.",
   })}
 <section class="section section-white">
   <div class="container contact-grid">
     <div>
       <p class="eyebrow">Kontak langsung</p>
-      <h2>Chat, email, atau datang langsung</h2>
+      <h2>Chat WhatsApp atau buat janji kunjungan</h2>
       <ul class="contact-list" style="margin-top:1.2rem">
         <li>${icon("whatsapp")}<div><strong>WhatsApp</strong><a href="${chrome.waLink()}" target="_blank" rel="noopener" data-track="whatsapp" data-track-location="kontak">${chrome.esc(site.contact.whatsappDisplay)}</a><br><span style="font-size:.84rem;color:var(--muted)">Respons tercepat pada jam kerja</span></div></li>
-        <li>${icon("mail")}<div><strong>Email</strong><a href="mailto:${chrome.esc(site.contact.email)}">${chrome.esc(site.contact.email)}</a></div></li>
-        <li>${icon("mapPin")}<div><strong>Alamat</strong>${chrome.esc(site.contact.address.street)}, ${chrome.esc(site.contact.address.city)}, ${chrome.esc(site.contact.address.region)} ${chrome.esc(site.contact.address.postalCode)}</div></li>
-        <li>${icon("clock")}<div><strong>Jam operasional</strong>${chrome.esc(site.contact.hours)}</div></li>
+        ${site.contact.email ? `<li>${icon("mail")}<div><strong>Email</strong><a href="mailto:${chrome.esc(site.contact.email)}">${chrome.esc(site.contact.email)}</a></div></li>` : ""}
+        <li>${icon("mapPin")}<div><strong>Alamat</strong>${chrome.esc(site.contact.address.street)}, ${chrome.esc(site.contact.address.city)}, ${chrome.esc(site.contact.address.region)}${site.contact.address.postalCode ? " " + chrome.esc(site.contact.address.postalCode) : ""}</div></li>
+        ${site.contact.hours ? `<li>${icon("clock")}<div><strong>Jam operasional</strong>${chrome.esc(site.contact.hours)}</div></li>` : ""}
       </ul>
       <div class="contact-social" data-contact-social${socialRow ? "" : " hidden"}>
-        <p class="eyebrow">Media sosial</p>
+
         <div class="social-row" data-social-links${socialRow ? "" : " hidden"}>${socialRow}</div>
       </div>
       <div class="hero-actions" style="margin-top:1.5rem">
         <a class="btn btn-wa" href="${chrome.waLink("Halo Sail Academy Pare, saya ingin bertanya.")}" target="_blank" rel="noopener" data-track="whatsapp" data-track-location="kontak_btn">${icon("whatsapp")} Chat WhatsApp</a>
-        <a class="btn btn-outline" href="/pendaftaran/">Isi Formulir Pendaftaran</a>
+        <a class="btn btn-outline" href="/pendaftaran/">Cek Kelayakan 1 Menit</a>
       </div>
       <div class="info-card" style="margin-top:1.5rem">
         <h3>Cara menuju lokasi</h3>
@@ -814,9 +723,9 @@ function kontakPage() {
 ${chrome.ctaBand({ title: "Mau tanya dulu sebelum mendaftar?", text: "Silakan. Ceritakan latar belakang dan target kerjamu, admin akan menjelaskan program yang cocok, biayanya, dan jadwalnya.", waMsg: "Halo Sail Academy Pare, saya ingin bertanya sebelum mendaftar." })}`;
 
   return chrome.layout({
-    title: "Kontak & Lokasi | Sail Academy Pare, Kampung Inggris Kediri",
+    title: "Kontak & Lokasi | SAIL Academy Pare, Kampung Inggris Kediri",
     description:
-      "Hubungi Sail Academy Pare di Kampung Inggris, Pare, Kediri. Chat WhatsApp untuk tanya program kapal pesiar dan perhotelan, atau lihat peta lokasi.",
+      "Hubungi SAIL Academy Pare di Kampung Inggris, Pare, Kediri. Chat WhatsApp untuk tanya program hospitality, kapal pesiar, dan paket sekolah.",
     path: "/kontak/",
     active: "kontak",
     jsonLd: [schema.organization(), schema.breadcrumb(crumbs)],
@@ -828,90 +737,50 @@ ${chrome.ctaBand({ title: "Mau tanya dulu sebelum mendaftar?", text: "Silakan. C
    PENDAFTARAN
    ====================================================================== */
 function pendaftaranPage() {
-  const crumbs = [
-    { name: "Beranda", href: "/" },
-    { name: "Pendaftaran" },
-  ];
-  const options = programs
-    .map((p) => `<option value="${p.slug}">${chrome.esc(p.title)}</option>`)
-    .join("\n            ");
+  const crumbs = [{ name: "Beranda", href: "/" }, { name: "Cek Kelayakan 1 Menit" }];
   const body = `${pageHero({
     crumbs,
-    eyebrow: "Pendaftaran",
-    h1: "Formulir Pendaftaran Kursus",
-    lead: "Isi data di bawah ini. Admin akan menghubungi kamu via WhatsApp maksimal 1×24 jam kerja untuk konfirmasi jadwal, biaya, dan langkah berikutnya. Belum ada pembayaran di tahap ini.",
+    eyebrow: "Langkah pertama",
+    h1: "Cek Kelayakan 1 Menit",
+    lead: "Jawab delapan hal singkat. Setelah itu lanjut konsultasi WhatsApp, tes speaking singkat, lalu pendaftaran bila programnya cocok. Belum ada pembayaran di tahap ini.",
   })}
 <section class="section section-white">
   <div class="container contact-grid">
-    <form class="form-card" id="registration-form" novalidate>
+    <form class="form-card" id="eligibility-form" novalidate>
       <div class="form-grid">
-        <div class="field field-full">
-          <label for="reg-name">Nama lengkap <span class="req">*</span></label>
-          <input id="reg-name" name="name" type="text" autocomplete="name" placeholder="Contoh: Aulia Rahma" maxlength="80" required>
-          <span class="error-msg"></span>
-        </div>
-        <div class="field">
-          <label for="reg-wa">Nomor WhatsApp <span class="req">*</span></label>
-          <input id="reg-wa" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" placeholder="0812 3456 7890" maxlength="20" required>
-          <span class="error-msg"></span>
-        </div>
-        <div class="field">
-          <label for="reg-email">Email <span style="font-weight:500;color:var(--muted)">(opsional)</span></label>
-          <input id="reg-email" name="email" type="email" autocomplete="email" placeholder="nama@email.com" maxlength="120">
-          <span class="error-msg"></span>
-        </div>
-        <div class="field field-full">
-          <label for="reg-program">Program yang diminati <span class="req">*</span></label>
-          <select id="reg-program" name="program" required>
-            <option value="">Pilih program</option>
-            ${options}
-            <option value="konsultasi">Belum yakin, ingin konsultasi dulu</option>
-          </select>
-          <span class="error-msg"></span>
-        </div>
-        <div class="field field-full">
-          <label for="reg-message">Ceritakan singkat latar belakangmu <span style="font-weight:500;color:var(--muted)">(opsional)</span></label>
-          <textarea id="reg-message" name="message" maxlength="1000" placeholder="Contoh: lulusan SMK 2025, belum punya pengalaman kerja, ingin kerja di kapal pesiar, bahasa Inggris masih dasar."></textarea>
-          <small>Maksimal 1000 karakter. Info ini membantu admin memberi rekomendasi yang tepat.</small>
-          <span class="error-msg"></span>
-        </div>
-        <div class="field field-full">
-          <label class="consent-check" for="reg-consent">
-            <input id="reg-consent" name="consent" type="checkbox" required>
-            <span>Saya setuju data ini disimpan dan digunakan untuk menghubungi saya terkait pendaftaran kursus, sesuai <a href="/kebijakan-privasi/">Kebijakan Privasi</a>.</span>
-          </label>
-          <span class="error-msg"></span>
-        </div>
-        <div class="honeypot" aria-hidden="true">
-          <label for="reg-website">Website</label>
-          <input id="reg-website" name="website" type="text" tabindex="-1" autocomplete="off">
-        </div>
+        <div class="field"><label for="cek-name">Nama <span class="req">*</span></label><input id="cek-name" name="name" type="text" autocomplete="name" maxlength="80" placeholder="Nama kamu" required><span class="error-msg"></span></div>
+        <div class="field"><label for="cek-age">Usia <span class="req">*</span></label><input id="cek-age" name="age" type="number" min="15" max="60" inputmode="numeric" placeholder="Contoh: 21" required><span class="error-msg"></span></div>
+        <div class="field"><label for="cek-education">Pendidikan terakhir <span class="req">*</span></label><select id="cek-education" name="education" required><option value="">Pilih pendidikan</option><option>SMA</option><option>SMK</option><option>D3</option><option>S1</option><option>Lainnya</option></select><span class="error-msg"></span></div>
+        <div class="field"><label for="cek-domicile">Domisili <span class="req">*</span></label><input id="cek-domicile" name="domicile" type="text" maxlength="80" placeholder="Kota/kabupaten" required><span class="error-msg"></span></div>
+        <div class="field field-full"><label for="cek-track">Pilihan jalur <span class="req">*</span></label><select id="cek-track" name="track" required><option value="">Pilih jalur</option><option>F&B Service</option><option>Housekeeping</option><option>Belum tahu</option></select><span class="error-msg"></span></div>
+        <div class="field field-full"><label for="cek-experience">Pengalaman hotel/restoran <span class="req">*</span></label><select id="cek-experience" name="experience" required><option value="">Pilih pengalaman</option><option>Belum ada</option><option>Kurang dari 6 bulan</option><option>6–12 bulan</option><option>Lebih dari 1 tahun</option></select><span class="error-msg"></span></div>
+        <div class="field field-full"><label for="cek-readiness">Kesiapan mengikuti program 12 minggu di Pare <span class="req">*</span></label><select id="cek-readiness" name="readiness" required><option value="">Pilih kesiapan</option><option>Siap</option><option>Masih mempertimbangkan</option><option>Belum siap</option></select><span class="error-msg"></span></div>
+        <div class="field field-full"><label for="cek-start">Rencana mulai <span class="req">*</span></label><input id="cek-start" name="start" type="text" maxlength="60" placeholder="Contoh: Januari 2027 / secepatnya" required><span class="error-msg"></span></div>
       </div>
       <div class="form-actions">
-        <button class="btn btn-primary btn-lg" type="submit">Kirim Pendaftaran ${icon("arrowRight")}</button>
-        <a class="btn btn-wa btn-lg" href="${chrome.waLink("Halo Sail Academy Pare, saya ingin mendaftar kursus.")}" target="_blank" rel="noopener" data-track="whatsapp" data-track-location="pendaftaran">${icon("whatsapp")} Daftar via WhatsApp</a>
+        <button class="btn btn-wa btn-lg" type="submit">${icon("whatsapp")} Kirim &amp; Konsultasi via WhatsApp</button>
       </div>
-      <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
-      <p style="margin:1rem 0 0;font-size:.8rem;color:var(--muted)">Dengan mengirim formulir, kamu akan dihubungi admin via WhatsApp. Kami tidak membagikan datamu ke pihak lain.</p>
+      <div class="form-status" id="eligibility-status" role="status" aria-live="polite"></div>
+      <p class="disclaimer-small">Jawabanmu disusun menjadi pesan WhatsApp. Kamu tetap bisa mengubahnya sebelum mengirim.</p>
     </form>
     <aside class="form-aside">
       <div class="info-card">
-        <h3>Setelah kamu mengirim</h3>
-        <ol style="margin:0;padding-left:1.1em;font-size:.9rem;color:var(--muted)">
-          <li>Data masuk ke sistem kami dan hanya bisa dilihat admin.</li>
-          <li>Admin menghubungi via WhatsApp maksimal 1×24 jam kerja.</li>
-          <li>Kamu mendapat info jadwal, biaya, dan langkah berikutnya.</li>
-          <li>Belum ada pembayaran apa pun di tahap ini.</li>
+        <h3>Alurnya</h3>
+        <ol style="margin:0;padding-left:1.1em;font-size:.92rem;color:var(--muted)">
+          <li>Cek kelayakan 1 menit.</li>
+          <li>Konsultasi WhatsApp soal jalur, jadwal, dan biaya.</li>
+          <li>Tes speaking singkat.</li>
+          <li>Pendaftaran bila programnya cocok.</li>
         </ol>
       </div>
       <div class="info-card">
-        <h3>Butuh jawaban cepat?</h3>
-        <p>Chat admin langsung via WhatsApp. Sertakan program yang diminati agar admin bisa menjawab lebih spesifik.</p>
-        <a class="btn btn-wa btn-block" href="${chrome.waLink("Halo Sail Academy Pare, saya ingin bertanya tentang pendaftaran.")}" target="_blank" rel="noopener" data-track="whatsapp" data-track-location="pendaftaran_aside">${icon("whatsapp")} Chat Admin</a>
+        <h3>Untuk rombongan sekolah</h3>
+        <p>Guru atau staf sekolah tidak perlu mengisi form ini. Lihat paket kegiatan dan minta proposal khusus sekolah.</p>
+        <a class="btn btn-primary btn-block" href="/paket-sekolah/">Paket untuk Sekolah</a>
       </div>
       <div class="info-card">
-        <h3>Biaya &amp; program</h3>
-        <p>Ingin melihat rincian biaya atau membandingkan program terlebih dahulu?</p>
+        <h3>Biaya program</h3>
+        <p>Lihat harga program reguler sebelum konsultasi agar pembahasannya lebih konkret.</p>
         <p style="margin-bottom:0"><a href="/biaya/">Lihat rincian biaya →</a><br><a href="/program/">Lihat semua program →</a></p>
       </div>
     </aside>
@@ -919,15 +788,228 @@ function pendaftaranPage() {
 </section>`;
 
   return chrome.layout({
-    title: "Pendaftaran Kursus Kapal Pesiar & Perhotelan | Sail Academy",
-    description:
-      "Daftar kursus kapal pesiar dan perhotelan di Sail Academy Pare. Isi formulir, admin menghubungi via WhatsApp maksimal 1×24 jam kerja.",
+    title: "Cek Kelayakan 1 Menit | SAIL Academy Pare",
+    description: "Cek kelayakan 1 menit untuk program F&B Service dan Housekeeping di SAIL Academy Pare, lalu konsultasi WhatsApp dan tes speaking singkat.",
     path: "/pendaftaran/",
     active: "pendaftaran",
     jsonLd: [schema.organization(), schema.breadcrumb(crumbs)],
     body,
   });
 }
+
+
+/* ======================================================================
+   PAKET SEKOLAH
+   ====================================================================== */
+const schoolPackages = [
+  {
+    id: "hotel-experience-day",
+    name: "Hotel Experience Day",
+    duration: "1 hari",
+    minimum: 30,
+    priceFrom: 279000,
+    priceLabel: "Rp279.000",
+    unit: "per siswa",
+    featured: true,
+    description: "Table manner menu bertahap, hotel tour, service etiquette, grooming, dan English for guest service dalam satu hari.",
+    includes: ["Table manner dengan menu bertahap", "Hotel tour sesuai izin dan area yang tersedia", "Service etiquette dan grooming", "English for guest service", "Sertifikat, dokumentasi, dan laporan singkat", "Guru pendamping gratis 1 per 20 siswa"],
+    note: "Belum termasuk transport dari sekolah.",
+  },
+  {
+    id: "one-day-edu-trip",
+    name: "One Day Edu-Trip",
+    duration: "1 hari",
+    minimum: 35,
+    priceFrom: 349000,
+    priceLabel: "Rp349.000–399.000",
+    unit: "per siswa",
+    description: "Hotel Experience Day ditambah Kampung Inggris, trial speaking, dan rekreasi ringan di Kediri bila waktu cukup.",
+    includes: ["Seluruh isi Hotel Experience Day", "Tur Kampung Inggris Pare", "Trial speaking class", "Simpang Lima Gumul untuk foto/rekreasi ringan bila waktu", "Sertifikat, dokumentasi, dan laporan singkat"],
+    note: "Belum termasuk bus dari kota asal.",
+  },
+  {
+    id: "hospitality-edu-trip-2d1n",
+    name: "Hospitality Edu-Trip 2D1N",
+    duration: "2 hari 1 malam",
+    minimum: 35,
+    priceFrom: 749000,
+    priceLabel: "Rp749.000–899.000",
+    unit: "per siswa",
+    description: "Dua hari untuk sekolah luar Kediri: Kampung Inggris, pengalaman hotel, praktik dasar, dan rekreasi Kediri.",
+    includes: ["Kampung Inggris dan speaking challenge", "Hotel experience dan table manner", "Praktik dasar F&B/Housekeeping atau career session", "Rekreasi Kediri sesuai rundown", "Sertifikat, dokumentasi, dan laporan singkat"],
+    note: "Belum termasuk bus kota asal. Harga final tergantung penginapan, makan, tiket, dan transport lokal.",
+  },
+  {
+    id: "hospitality-english-camp",
+    name: "Hospitality English Camp",
+    duration: "5 hari",
+    minimum: 25,
+    priceFrom: 1250000,
+    priceLabel: "Rp1.250.000–1.490.000",
+    unit: "per siswa",
+    description: "Camp lima hari untuk speaking hospitality, praktik departemen, grooming, interview dasar, dan final role-play.",
+    includes: ["Speaking hospitality setiap hari", "Praktik dasar F&B Service dan Housekeeping", "Grooming dan interview dasar", "Table manner dan hotel tour", "Final role-play", "Camp, makan, modul, kaos, sertifikat, dokumentasi, dan laporan bila tertulis dalam proposal final"],
+    note: "Belum termasuk transport dari sekolah.",
+  },
+  {
+    id: "career-day",
+    name: "Career Day di Sekolah",
+    duration: "Setengah hari",
+    minimum: 50,
+    priceFrom: 3000000,
+    priceLabel: "Rp3–5 juta",
+    unit: "per rombongan",
+    description: "Tim datang ke sekolah untuk mengenalkan karier hotel dan kapal pesiar, English interview dasar, dan simulasi layanan tamu.",
+    includes: ["Pengenalan karier hotel dan kapal pesiar", "English interview dasar", "Simulasi menyapa dan melayani tamu", "Table setting sederhana", "Sesi tanya jawab untuk siswa dan guru"],
+    note: "Belum termasuk transport tim ke sekolah.",
+  },
+];
+
+const schoolFaq = [
+  { q: "Sekolah apa saja yang cocok mengikuti paket ini?", a: "Terutama SMK Perhotelan, Kuliner/Tata Boga, dan Usaha Layanan Wisata. SMA juga bisa, terutama untuk Hotel Experience Day, edu-trip, dan Career Day." },
+  { q: "Apakah harga sudah termasuk bus dari sekolah?", a: "Belum, kecuali tertulis dalam proposal final. Harga di halaman ini belum termasuk bus dari kota asal agar sekolah bebas memakai transport sendiri atau meminta kami membantu mencarikan mitra transport." },
+  { q: "Apakah guru pendamping membayar?", a: "Untuk Hotel Experience Day, guru pendamping gratis dengan rasio 1 per 20 siswa. Rasio paket lain mengikuti proposal final." },
+  { q: "Bagaimana dengan alergi makanan dan kondisi kesehatan siswa?", a: "Sekolah mengirim daftar alergi dan kondisi kesehatan penting sebelum kegiatan. Menu dan aktivitas disesuaikan sejauh memungkinkan dan dikonfirmasi dalam proposal." },
+  { q: "Apakah siswa boleh difoto dan divideo?", a: "Dokumentasi dilakukan mengikuti izin sekolah dan orang tua/wali. Sekolah menyampaikan batasan foto/video sebelum kegiatan dimulai." },
+  { q: "Kapan harga final dikunci?", a: "Setelah jumlah siswa, tanggal, rundown, transport, penginapan, makan, dan tiket yang dibutuhkan jelas. Harga dan fasilitas final dituangkan dalam proposal tertulis." },
+];
+
+function paketSekolahPage() {
+  const crumbs = [{ name: "Beranda", href: "/" }, { name: "Paket untuk Sekolah" }];
+  const cards = schoolPackages.map((pkg) => `<article class="school-card${pkg.featured ? " featured" : ""}" id="${pkg.id}">
+      <p class="eyebrow">${chrome.esc(pkg.duration)}</p>
+      <h3>${chrome.esc(pkg.name)}</h3>
+      <p>${chrome.esc(pkg.description)}</p>
+      <p class="school-price">${chrome.esc(pkg.priceLabel)} <small>${chrome.esc(pkg.unit)}</small></p>
+      <div class="school-meta"><span>Min. ${pkg.minimum} siswa</span><span>${chrome.esc(pkg.duration)}</span></div>
+      <ul>${pkg.includes.map((x) => `<li>${chrome.esc(x)}</li>`).join("")}</ul>
+      <p class="disclaimer-small">${chrome.esc(pkg.note)}</p>
+      <a class="btn btn-wa" href="${chrome.waLink("Halo SAIL Academy Pare, kami ingin meminta proposal " + pkg.name + " untuk sekolah kami.")}" target="_blank" rel="noopener" data-track="whatsapp" data-track-location="school_package">${icon("whatsapp")} Minta Proposal</a>
+    </article>`).join("\n");
+
+  const body = `<section class="page-hero">
+  <div class="container school-hero-grid">
+    <div>
+      ${stripHeroBreadcrumb(crumbs)}
+      <p class="eyebrow">Untuk SMK &amp; SMA</p>
+      <h1>Paket Hospitality untuk Rombongan Sekolah</h1>
+      <p class="lead">Table manner, hotel tour, English for guest service, dan pengenalan karier hospitality. Pilih kegiatan satu hari di Kediri, edu-trip, camp lima hari, atau Career Day di sekolah.</p>
+      <div class="hero-actions">
+        <a class="btn btn-wa btn-lg" href="#minta-proposal">${icon("whatsapp")} Minta Proposal</a>
+        <a class="btn btn-outline-light btn-lg" href="#kalkulator">Hitung Estimasi</a>
+      </div>
+    </div>
+    <img class="feature-photo" src="/assets/paket-sekolah.webp" alt="Siswa Indonesia belajar table manner dalam rombongan sekolah" width="1280" height="960" fetchpriority="high" decoding="async">
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    ${chrome.sectionHead({ eyebrow: "Pilihan paket", title: "Lima format kegiatan", lead: "Harga berikut adalah titik awal perhitungan. Rincian final mengikuti jumlah siswa, tanggal, dan fasilitas yang disepakati tertulis.", align: "center" })}
+    <div class="school-packages">${cards}</div>
+    <p class="disclaimer-small">Harga dan rundown final mengikuti ketersediaan hotel, jumlah peserta, dan kesepakatan tertulis. Transport, penginapan, makan, dan tiket hanya termasuk bila tertulis dalam proposal.</p>
+  </div>
+</section>
+
+<section class="section section-sand">
+  <div class="container school-hero-grid">
+    <div>
+      <p class="eyebrow">Hotel Experience Day</p>
+      <h2>Rundown satu hari, 08.00–13.00</h2>
+      <p class="lead" style="color:var(--muted)">Format ini paling sederhana untuk kunjungan industri SMK Perhotelan, Kuliner, Usaha Layanan Wisata, dan SMA.</p>
+      <div class="photo-grid">
+        <img class="feature-photo" src="/assets/fb-service.webp" alt="Praktik F&B Service dan table setup" width="1280" height="960" loading="lazy" decoding="async">
+        <img class="feature-photo" src="/assets/housekeeping.webp" alt="Praktik housekeeping merapikan kamar hotel" width="1280" height="960" loading="lazy" decoding="async">
+      </div>
+    </div>
+    <div>
+      <table class="rundown">
+        <tbody>
+          <tr><th>08.00–08.30</th><td>Registrasi dan pembukaan</td></tr>
+          <tr><th>08.30–09.15</th><td>Industri hospitality dan pilihan karier</td></tr>
+          <tr><th>09.15–10.00</th><td>Hotel tour sesuai izin dan area yang tersedia</td></tr>
+          <tr><th>10.00–10.45</th><td>Service etiquette, grooming, dan English for guest service</td></tr>
+          <tr><th>10.45–12.15</th><td>Table manner dengan menu bertahap</td></tr>
+          <tr><th>12.15–12.45</th><td>Refleksi dan kuis singkat</td></tr>
+          <tr><th>12.45–13.00</th><td>Foto bersama dan sertifikat</td></tr>
+        </tbody>
+      </table>
+      <div class="info-card" style="margin-top:1rem">
+        <h3>Yang perlu disiapkan sekolah</h3>
+        <ul>
+          <li>Izin orang tua/wali dan daftar peserta final.</li>
+          <li>Guru pendamping selama perjalanan dan kegiatan.</li>
+          <li>Info alergi makanan dan kondisi kesehatan penting.</li>
+          <li>Aturan foto/video siswa.</li>
+          <li>Transport dari sekolah, kecuali disepakati lain dalam proposal.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="kalkulator">
+  <div class="container contact-grid">
+    <form class="form-card" id="school-calculator">
+      <p class="eyebrow">Kalkulator estimasi</p>
+      <h2>Perkirakan anggaran rombongan</h2>
+      <div class="form-grid">
+        <div class="field field-full">
+          <label for="calc-package">Paket</label>
+          <select id="calc-package" name="package">
+            ${schoolPackages.map((pkg) => `<option value="${pkg.id}" data-name="${chrome.esc(pkg.name)}" data-min="${pkg.minimum}" data-price="${pkg.priceFrom}" data-unit="${pkg.id === "career-day" ? "rombongan" : "siswa"}">${chrome.esc(pkg.name)} — mulai ${chrome.esc(pkg.priceLabel)} ${chrome.esc(pkg.unit)}</option>`).join("")}
+          </select>
+        </div>
+        <div class="field field-full">
+          <label for="calc-students">Jumlah siswa</label>
+          <input id="calc-students" name="students" type="number" min="1" max="1000" value="40" inputmode="numeric">
+          <small id="calc-note"></small>
+        </div>
+      </div>
+      <div class="calc-result" aria-live="polite">
+        <span>Estimasi mulai</span><br><strong id="calc-total">Rp0</strong>
+        <p id="calc-detail"></p>
+      </div>
+      <div class="form-actions">
+        <a class="btn btn-wa btn-lg" id="calc-wa" href="${chrome.waLink("Halo SAIL Academy Pare, kami ingin meminta proposal Paket untuk Sekolah.")}" target="_blank" rel="noopener" data-track="whatsapp" data-track-location="school_calculator">${icon("whatsapp")} Kirim Estimasi via WhatsApp</a>
+      </div>
+      <p class="disclaimer-small">Estimasi memakai harga mulai dan jumlah minimum paket. Harga final mengikuti proposal tertulis.</p>
+    </form>
+
+    <form class="form-card" id="school-proposal-form">
+      <p class="eyebrow">Minta proposal</p>
+      <h2 id="minta-proposal">Ceritakan kebutuhan sekolah</h2>
+      <div class="form-grid">
+        <div class="field"><label for="school-name">Nama sekolah <span class="req">*</span></label><input id="school-name" name="school" required maxlength="100" placeholder="Contoh: SMKN 1 Kediri"><span class="error-msg"></span></div>
+        <div class="field"><label for="school-city">Kota/kabupaten <span class="req">*</span></label><input id="school-city" name="city" required maxlength="80" placeholder="Contoh: Kediri"><span class="error-msg"></span></div>
+        <div class="field"><label for="school-pic">Nama PIC <span class="req">*</span></label><input id="school-pic" name="pic" required maxlength="80" placeholder="Nama guru/staf"><span class="error-msg"></span></div>
+        <div class="field"><label for="school-students">Jumlah siswa <span class="req">*</span></label><input id="school-students" name="students" type="number" min="1" max="1000" required placeholder="40"><span class="error-msg"></span></div>
+        <div class="field"><label for="school-package">Paket</label><select id="school-package" name="package">${schoolPackages.map((pkg) => `<option value="${chrome.esc(pkg.name)}">${chrome.esc(pkg.name)}</option>`).join("")}<option value="Belum tahu">Belum tahu, minta rekomendasi</option></select></div>
+        <div class="field"><label for="school-date">Rencana tanggal</label><input id="school-date" name="date" type="text" maxlength="60" placeholder="Contoh: Februari 2027"></div>
+      </div>
+      <div class="form-actions">
+        <button class="btn btn-wa btn-lg" type="submit">${icon("whatsapp")} Kirim via WhatsApp</button>
+      </div>
+      <div class="form-status" id="school-form-status" role="status" aria-live="polite"></div>
+      <p class="disclaimer-small">Data hanya dipakai untuk menyusun proposal dan menghubungi PIC sekolah.</p>
+    </form>
+  </div>
+</section>
+
+${chrome.faqBlock(schoolFaq, { eyebrow: "FAQ sekolah", title: "Pertanyaan dari guru dan sekolah", id: "faq-sekolah" })}
+${chrome.ctaBand({ title: "Mau kami hitungkan untuk sekolahmu?", text: "Kirim nama sekolah, kota, jumlah siswa, dan rencana tanggal. Proposal akan merinci rundown, fasilitas, dan harga final.", waMsg: "Halo SAIL Academy Pare, kami ingin meminta proposal Paket untuk Sekolah.", primary: { href: "#minta-proposal", label: "Minta Proposal" } })}`;
+
+  return chrome.layout({
+    title: "Paket Sekolah Hospitality & Table Manner | SAIL Academy Pare",
+    description: "Paket rombongan sekolah di Kediri dan Kampung Inggris Pare: Hotel Experience Day Rp279.000/siswa, edu-trip, Hospitality English Camp, dan Career Day untuk SMK/SMA.",
+    path: "/paket-sekolah/",
+    active: "sekolah",
+    image: "/assets/paket-sekolah.webp",
+    jsonLd: [schema.organization(), schema.breadcrumb(crumbs), schema.schoolPackages(schoolPackages, "/paket-sekolah/"), schema.faqPage(schoolFaq)],
+    body,
+  });
+}
+
 
 /* ======================================================================
    KEBIJAKAN PRIVASI
@@ -948,10 +1030,10 @@ function privacyPage() {
     <div class="prose">
       <p><em>Terakhir diperbarui: 24 Desember 2026</em></p>
       <h2>1. Data yang kami kumpulkan</h2>
-      <p>Saat kamu mengisi formulir pendaftaran, kami mengumpulkan: nama lengkap, nomor WhatsApp, alamat email (opsional), program yang diminati, dan pesan yang kamu tulis. Kami juga mencatat informasi atribusi seperti sumber kunjungan (UTM), halaman asal, dan perujuk (referrer) untuk memahami efektivitas informasi yang kami sampaikan.</p>
+      <p>Saat kamu mengisi Cek Kelayakan atau formulir lama, data yang kamu kirim dapat mencakup nama, usia, pendidikan, domisili, pilihan jalur, pengalaman, kesiapan program, rencana mulai, nomor WhatsApp, dan pesan yang kamu tulis. Form Cek Kelayakan di situs ini menyusun pesan WhatsApp; data baru terkirim saat kamu menekan kirim di WhatsApp. Kami juga mencatat informasi atribusi seperti sumber kunjungan (UTM), halaman asal, dan perujuk (referrer) untuk memahami efektivitas informasi yang kami sampaikan.</p>
       <h2>2. Cara kami menggunakan data</h2>
       <ul>
-        <li>Menghubungi kamu terkait pendaftaran, jadwal, biaya, dan informasi program.</li>
+        <li>Menghubungi kamu terkait konsultasi, jadwal, biaya, pendaftaran, dan informasi program.</li>
         <li>Mengelola dan menindaklanjuti permintaan konsultasi.</li>
         <li>Menyusun laporan statistik agregat tentang efektivitas kanal informasi, tanpa mengidentifikasi individu.</li>
       </ul>
@@ -969,7 +1051,7 @@ function privacyPage() {
       </ul>
       <p>Pelacakan iklan dan analitik hanya aktif setelah kamu menekan tombol <strong>Terima</strong> pada banner persetujuan cookie. Jika kamu menolak, piksel tidak dimuat. Kamu dapat mengubah pilihan kapan saja melalui tautan <strong>Pengaturan Cookie</strong> di bagian bawah halaman.</p>
       <h2>5. Berapa lama data disimpan</h2>
-      <p>Data pendaftaran disimpan selama diperlukan untuk menindaklanjuti permintaan dan memenuhi kewajiban administrasi lembaga. Kamu dapat meminta penghapusan data kapan saja.</p>
+      <p>Data konsultasi/pendaftaran disimpan selama diperlukan untuk menindaklanjuti permintaan dan memenuhi kewajiban administrasi lembaga. Kamu dapat meminta penghapusan data kapan saja.</p>
       <h2>6. Hak kamu</h2>
       <ul>
         <li>Meminta informasi tentang data pribadi yang kami simpan.</li>
@@ -978,9 +1060,9 @@ function privacyPage() {
         <li>Menarik persetujuan pemrosesan data.</li>
       </ul>
       <h2>7. Keamanan data</h2>
-      <p>Akses ke data pendaftaran dibatasi hanya untuk admin yang berwenang dan dilindungi dengan autentikasi. Data disimpan pada layanan cloud yang kami gunakan untuk operasional situs.</p>
+      <p>Akses ke data konsultasi/pendaftaran dibatasi hanya untuk admin yang berwenang dan dilindungi dengan autentikasi. Data disimpan pada layanan cloud yang kami gunakan untuk operasional situs.</p>
       <h2>8. Hubungi kami</h2>
-      <p>Untuk pertanyaan atau permintaan terkait data pribadi, hubungi kami melalui <a href="/kontak/">halaman Kontak</a> atau email <a href="mailto:${chrome.esc(site.contact.email)}">${chrome.esc(site.contact.email)}</a>.</p>
+      <p>Untuk pertanyaan atau permintaan terkait data pribadi, hubungi kami melalui <a href="/kontak/">halaman Kontak</a>${site.contact.email ? ` atau email <a href="mailto:${chrome.esc(site.contact.email)}">${chrome.esc(site.contact.email)}</a>` : ""}.</p>
     </div>
   </div>
 </section>`;
@@ -1042,6 +1124,7 @@ function buildSitemap() {
     { loc: "/program/", lastmod: TODAY, priority: "0.9", changefreq: "weekly" },
     ...programs.map((p) => ({ loc: `/program/${p.slug}/`, lastmod: TODAY, priority: "0.9", changefreq: "monthly" })),
     { loc: "/biaya/", lastmod: TODAY, priority: "0.9", changefreq: "monthly" },
+    { loc: "/paket-sekolah/", lastmod: TODAY, priority: "0.9", changefreq: "monthly" },
     { loc: "/pendaftaran/", lastmod: TODAY, priority: "0.8", changefreq: "monthly" },
     { loc: "/tentang/", lastmod: TODAY, priority: "0.6", changefreq: "monthly" },
     { loc: "/kontak/", lastmod: TODAY, priority: "0.6", changefreq: "monthly" },
@@ -1110,16 +1193,17 @@ function buildLlms() {
 
 > ${site.description}
 
-Lokasi: ${site.contact.address.street}, ${site.contact.address.city}, ${site.contact.address.region}, Indonesia.
-Kontak: WhatsApp ${site.contact.whatsappDisplay} · ${site.contact.email}
+Lokasi: Kampung Inggris, Pare, Kediri, Jawa Timur, Indonesia.
+Kontak: WhatsApp ${site.contact.whatsappDisplay}${site.contact.email ? " · " + site.contact.email : ""}
 
 ## Halaman utama
 - [Beranda](${chrome.absoluteUrl("/")}): ringkasan program kursus kapal pesiar dan perhotelan di Kampung Inggris Pare.
 - [Program](${chrome.absoluteUrl("/program/")}): daftar semua program pelatihan.
 - [Biaya](${chrome.absoluteUrl("/biaya/")}): komponen biaya kursus dan cara mendapatkan rincian harga terbaru.
-- [Pendaftaran](${chrome.absoluteUrl("/pendaftaran/")}): formulir pendaftaran online.
+- [Paket untuk Sekolah](${chrome.absoluteUrl("/paket-sekolah/")}): Hotel Experience Day, edu-trip, camp, Career Day, kalkulator estimasi, dan permintaan proposal untuk SMK/SMA.
+- [Cek Kelayakan 1 Menit](${chrome.absoluteUrl("/pendaftaran/")}): cek awal calon peserta sebelum konsultasi WhatsApp dan tes speaking singkat.
 - [Tentang](${chrome.absoluteUrl("/tentang/")}): profil dan prinsip lembaga.
-- [Kontak](${chrome.absoluteUrl("/kontak/")}): alamat, WhatsApp, email, dan peta lokasi.
+- [Kontak](${chrome.absoluteUrl("/kontak/")}): WhatsApp, lokasi Kampung Inggris Pare, dan peta.
 
 ## Program
 ${programs.map((p) => `- [${p.title}](${chrome.absoluteUrl("/program/" + p.slug + "/")}): ${p.cardDesc}`).join("\n")}
@@ -1228,6 +1312,7 @@ function build() {
   route("/program/", programIndexPage());
   programs.forEach((p) => route(`/program/${p.slug}/`, programPage(p)));
   route("/biaya/", biayaPage());
+  route("/paket-sekolah/", paketSekolahPage());
   route("/tentang/", tentangPage());
   route("/kontak/", kontakPage());
   route("/pendaftaran/", pendaftaranPage());
