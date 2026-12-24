@@ -15,6 +15,8 @@ module.exports = {
   shortName: "SAIL Academy",
   legalName: "LKP English Booster",
   organizerNote: "SAIL Academy Pare adalah unit program LKP English Booster.",
+  parentName: "English Booster Pare",
+  parentUrl: "https://kampunginggrisbooster.com",
   tagline: "Siap Interview Kapal Pesiar",
   locale: "id_ID",
   language: "id",
