@@ -617,6 +617,32 @@ function tentangPage() {
     </div>
   </div>
 </section>
+<section class="section section-white">
+  <div class="container">
+    ${chrome.sectionHead({ eyebrow: "Tim penyelenggara", title: "Dikelola tim LKP English Booster", align: "center" })}
+    <p class="team-intro">SAIL Academy Pare adalah unit program di bawah LKP English Booster. Tiga profil berikut adalah tim penyelenggara lembaga.</p>
+    <div class="team-grid">
+      <article class="team-card">
+        <img src="/assets/tim-arif-kuswanto.jpg" alt="Arif Kuswanto, S.Pd, founder dan kepala penyelenggara LKP English Booster" width="472" height="491" loading="lazy" decoding="async">
+        <h3>Arif Kuswanto, S.Pd</h3>
+        <p class="team-role">Founder &amp; Chief Executive Officer</p>
+        <p>Lulusan FKIP Bahasa Inggris UNISKA Universitas Islam Kadiri (2001–2005). Berpengalaman di pendidikan bahasa Inggris di Pare sejak 2001, dari pengajar hingga mendirikan English Booster pada 2024.</p>
+      </article>
+      <article class="team-card">
+        <img src="/assets/tim-titis-rizky-ade.jpg" alt="Titis Rizky Ade, Chief Financial Officer English Booster" width="472" height="492" loading="lazy" decoding="async">
+        <h3>Titis Rizky Ade</h3>
+        <p class="team-role">Chief Financial Officer</p>
+        <p>Mengelola keuangan lembaga dan memastikan operasional berjalan lancar. Profesionalisme dan ketelitiannya membantu menjaga kepercayaan siswa dan mitra.</p>
+      </article>
+      <article class="team-card">
+        <img src="/assets/tim-salsabila-maulida.jpg" alt="Salsabila Maulida, S.Pd, English Teacher English Booster" width="744" height="818" loading="lazy" decoding="async">
+        <h3>Salsabila Maulida, S.Pd</h3>
+        <p class="team-role">English Teacher (Ms. Salsa)</p>
+        <p>Tutor bahasa Inggris sejak 2019 di The Golden Institute, Mr. Noob English Course, SMK Islam Kunjang Kediri, dan Annajah Pare. Presenter pada International Conference on English Language Education for Undergraduate Students (ICS) di kampus UNISKA.</p>
+      </article>
+    </div>
+  </div>
+</section>
 ${chrome.ctaBand({ title: "Ingin melihat langsung suasana belajar?", text: "Silakan datang ke lokasi kami di Kampung Inggris Pare, atau hubungi admin untuk membuat janji terlebih dahulu.", waMsg: "Halo SAIL Academy Pare, saya ingin berkunjung ke lokasi." })}`;
 
   return chrome.layout({
