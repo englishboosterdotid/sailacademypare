@@ -557,7 +557,7 @@ ${chrome.ctaBand({ waMsg: "Halo SAIL Academy Pare, saya ingin tanya biaya progra
 function tentangPage() {
   const crumbs = [
     { name: "Beranda", href: "/" },
-    { name: "Tentang" },
+    { name: "Tentang SAIL" },
   ];
   const values = [
     { icon: "target", title: "Jujur tentang peluang", text: "Kami tidak menjanjikan jaminan kerja. Kami menjelaskan apa yang bisa dibantu dan apa yang harus kamu usahakan sendiri." },
@@ -584,7 +584,7 @@ function tentangPage() {
       <p>Minggu 1–4 fondasi layanan dan guest-service English. Minggu 5–8 praktik departemen. Minggu 9–12 CV, dokumen, mock interview, dan penilaian akhir sebelum OJT.</p>
     </div>
     <aside class="form-aside">
-      ${site.permit.number ? `<div class="legal-box"><h3>Penyelenggara</h3><p>${chrome.esc(site.organizerNote)} ${chrome.esc(site.permit.label)} No. ${chrome.esc(site.permit.number)}.</p></div>` : `<div class="info-card"><h3>Untuk rombongan sekolah</h3><p>Hotel Experience Day, edu-trip, camp, dan Career Day untuk SMK/SMA.</p><p><a href="/paket-sekolah/">Lihat Paket untuk Sekolah →</a></p></div>`}
+      ${site.permit.number ? `<div class="legal-box" id="legalitas"><h3>Legalitas &amp; Penyelenggara</h3><p>${chrome.esc(site.organizerNote)} ${chrome.esc(site.permit.label)} No. ${chrome.esc(site.permit.number)}.</p></div>` : `<div class="info-card"><h3>Untuk rombongan sekolah</h3><p>Hotel Experience Day, edu-trip, camp, dan Career Day untuk SMK/SMA.</p><p><a href="/paket-sekolah/">Lihat Paket untuk Sekolah →</a></p></div>`}
       <div class="info-card">
         <h3>Informasi singkat</h3>
         <ul class="check-list dark">

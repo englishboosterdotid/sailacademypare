@@ -42,6 +42,41 @@
     });
   }
 
+  /* ---------- Dropdown navigation ---------- */
+  var navItems = $$(".nav-item");
+  function closeDropdowns(except) {
+    navItems.forEach(function (item) {
+      if (item === except) return;
+      item.classList.remove("is-open");
+      var btn = $(".nav-subtoggle", item);
+      if (btn) {
+        btn.setAttribute("aria-expanded", "false");
+        btn.setAttribute("aria-label", "Buka submenu " + ($("a", item) ? $("a", item).textContent.trim() : ""));
+      }
+    });
+  }
+  navItems.forEach(function (item) {
+    var btn = $(".nav-subtoggle", item);
+    if (!btn) return;
+    btn.addEventListener("click", function (e) {
+      e.stopPropagation();
+      var open = !item.classList.contains("is-open");
+      closeDropdowns(item);
+      item.classList.toggle("is-open", open);
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+      btn.setAttribute("aria-label", (open ? "Tutup submenu " : "Buka submenu ") + ($("a", item) ? $("a", item).textContent.trim() : ""));
+    });
+    item.addEventListener("mouseenter", function () { if (window.innerWidth > 1120) { closeDropdowns(item); item.classList.add("is-open"); btn.setAttribute("aria-expanded", "true"); } });
+    item.addEventListener("mouseleave", function () { if (window.innerWidth > 1120 && !item.contains(document.activeElement)) { item.classList.remove("is-open"); btn.setAttribute("aria-expanded", "false"); } });
+    item.addEventListener("focusout", function () { setTimeout(function () { if (!item.contains(document.activeElement)) { item.classList.remove("is-open"); btn.setAttribute("aria-expanded", "false"); } }, 0); });
+  });
+  document.addEventListener("click", function (e) { if (!e.target.closest || !e.target.closest(".nav-item")) closeDropdowns(null); });
+  document.addEventListener("keydown", function (e) {
+    if (e.key !== "Escape") return;
+    var openItem = $(".nav-item.is-open");
+    if (openItem) { closeDropdowns(null); var b = $(".nav-subtoggle", openItem); if (b) b.focus(); }
+  });
+
   /* ---------- Footer year ---------- */
   $$("[data-year]").forEach(function (el) {
     el.textContent = String(new Date().getFullYear());
