@@ -1,6 +1,7 @@
 node_modules/
 .wrangler/
 .dev.vars
+env.txt
 dist/
 *.log
 .workbuddy-ai/

@@ -235,6 +235,23 @@
     }
   }
 
+  /* ---------- Social links from admin settings ---------- */
+  var socialSlots = $$("[data-social-links]");
+  if (socialSlots.length && window.fetch) {
+    fetch("/api/settings", { headers: { Accept: "application/json" } })
+      .then(function (res) { return res.ok ? res.json() : null; })
+      .then(function (data) {
+        if (!data || !data.html) return;
+        socialSlots.forEach(function (slot) {
+          slot.innerHTML = data.html;
+          slot.hidden = false;
+          var wrap = slot.closest ? slot.closest("[data-contact-social]") : null;
+          if (wrap) wrap.hidden = false;
+        });
+      })
+      .catch(function () {});
+  }
+
   /* ---------- Consent preferences reset ---------- */
   $$("[data-consent-reset]").forEach(function (btn) {
     btn.addEventListener("click", function () {

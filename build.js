@@ -793,7 +793,10 @@ function kontakPage() {
         <li>${icon("mapPin")}<div><strong>Alamat</strong>${chrome.esc(site.contact.address.street)}, ${chrome.esc(site.contact.address.city)}, ${chrome.esc(site.contact.address.region)} ${chrome.esc(site.contact.address.postalCode)}</div></li>
         <li>${icon("clock")}<div><strong>Jam operasional</strong>${chrome.esc(site.contact.hours)}</div></li>
       </ul>
-      ${socialRow ? `<div class="contact-social"><p class="eyebrow">Media sosial</p><div class="social-row">${socialRow}</div></div>` : ""}
+      <div class="contact-social" data-contact-social${socialRow ? "" : " hidden"}>
+        <p class="eyebrow">Media sosial</p>
+        <div class="social-row" data-social-links${socialRow ? "" : " hidden"}>${socialRow}</div>
+      </div>
       <div class="hero-actions" style="margin-top:1.5rem">
         <a class="btn btn-wa" href="${chrome.waLink("Halo Sail Academy Pare, saya ingin bertanya.")}" target="_blank" rel="noopener" data-track="whatsapp" data-track-location="kontak_btn">${icon("whatsapp")} Chat WhatsApp</a>
         <a class="btn btn-outline" href="/pendaftaran/">Isi Formulir Pendaftaran</a>

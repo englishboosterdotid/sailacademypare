@@ -285,6 +285,7 @@ button, input, select, textarea { font-family: inherit; font-size: inherit; }
 .cover-preview img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .cover-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
 .cover-actions .help.err { color: var(--red); font-weight: 600; }
+.check-line { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--muted); margin-top: 4px; }
 
 .table-wrap { overflow-x: auto; }
 table.tbl { width: 100%; border-collapse: collapse; font-size: 13.5px; }

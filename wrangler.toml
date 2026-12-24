@@ -10,7 +10,7 @@ pages_build_output_dir = "dist"
 [[d1_databases]]
 binding = "DB"
 database_name = "sail-academy-db"
-database_id = "GANTI_DENGAN_DATABASE_ID_DARI_WRANGLER"
+database_id = "18bc8b72-2226-41de-84ea-3a2e1d8303e0"
 
 # Samakan dengan domain aktif (tanpa garis miring di akhir)
 [vars]

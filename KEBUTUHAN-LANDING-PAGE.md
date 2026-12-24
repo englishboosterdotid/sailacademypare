@@ -151,7 +151,7 @@ Status: **sudah dipublikasikan** di `/biaya/` dan ringkasannya di halaman tiap p
 | Fitur | Keterangan | Status |
 | --- | --- | --- |
 | Formulir pendaftaran | Validasi, honeypot, dedupe 5 menit, simpan ke D1, atribusi UTM | Sudah |
-| Admin panel `/admin/` | Login, daftar pendaftar, filter status, catatan, export CSV, kelola artikel + unggah gambar sampul ke ImageKit | Sudah |
+| Admin panel `/admin/` | Login, daftar pendaftar, filter status, catatan, export CSV, kelola artikel + unggah gambar sampul ke ImageKit, pengaturan ImageKit & sosial media | Sudah |
 | WhatsApp | Tombol di topbar, hero, CTA, mengambang; klik dilacak | Sudah |
 | Blog dinamis | Artikel dari admin dirender server-side, masuk sitemap & RSS | Sudah |
 | SEO | Meta unik, canonical, Open Graph, JSON-LD, sitemap, RSS, robots | Sudah |

@@ -19,6 +19,7 @@
     route: { name: "dashboard" },
     regs: { items: [], counts: { baru: 0, dihubungi: 0, selesai: 0, total: 0 }, loaded: false },
     posts: { items: [], loaded: false },
+    settings: null,
     filter: { status: "all", q: "" },
     modal: null,
     editing: null,
@@ -95,6 +96,7 @@
       trash: '<path d="M4 7h16"/><path d="M9 7V4h6v3"/><path d="M6 7l1 13h10l1-13"/>',
       upload: '<path d="M12 16V5"/><path d="m7 10 5-5 5 5"/><path d="M4 19h16"/>',
       image: '<rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8.5" cy="9.5" r="1.5"/><path d="m21 15-5-5L5 20"/>',
+      settings: '<circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/>',
     };
     return '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + (p[name] || "") + "</svg>";
   }
@@ -146,6 +148,11 @@
       state.posts = { items: data.items || [], loaded: true };
     });
   }
+  function loadSettings() {
+    return api("/api/admin/settings").then(function (data) {
+      state.settings = data.settings || {};
+    });
+  }
   function loadAll() {
     return Promise.all([loadRegs(), loadPosts()]);
   }
@@ -155,6 +162,7 @@
     var h = (location.hash || "#/").replace(/^#\/?/, "");
     var parts = h.split("/").filter(Boolean);
     if (parts[0] === "pendaftaran") return { name: "pendaftaran" };
+    if (parts[0] === "pengaturan") return { name: "pengaturan" };
     if (parts[0] === "blog") {
       if (parts[1] === "baru") return { name: "post-new" };
       if (parts[1] === "edit" && parts[2]) return { name: "post-edit", id: parts[2] };
@@ -173,6 +181,15 @@
       api("/api/admin/posts/" + r.id)
         .then(function (data) { state.editing = data.item; render(); })
         .catch(function (e) { toast(e.message, "err"); location.hash = "#/blog"; });
+      return;
+    }
+    if (r.name === "pengaturan") {
+      state.editing = null;
+      state.settings = null;
+      render();
+      loadSettings()
+        .then(render)
+        .catch(function (e) { toast(e.message, "err"); });
       return;
     }
     state.editing = null;
@@ -211,6 +228,7 @@
       navItem("#/dashboard", "Dashboard", "grid", r === "dashboard", null) +
       navItem("#/pendaftaran", "Pendaftaran", "inbox", r === "pendaftaran", newCount, newCount === 0) +
       navItem("#/blog", "Artikel", "file", r === "blog" || r === "post-new" || r === "post-edit", postCount, postCount === 0) +
+      navItem("#/pengaturan", "Pengaturan", "settings", r === "pengaturan", null) +
       "</nav>" +
       '<div class="side-bottom">' +
       '<a href="/" target="_blank" rel="noopener">' + icon("out") + "<span>Lihat situs</span></a>" +
@@ -426,6 +444,79 @@
     );
   }
 
+  /* ---------------- settings ---------------- */
+  function settingsView() {
+    var s = state.settings;
+    if (!s) {
+      return shell("Pengaturan", '<div class="card card-pad"><div class="empty">Memuat pengaturan…</div></div>');
+    }
+    var social = s.social || {};
+    var fields = [
+      ["instagram", "Instagram", "https://instagram.com/username"],
+      ["tiktok", "TikTok", "https://www.tiktok.com/@username"],
+      ["facebook", "Facebook", "https://www.facebook.com/nama-halaman"],
+      ["youtube", "YouTube", "https://www.youtube.com/@channel"],
+      ["linkedin", "LinkedIn", "https://www.linkedin.com/company/nama"],
+      ["pinterest", "Pinterest", "https://www.pinterest.com/username"],
+    ];
+    var keyPlaceholder = s.imagekit_private_key_set
+      ? esc(s.imagekit_private_key_masked) + " (tersimpan" + (s.imagekit_private_key_source === "env" ? " di secret" : "") + ")"
+      : "private_xxxxxxxxxxxxxxxx";
+
+    return shell("Pengaturan",
+      '<form class="card card-pad" data-action="settings-imagekit">' +
+      '<h2 style="margin-bottom:4px">ImageKit (gambar artikel)</h2>' +
+      '<p class="small muted" style="margin-bottom:14px">Dipakai untuk upload gambar sampul artikel dari editor. Private key disimpan di database server dan tidak pernah dikirim ke browser.</p>' +
+      '<div class="grid-2">' +
+      '<div class="field"><label for="s-ik-key">Private key ImageKit</label><input class="input" id="s-ik-key" name="imagekit_private_key" type="password" autocomplete="new-password" placeholder="' + keyPlaceholder + '"><span class="help">' + (s.imagekit_private_key_set ? "Kosongkan jika tidak ingin mengganti. " : "") + 'Ambil di ImageKit Dashboard → Developer Options → API Keys.</span></div>' +
+      '<div class="field"><label for="s-ik-folder">Folder upload</label><input class="input" id="s-ik-folder" name="imagekit_folder" value="' + esc(s.imagekit_folder || "/blog") + '" maxlength="80" placeholder="/blog"><span class="help">Folder di Media Library ImageKit. Default <code>/blog</code>.</span></div>' +
+      "</div>" +
+      (s.imagekit_private_key_set ? '<label class="check-line"><input type="checkbox" name="imagekit_clear" value="1"> Hapus private key yang tersimpan</label>' : "") +
+      '<div class="row" style="margin-top:14px"><button class="btn btn-primary" type="submit">Simpan ImageKit</button></div>' +
+      "</form>" +
+      '<form class="card card-pad mt-16" data-action="settings-social">' +
+      '<h2 style="margin-bottom:4px">Media sosial</h2>' +
+      '<p class="small muted" style="margin-bottom:14px">URL akun yang diisi tampil sebagai ikon di footer dan halaman Kontak, serta masuk ke structured data <code>sameAs</code>. Kosongkan yang belum ada.</p>' +
+      '<div class="grid-2">' +
+      fields.map(function (f) {
+        return '<div class="field"><label for="s-soc-' + f[0] + '">' + f[1] + '</label><input class="input" id="s-soc-' + f[0] + '" name="' + f[0] + '" type="url" value="' + esc(social[f[0]] || "") + '" maxlength="300" placeholder="' + f[2] + '"></div>';
+      }).join("") +
+      "</div>" +
+      '<div class="row" style="margin-top:6px"><button class="btn btn-primary" type="submit">Simpan Media Sosial</button></div>' +
+      "</form>"
+    );
+  }
+
+  function handleSettingsForm(form) {
+    var action = form.getAttribute("data-action");
+    var body;
+    if (action === "settings-imagekit") {
+      body = {
+        imagekit_folder: form.elements["imagekit_folder"].value.trim(),
+        imagekit_clear: !!(form.elements["imagekit_clear"] && form.elements["imagekit_clear"].checked),
+      };
+      var key = form.elements["imagekit_private_key"].value.trim();
+      if (key) body.imagekit_private_key = key;
+    } else {
+      body = { social: {} };
+      ["instagram", "tiktok", "facebook", "youtube", "linkedin", "pinterest"].forEach(function (k) {
+        body.social[k] = form.elements[k].value.trim();
+      });
+    }
+    var btn = form.querySelector('button[type="submit"]');
+    if (btn) btn.disabled = true;
+    api("/api/admin/settings", { method: "PUT", body: body })
+      .then(function () {
+        toast("Pengaturan disimpan.", "ok");
+        return loadSettings();
+      })
+      .then(function () { render(); })
+      .catch(function (e) {
+        toast(e.message, "err");
+        if (btn) btn.disabled = false;
+      });
+  }
+
   /* ---------------- render ---------------- */
   function render() {
     if (!state.user) {
@@ -438,6 +529,7 @@
     else if (r === "blog") html = blogView();
     else if (r === "post-new") html = editorView(true);
     else if (r === "post-edit") html = editorView(false);
+    else if (r === "pengaturan") html = settingsView();
     else html = dashboardView();
 
     if (state.modal && r === "pendaftaran") html += regModal();
@@ -584,6 +676,7 @@
     var action = form.getAttribute("data-action");
     if (action === "login-form") handleLogin(form);
     else if (action === "post-form") handlePostForm(form);
+    else if (action === "settings-imagekit" || action === "settings-social") handleSettingsForm(form);
   });
 
   document.addEventListener("click", function (e) {
@@ -744,8 +837,7 @@
         return loadAll();
       })
       .then(function () {
-        render();
-        if (state.route.name === "post-edit") onRoute();
+        onRoute();
       })
       .catch(function () {
         state.user = false;

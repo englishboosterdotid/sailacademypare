@@ -1,14 +1,17 @@
 import { json, error } from "../../_lib/http.js";
+import { readSettings, imagekitConfig } from "../../_lib/settings.js";
 
 // POST /api/admin/upload — unggah gambar artikel ke ImageKit (private key tetap di server)
 const MAX_BYTES = 5 * 1024 * 1024;
 const TYPES = ["image/jpeg", "image/png", "image/webp", "image/avif", "image/gif"];
 
 export async function onRequestPost({ request, env }) {
-  const key = String(env.IMAGEKIT_PRIVATE_KEY || "").trim();
+  const settings = await readSettings(env);
+  const ik = imagekitConfig(env, settings);
+  const key = ik.privateKey;
   if (!key) {
     return error(
-      "ImageKit belum dikonfigurasi. Jalankan: wrangler pages secret put IMAGEKIT_PRIVATE_KEY --project-name sail-academy-pare",
+      "ImageKit belum dikonfigurasi. Isi private key di menu Pengaturan admin panel (atau set secret IMAGEKIT_PRIVATE_KEY).",
       503
     );
   }
@@ -30,7 +33,7 @@ export async function onRequestPost({ request, env }) {
       .replace(/[^\w.-]+/g, "-")
       .replace(/-+/g, "-")
       .slice(-80) || "gambar.jpg";
-  const folder = String(env.IMAGEKIT_FOLDER || "/blog").trim() || "/blog";
+  const folder = ik.folder;
 
   const out = new FormData();
   out.append("file", new Blob([await file.arrayBuffer()], { type: file.type }), cleanName);

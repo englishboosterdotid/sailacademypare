@@ -1960,6 +1960,9 @@ strong {
   background: rgba(255, 255, 255, 0.08);
   color: var(--gold-400);
 }
+[hidden] {
+  display: none !important;
+}
 .contact-social {
   margin-top: 1.5rem;
 }

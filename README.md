@@ -3,7 +3,7 @@
 Situs resmi **LKP Sail Academy Pare** (kursus kapal pesiar & perhotelan, Kampung Inggris Pare, Kediri) yang dioptimasi untuk SEO dan siap deploy ke **Cloudflare Pages** lengkap dengan:
 
 - 24 halaman statis (beranda, 6 program, biaya, tentang, kontak, pendaftaran, 8 artikel, kebijakan privasi, 404)
-- **Admin panel** di `/admin/` untuk mengelola **pendaftaran** dan **artikel blog** (termasuk unggah gambar sampul ke **ImageKit**)
+- **Admin panel** di `/admin/` untuk mengelola **pendaftaran**, **artikel blog** (termasuk unggah gambar sampul ke **ImageKit**), dan **Pengaturan** (private key ImageKit + URL sosial media)
 - **Formulir pendaftaran** publik di `/pendaftaran/` yang tersimpan ke database D1
 - **Ikon sosial media** (Instagram, TikTok, Facebook, YouTube, LinkedIn, Pinterest) di footer & halaman Kontak, aktif otomatis begitu URL di `site.config.js` diisi
 - Blog dinamis: artikel dari admin dirender server-side di `/blog/<slug>/`, otomatis masuk `sitemap.xml` & `rss.xml`
@@ -28,11 +28,12 @@ src/
   admin/                  ← admin panel SPA (index.html, admin.css, admin.js)
   assets/                 ← favicon, OG image, ikon
 functions/                ← Cloudflare Pages Functions (backend)
-  api/                    ← login, pendaftaran, CRUD artikel & pendaftar, upload ImageKit
+  api/                    ← login, pendaftaran, CRUD artikel & pendaftar, upload ImageKit, settings publik
   blog/                   ← SSR /blog/ dan /blog/<slug>/
   sitemap.xml.js, rss.xml.js
 migrations/0001_init.sql  ← skema database D1
 migrations/0002_post_image.sql ← kolom gambar sampul artikel
+migrations/0003_settings.sql ← tabel pengaturan (ImageKit, sosial media)
 seed.sql                  ← (dibuat otomatis) seed 8 artikel ke D1
 wrangler.toml             ← konfigurasi Pages + D1
 dist/                     ← hasil build (jangan diedit manual)
@@ -54,6 +55,7 @@ Untuk menguji **form pendaftaran + admin + blog dinamis** secara lokal, butuh Wr
 # 1) Terapkan skema ke database D1 lokal
 npx wrangler d1 execute sail-academy-db --local --file=./migrations/0001_init.sql
 npx wrangler d1 execute sail-academy-db --local --file=./migrations/0002_post_image.sql
+npx wrangler d1 execute sail-academy-db --local --file=./migrations/0003_settings.sql
 
 # 2) (Opsional) masukkan 8 artikel bawaan ke D1 agar bisa diedit di admin
 npx wrangler d1 execute sail-academy-db --local --file=./seed.sql
@@ -139,6 +141,7 @@ npx wrangler d1 create sail-academy-db
 # 2) Jalankan migrasi + seed ke D1 remote
 npx wrangler d1 execute sail-academy-db --remote --file=./migrations/0001_init.sql
 npx wrangler d1 execute sail-academy-db --remote --file=./migrations/0002_post_image.sql
+npx wrangler d1 execute sail-academy-db --remote --file=./migrations/0003_settings.sql
 npx wrangler d1 execute sail-academy-db --remote --file=./seed.sql
 
 # 3) Buat project Pages
@@ -155,7 +158,7 @@ npx wrangler pages deploy dist --project-name sail-academy-pare
 
 # 6) Pasang domain sail.englishbooster.id
 #    Dashboard → Workers & Pages → sail-academy-pare → Custom domains → Set up a custom domain
-#    DNS record dibuat otomatis bila zona englishbooster.id ada di akun yang sama.
+#    lalu buat DNS record CNAME: sail → sail-academy-pare.pages.dev (Proxied) bila belum dibuat otomatis.
 ```
 
 `SESSION_SECRET` bebas: string acak panjang (mis. hasil `openssl rand -hex 32`).
@@ -175,11 +178,15 @@ npx wrangler pages deploy dist --project-name sail-academy-pare
 ### ImageKit — gambar sampul artikel dari admin
 
 1. Di ImageKit Dashboard → **Developer Options → API Keys**, salin **Private Key**.
-2. Simpan sebagai secret: `npx wrangler pages secret put IMAGEKIT_PRIVATE_KEY --project-name sail-academy-pare` (lokal: `IMAGEKIT_PRIVATE_KEY=private_xxx` di `.dev.vars`).
-3. Opsional: tambah `IMAGEKIT_FOLDER = "/blog"` di `[vars]` `wrangler.toml` (default `/blog`).
-4. Di admin → **Artikel** → editor → bagian **Gambar sampul** → **Unggah ke ImageKit**.
+2. Login ke `/admin/` → menu **Pengaturan** → isi Private Key + folder (default `/blog`) → **Simpan ImageKit**.
+   Alternatif: simpan sebagai secret `npx wrangler pages secret put IMAGEKIT_PRIVATE_KEY --project-name sail-academy-pare` (nilai di tabel `settings` diutamakan bila keduanya terisi).
+3. Di admin → **Artikel** → editor → bagian **Gambar sampul** → **Unggah ke ImageKit**.
 
-Cara kerjanya: browser mengirim file ke `POST /api/admin/upload` (wajib sesi admin), server meneruskan ke ImageKit memakai private key (tidak pernah terekspos ke browser), lalu URL hasil upload disimpan di kolom `posts.image`. Batas: JPG/PNG/WebP/AVIF/GIF, maks 5 MB. URL gambar juga bisa ditempel manual.
+Cara kerjanya: browser mengirim file ke `POST /api/admin/upload` (wajib sesi admin), server meneruskan ke ImageKit memakai private key dari tabel `settings` (tidak pernah terekspos ke browser), lalu URL hasil upload disimpan di kolom `posts.image`. Batas: JPG/PNG/WebP/AVIF/GIF, maks 5 MB. URL gambar juga bisa ditempel manual.
+
+### Media sosial dari admin
+
+Menu **Pengaturan → Media sosial** menyimpan URL Instagram, TikTok, Facebook, YouTube, LinkedIn, dan Pinterest ke tabel `settings`. Situs publik mengambilnya lewat `GET /api/settings` dan menampilkannya sebagai ikon di footer serta halaman Kontak. URL di `site.config.js` tetap menjadi fallback saat build.
 
 ---
 
@@ -191,7 +198,8 @@ Login memakai password `ADMIN_PASSWORD` (cookie HttpOnly, berlaku 7 hari, tidak 
 | --- | --- |
 | **Dashboard** | Ringkasan jumlah pendaftar baru, total pendaftar, artikel terbit, draft |
 | **Pendaftaran** | Daftar pendaftar + filter status (Baru / Dihubungi / Selesai), pencarian, detail (pesan, sumber iklan/UTM, referrer), ubah status, chat WhatsApp sekali klik, hapus, **Export CSV** |
-| **Artikel** | Daftar artikel (Terbit/Draft), tulis artikel baru, edit, hapus, lihat di situs |
+| **Artikel** | Daftar artikel (Terbit/Draft), tulis artikel baru, edit, hapus, lihat di situs, unggah gambar sampul ke ImageKit |
+| **Pengaturan** | Form private key + folder ImageKit, dan form URL Instagram, TikTok, Facebook, YouTube, LinkedIn, Pinterest |
 
 ### Menulis artikel
 
@@ -236,7 +244,7 @@ Formulir /pendaftaran/  →  POST /api/registrations  →  D1 tabel registration
 - [ ] `site.config.js`: nomor WA, alamat, email, jam, `permit.number`, `highlights` sudah sesuai kondisi nyata
 - [ ] `siteUrl` + `SITE_URL` = domain final
 - [ ] `database_id` di `wrangler.toml` sudah diganti
-- [ ] Migrasi `0001_init.sql` + `0002_post_image.sql` (dan seed) dijalankan ke D1 **remote**
+- [ ] Migrasi `0001_init.sql`, `0002_post_image.sql`, `0003_settings.sql` (dan seed) dijalankan ke D1 **remote**
 - [ ] Secrets `ADMIN_PASSWORD`, `SESSION_SECRET`, dan `IMAGEKIT_PRIVATE_KEY` sudah diatur
 - [ ] Custom domain `sail.englishbooster.id` aktif (record DNS lama ke tunnel sudah dihapus)
 - [ ] `npm run build && npm run check` lolos tanpa error
