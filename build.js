@@ -1251,10 +1251,10 @@ function buildHeaders() {
   Cache-Control: public, max-age=31536000, immutable
 
 /styles/*
-  Cache-Control: public, max-age=604800
+  Cache-Control: public, max-age=0, must-revalidate
 
 /scripts/*
-  Cache-Control: public, max-age=604800
+  Cache-Control: public, max-age=0, must-revalidate
 
 /admin/*
   X-Robots-Tag: noindex, nofollow

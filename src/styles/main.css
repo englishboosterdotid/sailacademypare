@@ -2602,3 +2602,58 @@ a{color:var(--ink-800)} a:hover{color:var(--red-700)}
   .team-card img{aspect-ratio:4/5;max-height:480px;object-position:center 22%}
   .card-media-tag{left:.65rem;top:.65rem;max-width:calc(100% - 1.3rem)}
 }
+
+/* Mobile full-width hardening 2026-12-24: cegah overflow horizontal yang
+   membuat browser zoom-out dan hero terlihat hanya ~65% lebar layar.
+   PENTING: setiap ubah CSS/JS, naikkan ASSET_VERSION di lib/chrome.js. */
+html,body{width:100%;max-width:100%;overflow-x:clip}
+body{overflow-wrap:break-word}
+main,section,header,footer{max-width:100%}
+.container{min-width:0}
+.hero,.page-hero,.section,.trust-strip,.site-header,.site-footer{width:100%}
+.hero-grid{grid-template-columns:minmax(0,1.06fr) minmax(0,.94fr)}
+.why-grid{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr)}
+.split{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.school-hero-grid{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr)}
+.program-hero{grid-template-columns:minmax(0,1.32fr) minmax(0,.68fr)}
+.contact-grid{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}
+.about-grid{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr)}
+.form-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.photo-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.hero-grid>*,.why-grid>*,.split>*,.school-hero-grid>*,.program-hero>*,
+.contact-grid>*,.about-grid>*,.footer-grid>*,.grid>*,.steps>*,
+.trust-grid>*,.team-grid>*,.form-grid>*,.article-layout>*,.photo-grid>*{min-width:0}
+.header-inner{min-width:0}
+.brand{flex:0 1 auto;min-width:0}
+.brand-text{min-width:0}
+.header-actions{flex:none}
+.nav-dropdown{min-width:min(300px,calc(100vw - 32px));max-width:calc(100vw - 32px)}
+.table-wrap{max-width:100%;-webkit-overflow-scrolling:touch}
+.table-wrap table{max-width:none}
+img,video,iframe{max-width:100%}
+.btn{max-width:100%}
+.eyebrow{max-width:100%}
+.float-card{max-width:calc(100% - 1.5rem)}
+.consent-inner>*{min-width:0}
+@media(max-width:1024px){
+  .hero-grid,.program-hero,.why-grid,.split,.about-grid,.contact-grid,.article-layout{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:900px){
+  .school-hero-grid{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:760px){
+  .header-wa span{display:none}
+  .header-wa{padding-inline:.65rem}
+}
+@media(max-width:640px){
+  .container{padding-inline:16px}
+  .header-inner{gap:.5rem}
+  .brand{gap:.4rem}
+  .brand .logo-mark{width:32px;height:32px}
+  .brand-text strong{font-size:.92rem}
+  .brand-text .brand-descriptor{font-size:.5rem;letter-spacing:0;white-space:normal}
+  .grid-2,.grid-3,.grid-4,.module-grid,.value-grid,.career-grid,.form-grid,.steps,.trust-grid,.footer-grid,.photo-grid{grid-template-columns:minmax(0,1fr)}
+  .hero-actions .btn,.program-hero-actions .btn{flex:1 1 100%}
+  .rundown{table-layout:fixed}
+  .rundown th,.rundown td{overflow-wrap:break-word}
+}
