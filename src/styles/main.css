@@ -2492,6 +2492,7 @@ a{color:var(--ink-800)} a:hover{color:var(--red-700)}
 .footer-links,.footer-contact{gap:.55rem}
 .footer-links a{font-size:.88rem}
 .footer-contact li{font-size:.87rem;line-height:1.55}
+.footer-socials{flex-wrap:wrap;margin-top:1rem}
 .footer-bottom{padding:1rem 0 1.15rem;align-items:center}
 .footer-bottom a{color:rgba(255,255,255,.62);text-decoration:none}
 .footer-bottom a:hover{color:var(--gold-400);text-decoration:underline;text-underline-offset:3px}
