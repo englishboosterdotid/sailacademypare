@@ -38,7 +38,7 @@
       }
     });
     window.addEventListener("resize", function () {
-      if (window.innerWidth > 900) setNav(false);
+      if (window.innerWidth > 1240) setNav(false);
     });
   }
 
@@ -66,8 +66,8 @@
       btn.setAttribute("aria-expanded", open ? "true" : "false");
       btn.setAttribute("aria-label", (open ? "Tutup submenu " : "Buka submenu ") + ($("a", item) ? $("a", item).textContent.trim() : ""));
     });
-    item.addEventListener("mouseenter", function () { if (window.innerWidth > 1120) { closeDropdowns(item); item.classList.add("is-open"); btn.setAttribute("aria-expanded", "true"); } });
-    item.addEventListener("mouseleave", function () { if (window.innerWidth > 1120 && !item.contains(document.activeElement)) { item.classList.remove("is-open"); btn.setAttribute("aria-expanded", "false"); } });
+    item.addEventListener("mouseenter", function () { if (window.innerWidth > 1240) { closeDropdowns(item); item.classList.add("is-open"); btn.setAttribute("aria-expanded", "true"); } });
+    item.addEventListener("mouseleave", function () { if (window.innerWidth > 1240 && !item.contains(document.activeElement)) { item.classList.remove("is-open"); btn.setAttribute("aria-expanded", "false"); } });
     item.addEventListener("focusout", function () { setTimeout(function () { if (!item.contains(document.activeElement)) { item.classList.remove("is-open"); btn.setAttribute("aria-expanded", "false"); } }, 0); });
   });
   document.addEventListener("click", function (e) { if (!e.target.closest || !e.target.closest(".nav-item")) closeDropdowns(null); });
@@ -76,6 +76,18 @@
     var openItem = $(".nav-item.is-open");
     if (openItem) { closeDropdowns(null); var b = $(".nav-subtoggle", openItem); if (b) b.focus(); }
   });
+
+  /* ---------- Back to top ---------- */
+  var backTop = $(".back-to-top");
+  if (backTop) {
+    var toggleBackTop = function () { backTop.hidden = window.scrollY < 600; };
+    toggleBackTop();
+    window.addEventListener("scroll", toggleBackTop, { passive: true });
+    backTop.addEventListener("click", function () {
+      var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      window.scrollTo({ top: 0, behavior: reduce ? "auto" : "smooth" });
+    });
+  }
 
   /* ---------- Footer year ---------- */
   $$("[data-year]").forEach(function (el) {
