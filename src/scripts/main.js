@@ -19,7 +19,17 @@
   var toggle = $(".nav-toggle");
   var nav = $("#primary-nav");
   if (toggle && nav) {
+    /* Panel fixed: tempelkan tepat di bawah header yang sedang terlihat,
+       berapa pun posisi scroll saat hamburger diklik. */
+    var syncNavTop = function () {
+      if (window.innerWidth <= 1240 && header) {
+        nav.style.top = Math.max(0, Math.round(header.getBoundingClientRect().bottom)) + "px";
+      } else {
+        nav.style.top = "";
+      }
+    };
     var setNav = function (open) {
+      if (open) syncNavTop();
       nav.classList.toggle("is-open", open);
       document.body.classList.toggle("nav-open", open);
       toggle.setAttribute("aria-expanded", open ? "true" : "false");
@@ -31,6 +41,11 @@
     $$("a", nav).forEach(function (a) {
       a.addEventListener("click", function () { setNav(false); });
     });
+    document.addEventListener("click", function (e) {
+      if (!nav.classList.contains("is-open")) return;
+      if (nav.contains(e.target) || toggle.contains(e.target)) return;
+      setNav(false);
+    });
     document.addEventListener("keydown", function (e) {
       if (e.key === "Escape" && nav.classList.contains("is-open")) {
         setNav(false);
@@ -39,6 +54,7 @@
     });
     window.addEventListener("resize", function () {
       if (window.innerWidth > 1240) setNav(false);
+      else if (nav.classList.contains("is-open")) syncNavTop();
     });
   }
 

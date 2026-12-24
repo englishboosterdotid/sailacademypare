@@ -2657,3 +2657,18 @@ img,video,iframe{max-width:100%}
   .rundown{table-layout:fixed}
   .rundown th,.rundown td{overflow-wrap:break-word}
 }
+
+/* Nav mobile 2026-12-25: menu harus muncul di viewport saat ini setelah
+   scroll. Penyebab bug lama: body.nav-open{overflow:hidden} membuat header
+   sticky lepas kembali ke atas dokumen, panel absolute ikut ke atas.
+   Perbaikan: panel fixed tepat di bawah header (top disinkronkan JS ke
+   batas bawah header), tanpa kunci overflow body, scroll internal panel.
+   backdrop-filter dimatikan agar panel fixed terikat viewport, bukan header. */
+.site-header{position:sticky;top:0;z-index:90;backdrop-filter:none;-webkit-backdrop-filter:none;background:rgba(247,245,240,.98)}
+body.nav-open{overflow-x:clip;overflow-y:visible}
+body.nav-open .wa-float,body.nav-open .back-to-top{display:none!important}
+@media(max-width:1240px){
+  .nav{position:fixed;top:68px;left:0;right:0;width:auto;max-width:100vw;z-index:95;max-height:calc(100vh - 68px);max-height:calc(100dvh - 68px);overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;padding-bottom:calc(1.1rem + env(safe-area-inset-bottom,0px))}
+  body.nav-open .nav-toggle-open{display:none}
+  body.nav-open .nav-toggle-close{display:inline-flex}
+}
