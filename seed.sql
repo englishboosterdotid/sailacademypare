@@ -125,12 +125,12 @@ Laundry kiloan tersedia di banyak titik dengan tarif terjangkau. Untuk pulsa dan
 - **Pilih durasi yang realistis.** Kursus 1–2 bulan dengan fokus jelas sering lebih efektif daripada tinggal lama tanpa target.
 - **Masak atau makan di warung langganan.** Bisa menghemat Rp200–300 ribu per bulan.
 - **Cari teman sekamar.** Biaya kost turun signifikan dibanding kamar sendiri.
-- **Tanyakan paket asrama ke lembaga.** Beberapa lembaga menawarkan paket belajar plus tempat tinggal yang lebih praktis.
+- **Pastikan fasilitas camp.** Untuk SAIL, camp program offline di Pare sudah termasuk; tanyakan aturan camp dan apakah kamu ingin menambah makan by request.
 - **Buat anggaran tertulis** sebelum berangkat dan siapkan dana darurat minimal 20%.
 
 ## Berapa total dana yang perlu disiapkan?
 
-Untuk program utama 12 minggu, siapkan perkiraan biaya hidup sekitar **Rp1,2–2,5 juta per bulan** di luar biaya program Rp9.990.000 (dibayar bertahap). Jangan lupa biaya transportasi dari kota asal ke Pare.
+Untuk program utama 12 minggu SAIL, camp selama program offline di Pare sudah termasuk biaya program Rp9.990.000 (dibayar bertahap). Siapkan anggaran makan, transport, laundry, dan kebutuhan pribadi; makan hanya tersedia by request dengan biaya dan ketentuan yang dikonfirmasi tertulis. Jangan lupa biaya transportasi dari kota asal ke Pare.
 
 Untuk melihat program yang tersedia beserta komponen biayanya, kunjungi halaman [biaya kursus](/biaya/) atau [program pelatihan](/program/).
 ', 'Info Kampung Inggris', 'published', 'Biaya Hidup di Kampung Inggris Pare: Estimasi per Bulan', 'Estimasi biaya hidup di Kampung Inggris Pare: kost, makan, transport, laundry, dan kebutuhan belajar. Plus tips hemat untuk pelajar kursus.', '2026-12-10T08:00:00.000Z', '2026-12-10T08:00:00.000Z', '2026-12-20T08:00:00.000Z');

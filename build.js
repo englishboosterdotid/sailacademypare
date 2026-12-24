@@ -85,7 +85,7 @@ const homeFaq = [
   },
   {
     q: "Berapa biaya kursusnya?",
-    a: "Program utama 12 minggu biaya program Rp9.990.000, dibayar bertahap: deposit Rp1.000.000 setelah lolos konsultasi dan tes speaking, Rp4.500.000 sebelum kelas, Rp4.490.000 sebelum OJT. Asrama/kos, makan, dokumen pelaut, medikal, dan visa belum termasuk.",
+    a: "Program utama 12 minggu biaya program Rp9.990.000, dibayar bertahap: deposit Rp1.000.000 setelah lolos konsultasi dan tes speaking, Rp4.500.000 sebelum kelas, Rp4.490.000 sebelum OJT. Camp selama program offline di Pare sudah termasuk. Makan peserta individu hanya by request dengan biaya dan ketentuan yang dikonfirmasi tertulis; dokumen pelaut, medikal, dan visa belum termasuk.",
   },
   {
     q: "Apakah harus sudah bisa bahasa Inggris?",
@@ -400,7 +400,7 @@ function programPage(p) {
     <div class="inline-cta" style="margin:0">
       <div>
         <p class="inline-cta-title">Biaya ${chrome.esc(p.title)}</p>
-        <p>${p.slug === "kapal-pesiar" || p.slug === "food-beverage" || p.slug === "housekeeping" ? "Biaya program <strong>Rp9.990.000</strong> untuk 12 minggu, dibayar bertahap. Asrama/kos, makan, dokumen pelaut, medikal, dan visa belum termasuk. Tidak ada biaya penempatan." : "Lihat rincian biaya dan jadwal kelas pelengkap di halaman Biaya."}</p>
+        <p>${p.slug === "kapal-pesiar" || p.slug === "food-beverage" || p.slug === "housekeeping" ? "Biaya program <strong>Rp9.990.000</strong> untuk 12 minggu, dibayar bertahap. Camp selama program offline di Pare sudah termasuk. Makan peserta individu hanya by request dengan biaya dan ketentuan yang dikonfirmasi tertulis; dokumen pelaut, medikal, dan visa belum termasuk. Tidak ada biaya penempatan." : "Lihat rincian biaya dan jadwal kelas pelengkap di halaman Biaya."}</p>
       </div>
       <div class="inline-cta-actions">
         <a class="btn btn-primary" href="/biaya/">Lihat Semua Paket</a>
@@ -460,7 +460,11 @@ const biayaFaq = [
   },
   {
     q: "Apa saja yang belum termasuk?",
-    a: "Asrama/kos, makan, dokumen pelaut, medikal, visa, dan kebutuhan pribadi selama OJT. Biaya itu disiapkan sendiri dan dijelaskan sebelum pendaftaran agar tidak ada kejutan di tengah jalan.",
+    a: "Camp selama program offline di Pare sudah termasuk. Makan peserta individu hanya by request dengan biaya dan ketentuan yang dikonfirmasi tertulis. Dokumen pelaut, medikal, visa, dan kebutuhan pribadi selama OJT belum termasuk dan dijelaskan sebelum pendaftaran agar tidak ada kejutan di tengah jalan.",
+  },
+  {
+    q: "Apakah camp dan makan termasuk?",
+    a: "Camp sudah termasuk untuk program utama dan pelengkap offline di Pare. Makan peserta individu hanya by request dengan biaya dan ketentuan yang dikonfirmasi tertulis. Untuk paket sekolah, camp rombongan offline yang relevan sudah termasuk dan makan mengikuti paket rombongan atau by request dalam proposal.",
   },
   {
     q: "Apakah ada biaya penempatan?",
@@ -522,10 +526,10 @@ function biayaPage() {
       <p>Semua program pelengkap mendapat sertifikat setelah peserta menyelesaikan program dan penilaian sesuai ketentuan.</p>
 
       <h2>Paket untuk sekolah</h2>
-      <p>Paket sekolah tampil sebagai harga mulai: Hotel Experience Day mulai Rp279.000 per siswa (minimal 30 siswa), One Day Edu-Trip mulai Rp349.000 per siswa, Hospitality Edu-Trip 2D1N mulai Rp749.000 per siswa, Hospitality English Camp mulai Rp1.250.000 per siswa, dan Career Day di Sekolah mulai Rp3.000.000 per rombongan. Harga final berubah menurut durasi, hotel, camp/asrama dan makan, transport, serta jumlah peserta, dan dikunci dalam proposal tertulis. Semua paket sekolah mendapat sertifikat setelah peserta menyelesaikan kegiatan dan penilaian sesuai ketentuan. Lihat <a href="/paket-sekolah/">paket rombongan sekolah</a> untuk rincian edu-trip, camp, dan Career Day.</p>
+      <p>Paket sekolah tampil sebagai harga mulai: Hotel Experience Day mulai Rp279.000 per siswa (minimal 30 siswa), One Day Edu-Trip mulai Rp349.000 per siswa, Hospitality Edu-Trip 2D1N mulai Rp749.000 per siswa, Hospitality English Camp mulai Rp1.250.000 per siswa, dan Career Day di Sekolah mulai Rp3.000.000 per rombongan. Camp untuk paket rombongan offline yang relevan sudah termasuk; makan mengikuti paket rombongan atau by request. Harga final berubah menurut durasi, hotel, kebutuhan makan rombongan/by request, transport, serta jumlah peserta, dan dikunci dalam proposal tertulis. Semua paket sekolah mendapat sertifikat setelah peserta menyelesaikan kegiatan dan penilaian sesuai ketentuan. Lihat <a href="/paket-sekolah/">paket rombongan sekolah</a> untuk rincian edu-trip, camp, dan Career Day.</p>
 
       <h2>Perkiraan biaya hidup di Pare</h2>
-      <p>Selain biaya program, siapkan anggaran kos, makan, transport, laundry, dan pulsa selama 12 minggu. Rinciannya ada di <a href="/blog/biaya-hidup-di-kampung-inggris-pare/">artikel biaya hidup di Kampung Inggris Pare</a>.</p>
+      <p>Camp selama program offline di Pare sudah termasuk. Selain biaya program, siapkan anggaran makan (kecuali by request yang dikonfirmasi tertulis), transport, laundry, dan pulsa selama 12 minggu. Rinciannya ada di <a href="/blog/biaya-hidup-di-kampung-inggris-pare/">artikel biaya hidup di Kampung Inggris Pare</a>.</p>
     </div>
     <div class="inline-cta" style="margin-top:2rem">
       <div>
@@ -545,7 +549,7 @@ ${chrome.ctaBand({ waMsg: "Halo SAIL Academy Pare, saya ingin tanya biaya progra
   return chrome.layout({
     title: "Biaya Program 12 Minggu | SAIL Academy Pare",
     description:
-      "Biaya program utama SAIL Academy Pare: 12 minggu, maks. 12 peserta, biaya program Rp9.990.000 bertahap. Kos, makan, dokumen, medikal, dan visa belum termasuk.",
+      "Biaya SAIL Academy Pare: 12 minggu, maks. 12 peserta, Rp9.990.000 bertahap, camp termasuk. Makan individu by request; dokumen dan visa belum termasuk.",
     path: "/biaya/",
     active: "biaya",
     jsonLd: [schema.organization(), schema.breadcrumb(crumbs), schema.faqPage(biayaFaq)],
@@ -794,7 +798,7 @@ const schoolPackages = [
     unit: "per siswa",
     description: "Dua hari untuk sekolah luar Kediri: Kampung Inggris, pengalaman hotel, praktik dasar, dan rekreasi Kediri.",
     includes: ["Kampung Inggris dan speaking challenge", "Hotel experience dan table manner", "Praktik dasar F&B/Housekeeping atau career session", "Rekreasi Kediri sesuai rundown", "Sertifikat setelah menyelesaikan kegiatan dan penilaian sesuai ketentuan, dokumentasi, dan laporan singkat"],
-    note: "Belum termasuk bus kota asal. Harga final tergantung penginapan, makan, tiket, dan transport lokal.",
+    note: "Camp rombongan sudah termasuk. Makan mengikuti paket rombongan atau by request dan dirinci dalam proposal. Belum termasuk bus kota asal; harga final tergantung kebutuhan makan, tiket, dan transport lokal.",
   },
   {
     id: "hospitality-english-camp",
@@ -807,7 +811,7 @@ const schoolPackages = [
     priceLabel: "Mulai Rp1.250.000",
     unit: "per siswa",
     description: "Camp lima hari untuk speaking hospitality, praktik departemen, grooming, interview dasar, dan final role-play.",
-    includes: ["Speaking hospitality setiap hari", "Praktik dasar F&B Service dan Housekeeping", "Grooming dan interview dasar", "Table manner dan hotel tour", "Final role-play", "Sertifikat setelah menyelesaikan kegiatan dan penilaian sesuai ketentuan", "Camp, makan, modul, dokumentasi, dan laporan bila tertulis dalam proposal final"],
+    includes: ["Speaking hospitality setiap hari", "Praktik dasar F&B Service dan Housekeeping", "Grooming dan interview dasar", "Table manner dan hotel tour", "Final role-play", "Sertifikat setelah menyelesaikan kegiatan dan penilaian sesuai ketentuan", "Camp rombongan sudah termasuk", "Makan mengikuti paket rombongan atau by request dengan biaya dan ketentuan dalam proposal final", "Modul, dokumentasi, dan laporan"],
     note: "Belum termasuk transport dari sekolah.",
   },
   {
@@ -833,7 +837,7 @@ const schoolFaq = [
   { q: "Apakah guru pendamping membayar?", a: "Untuk Hotel Experience Day, guru pendamping gratis dengan rasio 1 per 20 siswa. Rasio paket lain mengikuti proposal final." },
   { q: "Bagaimana dengan alergi makanan dan kondisi kesehatan siswa?", a: "Sekolah mengirim daftar alergi dan kondisi kesehatan penting sebelum kegiatan. Menu dan aktivitas disesuaikan sejauh memungkinkan dan dikonfirmasi dalam proposal." },
   { q: "Apakah siswa boleh difoto dan divideo?", a: "Dokumentasi dilakukan mengikuti izin sekolah dan orang tua/wali. Sekolah menyampaikan batasan foto/video sebelum kegiatan dimulai." },
-  { q: "Kapan harga final dikunci?", a: "Setelah durasi, jumlah siswa, tanggal, rundown, hotel yang dipilih, camp/asrama dan makan, transport, dan tiket yang dibutuhkan jelas. Harga mulai di halaman ini adalah titik awal; harga dan fasilitas final dituangkan dalam proposal tertulis." },
+  { q: "Kapan harga final dikunci?", a: "Setelah durasi, jumlah siswa, tanggal, rundown, hotel yang dipilih, kebutuhan makan rombongan atau by request, transport, dan tiket yang dibutuhkan jelas. Camp rombongan offline yang relevan sudah termasuk. Harga mulai di halaman ini adalah titik awal; harga dan fasilitas final dituangkan dalam proposal tertulis." },
 ];
 
 function paketSekolahPage() {
@@ -868,9 +872,9 @@ function paketSekolahPage() {
 
 <section class="section">
   <div class="container">
-    ${chrome.sectionHead({ eyebrow: "Pilihan paket", title: "Lima format kegiatan", lead: "Harga berikut adalah harga mulai dari titik awal perhitungan, bukan rentang dan bukan harga all-in. Harga final berubah menurut durasi kegiatan, hotel dan table manner yang dipilih, camp/asrama dan makan, transport, serta jumlah peserta — lalu dikunci dalam proposal tertulis.", align: "center" })}
+    ${chrome.sectionHead({ eyebrow: "Pilihan paket", title: "Lima format kegiatan", lead: "Harga berikut adalah harga mulai dari titik awal perhitungan, bukan rentang dan bukan harga all-in. Harga final berubah menurut durasi kegiatan, hotel dan table manner yang dipilih, kebutuhan makan rombongan atau by request, transport, serta jumlah peserta — lalu dikunci dalam proposal tertulis. Camp untuk paket rombongan offline yang relevan sudah termasuk.", align: "center" })}
     <div class="school-packages">${cards}</div>
-    <p class="disclaimer-small">Faktor pembeda harga final: durasi, ketersediaan dan kelas hotel, camp/asrama dan makan, transport, tiket, dokumentasi, serta jumlah peserta. Transport, penginapan/camp, makan, dan tiket hanya termasuk bila tertulis dalam proposal.</p>
+    <p class="disclaimer-small">Faktor pembeda harga final: durasi, ketersediaan dan kelas hotel, kebutuhan makan rombongan atau by request, transport, tiket, dokumentasi, serta jumlah peserta. Camp untuk paket rombongan offline yang relevan sudah termasuk; makan mengikuti paket rombongan atau by request dan dirinci dalam proposal. Transport dan tiket hanya termasuk bila tertulis dalam proposal.</p>
   </div>
 </section>
 
@@ -936,7 +940,7 @@ function paketSekolahPage() {
       <div class="form-actions">
         <a class="btn btn-wa btn-lg" id="calc-wa" href="${chrome.waLink("Halo SAIL Academy Pare, kami ingin meminta proposal Paket untuk Sekolah.")}" target="_blank" rel="noopener" data-track="whatsapp" data-track-location="school_calculator">${icon("whatsapp")} Kirim Estimasi via WhatsApp</a>
       </div>
-      <p class="disclaimer-small">Estimasi memakai harga mulai dan jumlah minimum paket. Harga final berubah menurut durasi, hotel, camp/makan, transport, dan jumlah peserta, lalu mengikuti proposal tertulis.</p>
+      <p class="disclaimer-small">Estimasi memakai harga mulai dan jumlah minimum paket. Camp rombongan offline yang relevan sudah termasuk. Harga final berubah menurut durasi, hotel, kebutuhan makan rombongan/by request, transport, dan jumlah peserta, lalu mengikuti proposal tertulis.</p>
     </form>
 
     <form class="form-card" id="school-proposal-form">

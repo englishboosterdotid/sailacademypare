@@ -118,7 +118,7 @@ const programs = [
       },
       {
         "q": "Berapa biayanya?",
-        "a": "Biaya program Rp9.990.000, dibayar bertahap: deposit Rp1.000.000 setelah lolos konsultasi dan tes speaking, Rp4.500.000 sebelum kelas, dan Rp4.490.000 sebelum OJT. Asrama/kos, makan, dokumen pelaut, medikal, dan visa belum termasuk. Sertifikat diberikan setelah menyelesaikan program dan penilaian sesuai ketentuan."
+        "a": "Biaya program Rp9.990.000, dibayar bertahap: deposit Rp1.000.000 setelah lolos konsultasi dan tes speaking, Rp4.500.000 sebelum kelas, dan Rp4.490.000 sebelum OJT. Camp selama program offline di Pare sudah termasuk. Makan peserta individu hanya by request dengan biaya dan ketentuan yang dikonfirmasi tertulis; dokumen pelaut, medikal, dan visa belum termasuk. Sertifikat diberikan setelah menyelesaikan program dan penilaian sesuai ketentuan."
       },
       {
         "q": "Apakah harus sudah mahir bahasa Inggris?",
@@ -245,7 +245,7 @@ const programs = [
       },
       {
         "q": "Berapa biayanya?",
-        "a": "Biaya program Rp9.990.000, dibayar bertahap: deposit Rp1.000.000 setelah lolos konsultasi dan tes speaking, Rp4.500.000 sebelum kelas, dan Rp4.490.000 sebelum OJT. Asrama/kos, makan, dokumen pelaut, medikal, dan visa belum termasuk. Sertifikat diberikan setelah menyelesaikan program dan penilaian sesuai ketentuan."
+        "a": "Biaya program Rp9.990.000, dibayar bertahap: deposit Rp1.000.000 setelah lolos konsultasi dan tes speaking, Rp4.500.000 sebelum kelas, dan Rp4.490.000 sebelum OJT. Camp selama program offline di Pare sudah termasuk. Makan peserta individu hanya by request dengan biaya dan ketentuan yang dikonfirmasi tertulis; dokumen pelaut, medikal, dan visa belum termasuk. Sertifikat diberikan setelah menyelesaikan program dan penilaian sesuai ketentuan."
       },
       {
         "q": "Apakah harus sudah mahir bahasa Inggris?",
@@ -372,7 +372,7 @@ const programs = [
       },
       {
         "q": "Berapa biayanya?",
-        "a": "Biaya program Rp9.990.000, dibayar bertahap: deposit Rp1.000.000 setelah lolos konsultasi dan tes speaking, Rp4.500.000 sebelum kelas, dan Rp4.490.000 sebelum OJT. Asrama/kos, makan, dokumen pelaut, medikal, dan visa belum termasuk. Sertifikat diberikan setelah menyelesaikan program dan penilaian sesuai ketentuan."
+        "a": "Biaya program Rp9.990.000, dibayar bertahap: deposit Rp1.000.000 setelah lolos konsultasi dan tes speaking, Rp4.500.000 sebelum kelas, dan Rp4.490.000 sebelum OJT. Camp selama program offline di Pare sudah termasuk. Makan peserta individu hanya by request dengan biaya dan ketentuan yang dikonfirmasi tertulis; dokumen pelaut, medikal, dan visa belum termasuk. Sertifikat diberikan setelah menyelesaikan program dan penilaian sesuai ketentuan."
       },
       {
         "q": "Apakah harus sudah mahir bahasa Inggris?",

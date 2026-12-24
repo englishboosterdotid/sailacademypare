@@ -41,11 +41,12 @@ const pricing = {
     "Latihan guest-service English, grooming, dan etiket layanan",
     "Simulasi Marlins Test dan mock interview",
     "Perbaikan CV dan panduan menyiapkan dokumen",
+    "Camp selama program offline di Pare",
     "Pendampingan interview setelah kelas dan OJT",
     "Sertifikat setelah menyelesaikan program dan penilaian sesuai ketentuan",
   ],
   notIncluded: [
-    "Asrama/kos dan makan selama di Pare",
+    "Makan peserta individu selama di Pare, kecuali by request dengan biaya dan ketentuan yang dikonfirmasi tertulis",
     "Dokumen pelaut, medikal, dan visa",
     "Kebutuhan pribadi dan transport selama OJT",
     "Biaya hidup selama menunggu jadwal interview atau keberangkatan",
@@ -55,6 +56,7 @@ const pricing = {
     "Deposit kembali bila program dibatalkan atau OJT yang dijanjikan tidak tersedia.",
     "Tidak ada biaya penempatan.",
     "Semua program SAIL mendapat sertifikat setelah peserta menyelesaikan program dan penilaian sesuai ketentuan.",
+    "Program utama dan pelengkap offline di Pare sudah termasuk camp; makan hanya untuk rombongan atau by request dengan biaya dan ketentuan yang dikonfirmasi tertulis.",
     "OJT hotel 3–6 bulan mengikuti ketersediaan, penilaian gate kelas, dan kesepakatan tertulis dengan hotel.",
   ],
 };
