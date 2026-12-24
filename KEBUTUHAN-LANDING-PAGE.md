@@ -1,6 +1,6 @@
 # Kebutuhan Landing Page & Company Profile — SAIL Academy Pare
 
-Dokumen kebutuhan untuk situs `sail-academy-pare.pages.dev`. Isinya: apa yang harus ada di situs, data apa yang perlu disiapkan pemilik lembaga, dan posisi tiap halaman saat ini.
+Dokumen kebutuhan untuk situs `sail.englishbooster.id`. Isinya: apa yang harus ada di situs, data apa yang perlu disiapkan pemilik lembaga, dan posisi tiap halaman saat ini.
 
 Terakhir diperbarui: 24 Desember 2026.
 
@@ -35,7 +35,7 @@ Prinsip konten: tidak menjanjikan "dijamin kerja" atau "pasti berangkat"; menyeb
 | Jam operasional | kosong | **Perlu konfirmasi** sebelum ditampilkan |
 | Titik peta | `mapsQuery: Kampung Inggris Pare Kediri` | **Perlu link/koordinat lokasi tepat** |
 | Nomor izin LKP / NIB | kosong | **Perlu diisi** (`permit.number`) |
-| Domain | sail-academy-pare.pages.dev (ujicoba Cloudflare Pages) | Domain resmi belum diputuskan |
+| Domain | sail.englishbooster.id (domain utama SAIL) | pages.dev hanya alamat teknis; canonical ke subdomain |
 | Sosial media | Instagram, TikTok, Facebook, YouTube, LinkedIn, Pinterest masih kosong | **Perlu diisi URL akun**; ikon sudah tersedia di footer & halaman Kontak |
 
 Semua data di atas diatur di `site.config.js`.

@@ -7,14 +7,14 @@
  */
 
 module.exports = {
-  // Domain ujicoba aktif. Saat domain resmi siap, ganti nilai ini dan SITE_URL
-  // di wrangler.toml ke domain resmi yang sama, lalu build/deploy ulang.
-  // Bisa juga dioverride saat build: SITE_URL=https://domain-resmi.example npm run build
-  siteUrl: "https://sail-academy-pare.pages.dev",
+  // Domain utama SAIL. Samakan dengan SITE_URL di wrangler.toml dan env production.
+  // Bisa juga dioverride saat build: SITE_URL=https://domain.example npm run build
+  siteUrl: "https://sail.englishbooster.id",
 
   name: "SAIL Academy Pare",
   shortName: "SAIL Academy",
-  legalName: "SAIL Academy Pare — School of Accommodation, Interview, and Language",
+  legalName: "LKP English Booster",
+  organizerNote: "SAIL Academy Pare adalah unit program LKP English Booster.",
   tagline: "Siap Interview Kapal Pesiar",
   locale: "id_ID",
   language: "id",
@@ -30,13 +30,13 @@ module.exports = {
     email: "", // kosongkan sampai alamat resmi terkonfirmasi aktif
     address: {
       // [GANTI] Alamat lengkap (nama jalan, RT/RW, patokan)
-      street: "Kampung Inggris, Pare",
+      street: "Jl. Asparaga No. 81 RT 005 RW 015 Tegalsari, Desa Tulungrejo, Kecamatan Pare",
       city: "Kediri",
       region: "Jawa Timur",
       postalCode: "",
       country: "ID",
     },
-    mapsQuery: "Kampung Inggris Pare Kediri",
+    mapsQuery: "Jl. Asparaga No. 81 Tulungrejo Pare Kediri",
     // [GANTI] Jam operasional (tampilan)
     hours: "", // kosongkan sampai jam layanan terkonfirmasi
     // [GANTI] Jam operasional (untuk structured data)
@@ -92,8 +92,8 @@ module.exports = {
   // [OPSIONAL] Nomor izin / NIB lembaga (opsional, ditampilkan di halaman Tentang & footer)
   // Jika sudah ada, isi dan bagian ini akan tampil sebagai bukti legalitas.
   permit: {
-    label: "Nomor izin lembaga",
-    number: "",
+    label: "Izin operasional LKP English Booster (Bahasa Inggris; penambahan program hospitality dalam proses pengajuan)",
+    number: "421.9/7987/418.20/2024",
   },
 
   // [GANTI] Testimoni alumni asli. Kosongkan array jika belum ada.

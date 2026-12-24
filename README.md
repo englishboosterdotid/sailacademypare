@@ -79,7 +79,7 @@ Semua ada di **`site.config.js`** (cari penanda `[GANTI]`):
 
 | Bagian | Yang perlu diisi |
 | --- | --- |
-| `siteUrl` | Domain ujicoba aktif `https://sail-academy-pare.pages.dev`; samakan dengan `[vars] SITE_URL` di `wrangler.toml` |
+| `siteUrl` | Domain utama `https://sail.englishbooster.id`; samakan dengan `[vars] SITE_URL` di `wrangler.toml` |
 | `contact.whatsapp` | Nomor WA format internasional tanpa `+`, mis. `6281234567890` |
 | `contact.whatsappDisplay` | Nomor untuk ditampilkan |
 | `contact.email` | Email resmi |
@@ -102,7 +102,7 @@ Setelah mengubah config: `npm run build`.
 
 ### Token yang dibutuhkan (API token, bukan tunnel token)
 
-Token tunnel (`cloudflared`) hanya untuk menghubungkan server lewat tunnel dan **tidak bisa** dipakai untuk deploy Pages/D1. Situs ujicoba ini di-host Cloudflare Pages di `sail-academy-pare.pages.dev`.
+Token tunnel (`cloudflared`) hanya untuk menghubungkan server lewat tunnel dan **tidak bisa** dipakai untuk deploy Pages/D1. Situs ini di-host Cloudflare Pages; domain utamanya `sail.englishbooster.id` dan alamat teknisnya `sail-academy-pare.pages.dev`.
 
 Buat **API Token** di Cloudflare Dashboard → *My Profile → API Tokens → Create Token → Custom token*:
 
@@ -167,10 +167,10 @@ npx wrangler pages deploy dist --project-name sail-academy-pare
 1. Push project ini ke GitHub/GitLab.
 2. Cloudflare Dashboard → **Workers & Pages → Create → Pages → Connect to Git**.
 3. Build command: `npm run build` · Output directory: `dist`.
-4. Environment variables: `SITE_URL=https://sail-academy-pare.pages.dev`.
+4. Environment variables: `SITE_URL=https://sail.englishbooster.id`.
 5. Settings → Functions → **D1 bindings**: variable `DB` → database `sail-academy-db`.
 6. Secrets: `ADMIN_PASSWORD`, `SESSION_SECRET`, `IMAGEKIT_PRIVATE_KEY` di Settings → Variables and Secrets.
-7. Domain ujicoba memakai `sail-academy-pare.pages.dev`; custom domain ditambahkan setelah domain resmi diputuskan.
+7. Domain utama memakai `sail.englishbooster.id`; `sail-academy-pare.pages.dev` tetap menjadi alamat teknis dengan canonical ke subdomain.
 
 > Jangan lupa: setiap kali membuat D1 baru, jalankan `migrations/0001_init.sql`, `migrations/0002_post_image.sql` (dan opsional `seed.sql`) ke database tersebut.
 
@@ -251,7 +251,7 @@ Formulir /pendaftaran/  →  POST /api/registrations  →  D1 tabel registration
 - [ ] `database_id` di `wrangler.toml` sudah diganti
 - [ ] Migrasi `0001_init.sql`, `0002_post_image.sql`, `0003_settings.sql` (dan seed) dijalankan ke D1 **remote**
 - [ ] Secrets `ADMIN_PASSWORD`, `SESSION_SECRET`, dan `IMAGEKIT_PRIVATE_KEY` sudah diatur
-- [ ] Custom domain `sail-academy-pare.pages.dev` aktif (record DNS lama ke tunnel sudah dihapus)
+- [ ] Custom domain `sail.englishbooster.id` aktif dan canonical mengarah ke subdomain tersebut
 - [ ] `npm run build && npm run check` lolos tanpa error
 - [ ] Tes manual: daftar via `/pendaftaran/` → muncul di admin → ubah status → Export CSV
 - [ ] Tes manual: tulis artikel + unggah gambar sampul → Terbit → buka `/blog/<slug>/` → cek `/sitemap.xml`

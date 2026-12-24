@@ -584,7 +584,7 @@ function tentangPage() {
       <p>Minggu 1–4 fondasi layanan dan guest-service English. Minggu 5–8 praktik departemen. Minggu 9–12 CV, dokumen, mock interview, dan penilaian akhir sebelum OJT.</p>
     </div>
     <aside class="form-aside">
-      ${site.permit.number ? `<div class="legal-box"><h3>Legalitas</h3><p>${chrome.esc(site.permit.label)}: ${chrome.esc(site.permit.number)}.</p></div>` : `<div class="info-card"><h3>Untuk rombongan sekolah</h3><p>Hotel Experience Day, edu-trip, camp, dan Career Day untuk SMK/SMA.</p><p><a href="/paket-sekolah/">Lihat Paket untuk Sekolah →</a></p></div>`}
+      ${site.permit.number ? `<div class="legal-box"><h3>Penyelenggara</h3><p>${chrome.esc(site.organizerNote)} ${chrome.esc(site.permit.label)} No. ${chrome.esc(site.permit.number)}.</p></div>` : `<div class="info-card"><h3>Untuk rombongan sekolah</h3><p>Hotel Experience Day, edu-trip, camp, dan Career Day untuk SMK/SMA.</p><p><a href="/paket-sekolah/">Lihat Paket untuk Sekolah →</a></p></div>`}
       <div class="info-card">
         <h3>Informasi singkat</h3>
         <ul class="check-list dark">

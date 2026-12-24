@@ -14,7 +14,7 @@ database_id = "18bc8b72-2226-41de-84ea-3a2e1d8303e0"
 
 # Samakan dengan domain aktif (tanpa garis miring di akhir)
 [vars]
-SITE_URL = "https://sail-academy-pare.pages.dev" # ujicoba; samakan dengan site.config.js saat domain resmi aktif
+SITE_URL = "https://sail.englishbooster.id" # domain utama SAIL; samakan dengan site.config.js
 
 # Secrets (jangan ditulis di file ini):
 #   npx wrangler pages secret put ADMIN_PASSWORD --project-name sail-academy-pare
