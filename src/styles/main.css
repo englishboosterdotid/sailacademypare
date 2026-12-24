@@ -2528,3 +2528,35 @@ a{color:var(--ink-800)} a:hover{color:var(--red-700)}
   .footer-bottom{flex-direction:column;align-items:flex-start;gap:.35rem}
 }
 @media print{.back-to-top{display:none!important}}
+
+/* Logo SAIL + presisi tombol melayang 2026-12-24 */
+.logo-mark{display:block;flex:0 0 auto;object-fit:contain}
+.brand .logo-mark{width:40px;height:40px}
+.brand-light .logo-mark{width:46px;height:46px}
+:root{--float-size:56px;--float-gap:12px;--float-edge:16px}
+.wa-float,.back-to-top{
+  box-sizing:border-box;
+  right:calc(var(--float-edge) + env(safe-area-inset-right,0px));
+  width:var(--float-size);height:var(--float-size);min-width:var(--float-size);min-height:var(--float-size);
+  border:2px solid #fff;border-radius:16px;
+  box-shadow:0 12px 28px rgba(11,35,65,.24);
+  align-items:center;justify-content:center;
+}
+.wa-float{bottom:calc(var(--float-edge) + env(safe-area-inset-bottom,0px));padding:0;gap:0}
+.back-to-top{bottom:calc(var(--float-edge) + var(--float-size) + var(--float-gap) + env(safe-area-inset-bottom,0px));padding:0}
+.wa-float svg{width:27px;height:27px;flex:0 0 auto}
+.back-to-top svg{width:22px;height:22px;flex:0 0 auto}
+.wa-float:focus-visible,.back-to-top:focus-visible{outline:3px solid rgba(229,33,45,.35);outline-offset:3px}
+.site-footer{padding-bottom:calc(var(--float-size) + 28px)}
+@media(min-width:761px){
+  :root{--float-edge:20px}
+  .wa-float,.back-to-top{width:var(--float-size);padding:0}
+  .wa-float span{display:none}
+}
+@media(max-width:760px){
+  :root{--float-size:56px;--float-gap:12px;--float-edge:16px}
+  .wa-float,.back-to-top{width:var(--float-size)!important;height:var(--float-size)!important;padding:0!important}
+  .wa-float span{display:none!important}
+  .site-footer{padding-bottom:calc(var(--float-size) + var(--float-edge) + env(safe-area-inset-bottom,0px) + 20px)}
+}
+@media print{.wa-float,.back-to-top{display:none!important}}

@@ -199,7 +199,7 @@
   /* ---------------- login ---------------- */
   function loginView() {
     return '<div class="login-wrap"><div class="login-card">' +
-      '<div class="login-brand"><img src="/assets/favicon.svg" width="40" height="40" alt=""><div><strong>SAIL Academy Pare</strong><span>Panel Admin</span></div></div>' +
+      '<div class="login-brand"><img src="/assets/sail-logo.png" width="40" height="40" alt="Logo SAIL Academy Pare"><div><strong>SAIL Academy Pare</strong><span>Panel Admin</span></div></div>' +
       '<h1>Masuk ke panel admin</h1>' +
       '<p class="sub">Kelola pendaftar dan artikel blog.</p>' +
       '<div class="login-err" id="login-err"></div>' +
@@ -223,7 +223,7 @@
     var postCount = state.posts.items.length;
     return '<div class="shell">' +
       '<aside class="sidebar">' +
-      '<a class="side-brand" href="#/dashboard"><img src="/assets/favicon.svg" width="34" height="34" alt=""><div><strong>SAIL Academy</strong><span>Admin Panel</span></div></a>' +
+      '<a class="side-brand" href="#/dashboard"><img src="/assets/sail-logo-white.png" width="34" height="34" alt="Logo SAIL Academy Pare"><div><strong>SAIL Academy</strong><span>Admin Panel</span></div></a>' +
       '<nav class="side-nav" aria-label="Navigasi admin">' +
       navItem("#/dashboard", "Dashboard", "grid", r === "dashboard", null) +
       navItem("#/pendaftaran", "Pendaftaran", "inbox", r === "pendaftaran", newCount, newCount === 0) +
