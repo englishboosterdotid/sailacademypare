@@ -11,6 +11,7 @@ const programs = [
     "eyebrow": "Program utama · F&B Service & Housekeeping",
     "lead": "Ingin melamar kerja di hotel atau kapal pesiar, tetapi belum punya pengalaman departemen? Program 12 minggu di Kampung Inggris Pare ini untuk pemula: pilih jalur F&B Service atau Housekeeping, latih bahasa Inggris layanan tamu, dan siapkan interview. Maksimal 12 peserta per angkatan.",
     "cardDesc": "Program utama 12 minggu, maks. 12 peserta. Jalur F&B Service atau Housekeeping, praktik departemen, Marlins, dan mock interview.",
+    "cardIncludes": "Offline di Pare: camp, modul & sertifikat fisik termasuk",
     "metaTitle": "Kursus Kapal Pesiar di Pare | Program 12 Minggu SAIL Academy",
     "metaDescription": "Program persiapan hospitality dan kapal pesiar 12 minggu di Pare, maks. 12 peserta. Jalur F&B Service dan Housekeeping, biaya program Rp9.990.000 bertahap.",
     "metaDuration": "12 minggu",
@@ -118,7 +119,7 @@ const programs = [
       },
       {
         "q": "Berapa biayanya?",
-        "a": "Biaya program Rp9.990.000, dibayar bertahap: deposit Rp1.000.000 setelah lolos konsultasi dan tes speaking, Rp4.500.000 sebelum kelas, dan Rp4.490.000 sebelum OJT. Camp selama program offline di Pare sudah termasuk. Makan peserta individu bisa ditambah bila diminta, dengan biaya dan ketentuan yang dikonfirmasi tertulis; dokumen pelaut, medikal, dan visa belum termasuk. Sertifikat diberikan setelah menyelesaikan program dan penilaian sesuai ketentuan."
+        "a": "Biaya program Rp9.990.000, dibayar bertahap: deposit Rp1.000.000 setelah lolos konsultasi dan tes speaking, Rp4.500.000 sebelum kelas, dan Rp4.490.000 sebelum OJT. Untuk program offline di Pare ini, camp, modul, dan sertifikat fisik sudah termasuk; sertifikat fisik diberikan setelah menyelesaikan program dan penilaian sesuai ketentuan. Makan peserta individu bisa ditambah bila diminta, dengan biaya dan ketentuan yang dikonfirmasi tertulis; dokumen pelaut, medikal, dan visa belum termasuk."
       },
       {
         "q": "Apakah harus sudah mahir bahasa Inggris?",
@@ -153,6 +154,7 @@ const programs = [
     "eyebrow": "Jalur program utama",
     "lead": "Ingin melamar posisi restoran, tetapi belum terbiasa table setup, tray service, dan melayani tamu dalam bahasa Inggris? Jalur ini melatihnya dalam program utama 12 minggu, termasuk table manner dan cara menjelaskan menu.",
     "cardDesc": "Jalur restoran dalam program utama: table setup, table manner, tray service, dan English for guest service.",
+    "cardIncludes": "Offline di Pare: camp, modul & sertifikat fisik termasuk",
     "metaTitle": "Pelatihan F&B Service di Pare | SAIL Academy Pare",
     "metaDescription": "Jalur F&B Service dalam program utama 12 minggu SAIL Academy Pare: table manner, tray service, menu knowledge, dan latihan interview.",
     "metaDuration": "12 minggu",
@@ -245,7 +247,7 @@ const programs = [
       },
       {
         "q": "Berapa biayanya?",
-        "a": "Biaya program Rp9.990.000, dibayar bertahap: deposit Rp1.000.000 setelah lolos konsultasi dan tes speaking, Rp4.500.000 sebelum kelas, dan Rp4.490.000 sebelum OJT. Camp selama program offline di Pare sudah termasuk. Makan peserta individu bisa ditambah bila diminta, dengan biaya dan ketentuan yang dikonfirmasi tertulis; dokumen pelaut, medikal, dan visa belum termasuk. Sertifikat diberikan setelah menyelesaikan program dan penilaian sesuai ketentuan."
+        "a": "Biaya program Rp9.990.000, dibayar bertahap: deposit Rp1.000.000 setelah lolos konsultasi dan tes speaking, Rp4.500.000 sebelum kelas, dan Rp4.490.000 sebelum OJT. Untuk program offline di Pare ini, camp, modul, dan sertifikat fisik sudah termasuk; sertifikat fisik diberikan setelah menyelesaikan program dan penilaian sesuai ketentuan. Makan peserta individu bisa ditambah bila diminta, dengan biaya dan ketentuan yang dikonfirmasi tertulis; dokumen pelaut, medikal, dan visa belum termasuk."
       },
       {
         "q": "Apakah harus sudah mahir bahasa Inggris?",
@@ -280,6 +282,7 @@ const programs = [
     "eyebrow": "Jalur program utama",
     "lead": "Ingin melamar housekeeping, tetapi belum tahu urutan membersihkan kamar standar hotel? Jalur ini melatih making bed, amenities, privasi tamu, dan bahasa Inggris layanan dalam program utama 12 minggu.",
     "cardDesc": "Jalur tata graha dalam program utama: standar kamar, making bed, trolley, dan English for housekeeping.",
+    "cardIncludes": "Offline di Pare: camp, modul & sertifikat fisik termasuk",
     "metaTitle": "Pelatihan Housekeeping di Pare | SAIL Academy Pare",
     "metaDescription": "Jalur Housekeeping dalam program utama 12 minggu SAIL Academy Pare: standar kamar hotel, making bed, amenities, dan latihan interview.",
     "metaDuration": "12 minggu",
@@ -372,7 +375,7 @@ const programs = [
       },
       {
         "q": "Berapa biayanya?",
-        "a": "Biaya program Rp9.990.000, dibayar bertahap: deposit Rp1.000.000 setelah lolos konsultasi dan tes speaking, Rp4.500.000 sebelum kelas, dan Rp4.490.000 sebelum OJT. Camp selama program offline di Pare sudah termasuk. Makan peserta individu bisa ditambah bila diminta, dengan biaya dan ketentuan yang dikonfirmasi tertulis; dokumen pelaut, medikal, dan visa belum termasuk. Sertifikat diberikan setelah menyelesaikan program dan penilaian sesuai ketentuan."
+        "a": "Biaya program Rp9.990.000, dibayar bertahap: deposit Rp1.000.000 setelah lolos konsultasi dan tes speaking, Rp4.500.000 sebelum kelas, dan Rp4.490.000 sebelum OJT. Untuk program offline di Pare ini, camp, modul, dan sertifikat fisik sudah termasuk; sertifikat fisik diberikan setelah menyelesaikan program dan penilaian sesuai ketentuan. Makan peserta individu bisa ditambah bila diminta, dengan biaya dan ketentuan yang dikonfirmasi tertulis; dokumen pelaut, medikal, dan visa belum termasuk."
       },
       {
         "q": "Apakah harus sudah mahir bahasa Inggris?",
@@ -407,6 +410,7 @@ const programs = [
     "eyebrow": "Program pelengkap",
     "lead": "Sudah bekerja melayani tamu, tetapi masih kesulitan saat tamu bertanya dalam bahasa Inggris? Kelas speaking 4 minggu ini untuk pekerja dan calon pekerja hotel, restoran, kafe, dan front office.",
     "cardDesc": "Program pelengkap 4 minggu: menyapa tamu, menjelaskan menu/fasilitas, keluhan, telepon, dan interview kerja.",
+    "cardIncludes": "Offline: camp, modul & sertifikat fisik · Online bila dibuka: modul & e-sertifikat",
     "metaTitle": "Speaking for Hospitality Work di Pare | SAIL Academy Pare",
     "metaDescription": "Kelas speaking hospitality 4 minggu di Pare untuk pekerja hotel, restoran, kafe, dan front office. Biaya Rp1.490.000–1.990.000.",
     "metaDuration": "4 minggu",
@@ -485,7 +489,7 @@ const programs = [
       },
       {
         "q": "Berapa biayanya?",
-        "a": "Rp1.490.000–1.990.000, mengikuti format kelas yang dibuka. Admin akan mengonfirmasi jadwal dan harga final sebelum pendaftaran. Sertifikat diberikan setelah menyelesaikan program dan penilaian sesuai ketentuan."
+        "a": "Rp1.490.000–1.990.000, mengikuti format kelas yang dibuka. Peserta offline di Pare sudah termasuk camp, modul, dan sertifikat fisik setelah menyelesaikan program dan penilaian sesuai ketentuan. Bila kelas dibuka online, yang termasuk modul dan e-sertifikat; sertifikat fisik (hard certificate) bisa diminta dengan ongkos kirim ditanggung peserta, dan camp tidak termasuk. Admin mengonfirmasi jadwal, format kelas, dan harga final sebelum pendaftaran."
       }
     ],
     "related": [
@@ -510,6 +514,7 @@ const programs = [
     "eyebrow": "Program pelengkap",
     "lead": "Sudah punya pengalaman hotel, tetapi pernah gagal Marlins atau interview? Kelas singkat 2–4 minggu ini fokus memperbaiki bagian yang masih kurang, tanpa mengulang materi dasar.",
     "cardDesc": "Program pelengkap 2–4 minggu: simulasi Marlins, jawaban interview, CV, dan mock interview terekam.",
+    "cardIncludes": "Offline: camp, modul & sertifikat fisik · Online bila dibuka: modul & e-sertifikat",
     "metaTitle": "Marlins & Interview Sprint | SAIL Academy Pare",
     "metaDescription": "Kelas Marlins dan interview 2–4 minggu di Pare untuk yang berpengalaman hotel atau pernah gagal seleksi. Biaya Rp999.000–1.490.000.",
     "metaDuration": "2–4 minggu",
@@ -584,7 +589,7 @@ const programs = [
       },
       {
         "q": "Berapa biayanya?",
-        "a": "Rp999.000–1.490.000 untuk 2–4 minggu, mengikuti format dan kebutuhan remedial. Admin mengonfirmasi sebelum pendaftaran. Sertifikat diberikan setelah menyelesaikan program dan penilaian sesuai ketentuan."
+        "a": "Rp999.000–1.490.000 untuk 2–4 minggu, mengikuti format dan kebutuhan remedial. Peserta offline di Pare sudah termasuk camp, modul, dan sertifikat fisik setelah menyelesaikan program dan penilaian sesuai ketentuan. Bila diikuti online, yang termasuk modul dan e-sertifikat; sertifikat fisik (hard certificate) bisa diminta dengan ongkos kirim ditanggung peserta, dan camp tidak termasuk. Admin mengonfirmasi format kelas dan harga final sebelum pendaftaran."
       }
     ],
     "related": [

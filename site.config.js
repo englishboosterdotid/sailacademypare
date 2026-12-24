@@ -90,7 +90,7 @@ module.exports = {
     { icon: "users", title: "Maksimal 12 peserta", text: "Kelas kecil agar setiap peserta dapat giliran praktik dan umpan balik saat mock interview." },
     { icon: "target", title: "Dua jalur yang jelas", text: "Peserta memilih satu jalur sejak awal: F&B Service atau Housekeeping." },
     { icon: "message", title: "Latihan dan penilaian", text: "Praktik departemen, percakapan layanan tanpa membaca teks, simulasi Marlins, dan mock interview." },
-    { icon: "wallet", title: "Biaya dirinci di awal", text: "Biaya program Rp9.990.000, dibayar bertahap, camp termasuk. Makan bisa ditambah bila diminta; dokumen, medikal, dan visa belum termasuk." },
+    { icon: "wallet", title: "Biaya dirinci di awal", text: "Biaya program offline Rp9.990.000, dibayar bertahap, termasuk camp, modul, dan sertifikat fisik. Makan bisa ditambah bila diminta; dokumen, medikal, dan visa belum termasuk." },
   ],
 
   // [OPSIONAL] Nomor izin / NIB lembaga (opsional, ditampilkan di halaman Tentang & footer)

@@ -31,7 +31,7 @@ Cari tahu siapa yang mengajar dan apa pengalaman mereka di industri perhotelan a
 
 ## 4. Minta rincian biaya secara tertulis
 
-Minta rincian tertulis tentang yang sudah termasuk (modul, sertifikat, praktik) dan yang belum (akomodasi, ujian, dokumen). Waspadai biaya yang tiba-tiba bertambah setelah kamu membayar pendaftaran.
+Minta rincian tertulis tentang yang sudah termasuk dan yang belum. Untuk kelas offline, tanyakan apakah camp/asrama, modul, dan sertifikat fisik sudah termasuk. Untuk kelas online, tanyakan apakah yang diberikan e-sertifikat saja atau sertifikat fisik (hard certificate) juga bisa diminta, dan siapa yang menanggung ongkos kirimnya. Waspadai biaya yang tiba-tiba bertambah setelah kamu membayar pendaftaran.
 
 ## 5. Waspadai janji "dijamin kerja"
 
@@ -64,7 +64,7 @@ Kalau bisa, datang ke lokasi. Lihat ruang kelas dan fasilitas praktiknya, lalu t
 1. Apakah lembaga punya NIB dan izin operasional? Boleh lihat salinannya?
 2. Berapa lama durasi pelatihan dan apa saja materi yang dipelajari?
 3. Siapa yang mengajar dan bagaimana pengalaman industri mereka?
-4. Apa saja yang tercakup dalam biaya kursus?
+4. Apa saja yang tercakup dalam biaya kursus? Sertifikatnya fisik atau e-sertifikat, dan siapa yang menanggung ongkos kirimnya bila kelasnya online?
 5. Apakah ada bimbingan interview dan perbaikan CV?
 6. Bagaimana lembaga membantu peserta memahami dokumen pelaut?
 7. Apakah lembaga menyediakan paket akomodasi?
@@ -125,12 +125,12 @@ Laundry kiloan tersedia di banyak titik dengan tarif terjangkau. Untuk pulsa dan
 - **Pilih durasi yang realistis.** Kursus 1–2 bulan dengan fokus jelas sering lebih efektif daripada tinggal lama tanpa target.
 - **Masak atau makan di warung langganan.** Bisa menghemat Rp200–300 ribu per bulan.
 - **Cari teman sekamar.** Biaya kost turun signifikan dibanding kamar sendiri.
-- **Pastikan fasilitas camp.** Untuk SAIL, camp selama program di Pare sudah termasuk. Tanyakan aturan camp dan biaya makan tambahan bila kamu ingin memintanya.
+- **Pastikan fasilitas camp.** Untuk program offline SAIL di Pare, camp, modul, dan sertifikat fisik sudah termasuk. Tanyakan aturan camp dan biaya makan tambahan bila kamu ingin memintanya.
 - **Buat anggaran tertulis** sebelum berangkat dan siapkan dana darurat minimal 20%.
 
 ## Berapa total dana yang perlu disiapkan?
 
-Untuk program utama 12 minggu SAIL, camp selama program di Pare sudah termasuk biaya program Rp9.990.000 yang dibayar bertahap. Siapkan anggaran makan, transport, laundry, dan kebutuhan pribadi. Makan bisa ditambah bila diminta, dengan biaya dan ketentuan yang dikonfirmasi tertulis. Jangan lupa ongkos dari kota asal ke Pare.
+Untuk program utama 12 minggu SAIL yang offline di Pare, camp, modul, dan sertifikat fisik sudah termasuk biaya program Rp9.990.000 yang dibayar bertahap. Siapkan anggaran makan, transport, laundry, dan kebutuhan pribadi. Makan bisa ditambah bila diminta, dengan biaya dan ketentuan yang dikonfirmasi tertulis. Jangan lupa ongkos dari kota asal ke Pare.
 
 Untuk melihat program yang tersedia beserta komponen biayanya, kunjungi halaman [biaya kursus](/biaya/) atau [program pelatihan](/program/).
 ', 'Info Kampung Inggris', 'published', 'Biaya Hidup di Kampung Inggris Pare: Estimasi per Bulan', 'Estimasi biaya hidup di Kampung Inggris Pare: kost, makan, transport, laundry, dan kebutuhan belajar. Plus tips hemat untuk pelajar kursus.', '2026-12-10T08:00:00.000Z', '2026-12-10T08:00:00.000Z', '2026-12-20T08:00:00.000Z');

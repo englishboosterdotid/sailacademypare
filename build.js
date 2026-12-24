@@ -77,7 +77,7 @@ const homeFaq = [
   },
   {
     q: "Program apa saja yang tersedia?",
-    a: "Program utamanya 12 minggu dengan jalur F&B Service atau Housekeeping, maksimal 12 peserta. Pelengkapnya Speaking for Hospitality Work 4 minggu, Marlins & Interview Sprint 2–4 minggu, dan paket kegiatan untuk sekolah. Semua program mendapat sertifikat setelah peserta menyelesaikan program dan penilaian sesuai ketentuan.",
+    a: "Program utamanya 12 minggu dengan jalur F&B Service atau Housekeeping, maksimal 12 peserta. Pelengkapnya Speaking for Hospitality Work 4 minggu, Marlins & Interview Sprint 2–4 minggu, dan paket kegiatan untuk sekolah. Program offline di Pare sudah termasuk camp, modul, dan sertifikat fisik setelah peserta menyelesaikan program dan penilaian sesuai ketentuan. Bila kelas pelengkap dibuka online, yang termasuk modul dan e-sertifikat; sertifikat fisik (hard certificate) bisa diminta dengan ongkos kirim ditanggung peserta, tanpa camp.",
   },
   {
     q: "Apakah lulusan dijamin langsung bekerja?",
@@ -85,7 +85,7 @@ const homeFaq = [
   },
   {
     q: "Berapa biaya kursusnya?",
-    a: "Program utama 12 minggu biaya program Rp9.990.000, dibayar bertahap: deposit Rp1.000.000 setelah lolos konsultasi dan tes speaking, Rp4.500.000 sebelum kelas, Rp4.490.000 sebelum OJT. Camp selama program offline di Pare sudah termasuk. Makan peserta individu bisa ditambah bila diminta, dengan biaya dan ketentuan yang dikonfirmasi tertulis; dokumen pelaut, medikal, dan visa belum termasuk.",
+    a: "Program utama 12 minggu biaya program Rp9.990.000, dibayar bertahap: deposit Rp1.000.000 setelah lolos konsultasi dan tes speaking, Rp4.500.000 sebelum kelas, Rp4.490.000 sebelum OJT. Program offline di Pare ini sudah termasuk camp, modul, dan sertifikat fisik setelah menyelesaikan program dan penilaian sesuai ketentuan. Makan peserta individu bisa ditambah bila diminta, dengan biaya dan ketentuan yang dikonfirmasi tertulis; dokumen pelaut, medikal, dan visa belum termasuk.",
   },
   {
     q: "Apakah harus sudah bisa bahasa Inggris?",
@@ -122,7 +122,7 @@ function homePage() {
     { label: "Program utama", title: "12 minggu, maks. 12 peserta", desc: "Jalur F&B Service atau Housekeeping di Kampung Inggris Pare." },
     { label: "Penilaian akhir", title: "Praktik, Marlins, mock interview", desc: "Lulus penilaian akhir dulu, baru lanjut OJT hotel sesuai kesepakatan tertulis." },
     { label: "Untuk sekolah", title: "Hotel Experience Day", desc: "Table manner, hotel tour, dan English for guest service untuk rombongan siswa." },
-    { label: "Lokasi", title: "Pare, Kabupaten Kediri", desc: "Di kawasan kursus bahasa Inggris Pare, Kediri. Camp peserta sudah termasuk." },
+    { label: "Lokasi", title: "Pare, Kabupaten Kediri", desc: "Di kawasan kursus bahasa Inggris Pare, Kediri. Program offline termasuk camp, modul, dan sertifikat fisik." },
   ];
 
   const body = `<section class="hero">
@@ -138,7 +138,7 @@ function homePage() {
       <ul class="hero-points">
         <li>${icon("checkCircle")} 12 minggu, maks. 12 peserta</li>
         <li>${icon("checkCircle")} Praktik departemen + mock interview</li>
-        <li>${icon("checkCircle")} Biaya program Rp9.990.000 bertahap, camp termasuk</li>
+        <li>${icon("checkCircle")} Biaya program Rp9.990.000 bertahap — camp, modul &amp; sertifikat fisik termasuk</li>
         <li>${icon("checkCircle")} Cek kelayakan dan konsultasi awal tanpa pembayaran</li>
       </ul>
     </div>
@@ -230,7 +230,7 @@ ${(site.testimonials || []).length ? `<section class="section section-sand" id="
       <p class="lead" style="color:var(--muted)">Siswa belajar langsung di hotel: table manner, hotel tour, service etiquette, dan English for guest service. Minimal 30 siswa, mulai Rp279.000 per siswa, belum termasuk transport dari sekolah. Sekolah menerima dokumentasi dan laporan singkat setelah kegiatan.</p>
       <ul class="check-list dark">
         <li>${icon("checkCircle")} Cocok untuk SMK Perhotelan, Kuliner, Usaha Layanan Wisata, dan SMA</li>
-        <li>${icon("checkCircle")} Sertifikat setelah menyelesaikan kegiatan dan penilaian sesuai ketentuan, dokumentasi, dan laporan singkat untuk sekolah</li>
+        <li>${icon("checkCircle")} Sertifikat fisik sesuai proposal setelah menyelesaikan kegiatan dan penilaian sesuai ketentuan, plus dokumentasi dan laporan singkat untuk sekolah</li>
         <li>${icon("checkCircle")} Guru pendamping gratis 1 per 20 siswa</li>
       </ul>
       <div class="hero-actions" style="margin-top:1.2rem">
@@ -290,7 +290,7 @@ function programIndexPage() {
     crumbs,
     eyebrow: "Program pelatihan",
     h1: "Program SAIL Academy Pare",
-    lead: "Belum punya pengalaman departemen? Mulai dari program utama 12 minggu jalur F&B Service atau Housekeeping. Sudah bekerja di hotel atau restoran? Pilih Speaking for Hospitality Work 4 minggu atau Marlins & Interview Sprint 2–4 minggu.",
+    lead: "Belum punya pengalaman departemen? Mulai dari program utama 12 minggu jalur F&B Service atau Housekeeping. Sudah bekerja di hotel atau restoran? Pilih Speaking for Hospitality Work 4 minggu atau Marlins & Interview Sprint 2–4 minggu. Harga program offline di Pare sudah termasuk camp, modul, dan sertifikat fisik; bila kelas pelengkap dibuka online, termasuk modul dan e-sertifikat.",
   })}
 <section class="section">
   <div class="container">
@@ -332,7 +332,7 @@ function programPage(p) {
   ];
 
   const priceList = programPrice(p.slug);
-  const factItems = p.facts;
+  const factItems = p.cardIncludes ? [...p.facts, { icon: "file", label: "Sudah termasuk", value: p.cardIncludes }] : p.facts;
   const facts = factItems
     .map((f) => `<li>${icon(f.icon)}<div><strong>${chrome.esc(f.label)}</strong>${chrome.esc(f.value)}</div></li>`)
     .join("\n        ");
@@ -405,7 +405,7 @@ function programPage(p) {
     <div class="inline-cta" style="margin:0">
       <div>
         <p class="inline-cta-title">Biaya ${chrome.esc(p.title)}</p>
-        <p>${p.slug === "kapal-pesiar" || p.slug === "food-beverage" || p.slug === "housekeeping" ? "Biaya program <strong>Rp9.990.000</strong> untuk 12 minggu, dibayar bertahap. Camp selama program offline di Pare sudah termasuk. Makan peserta individu bisa ditambah bila diminta, dengan biaya dan ketentuan yang dikonfirmasi tertulis; dokumen pelaut, medikal, dan visa belum termasuk. Tidak ada biaya penempatan." : "Lihat rincian biaya dan jadwal kelas pelengkap di halaman Biaya."}</p>
+        <p>${p.slug === "kapal-pesiar" || p.slug === "food-beverage" || p.slug === "housekeeping" ? "Biaya program <strong>Rp9.990.000</strong> untuk 12 minggu, dibayar bertahap. Program offline di Pare ini sudah termasuk camp, modul, dan sertifikat fisik setelah menyelesaikan program dan penilaian sesuai ketentuan. Makan peserta individu bisa ditambah bila diminta, dengan biaya dan ketentuan yang dikonfirmasi tertulis; dokumen pelaut, medikal, dan visa belum termasuk. Tidak ada biaya penempatan." : "Harga mengikuti format kelas yang dibuka. Peserta offline di Pare sudah termasuk camp, modul, dan sertifikat fisik setelah menyelesaikan program dan penilaian sesuai ketentuan. Bila diikuti online, yang termasuk modul dan e-sertifikat; sertifikat fisik (hard certificate) bisa diminta dengan ongkos kirim ditanggung peserta, tanpa camp. Rincian biaya ada di halaman Biaya."}</p>
       </div>
       <div class="inline-cta-actions">
         <a class="btn btn-primary" href="/biaya/">Lihat Semua Paket</a>
@@ -465,11 +465,15 @@ const biayaFaq = [
   },
   {
     q: "Apa saja yang belum termasuk?",
-    a: "Camp selama program offline di Pare sudah termasuk. Makan peserta individu bisa ditambah bila diminta, dengan biaya dan ketentuan yang dikonfirmasi tertulis. Dokumen pelaut, medikal, visa, dan kebutuhan pribadi selama OJT belum termasuk. Semuanya dijelaskan sebelum pendaftaran supaya kamu bisa menghitung total biayanya dari awal.",
+    a: "Untuk program offline di Pare, camp, modul, dan sertifikat fisik sudah termasuk. Makan peserta individu bisa ditambah bila diminta, dengan biaya dan ketentuan yang dikonfirmasi tertulis. Dokumen pelaut, medikal, visa, dan kebutuhan pribadi selama OJT belum termasuk. Bila kelas diikuti online, ongkos kirim sertifikat fisik (hard certificate) yang diminta peserta juga belum termasuk. Semuanya dijelaskan sebelum pendaftaran supaya kamu bisa menghitung total biayanya dari awal.",
   },
   {
     q: "Apakah camp dan makan termasuk?",
-    a: "Camp sudah termasuk untuk program utama dan pelengkap offline di Pare. Makan peserta individu bisa ditambah bila diminta, dengan biaya dan ketentuan yang dikonfirmasi tertulis. Untuk paket sekolah, camp rombongan yang kegiatannya di Pare sudah termasuk; makan mengikuti paket rombongan atau ditambah bila diminta, sesuai proposal.",
+    a: "Camp, modul, dan sertifikat fisik sudah termasuk untuk program utama dan pelengkap offline di Pare. Makan peserta individu bisa ditambah bila diminta, dengan biaya dan ketentuan yang dikonfirmasi tertulis. Peserta online tidak mendapat camp. Untuk paket sekolah, camp rombongan yang kegiatannya di Pare sudah termasuk; makan mengikuti paket rombongan atau ditambah bila diminta, sesuai proposal.",
+  },
+  {
+    q: "Sertifikatnya fisik atau e-sertifikat?",
+    a: "Tergantung format kelasnya. Peserta program offline di Pare mendapat sertifikat fisik yang sudah termasuk biaya program, setelah menyelesaikan program dan penilaian sesuai ketentuan. Bila kelas dibuka online, peserta mendapat e-sertifikat dan modul; sertifikat fisik (hard certificate) bisa diminta dengan ongkos kirim ditanggung peserta. Untuk paket sekolah/rombongan offline, sertifikat fisik sudah termasuk sesuai proposal.",
   },
   {
     q: "Apakah ada biaya penempatan?",
@@ -481,7 +485,7 @@ const biayaFaq = [
   },
   {
     q: "Berapa biaya program pelengkap?",
-    a: "Speaking for Hospitality Work 4 minggu Rp1.490.000–1.990.000. Marlins & Interview Sprint 2–4 minggu Rp999.000–1.490.000. Harga final mengikuti format kelas yang dibuka. Semua program mendapat sertifikat setelah peserta menyelesaikan program dan penilaian sesuai ketentuan.",
+    a: "Speaking for Hospitality Work 4 minggu Rp1.490.000–1.990.000. Marlins & Interview Sprint 2–4 minggu Rp999.000–1.490.000. Harga final mengikuti format kelas yang dibuka. Peserta offline di Pare sudah termasuk camp, modul, dan sertifikat fisik; peserta online termasuk modul dan e-sertifikat, sedangkan hard certificate bisa diminta dengan ongkos kirim ditanggung peserta.",
   },
 ];
 
@@ -494,7 +498,7 @@ function biayaPage() {
     crumbs,
     eyebrow: "Biaya program",
     h1: "Biaya Program SAIL Academy Pare",
-    lead: "Program utama 12 minggu biayanya Rp9.990.000, bisa dibayar tiga tahap, dan camp di Pare sudah termasuk. Biaya yang belum termasuk juga dirinci di halaman ini, jadi kamu bisa menghitung totalnya sebelum mendaftar.",
+    lead: "Program utama 12 minggu biayanya Rp9.990.000, bisa dibayar tiga tahap, dan untuk kelas offline di Pare camp, modul, serta sertifikat fisik sudah termasuk. Biaya yang belum termasuk juga dirinci di halaman ini, jadi kamu bisa menghitung totalnya sebelum mendaftar.",
   })}
 <section class="section section-white">
   <div class="container narrow">
@@ -528,13 +532,13 @@ function biayaPage() {
           ${pricing.supporting.map((x) => `<tr><th scope="row"><a href="/program/${x.slug}/">${chrome.esc(x.name)}</a></th><td>${chrome.esc(x.duration)}</td><td>${chrome.esc(x.priceLabel)}</td></tr>`).join("\n          ")}
         </tbody>
       </table></div>
-      <p>Semua program pelengkap mendapat sertifikat setelah peserta menyelesaikan program dan penilaian sesuai ketentuan.</p>
+      <p>Harga final mengikuti format kelas yang dibuka. Peserta offline di Pare sudah termasuk camp, modul, dan sertifikat fisik setelah menyelesaikan program dan penilaian sesuai ketentuan. Bila kelas dibuka online, biayanya termasuk modul dan e-sertifikat; sertifikat fisik (hard certificate) bisa diminta dengan ongkos kirim ditanggung peserta, dan camp tidak termasuk.</p>
 
       <h2>Paket untuk sekolah</h2>
-      <p>Harga paket sekolah berikut adalah harga mulai: Hotel Experience Day mulai Rp279.000 per siswa (minimal 30 siswa), One Day Edu-Trip mulai Rp349.000 per siswa, Hospitality Edu-Trip 2D1N mulai Rp749.000 per siswa, Hospitality English Camp mulai Rp1.250.000 per siswa, dan Career Day di Sekolah mulai Rp3.000.000 per rombongan. Camp untuk paket rombongan yang kegiatannya di Pare sudah termasuk; makan mengikuti paket rombongan atau ditambah bila diminta. Harga final dipengaruhi durasi, hotel, kebutuhan makan, transport, dan jumlah peserta, lalu ditulis dalam proposal. Semua paket sekolah mendapat sertifikat setelah peserta menyelesaikan kegiatan dan penilaian sesuai ketentuan. Lihat <a href="/paket-sekolah/">paket rombongan sekolah</a> untuk rincian edu-trip, camp, dan Career Day.</p>
+      <p>Harga paket sekolah berikut adalah harga mulai: Hotel Experience Day mulai Rp279.000 per siswa (minimal 30 siswa), One Day Edu-Trip mulai Rp349.000 per siswa, Hospitality Edu-Trip 2D1N mulai Rp749.000 per siswa, Hospitality English Camp mulai Rp1.250.000 per siswa, dan Career Day di Sekolah mulai Rp3.000.000 per rombongan. Camp untuk paket rombongan yang kegiatannya di Pare sudah termasuk; makan mengikuti paket rombongan atau ditambah bila diminta. Harga final dipengaruhi durasi, hotel, kebutuhan makan, transport, dan jumlah peserta, lalu ditulis dalam proposal. Paket sekolah/rombongan offline sudah termasuk sertifikat fisik sesuai proposal setelah peserta menyelesaikan kegiatan dan penilaian sesuai ketentuan; makan mengikuti paket atau ditambah bila diminta. Lihat <a href="/paket-sekolah/">paket rombongan sekolah</a> untuk rincian edu-trip, camp, dan Career Day.</p>
 
       <h2>Perkiraan biaya hidup di Pare</h2>
-      <p>Camp selama program di Pare sudah termasuk. Selain biaya program, siapkan anggaran makan (kecuali makan tambahan yang kamu minta dan dikonfirmasi tertulis), transport, laundry, dan pulsa selama 12 minggu. Rinciannya ada di <a href="/blog/biaya-hidup-di-kampung-inggris-pare/">artikel biaya hidup di Kampung Inggris Pare</a>.</p>
+      <p>Camp selama program offline di Pare sudah termasuk, begitu juga modul dan sertifikat fisiknya. Selain biaya program, siapkan anggaran makan (kecuali makan tambahan yang kamu minta dan dikonfirmasi tertulis), transport, laundry, dan pulsa selama 12 minggu. Rinciannya ada di <a href="/blog/biaya-hidup-di-kampung-inggris-pare/">artikel biaya hidup di Kampung Inggris Pare</a>.</p>
     </div>
     <div class="inline-cta" style="margin-top:2rem">
       <div>
@@ -554,7 +558,7 @@ ${chrome.ctaBand({ waMsg: "Halo SAIL Academy Pare, saya ingin tanya biaya progra
   return chrome.layout({
     title: "Biaya Program 12 Minggu | SAIL Academy Pare",
     description:
-      "Biaya SAIL Academy Pare: program 12 minggu, maks. 12 peserta, Rp9.990.000 dibayar bertahap, camp termasuk. Dokumen dan visa belum termasuk.",
+      "Biaya SAIL Academy Pare: program offline 12 minggu, maks. 12 peserta, Rp9.990.000 bertahap, termasuk camp, modul, dan sertifikat fisik.",
     path: "/biaya/",
     active: "biaya",
     jsonLd: [schema.organization(), schema.breadcrumb(crumbs), schema.faqPage(biayaFaq)],
@@ -602,7 +606,7 @@ function tentangPage() {
           <li>${icon("mapPin")}<span>${chrome.esc(site.contact.address.street)}, ${chrome.esc(site.contact.address.city)}, ${chrome.esc(site.contact.address.region)}</span></li>
           ${site.contact.hours ? `<li>${icon("clock")}<span>${chrome.esc(site.contact.hours)}</span></li>` : ""}
           <li>${icon("users")}<span>Program utama maks. 12 peserta</span></li>
-          <li>${icon("file")}<span>Sertifikat setelah menyelesaikan program dan penilaian sesuai ketentuan</span></li>
+          <li>${icon("file")}<span>Offline: camp, modul &amp; sertifikat fisik termasuk · Online bila dibuka: modul &amp; e-sertifikat</span></li>
         </ul>
       </div>
       <div class="info-card">
@@ -766,7 +770,7 @@ function pendaftaranPage() {
       </div>
       <div class="info-card">
         <h3>Biaya program</h3>
-        <p>Lihat rincian biayanya dulu sebelum konsultasi, termasuk yang sudah dan belum termasuk.</p>
+        <p>Lihat rincian biayanya dulu sebelum konsultasi, termasuk yang sudah dan belum termasuk. Program offline di Pare termasuk camp, modul, dan sertifikat fisik. Bila kelas dibuka online, termasuk modul dan e-sertifikat; hard certificate bisa diminta dengan ongkos kirim ditanggung peserta.</p>
         <p style="margin-bottom:0"><a href="/biaya/">Lihat rincian biaya →</a><br><a href="/program/">Lihat semua program →</a></p>
       </div>
     </aside>
@@ -800,7 +804,7 @@ const schoolPackages = [
     unit: "per siswa",
     featured: true,
     description: "Table manner menu bertahap, hotel tour, service etiquette, grooming, dan English for guest service dalam satu hari.",
-    includes: ["Table manner dengan menu bertahap", "Hotel tour sesuai izin dan area yang tersedia", "Service etiquette dan grooming", "English for guest service", "Sertifikat setelah menyelesaikan kegiatan dan penilaian sesuai ketentuan, dokumentasi, dan laporan singkat", "Guru pendamping gratis 1 per 20 siswa"],
+    includes: ["Table manner dengan menu bertahap", "Hotel tour sesuai izin dan area yang tersedia", "Service etiquette dan grooming", "English for guest service", "Sertifikat fisik sesuai proposal setelah menyelesaikan kegiatan dan penilaian sesuai ketentuan, dokumentasi, dan laporan singkat", "Guru pendamping gratis 1 per 20 siswa"],
     note: "Belum termasuk transport dari sekolah.",
   },
   {
@@ -814,7 +818,7 @@ const schoolPackages = [
     priceLabel: "Mulai Rp349.000",
     unit: "per siswa",
     description: "Hotel Experience Day ditambah Kampung Inggris, trial speaking, dan rekreasi ringan di Kediri bila waktu cukup.",
-    includes: ["Seluruh isi Hotel Experience Day", "Tur Kampung Inggris Pare", "Trial speaking class", "Simpang Lima Gumul untuk foto/rekreasi ringan bila waktu", "Sertifikat setelah menyelesaikan kegiatan dan penilaian sesuai ketentuan, dokumentasi, dan laporan singkat"],
+    includes: ["Seluruh isi Hotel Experience Day", "Tur Kampung Inggris Pare", "Trial speaking class", "Simpang Lima Gumul untuk foto/rekreasi ringan bila waktu", "Sertifikat fisik sesuai proposal setelah menyelesaikan kegiatan dan penilaian sesuai ketentuan, dokumentasi, dan laporan singkat"],
     note: "Belum termasuk bus dari kota asal.",
   },
   {
@@ -828,7 +832,7 @@ const schoolPackages = [
     priceLabel: "Mulai Rp749.000",
     unit: "per siswa",
     description: "Dua hari untuk sekolah luar Kediri: Kampung Inggris, pengalaman hotel, praktik dasar, dan rekreasi Kediri.",
-    includes: ["Kampung Inggris dan speaking challenge", "Hotel experience dan table manner", "Praktik dasar F&B/Housekeeping atau career session", "Rekreasi Kediri sesuai rundown", "Sertifikat setelah menyelesaikan kegiatan dan penilaian sesuai ketentuan, dokumentasi, dan laporan singkat"],
+    includes: ["Kampung Inggris dan speaking challenge", "Hotel experience dan table manner", "Praktik dasar F&B/Housekeeping atau career session", "Rekreasi Kediri sesuai rundown", "Sertifikat fisik sesuai proposal setelah menyelesaikan kegiatan dan penilaian sesuai ketentuan, dokumentasi, dan laporan singkat"],
     note: "Camp rombongan sudah termasuk. Makan mengikuti paket rombongan atau ditambah bila diminta, dan dirinci dalam proposal. Belum termasuk bus kota asal; harga final tergantung kebutuhan makan, tiket, dan transport lokal.",
   },
   {
@@ -842,7 +846,7 @@ const schoolPackages = [
     priceLabel: "Mulai Rp1.250.000",
     unit: "per siswa",
     description: "Camp lima hari untuk speaking hospitality, praktik departemen, grooming, interview dasar, dan final role-play.",
-    includes: ["Speaking hospitality setiap hari", "Praktik dasar F&B Service dan Housekeeping", "Grooming dan interview dasar", "Table manner dan hotel tour", "Final role-play", "Sertifikat setelah menyelesaikan kegiatan dan penilaian sesuai ketentuan", "Camp rombongan sudah termasuk", "Makan mengikuti paket rombongan atau ditambah bila diminta, dengan biaya dan ketentuan dalam proposal final", "Modul, dokumentasi, dan laporan"],
+    includes: ["Speaking hospitality setiap hari", "Praktik dasar F&B Service dan Housekeeping", "Grooming dan interview dasar", "Table manner dan hotel tour", "Final role-play", "Sertifikat fisik sesuai proposal setelah menyelesaikan kegiatan dan penilaian sesuai ketentuan", "Camp rombongan sudah termasuk", "Makan mengikuti paket rombongan atau ditambah bila diminta, dengan biaya dan ketentuan dalam proposal final", "Modul, dokumentasi, dan laporan"],
     note: "Belum termasuk transport dari sekolah.",
   },
   {
@@ -856,19 +860,19 @@ const schoolPackages = [
     priceLabel: "Mulai Rp3.000.000",
     unit: "per rombongan",
     description: "Tim datang ke sekolah untuk mengenalkan karier hotel dan kapal pesiar, English interview dasar, dan simulasi layanan tamu.",
-    includes: ["Pengenalan karier hotel dan kapal pesiar", "English interview dasar", "Simulasi menyapa dan melayani tamu", "Table setting sederhana", "Sesi tanya jawab untuk siswa dan guru", "Sertifikat setelah menyelesaikan kegiatan dan penilaian sesuai ketentuan"],
+    includes: ["Pengenalan karier hotel dan kapal pesiar", "English interview dasar", "Simulasi menyapa dan melayani tamu", "Table setting sederhana", "Sesi tanya jawab untuk siswa dan guru", "Sertifikat fisik sesuai proposal setelah menyelesaikan kegiatan dan penilaian sesuai ketentuan"],
     note: "Belum termasuk transport tim ke sekolah.",
   },
 ];
 
 const schoolFaq = [
-  { q: "Apakah peserta mendapat sertifikat?", a: "Ya. Semua paket sekolah SAIL mendapat sertifikat setelah peserta menyelesaikan kegiatan dan penilaian sesuai ketentuan." },
+  { q: "Apakah peserta mendapat sertifikat?", a: "Ya. Paket sekolah/rombongan offline SAIL sudah termasuk sertifikat fisik sesuai proposal, diberikan setelah peserta menyelesaikan kegiatan dan penilaian sesuai ketentuan. Makan mengikuti paket rombongan atau ditambah bila diminta, dan dirinci dalam proposal." },
   { q: "Sekolah apa saja yang cocok mengikuti paket ini?", a: "Terutama SMK Perhotelan, Kuliner/Tata Boga, dan Usaha Layanan Wisata. SMA juga bisa, terutama untuk Hotel Experience Day, edu-trip, dan Career Day." },
   { q: "Apakah harga sudah termasuk bus dari sekolah?", a: "Belum, kecuali tertulis dalam proposal final. Sekolah bisa memakai transport sendiri. Bila perlu bantuan mencarikan transport, sampaikan saat meminta proposal." },
   { q: "Apakah guru pendamping membayar?", a: "Untuk Hotel Experience Day, guru pendamping gratis dengan rasio 1 per 20 siswa. Rasio paket lain mengikuti proposal final." },
   { q: "Bagaimana dengan alergi makanan dan kondisi kesehatan siswa?", a: "Sekolah mengirim daftar alergi dan kondisi kesehatan penting sebelum kegiatan. Menu dan aktivitas disesuaikan dengan daftar tersebut dan dikonfirmasi dalam proposal." },
   { q: "Apakah siswa boleh difoto dan divideo?", a: "Dokumentasi dilakukan mengikuti izin sekolah dan orang tua/wali. Sekolah menyampaikan batasan foto/video sebelum kegiatan dimulai." },
-  { q: "Kapan harga final disepakati?", a: "Setelah durasi, jumlah siswa, tanggal, rundown, hotel yang dipilih, kebutuhan makan, transport, dan tiket jelas. Camp rombongan yang kegiatannya di Pare sudah termasuk. Harga di halaman ini adalah harga mulai; harga dan fasilitas final ditulis dalam proposal." },
+  { q: "Kapan harga final disepakati?", a: "Setelah durasi, jumlah siswa, tanggal, rundown, hotel yang dipilih, kebutuhan makan, transport, dan tiket jelas. Camp rombongan yang kegiatannya di Pare dan sertifikat fisik peserta sudah termasuk sesuai proposal; makan mengikuti paket atau ditambah bila diminta. Harga di halaman ini adalah harga mulai; harga dan fasilitas final ditulis dalam proposal." },
   { q: "Apakah sekolah harus langsung setuju setelah meminta proposal?", a: "Tidak. Proposal merinci rundown, fasilitas, dan harga final. Sekolah bisa memeriksanya dulu dan berdiskusi dengan guru atau orang tua sebelum memutuskan." },
 ];
 
@@ -904,9 +908,9 @@ function paketSekolahPage() {
 
 <section class="section">
   <div class="container">
-    ${chrome.sectionHead({ eyebrow: "Pilihan paket", title: "Lima format kegiatan", lead: "Harga di bawah ini adalah harga mulai per siswa, bukan harga final. Harga final dipengaruhi durasi, hotel yang dipilih, kebutuhan makan, transport, dan jumlah peserta, lalu kami tulis dalam proposal sebelum sekolah memutuskan. Camp rombongan yang kegiatannya di Pare sudah termasuk.", align: "center" })}
+    ${chrome.sectionHead({ eyebrow: "Pilihan paket", title: "Lima format kegiatan", lead: "Harga di bawah ini adalah harga mulai per siswa, bukan harga final. Harga final dipengaruhi durasi, hotel yang dipilih, kebutuhan makan, transport, dan jumlah peserta, lalu kami tulis dalam proposal sebelum sekolah memutuskan. Camp rombongan yang kegiatannya di Pare dan sertifikat fisik peserta sudah termasuk sesuai proposal; makan mengikuti paket atau ditambah bila diminta.", align: "center" })}
     <div class="school-packages">${cards}</div>
-    <p class="disclaimer-small">Harga final dipengaruhi durasi, ketersediaan dan kelas hotel, kebutuhan makan, transport, tiket, dokumentasi, dan jumlah peserta. Camp rombongan yang kegiatannya di Pare sudah termasuk; makan mengikuti paket rombongan atau ditambah bila diminta, dan dirinci dalam proposal. Transport dan tiket hanya termasuk bila tertulis dalam proposal.</p>
+    <p class="disclaimer-small">Harga final dipengaruhi durasi, ketersediaan dan kelas hotel, kebutuhan makan, transport, tiket, dokumentasi, dan jumlah peserta. Camp rombongan yang kegiatannya di Pare dan sertifikat fisik peserta sudah termasuk sesuai proposal; makan mengikuti paket rombongan atau ditambah bila diminta, dan dirinci dalam proposal. Transport dan tiket hanya termasuk bila tertulis dalam proposal.</p>
   </div>
 </section>
 
@@ -930,7 +934,7 @@ function paketSekolahPage() {
           <tr><th>10.00–10.45</th><td>Service etiquette, grooming, dan English for guest service</td></tr>
           <tr><th>10.45–12.15</th><td>Table manner dengan menu bertahap</td></tr>
           <tr><th>12.15–12.45</th><td>Refleksi dan kuis singkat</td></tr>
-          <tr><th>12.45–13.00</th><td>Foto bersama dan sertifikat</td></tr>
+          <tr><th>12.45–13.00</th><td>Foto bersama dan penyerahan sertifikat fisik</td></tr>
         </tbody>
       </table>
       <div class="info-card" style="margin-top:1rem">
@@ -1195,6 +1199,7 @@ function buildLlms() {
 
 Lokasi: Kampung Inggris, Pare, Kediri, Jawa Timur, Indonesia.
 Kontak: WhatsApp ${site.contact.whatsappDisplay}${site.contact.email ? " · " + site.contact.email : ""}
+Ketentuan sertifikat: program offline di Pare termasuk camp, modul, dan sertifikat fisik sesuai program setelah peserta menyelesaikan program dan penilaian sesuai ketentuan. Bila kelas dibuka online, termasuk modul dan e-sertifikat; sertifikat fisik (hard certificate) bisa diminta dengan ongkos kirim ditanggung peserta, tanpa camp. Paket sekolah/rombongan offline termasuk sertifikat fisik sesuai proposal; makan mengikuti paket atau ditambah bila diminta.
 
 ## Halaman utama
 - [Beranda](${chrome.absoluteUrl("/")}): ringkasan program kursus kapal pesiar dan perhotelan di Kampung Inggris Pare.

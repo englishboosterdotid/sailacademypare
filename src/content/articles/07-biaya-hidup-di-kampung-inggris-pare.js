@@ -18,7 +18,7 @@ module.exports = {
     },
     {
       q: "Apakah biaya hidup sudah termasuk biaya kursus?",
-      a: "Untuk SAIL Academy Pare, camp selama program di Pare sudah termasuk biaya program. Makan peserta individu belum termasuk, tetapi bisa ditambah bila diminta dengan biaya dan ketentuan yang dikonfirmasi tertulis. Transport dan laundry disiapkan sendiri.",
+      a: "Untuk program offline SAIL Academy Pare di Pare, camp, modul, dan sertifikat fisik sudah termasuk biaya program. Makan peserta individu belum termasuk, tetapi bisa ditambah bila diminta dengan biaya dan ketentuan yang dikonfirmasi tertulis. Transport dan laundry disiapkan sendiri. Bila kelas dibuka online, yang termasuk modul dan e-sertifikat, tanpa camp.",
     },
     {
       q: "Berapa total uang yang perlu disiapkan untuk kursus 1 bulan di Pare?",
@@ -72,12 +72,12 @@ Laundry kiloan tersedia di banyak titik dengan tarif terjangkau. Untuk pulsa dan
 - **Pilih durasi yang realistis.** Kursus 1–2 bulan dengan fokus jelas sering lebih efektif daripada tinggal lama tanpa target.
 - **Masak atau makan di warung langganan.** Bisa menghemat Rp200–300 ribu per bulan.
 - **Cari teman sekamar.** Biaya kost turun signifikan dibanding kamar sendiri.
-- **Pastikan fasilitas camp.** Untuk SAIL, camp selama program di Pare sudah termasuk. Tanyakan aturan camp dan biaya makan tambahan bila kamu ingin memintanya.
+- **Pastikan fasilitas camp.** Untuk program offline SAIL di Pare, camp, modul, dan sertifikat fisik sudah termasuk. Tanyakan aturan camp dan biaya makan tambahan bila kamu ingin memintanya.
 - **Buat anggaran tertulis** sebelum berangkat dan siapkan dana darurat minimal 20%.
 
 ## Berapa total dana yang perlu disiapkan?
 
-Untuk program utama 12 minggu SAIL, camp selama program di Pare sudah termasuk biaya program Rp9.990.000 yang dibayar bertahap. Siapkan anggaran makan, transport, laundry, dan kebutuhan pribadi. Makan bisa ditambah bila diminta, dengan biaya dan ketentuan yang dikonfirmasi tertulis. Jangan lupa ongkos dari kota asal ke Pare.
+Untuk program utama 12 minggu SAIL yang offline di Pare, camp, modul, dan sertifikat fisik sudah termasuk biaya program Rp9.990.000 yang dibayar bertahap. Siapkan anggaran makan, transport, laundry, dan kebutuhan pribadi. Makan bisa ditambah bila diminta, dengan biaya dan ketentuan yang dikonfirmasi tertulis. Jangan lupa ongkos dari kota asal ke Pare.
 
 Untuk melihat program yang tersedia beserta komponen biayanya, kunjungi halaman [biaya kursus](/biaya/) atau [program pelatihan](/program/).
 `,
