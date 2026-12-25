@@ -456,8 +456,8 @@
       ["tiktok", "TikTok", "https://www.tiktok.com/@username"],
       ["facebook", "Facebook", "https://www.facebook.com/nama-halaman"],
       ["youtube", "YouTube", "https://www.youtube.com/@channel"],
-      ["linkedin", "LinkedIn", "https://www.linkedin.com/company/nama"],
-      ["pinterest", "Pinterest", "https://www.pinterest.com/username"],
+      ["threads", "Threads", "https://www.threads.com/@username"],
+      ["pinterest", "Pinterest", "https://id.pinterest.com/username/"],
     ];
     var keyPlaceholder = s.imagekit_private_key_set
       ? esc(s.imagekit_private_key_masked) + " (tersimpan" + (s.imagekit_private_key_source === "env" ? " di secret" : "") + ")"
@@ -476,7 +476,7 @@
       "</form>" +
       '<form class="card card-pad mt-16" data-action="settings-social">' +
       '<h2 style="margin-bottom:4px">Media sosial</h2>' +
-      '<p class="small muted" style="margin-bottom:14px">URL akun yang diisi tampil sebagai ikon di footer dan halaman Kontak, serta masuk ke structured data <code>sameAs</code>. Kosongkan yang belum ada.</p>' +
+      '<p class="small muted" style="margin-bottom:14px">URL akun yang diisi tampil sebagai ikon di footer kolom Kontak, serta masuk ke structured data <code>sameAs</code>. Kosongkan yang belum ada.</p>' +
       '<div class="grid-2">' +
       fields.map(function (f) {
         return '<div class="field"><label for="s-soc-' + f[0] + '">' + f[1] + '</label><input class="input" id="s-soc-' + f[0] + '" name="' + f[0] + '" type="url" value="' + esc(social[f[0]] || "") + '" maxlength="300" placeholder="' + f[2] + '"></div>';
@@ -532,7 +532,7 @@
       if (key) body.imagekit_private_key = key;
     } else {
       body = { social: {} };
-      ["instagram", "tiktok", "facebook", "youtube", "linkedin", "pinterest"].forEach(function (k) {
+      ["instagram", "tiktok", "facebook", "youtube", "threads", "pinterest"].forEach(function (k) {
         body.social[k] = form.elements[k].value.trim();
       });
     }

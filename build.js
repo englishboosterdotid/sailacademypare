@@ -674,7 +674,6 @@ function kontakPage() {
     { name: "Kontak" },
   ];
   const mapSrc = `https://www.google.com/maps?q=${encodeURIComponent(site.contact.mapsQuery)}&output=embed`;
-  const socialRow = chrome.socialLinks("social-link");
   const body = `${pageHero({
     crumbs,
     eyebrow: "Kontak & lokasi",
@@ -689,20 +688,16 @@ function kontakPage() {
       <ul class="contact-list" style="margin-top:1.2rem">
         <li>${icon("whatsapp")}<div><strong>WhatsApp</strong><a href="${chrome.waLink()}" target="_blank" rel="noopener" data-track="whatsapp" data-track-location="kontak">${chrome.esc(site.contact.whatsappDisplay)}</a><br><span style="font-size:.84rem;color:var(--muted)">Dibalas pada jam kerja</span></div></li>
         ${site.contact.email ? `<li>${icon("mail")}<div><strong>Email</strong><a href="mailto:${chrome.esc(site.contact.email)}">${chrome.esc(site.contact.email)}</a></div></li>` : ""}
-        <li>${icon("mapPin")}<div><strong>Alamat</strong>${chrome.esc(site.contact.address.street)}, ${chrome.esc(site.contact.address.city)}, ${chrome.esc(site.contact.address.region)}${site.contact.address.postalCode ? " " + chrome.esc(site.contact.address.postalCode) : ""}</div></li>
+        <li>${icon("mapPin")}<div><strong>Alamat</strong>${chrome.esc(site.contact.address.street)}, ${chrome.esc(site.contact.address.city)}, ${chrome.esc(site.contact.address.region)}${site.contact.address.postalCode ? " " + chrome.esc(site.contact.address.postalCode) : ""}<br><a href="${chrome.esc(site.contact.mapsUrl)}" target="_blank" rel="noopener">Lihat di Google Maps</a></div></li>
         ${site.contact.hours ? `<li>${icon("clock")}<div><strong>Jam operasional</strong>${chrome.esc(site.contact.hours)}</div></li>` : ""}
       </ul>
-      <div class="contact-social" data-contact-social${socialRow ? "" : " hidden"}>
-
-        <div class="social-row" data-social-links${socialRow ? "" : " hidden"}>${socialRow}</div>
-      </div>
       <div class="hero-actions" style="margin-top:1.5rem">
         <a class="btn btn-wa" href="${chrome.waLink("Halo SAIL Academy Pare, saya ingin bertanya.")}" target="_blank" rel="noopener" data-track="whatsapp" data-track-location="kontak_btn">${icon("whatsapp")} Chat WhatsApp</a>
         <a class="btn btn-outline" href="/pendaftaran/">Cek Kelayakan 1 Menit</a>
       </div>
       <div class="info-card" style="margin-top:1.5rem">
         <h3>Cara menuju lokasi</h3>
-        <p>Lokasi kami di kawasan Kampung Inggris, Kecamatan Pare, Kabupaten Kediri. Dari pusat Kota Kediri atau stasiun, perjalanan ke Pare sekitar 30–45 menit dengan kendaraan. Lihat peta di samping untuk rutenya.</p>
+        <p>Lokasi kami di kawasan Kampung Inggris, Kecamatan Pare, Kabupaten Kediri. Dari pusat Kota Kediri atau stasiun, perjalanan ke Pare sekitar 30–45 menit dengan kendaraan. <a href="${chrome.esc(site.contact.mapsUrl)}" target="_blank" rel="noopener">Buka lokasi di Google Maps</a> untuk rutenya.</p>
       </div>
     </div>
     <div class="map-wrap">

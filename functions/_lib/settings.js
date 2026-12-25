@@ -1,8 +1,8 @@
 // Site settings stored in D1 (table `settings`), editable from the admin panel.
 // Keys: imagekit_private_key, imagekit_folder, social_instagram, social_tiktok,
-// social_facebook, social_youtube, social_linkedin, social_pinterest.
+// social_facebook, social_youtube, social_threads, social_pinterest, social_linkedin.
 
-export const SOCIAL_KEYS = ["instagram", "tiktok", "facebook", "youtube", "linkedin", "pinterest"];
+export const SOCIAL_KEYS = ["instagram", "tiktok", "facebook", "youtube", "threads", "pinterest", "linkedin"];
 
 export async function readSettings(env) {
   if (!env || !env.DB) return {};

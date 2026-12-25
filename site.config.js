@@ -41,6 +41,7 @@ module.exports = {
       country: "ID",
     },
     mapsQuery: "Jl. Asparaga No. 81 Tulungrejo Pare Kediri",
+    mapsUrl: "https://www.google.com/maps/place/SAIL+Academy+Pare/data=!4m2!3m1!1s0x0:0xb1e40bb7176a6ded?sa=X&ved=1t:2428&hl=id&ictx=111",
     // [GANTI] Jam operasional (tampilan)
     hours: "Setiap hari 08.00–20.00 WIB",
     // Jam operasional (untuk structured data)
@@ -51,15 +52,14 @@ module.exports = {
     },
   },
 
-  // Isi URL lengkap akun sosial media. Yang kosong tidak ditampilkan.
-  // Ikon tersedia untuk: instagram, tiktok, facebook, youtube, linkedin, pinterest.
+  // URL resmi SAIL Academy Pare (diberikan Sifa, 25 Des 2026). Urutan tampil di footer Kontak.
   social: {
-    instagram: "",
-    tiktok: "",
-    facebook: "",
-    youtube: "",
-    linkedin: "",
-    pinterest: "",
+    instagram: "https://www.instagram.com/sailacademypare/",
+    tiktok: "https://www.tiktok.com/@sailacademypare",
+    facebook: "https://www.facebook.com/sailacademypare/",
+    youtube: "https://www.youtube.com/@sailacademypare",
+    threads: "https://www.threads.com/@sailacademypare",
+    pinterest: "https://id.pinterest.com/sailacademypare/",
   },
 
   // ============================================================

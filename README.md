@@ -90,7 +90,7 @@ Semua ada di **`site.config.js`** (cari penanda `[GANTI]`):
 | `stats` | Angka faktual lembaga (kosong = tidak ditampilkan) |
 | `highlights` | 4 keunggulan di beranda — **sesuaikan dengan kondisi nyata** |
 | `ads.*` | ID pixel iklan (kosong = script tidak dimuat) |
-| `social.*` | URL lengkap akun Instagram, TikTok, Facebook, YouTube, LinkedIn, Pinterest (kosong = ikon tidak ditampilkan) |
+| `social.*` | URL lengkap akun Instagram, TikTok, Facebook, YouTube, Threads, Pinterest (kosong = ikon tidak ditampilkan) |
 
 Setelah mengubah config: `npm run build`.
 
