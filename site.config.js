@@ -30,8 +30,8 @@ module.exports = {
     whatsapp: "6282231050400",
     // [GANTI] Nomor yang ditampilkan
     whatsappDisplay: "+62 822-3105-0400",
-    // [GANTI] Email resmi
-    email: "", // kosongkan sampai alamat resmi terkonfirmasi aktif
+    // Email resmi SAIL (dibuat Sifa, 25 Des 2026)
+    email: "sailacademypare@gmail.com",
     address: {
       // [GANTI] Alamat lengkap (nama jalan, RT/RW, patokan)
       street: "Jl. Asparaga No. 81 RT 005 RW 015 Tegalsari, Desa Tulungrejo, Kecamatan Pare",
