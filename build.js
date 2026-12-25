@@ -497,6 +497,10 @@ const biayaFaq = [
     a: "Ajukan tertulis lewat WhatsApp resmi SAIL 082231050400 dengan nama, program, nomor invoice, alasan, dan pilihan refund atau pindah jadwal. Keputusan dan rincian perhitungan dikirim tertulis maksimal 3 hari kerja setelah data lengkap. Refund yang disetujui diproses maksimal 7 hari kerja untuk transfer langsung dan 14 hari kerja untuk Midtrans, terhitung sejak data rekening tujuan lengkap dan keputusan final.",
   },
   {
+    q: "Apakah deposit SAIL sama dengan DP English Booster?",
+    a: "Tidak. Deposit SAIL Academy Pare tetap Rp1.000.000 untuk program utama 12 minggu, dibayar setelah lolos konsultasi dan tes speaking, dan kursi angkatan terkunci setelah deposit terverifikasi. DP 30% minimal Rp250.000 dengan sisa maksimal 3 hari sebelum kelas adalah ketentuan program offline English Booster, bukan SAIL. Refund deposit SAIL mengikuti halaman Syarat & Ketentuan dan Kebijakan Refund.",
+  },
+  {
     q: "Berapa biaya program pelengkap?",
     a: "Speaking for Hospitality Work 4 minggu Rp1.490.000–1.990.000. Marlins & Interview Sprint 2–4 minggu Rp999.000–1.490.000. Harga final mengikuti format kelas yang dibuka. Peserta offline di Pare sudah termasuk camp, modul, dan sertifikat fisik; peserta online termasuk modul dan e-sertifikat, sedangkan hard certificate bisa diminta dengan ongkos kirim ditanggung peserta.",
   },
@@ -525,7 +529,7 @@ function biayaPage() {
           <tr><th scope="row">Total biaya program</th><td><strong>${rp(pricing.main.programPrice)}</strong></td></tr>
         </tbody>
       </table></div>
-      <p>Deposit kembali penuh bila program dibatalkan lembaga atau OJT yang dijanjikan tidak tersedia. Ketentuan pembatalan oleh peserta, pindah angkatan, dan proses refund ada di <a href="/syarat-ketentuan/">Syarat &amp; Ketentuan dan Kebijakan Refund</a>.</p>
+      <p>Deposit SAIL tetap Rp1.000.000 (berbeda dari DP program offline English Booster) dan kursi angkatan terkunci setelah deposit terverifikasi. Deposit kembali penuh bila program dibatalkan lembaga atau OJT yang dijanjikan tidak tersedia. Ketentuan pembatalan oleh peserta, pindah angkatan, dan proses refund ada di <a href="/syarat-ketentuan/">Syarat &amp; Ketentuan dan Kebijakan Refund</a>.</p>
 
       <h2>Yang sudah termasuk</h2>
       <ul>
@@ -1029,6 +1033,7 @@ ${chrome.ctaBand({ title: "Mau dihitungkan untuk sekolah Anda?", text: "Kirim na
    ====================================================================== */
 const termsFaq = [
   { q: "Apakah deposit bisa kembali?", a: "Bisa, mengikuti tahap pembatalannya. Batal lebih dari 14 hari kalender sebelum kelas: deposit kembali dikurangi biaya admin Rp100.000. Batal 7–14 hari: deposit kembali 50%. Batal kurang dari 7 hari: deposit tidak kembali, tetapi bisa dialihkan satu kali ke angkatan berikutnya dalam 6 bulan. Bila lembaga yang membatalkan program atau OJT yang dijanjikan tidak tersedia, deposit kembali 100% tanpa biaya admin." },
+  { q: "Apakah deposit SAIL sama dengan DP English Booster?", a: "Tidak. Deposit SAIL tetap Rp1.000.000 dan kursi angkatan terkunci setelah deposit terverifikasi. DP 30% minimal Rp250.000 adalah ketentuan program offline English Booster dan tidak berlaku untuk SAIL; refund deposit SAIL mengikuti tabel pada halaman ini." },
   { q: "Bagaimana kalau sudah mulai kelas lalu berhalangan?", a: "Tidak ada refund tunai untuk tahap yang sedang berjalan. Bila ada keadaan darurat yang bisa dibuktikan, sisa tahap yang belum dimulai dapat diajukan untuk dibekukan atau pindah angkatan satu kali." },
   { q: "Berapa kehadiran minimum di SAIL?", a: "Kehadiran minimum 85% adalah gerbang untuk melanjutkan tahap program. Peserta yang tidak memenuhi gerbang tidak otomatis mendapat refund; pilihan remedial, pengulangan, atau pindah jalur diputuskan tertulis sebelum tahap berikutnya ditagih." },
   { q: "Refund dikirim ke mana dan berapa lama?", a: "Refund Midtrans dikembalikan melalui transaksi atau metode asal bila memungkinkan; bila tidak, ditransfer ke rekening atas nama peserta atau pembayar setelah verifikasi. Prosesnya maksimal 7 hari kerja untuk transfer langsung dan 14 hari kerja untuk Midtrans sejak data rekening tujuan lengkap dan keputusan final." },
@@ -1062,6 +1067,7 @@ function termsPage() {
 
       <h2>2. Program utama 12 minggu: deposit dan pembatalan</h2>
       <p>Biaya program utama 12 minggu adalah Rp9.990.000, dibayar bertahap: deposit Rp1.000.000 setelah lolos konsultasi dan tes speaking, Rp4.500.000 sebelum kelas, dan Rp4.490.000 sebelum OJT. Rincian tahapnya ada di <a href="/biaya/">halaman Biaya</a>.</p>
+      <p>Deposit SAIL ini berbeda dari DP program offline English Booster. Di SAIL, depositnya tetap Rp1.000.000 dan kursi angkatan terkunci setelah deposit terverifikasi; ketentuan refund-nya mengikuti tabel di bawah. DP English Booster (30%, minimal Rp250.000, sisa dibayar maksimal 3 hari sebelum kelas) berlaku untuk program English Booster dan tidak dipakai di SAIL.</p>
       <div class="table-wrap"><table>
         <thead><tr><th scope="col">Tahap pembatalan</th><th scope="col">Ketentuan</th></tr></thead>
         <tbody>
