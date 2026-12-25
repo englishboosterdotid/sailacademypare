@@ -26,7 +26,7 @@ programs.forEach((p, i) => {
   p.priceFrom = priceMin(p.slug);
 });
 
-const TODAY = "2026-12-24";
+const TODAY = "2026-12-25";
 
 /* ------------------------------ fs helpers ------------------------------ */
 function rmrf(dir) {
@@ -98,6 +98,10 @@ const homeFaq = [
   {
     q: "Bagaimana cara mendaftar?",
     a: "Mulai dari Cek Kelayakan 1 Menit, lanjut konsultasi WhatsApp, tes speaking singkat, lalu pendaftaran bila programnya cocok.",
+  },
+  {
+    q: "Bagaimana ketentuan refund dan pindah jadwal?",
+    a: "Deposit Rp1.000.000 kembali penuh bila program dibatalkan lembaga atau OJT yang dijanjikan tidak tersedia. Pembatalan oleh peserta mengikuti tahapnya: lebih dari 14 hari sebelum kelas deposit kembali dikurangi biaya admin Rp100.000, 7–14 hari deposit kembali 50%, kurang dari 7 hari deposit tidak kembali tetapi bisa dialihkan satu kali ke angkatan berikutnya dalam 6 bulan. Rinciannya ada di halaman Syarat & Ketentuan dan Kebijakan Refund.",
   },
   {
     q: "Harus langsung bayar saat konsultasi?",
@@ -408,6 +412,7 @@ function programPage(p) {
         <p>${p.slug === "kapal-pesiar" || p.slug === "food-beverage" || p.slug === "housekeeping" ? "Biaya program <strong>Rp9.990.000</strong> untuk 12 minggu, dibayar bertahap. Program offline di Pare ini sudah termasuk camp, modul, dan sertifikat fisik setelah menyelesaikan program dan penilaian sesuai ketentuan. Makan peserta individu bisa ditambah bila diminta, dengan biaya dan ketentuan yang dikonfirmasi tertulis; dokumen pelaut, medikal, dan visa belum termasuk. Tidak ada biaya penempatan." : "Harga mengikuti format kelas yang dibuka. Peserta offline di Pare sudah termasuk camp, modul, dan sertifikat fisik setelah menyelesaikan program dan penilaian sesuai ketentuan. Bila diikuti online, yang termasuk modul dan e-sertifikat; sertifikat fisik (hard certificate) bisa diminta dengan ongkos kirim ditanggung peserta, tanpa camp. Rincian biaya ada di halaman Biaya."}</p>
       </div>
       <div class="inline-cta-actions">
+        <p>Ketentuan pembatalan, pindah angkatan, kehadiran minimum 85%, dan proses refund ada di <a href="/syarat-ketentuan/">Syarat &amp; Ketentuan dan Kebijakan Refund</a>.</p>
         <a class="btn btn-primary" href="/biaya/">Lihat Semua Paket</a>
         <a class="btn btn-wa" href="${chrome.waLink(p.waMsg)}" target="_blank" rel="noopener" data-track="whatsapp" data-track-location="program_biaya">${icon("whatsapp")} Tanya via WhatsApp</a>
       </div>
@@ -480,8 +485,16 @@ const biayaFaq = [
     a: "Tidak ada biaya penempatan. Penerimaan, jadwal berangkat, dan penempatan adalah keputusan perusahaan kapal pesiar dan agen resmi.",
   },
   {
-    q: "Bagaimana jika program dibatalkan?",
-    a: "Deposit kembali bila program dibatalkan atau OJT yang dijanjikan tidak tersedia.",
+    q: "Bagaimana jika program dibatalkan lembaga?",
+    a: "Seluruh pembayaran untuk layanan yang belum diterima dikembalikan 100%, termasuk deposit Rp1.000.000, tanpa biaya admin. Ketentuan yang sama berlaku bila OJT yang dijanjikan tidak tersedia.",
+  },
+  {
+    q: "Kalau saya batal atau ingin pindah angkatan, bagaimana?",
+    a: "Batal lebih dari 14 hari kalender sebelum kelas: deposit kembali dikurangi biaya admin Rp100.000 dan pembayaran tahap lain kembali dikurangi biaya pihak ketiga yang terbukti tidak bisa dikembalikan. Batal 7–14 hari: deposit kembali 50%. Batal kurang dari 7 hari: deposit tidak kembali, tetapi bisa dialihkan satu kali ke angkatan berikutnya dalam 6 bulan. Setelah kelas berjalan tidak ada refund tunai untuk tahap yang sedang berjalan; keadaan darurat yang terbukti bisa diajukan untuk pembekuan atau pindah angkatan satu kali. Rincian lengkap ada di halaman Syarat & Ketentuan dan Kebijakan Refund.",
+  },
+  {
+    q: "Bagaimana cara mengajukan refund dan berapa lama prosesnya?",
+    a: "Ajukan tertulis lewat WhatsApp resmi SAIL 082231050400 dengan nama, program, nomor invoice, alasan, dan pilihan refund atau pindah jadwal. Keputusan dan rincian perhitungan dikirim tertulis maksimal 3 hari kerja setelah data lengkap. Refund yang disetujui diproses maksimal 7 hari kerja untuk transfer langsung dan 14 hari kerja untuk Midtrans, terhitung sejak data rekening tujuan lengkap dan keputusan final.",
   },
   {
     q: "Berapa biaya program pelengkap?",
@@ -512,7 +525,7 @@ function biayaPage() {
           <tr><th scope="row">Total biaya program</th><td><strong>${rp(pricing.main.programPrice)}</strong></td></tr>
         </tbody>
       </table></div>
-      <p>Deposit kembali bila program dibatalkan atau OJT yang dijanjikan tidak tersedia.</p>
+      <p>Deposit kembali penuh bila program dibatalkan lembaga atau OJT yang dijanjikan tidak tersedia. Ketentuan pembatalan oleh peserta, pindah angkatan, dan proses refund ada di <a href="/syarat-ketentuan/">Syarat &amp; Ketentuan dan Kebijakan Refund</a>.</p>
 
       <h2>Yang sudah termasuk</h2>
       <ul>
@@ -868,6 +881,7 @@ const schoolFaq = [
   { q: "Bagaimana dengan alergi makanan dan kondisi kesehatan siswa?", a: "Sekolah mengirim daftar alergi dan kondisi kesehatan penting sebelum kegiatan. Menu dan aktivitas disesuaikan dengan daftar tersebut dan dikonfirmasi dalam proposal." },
   { q: "Apakah siswa boleh difoto dan divideo?", a: "Dokumentasi dilakukan mengikuti izin sekolah dan orang tua/wali. Sekolah menyampaikan batasan foto/video sebelum kegiatan dimulai." },
   { q: "Kapan harga final disepakati?", a: "Setelah durasi, jumlah siswa, tanggal, rundown, hotel yang dipilih, kebutuhan makan, transport, dan tiket jelas. Camp rombongan yang kegiatannya di Pare dan sertifikat fisik peserta sudah termasuk sesuai proposal; makan mengikuti paket atau ditambah bila diminta. Harga di halaman ini adalah harga mulai; harga dan fasilitas final ditulis dalam proposal." },
+  { q: "Bagaimana ketentuan pembatalan rombongan?", a: "Ketentuan final ditulis dalam proposal atau perjanjian. Bila proposal belum mengaturnya: batal lebih dari 30 hari kalender refund 100% dikurangi biaya pihak ketiga yang terbukti, 15–30 hari refund 75%, 7–14 hari refund 50%, kurang dari 7 hari refund 25% atau pindah tanggal satu kali dalam 6 bulan bila kapasitas tersedia. Rinciannya ada di halaman Syarat & Ketentuan dan Kebijakan Refund." },
   { q: "Apakah sekolah harus langsung setuju setelah meminta proposal?", a: "Tidak. Proposal merinci rundown, fasilitas, dan harga final. Sekolah bisa memeriksanya dulu dan berdiskusi dengan guru atau orang tua sebelum memutuskan." },
 ];
 
@@ -1011,6 +1025,109 @@ ${chrome.ctaBand({ title: "Mau dihitungkan untuk sekolah Anda?", text: "Kirim na
 
 
 /* ======================================================================
+   SYARAT & KETENTUAN / KEBIJAKAN REFUND (final, berlaku 25 Des 2026)
+   ====================================================================== */
+const termsFaq = [
+  { q: "Apakah deposit bisa kembali?", a: "Bisa, mengikuti tahap pembatalannya. Batal lebih dari 14 hari kalender sebelum kelas: deposit kembali dikurangi biaya admin Rp100.000. Batal 7–14 hari: deposit kembali 50%. Batal kurang dari 7 hari: deposit tidak kembali, tetapi bisa dialihkan satu kali ke angkatan berikutnya dalam 6 bulan. Bila lembaga yang membatalkan program atau OJT yang dijanjikan tidak tersedia, deposit kembali 100% tanpa biaya admin." },
+  { q: "Bagaimana kalau sudah mulai kelas lalu berhalangan?", a: "Tidak ada refund tunai untuk tahap yang sedang berjalan. Bila ada keadaan darurat yang bisa dibuktikan, sisa tahap yang belum dimulai dapat diajukan untuk dibekukan atau pindah angkatan satu kali." },
+  { q: "Berapa kehadiran minimum di SAIL?", a: "Kehadiran minimum 85% adalah gerbang untuk melanjutkan tahap program. Peserta yang tidak memenuhi gerbang tidak otomatis mendapat refund; pilihan remedial, pengulangan, atau pindah jalur diputuskan tertulis sebelum tahap berikutnya ditagih." },
+  { q: "Refund dikirim ke mana dan berapa lama?", a: "Refund Midtrans dikembalikan melalui transaksi atau metode asal bila memungkinkan; bila tidak, ditransfer ke rekening atas nama peserta atau pembayar setelah verifikasi. Prosesnya maksimal 7 hari kerja untuk transfer langsung dan 14 hari kerja untuk Midtrans sejak data rekening tujuan lengkap dan keputusan final." },
+];
+
+function termsPage() {
+  const crumbs = [
+    { name: "Beranda", href: "/" },
+    { name: "Syarat & Ketentuan" },
+  ];
+  const body = `${pageHero({
+    crumbs,
+    eyebrow: "Syarat & Ketentuan",
+    h1: "Syarat & Ketentuan dan Kebijakan Refund",
+    lead: "Ketentuan pendaftaran, deposit, pembatalan, pindah angkatan, kehadiran, dan refund SAIL Academy Pare — Sekolah Hospitality & Kapal Pesiar. Baca halaman ini sebelum membayar, supaya tidak ada yang mengejutkan di tengah jalan.",
+  })}
+<section class="section section-white">
+  <div class="container narrow">
+    <div class="prose">
+      <p><em>Berlaku mulai 25 Desember 2026.</em></p>
+
+      <h2>1. Ketentuan yang berlaku untukmu</h2>
+      <ul>
+        <li>Ketentuan yang mengikat adalah ketentuan tertulis pada invoice, proposal, atau perjanjian saat kamu membayar. Perubahan kebijakan sesudahnya tidak berlaku surut tanpa persetujuanmu.</li>
+        <li>Refund dihitung dari pembayaran yang benar-benar terverifikasi, dikurangi nilai layanan yang sudah kamu terima dan biaya pihak ketiga yang sudah terlanjur dibayar serta tidak dapat dikembalikan. Rinciannya kami kirim tertulis.</li>
+        <li>Tidak ada biaya admin tersembunyi. Biaya administrasi pembatalan peserta adalah Rp100.000 per pendaftaran individu, hanya bila pembatalan diajukan setelah pembayaran terverifikasi dan sebelum kelas mulai sesuai tabel di bawah. Biaya ini tidak dikenakan bila lembaga yang membatalkan atau mengubah jadwal secara material.</li>
+        <li>Biaya Midtrans atau payment gateway yang tidak dikembalikan penyedia hanya dipotong bila jumlahnya dapat dibuktikan dan sudah dijelaskan sebelum pembayaran. Bila tidak dapat dibuktikan, lembaga yang menanggungnya.</li>
+        <li>Pengajuan refund atau pindah jadwal dilakukan tertulis melalui WhatsApp resmi SAIL Academy Pare di <a href="${chrome.waLink("Halo SAIL Academy Pare, saya ingin mengajukan refund/pindah jadwal.")}" target="_blank" rel="noopener" data-track="whatsapp" data-track-location="syarat_ketentuan">082231050400</a>. Pesan yang masuk pada jam layanan setiap hari 08.00–20.00 WIB dicatat sebagai tanggal pengajuan hari itu; pesan di luar jam layanan dicatat pada jam layanan berikutnya, kecuali keadaan darurat yang dapat dibuktikan.</li>
+        <li>Keputusan di luar ketentuan halaman ini hanya diambil pimpinan lembaga dan dicatat tertulis.</li>
+      </ul>
+
+      <h2>2. Program utama 12 minggu: deposit dan pembatalan</h2>
+      <p>Biaya program utama 12 minggu adalah Rp9.990.000, dibayar bertahap: deposit Rp1.000.000 setelah lolos konsultasi dan tes speaking, Rp4.500.000 sebelum kelas, dan Rp4.490.000 sebelum OJT. Rincian tahapnya ada di <a href="/biaya/">halaman Biaya</a>.</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th scope="col">Tahap pembatalan</th><th scope="col">Ketentuan</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Batal sebelum kelas, lebih dari 14 hari kalender</th><td>Deposit kembali 100% dikurangi biaya admin Rp100.000. Pembayaran tahap lain kembali 100% dikurangi biaya pihak ketiga yang terbukti tidak dapat dikembalikan.</td></tr>
+          <tr><th scope="row">Batal 7–14 hari kalender sebelum kelas</th><td>Deposit kembali 50%. Pembayaran di atas deposit kembali 100% dikurangi layanan yang sudah diterima dan biaya pihak ketiga yang terbukti.</td></tr>
+          <tr><th scope="row">Batal kurang dari 7 hari kalender sebelum kelas</th><td>Deposit tidak kembali, tetapi dapat dialihkan satu kali ke angkatan berikutnya dalam 6 bulan. Pembayaran di atas deposit kembali dikurangi layanan yang sudah diterima dan biaya pihak ketiga yang terbukti.</td></tr>
+          <tr><th scope="row">Setelah kelas berjalan</th><td>Tidak ada refund tunai untuk tahap yang sedang berjalan. Sisa tahap yang belum dimulai dapat dibekukan atau pindah angkatan satu kali karena keadaan darurat yang terbukti. Tahap sebelum OJT yang belum dipakai dikembalikan bila peserta tidak lulus gerbang dan tidak melanjutkan, dikurangi layanan yang sudah diterima.</td></tr>
+          <tr><th scope="row">Lembaga membatalkan program atau OJT yang dijanjikan tidak tersedia</th><td>Seluruh pembayaran untuk layanan yang belum diterima dikembalikan 100%, termasuk deposit, tanpa biaya admin.</td></tr>
+          <tr><th scope="row">Peserta tidak memenuhi gerbang program</th><td>Bukan otomatis refund. Pilihan remedial, pengulangan, atau pindah jalur diputuskan tertulis sebelum tahap berikutnya ditagih.</td></tr>
+        </tbody>
+      </table></div>
+      <p>Modul yang sudah dibuka, camp yang sudah ditempati, dan layanan lain yang sudah diterima dinilai secara wajar dan dirinci dalam perhitungan. Tidak ada refund atas dokumen, medikal, visa, transport, atau biaya pihak ketiga lain yang kamu bayar langsung kepada pihak yang berhak dan sudah diproses, kecuali pihak tersebut mengembalikannya.</p>
+
+      <h2>3. Kehadiran minimum 85% dan gerbang program</h2>
+      <p>Kehadiran minimum peserta program utama adalah <strong>85%</strong>. Kehadiran ini menjadi gerbang untuk melanjutkan tahap program, termasuk menuju OJT. Bila kehadiran atau penilaianmu belum memenuhi gerbang, kami sampaikan pilihan remedial, pengulangan, atau pindah jalur secara tertulis sebelum tahap berikutnya ditagih, supaya kamu bisa memutuskan dengan informasi lengkap. Tidak memenuhi gerbang tidak otomatis berarti refund; ketentuan refund mengikuti tabel pada bagian 2.</p>
+
+      <h2>4. Pindah angkatan dan perubahan jadwal</h2>
+      <ul>
+        <li>Deposit pada pembatalan kurang dari 7 hari sebelum kelas dapat dialihkan satu kali ke angkatan berikutnya dalam 6 bulan.</li>
+        <li>Setelah kelas berjalan, pembekuan atau pindah angkatan satu kali dapat diajukan untuk sisa tahap yang belum dimulai bila ada keadaan darurat yang terbukti, mengikuti ketersediaan kuota angkatan tujuan.</li>
+        <li>Bila lembaga mengubah hari atau jam secara material, perubahan diumumkan tertulis sesegera mungkin. Peserta yang tidak dapat mengikuti jadwal baru dapat memilih kelas pengganti, pindah angkatan, atau refund proporsional untuk bagian yang belum berjalan tanpa biaya admin.</li>
+        <li>Kelas yang batal karena lembaga atau pengajar diganti penuh, bukan dihapus.</li>
+      </ul>
+
+      <h2>5. Rombongan sekolah dan institusi</h2>
+      <p>Untuk <a href="/paket-sekolah/">paket rombongan sekolah</a>, ketentuan final wajib tertulis di proposal atau perjanjian. Bila proposal belum mengaturnya, ketentuan berikut yang berlaku:</p>
+      <ul>
+        <li>Batal lebih dari 30 hari kalender sebelum kegiatan: refund 100% dikurangi biaya pihak ketiga yang terbukti.</li>
+        <li>Batal 15–30 hari kalender: refund 75% dari nilai kontrak yang sudah dibayar, dikurangi biaya pihak ketiga yang terbukti.</li>
+        <li>Batal 7–14 hari kalender: refund 50%.</li>
+        <li>Batal kurang dari 7 hari kalender: refund 25%, atau pindah tanggal satu kali dalam 6 bulan bila kapasitas tersedia.</li>
+        <li>Pengurangan jumlah peserta setelah harga dikunci hanya dapat disesuaikan bila diajukan tertulis paling lambat 7 hari sebelum kegiatan dan tidak menurunkan minimum paket. Biaya camp, makan, atau transport yang sudah dipesan tetap ditagih sesuai bukti.</li>
+        <li>Bila lembaga yang membatalkan, pembayaran untuk layanan yang belum diterima dikembalikan 100%, atau kegiatan dijadwalkan ulang sesuai pilihan sekolah.</li>
+        <li>Keadaan kahar seperti bencana, larangan resmi, atau kondisi keselamatan diprioritaskan pindah tanggal; refund mengikuti biaya yang belum terpakai dan bukti pengeluaran.</li>
+      </ul>
+
+      <h2>6. Cara mengajukan refund atau pindah jadwal</h2>
+      <ol>
+        <li>Kirim nama, program, nomor invoice, alasan, dan pilihanmu (refund atau pindah jadwal) melalui WhatsApp resmi SAIL Academy Pare <a href="${chrome.waLink("Halo SAIL Academy Pare, saya ingin mengajukan refund/pindah jadwal.")}" target="_blank" rel="noopener" data-track="whatsapp" data-track-location="syarat_ketentuan">082231050400</a> pada jam layanan setiap hari 08.00–20.00 WIB. Untuk keperluan tertulis lain, email kami <a href="mailto:sailacademypare@gmail.com">sailacademypare@gmail.com</a>.</li>
+        <li>Admin mencatat tanggal pengajuan dan memeriksa data kehadiran, layanan yang sudah diterima, serta fasilitas yang sudah dipakai.</li>
+        <li>Keputusan dan rincian perhitungan dikirim tertulis maksimal <strong>3 hari kerja</strong> setelah data lengkap.</li>
+        <li>Refund yang disetujui diproses maksimal <strong>7 hari kerja</strong> untuk transfer langsung dan maksimal <strong>14 hari kerja</strong> untuk Midtrans, terhitung sejak data rekening tujuan lengkap dan keputusan final. Waktu dana masuk setelah dilepas mengikuti bank atau payment gateway.</li>
+        <li><strong>Midtrans:</strong> refund dikembalikan melalui transaksi atau metode asal bila fitur dan status transaksi memungkinkan, tanpa biaya tambahan di luar potongan yang sudah disetujui tertulis. Bila refund Midtrans tidak tersedia karena status atau metode, pengembalian dilakukan lewat transfer ke rekening atas nama peserta atau pembayar setelah verifikasi.</li>
+        <li><strong>Transfer langsung:</strong> refund dikirim ke rekening atas nama peserta atau pembayar asal setelah diverifikasi. Kami tidak pernah meminta PIN, OTP, password, atau data kartu.</li>
+        <li>Bukti refund, persetujuan, dan perhitungan disimpan pada invoice dan catatan administrasi lembaga.</li>
+      </ol>
+
+      <p class="disclaimer-small">Tidak ada biaya penempatan. Penerimaan, jadwal berangkat, dan penempatan adalah keputusan perusahaan kapal pesiar dan agen resmi; program ini tidak menjanjikan diterima, kapal tertentu, gaji tertentu, atau tanggal berangkat. SAIL Academy Pare adalah unit program LKP English Booster; izin operasional Bahasa Inggris No. 421.9/7987/418.20/2024, penambahan program hospitality dalam proses pengajuan.</p>
+    </div>
+  </div>
+</section>
+${chrome.faqBlock(termsFaq, { eyebrow: "FAQ refund", title: "Pertanyaan seputar refund dan pindah jadwal", id: "faq" })}
+${chrome.ctaBand({ title: "Masih ragu sebelum membayar?", text: "Tanyakan dulu lewat WhatsApp. Admin menjelaskan tahap pembayaran, ketentuan deposit, dan jadwal angkatan berikutnya sebelum kamu memutuskan.", waMsg: "Halo SAIL Academy Pare, saya ingin tanya ketentuan deposit dan refund program 12 minggu." })}`;
+
+  return chrome.layout({
+    title: "Syarat & Ketentuan dan Kebijakan Refund | SAIL Academy Pare",
+    description: "Syarat dan ketentuan SAIL Academy Pare, Sekolah Hospitality & Kapal Pesiar: deposit, pembatalan, pindah angkatan, kehadiran minimum 85%, rombongan, dan proses refund.",
+    path: "/syarat-ketentuan/",
+    active: "",
+    jsonLd: [schema.organization(), schema.breadcrumb(crumbs), schema.faqPage(termsFaq)],
+    body,
+  });
+}
+
+
+/* ======================================================================
    KEBIJAKAN PRIVASI
    ====================================================================== */
 function privacyPage() {
@@ -1129,6 +1246,7 @@ function buildSitemap() {
     { loc: "/kontak/", lastmod: TODAY, priority: "0.6", changefreq: "monthly" },
     { loc: "/blog/", lastmod: articles[0].updated || articles[0].date, priority: "0.8", changefreq: "weekly" },
     ...articles.map((a) => ({ loc: `/blog/${a.slug}/`, lastmod: a.updated || a.date, priority: "0.7", changefreq: "monthly" })),
+    { loc: "/syarat-ketentuan/", lastmod: TODAY, priority: "0.4", changefreq: "yearly" },
     { loc: "/kebijakan-privasi/", lastmod: TODAY, priority: "0.2", changefreq: "yearly" },
   ];
   return `<?xml version="1.0" encoding="UTF-8"?>
@@ -1204,6 +1322,7 @@ Ketentuan sertifikat: program offline di Pare termasuk camp, modul, dan sertifik
 - [Cek Kelayakan 1 Menit](${chrome.absoluteUrl("/pendaftaran/")}): cek awal calon peserta sebelum konsultasi WhatsApp dan tes speaking singkat.
 - [Tentang](${chrome.absoluteUrl("/tentang/")}): profil dan prinsip lembaga.
 - [Kontak](${chrome.absoluteUrl("/kontak/")}): WhatsApp, lokasi Kampung Inggris Pare, dan peta.
+- [Syarat & Ketentuan dan Kebijakan Refund](${chrome.absoluteUrl("/syarat-ketentuan/")}): ketentuan deposit, pembatalan, pindah angkatan, kehadiran minimum 85%, rombongan, dan proses refund SAIL Academy Pare, berlaku 25 Desember 2026.
 
 ## Program
 ${programs.map((p) => `- [${p.title}](${chrome.absoluteUrl("/program/" + p.slug + "/")}): ${p.cardDesc}`).join("\n")}
@@ -1318,6 +1437,7 @@ function build() {
   route("/tentang/", tentangPage());
   route("/kontak/", kontakPage());
   route("/pendaftaran/", pendaftaranPage());
+  route("/syarat-ketentuan/", termsPage());
   route("/kebijakan-privasi/", privacyPage());
   write("404.html", notFoundPage());
 
@@ -1334,7 +1454,7 @@ function build() {
   write("llms.txt", buildLlms());
   write("site.webmanifest", buildManifest());
   write("_headers", buildHeaders());
-  write("_redirects", "/daftar /pendaftaran/ 301\n/daftar/ /pendaftaran/ 301\n/program/front-office /program/perhotelan/ 301\n/program/front-office/ /program/perhotelan/ 301\n");
+  write("_redirects", "/daftar /pendaftaran/ 301\n/daftar/ /pendaftaran/ 301\n/kebijakan-refund /syarat-ketentuan/ 301\n/kebijakan-refund/ /syarat-ketentuan/ 301\n/program/front-office /program/perhotelan/ 301\n/program/front-office/ /program/perhotelan/ 301\n");
   write("data/posts.json", buildPostsManifest());
 
   // D1 seed file (project root)
