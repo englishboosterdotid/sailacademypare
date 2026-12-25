@@ -42,9 +42,13 @@ module.exports = {
     },
     mapsQuery: "Jl. Asparaga No. 81 Tulungrejo Pare Kediri",
     // [GANTI] Jam operasional (tampilan)
-    hours: "", // kosongkan sampai jam layanan terkonfirmasi
-    // [GANTI] Jam operasional (untuk structured data)
-    openingHours: null,
+    hours: "Setiap hari 08.00–20.00 WIB",
+    // Jam operasional (untuk structured data)
+    openingHours: {
+      days: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+      opens: "08:00",
+      closes: "20:00",
+    },
   },
 
   // Isi URL lengkap akun sosial media. Yang kosong tidak ditampilkan.
