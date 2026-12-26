@@ -9,6 +9,7 @@ const raw = [
   require("./06-prospek-kerja-perhotelan.js"),
   require("./07-biaya-hidup-di-kampung-inggris-pare.js"),
   require("./08-memilih-lembaga-kursus-kapal-pesiar.js"),
+  require("./09-fb-service-kapal-pesiar.js"),
 ];
 
 // Thumbnail per artikel: foto relevan, bukan ikon generik.
@@ -20,6 +21,7 @@ const THUMBS = {
   "tips-lolos-interview-kapal-pesiar": ["simulasi-interview", "Peserta Indonesia berlatih menjawab pertanyaan interview hospitality dalam bahasa Inggris"],
   "prospek-kerja-perhotelan": ["front-office", "Staf front office Indonesia menyambut tamu hotel"],
   "biaya-hidup-di-kampung-inggris-pare": ["kelas-english", "Peserta Indonesia mengikuti kelas bahasa Inggris untuk layanan hospitality"],
+  "fb-service-kapal-pesiar": ["fb-service", "Peserta pelatihan Indonesia mempraktikkan table setup dan tray service untuk layanan restoran"],
   "memilih-lembaga-kursus-kapal-pesiar": ["housekeeping", "Peserta pelatihan Indonesia merapikan tempat tidur dan memeriksa kamar hotel"],
 };
 

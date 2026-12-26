@@ -259,9 +259,9 @@ const programs = [
       }
     ],
     "related": [
+      "fb-service-kapal-pesiar",
       "posisi-di-kapal-pesiar",
-      "tips-lolos-interview-kapal-pesiar",
-      "prospek-kerja-perhotelan"
+      "tips-lolos-interview-kapal-pesiar"
     ],
     "teaches": [
       "Table setup",

@@ -9,8 +9,8 @@ module.exports = {
   category: "Info Kursus",
   icon: "shield",
   date: "2026-12-16",
-  updated: "2026-12-21",
-  related: ["cara-jadi-crew-kapal-pesiar", "biaya-hidup-di-kampung-inggris-pare", "perhotelan"],
+  updated: "2026-12-26",
+  related: ["cara-jadi-crew-kapal-pesiar", "fb-service-kapal-pesiar", "biaya-hidup-di-kampung-inggris-pare"],
   faq: [
     {
       q: "Apa yang harus dicek sebelum mendaftar lembaga kursus kapal pesiar?",
