@@ -111,7 +111,7 @@ const programs = [
     "faq": [
       {
         "q": "Apakah lulusan dijamin diterima bekerja di kapal pesiar?",
-        "a": "Tidak. Penerimaan, jadwal berangkat, dan penempatan adalah keputusan perusahaan kapal pesiar dan agen resmi. Program ini menyiapkan keterampilan, bahasa Inggris, CV, dan latihan interview agar kamu siap dinilai. Tidak ada biaya penempatan."
+        "a": "Tidak ada lembaga yang bisa memastikan seseorang diterima kerja sebelum proses seleksi perusahaan. Karena itu, pastikan syarat, tahapan, dan seluruh biaya dijelaskan tertulis sejak awal. Program ini menyiapkan keterampilan, bahasa Inggris, CV, dan latihan interview agar kamu siap dinilai. Tidak ada biaya penempatan."
       },
       {
         "q": "Berapa lama program utamanya?",
@@ -239,7 +239,7 @@ const programs = [
     "faq": [
       {
         "q": "Apakah lulusan dijamin diterima bekerja di kapal pesiar?",
-        "a": "Tidak. Penerimaan, jadwal berangkat, dan penempatan adalah keputusan perusahaan kapal pesiar dan agen resmi. Program ini menyiapkan keterampilan, bahasa Inggris, CV, dan latihan interview agar kamu siap dinilai. Tidak ada biaya penempatan."
+        "a": "Tidak ada lembaga yang bisa memastikan seseorang diterima kerja sebelum proses seleksi perusahaan. Karena itu, pastikan syarat, tahapan, dan seluruh biaya dijelaskan tertulis sejak awal. Program ini menyiapkan keterampilan, bahasa Inggris, CV, dan latihan interview agar kamu siap dinilai. Tidak ada biaya penempatan."
       },
       {
         "q": "Berapa lama program utamanya?",
@@ -367,7 +367,7 @@ const programs = [
     "faq": [
       {
         "q": "Apakah lulusan dijamin diterima bekerja di kapal pesiar?",
-        "a": "Tidak. Penerimaan, jadwal berangkat, dan penempatan adalah keputusan perusahaan kapal pesiar dan agen resmi. Program ini menyiapkan keterampilan, bahasa Inggris, CV, dan latihan interview agar kamu siap dinilai. Tidak ada biaya penempatan."
+        "a": "Tidak ada lembaga yang bisa memastikan seseorang diterima kerja sebelum proses seleksi perusahaan. Karena itu, pastikan syarat, tahapan, dan seluruh biaya dijelaskan tertulis sejak awal. Program ini menyiapkan keterampilan, bahasa Inggris, CV, dan latihan interview agar kamu siap dinilai. Tidak ada biaya penempatan."
       },
       {
         "q": "Berapa lama program utamanya?",

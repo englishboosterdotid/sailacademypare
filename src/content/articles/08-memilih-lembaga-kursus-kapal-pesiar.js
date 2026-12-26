@@ -59,6 +59,8 @@ Minta rincian tertulis tentang yang sudah termasuk dan yang belum. Untuk kelas o
 
 ## 5. Waspadai janji "dijamin kerja"
 
+Dijanjikan jaminan kerja? Tanyakan syarat dan proses seleksinya secara tertulis.
+
 Ini tanda bahaya yang paling jelas. Keputusan merekrut ada di tangan perusahaan pelayaran. Lembaga pelatihan hanya bisa melatih dan membimbing seleksi; mereka tidak bisa menjamin kamu diterima. Jika ada lembaga yang menjanjikan "dijamin berangkat" dengan biaya puluhan juta rupiah, sebaiknya hindari.
 
 ## 6. Cek apakah lembaga adalah agen penempatan resmi
