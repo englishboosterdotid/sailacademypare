@@ -14,7 +14,9 @@ function programIndexPage() {
     crumbs,
     eyebrow: "Program pelatihan",
     h1: "Program SAIL Academy Pare",
-    lead: "Program utamanya Program Kru Kapal Pesiar 12 Minggu dengan empat tahap: 4 minggu bahasa Inggris, 6 minggu praktik departemen, 2 minggu interview, lalu OJT hotel. Yang bisa didaftarkan sekarang adalah Tahap 1 (4 minggu, Rp1.490.000–1.990.000) dan Marlins & Interview Sprint. Tahap 2–3 dan OJT menunggu perluasan izin.",
+    lead: `Program utamanya Program Kru Kapal Pesiar 12 Minggu dengan empat tahap: 4 minggu bahasa Inggris, 6 minggu praktik departemen, 2 minggu interview, lalu OJT hotel. Yang bisa didaftarkan sekarang adalah Tahap 1 (4 minggu, ${rp(
+      pricing.tahap1.priceFrom
+    )}, camp sudah termasuk) dan Marlins & Interview Sprint. Tahap 2–3 dan OJT menunggu perluasan izin.`,
   })}
 <section class="section">
   <div class="container">
@@ -50,11 +52,11 @@ ${chrome.ctaBand({ waMsg: "Halo SAIL Academy Pare, saya bingung memilih program.
 
 function priceNote(p) {
   if (p.slug === pricing.tahap1.slug) {
-    return `Biaya Tahap 1 <strong>${rp(pricing.tahap1.priceFrom)}</strong> tanpa camp sampai <strong>${rp(
-      pricing.tahap1.priceTo
-    )}</strong> dengan camp, dibayar dua tahap: DP ${rp(pricing.tahap1.stages[0].amount)} setelah lolos konsultasi dan tes speaking, lalu pelunasan ${rp(
+    return `Biaya Tahap 1 <strong>${rp(
+      pricing.tahap1.priceFrom
+    )}</strong>, camp 4 minggu di Pare sudah termasuk, dibayar dua tahap: DP ${rp(pricing.tahap1.stages[0].amount)} setelah lolos konsultasi dan tes speaking, lalu pelunasan ${rp(
       pricing.tahap1.stages[1].amount
-    )} sebelum kelas dimulai. Camp Rp500.000 itu untuk 4 minggu, sekitar Rp125.000 per minggu. Modul dan sertifikat fisik sudah termasuk setelah kamu menyelesaikan program dan penilaian. Makan bisa ditambah bila diminta, dengan biaya yang dikonfirmasi tertulis; dokumen pelaut, medikal, dan visa belum termasuk. Tidak ada biaya penempatan.`;
+    )} sebelum kelas dimulai. Modul dan sertifikat fisik sudah termasuk setelah kamu menyelesaikan program dan penilaian. Makan bisa ditambah bila diminta, dengan biaya yang dikonfirmasi tertulis; dokumen pelaut, medikal, dan visa belum termasuk. Tidak ada biaya penempatan.`;
   }
   if (p.status === "open") {
     return "Harga mengikuti format kelas yang dibuka. Peserta offline di Pare mendapat modul dan sertifikat fisik setelah menyelesaikan program dan penilaian; camp dihitung terpisah dan dikonfirmasi admin sebelum pendaftaran. Bila diikuti online, yang termasuk modul dan e-sertifikat; sertifikat fisik bisa diminta dengan ongkos kirim ditanggung peserta. Rincian biaya ada di halaman Biaya.";
@@ -63,7 +65,7 @@ function priceNote(p) {
     pricing.main.programPrice
   )}, dibayar tiga tahap setelah Tahap 2 resmi dibuka. Yang bisa kamu bayar sekarang hanya Tahap 1: ${rp(
     pricing.tahap1.priceFrom
-  )}–${rp(pricing.tahap1.priceTo)}. Tidak ada pembayaran di muka untuk tahap yang belum dibuka, dan tidak ada biaya penempatan.`;
+  )}, camp sudah termasuk. Tidak ada pembayaran di muka untuk tahap yang belum dibuka, dan tidak ada biaya penempatan.`;
 }
 
 function heroActions(p) {

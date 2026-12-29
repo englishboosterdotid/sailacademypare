@@ -218,7 +218,7 @@ Laundry kiloan tersedia di banyak titik dengan tarif terjangkau. Untuk pulsa dan
 
 ## Berapa total dana yang perlu disiapkan?
 
-Untuk program utama 12 minggu SAIL yang offline di Pare, camp, modul, dan sertifikat fisik sudah termasuk biaya program Rp9.990.000 yang dibayar bertahap. Siapkan anggaran makan, transport, laundry, dan kebutuhan pribadi. Makan bisa ditambah bila diminta, dengan biaya dan ketentuan yang dikonfirmasi tertulis. Jangan lupa ongkos dari kota asal ke Pare.
+Untuk program utama 12 minggu SAIL yang offline di Pare, camp, modul, dan sertifikat fisik sudah termasuk biaya program Rp10.290.000 yang dibayar bertahap. Siapkan anggaran makan, transport, laundry, dan kebutuhan pribadi. Makan bisa ditambah bila diminta, dengan biaya dan ketentuan yang dikonfirmasi tertulis. Jangan lupa ongkos dari kota asal ke Pare.
 
 Untuk melihat program yang tersedia beserta komponen biayanya, kunjungi halaman [biaya kursus](/biaya/) atau [program pelatihan](/program/).
 ', 'Info Kampung Inggris', 'published', 'Biaya Hidup di Kampung Inggris Pare: Estimasi per Bulan', 'Estimasi biaya hidup di Kampung Inggris Pare: kost, makan, transport, laundry, dan kebutuhan belajar. Plus tips hemat untuk pelajar kursus.', '2026-12-10T08:00:00.000Z', '2026-12-10T08:00:00.000Z', '2026-12-20T08:00:00.000Z');
@@ -1376,7 +1376,7 @@ Kalau kamu mencari "biaya kursus kapal pesiar", angkanya bisa Rp1,5 juta sampai 
 
 | Program | Waktu | Biaya |
 | --- | --- | --- |
-| Kursus bahasa Inggris untuk kru (Tahap 1, SAIL Academy Pare) | 4 minggu | Rp1.490.000–1.990.000 |
+| Kursus bahasa Inggris untuk kru (Tahap 1, SAIL Academy Pare) | 4 minggu | Rp1.790.000, camp sudah termasuk |
 | English for Cruise Ship (syarat: pengalaman hotel 6–12 bulan) | 2 bulan | Rp7.000.000 + pendaftaran Rp150.000 |
 | Program Executive (usia 23–33) | 3 bulan kelas + 6 bulan OJT + 1 bulan pendalaman | Rp12.000.000–12.500.000 + pendaftaran Rp250.000 |
 | Diploma 1 (usia 17–22) | 3 bulan kelas + 6 bulan OJT + 2 bulan pendalaman | Rp13.500.000–14.500.000 + pendaftaran Rp500.000 |
@@ -1397,7 +1397,7 @@ Jadi pertanyaan yang lebih tepat bukan "berapa biaya kursusnya", tapi "berapa to
 
 Dua cara ini sering dicampur. Per bulan itu total dibagi lama program, dan hasilnya bisa menyesatkan kalau masa programnya beda jauh.
 
-Contoh: program diploma 1 tahun Rp13,5 juta untuk 11 bulan, berarti sekitar Rp1.227.000 per bulan. Program 12 minggu Rp9,99 juta untuk 12 minggu kelas plus OJT 6 bulan sama dengan 9 bulan, berarti sekitar Rp1.110.000 per bulan.
+Contoh: program diploma 1 tahun Rp13,5 juta untuk 11 bulan, berarti sekitar Rp1.227.000 per bulan. Program 12 minggu Rp10,29 juta untuk 12 minggu kelas plus OJT 6 bulan sama dengan 9 bulan, berarti sekitar Rp1.143.000 per bulan.
 
 Kalau OJT-mu hanya 3 bulan, program 12 minggu selesai dalam 6 bulan dan setara Rp1.665.000 per bulan. Lebih mahal per bulan, tapi kamu selesai 5 bulan lebih cepat dan bisa mulai melamar lebih awal. Selisih waktu itu yang jarang dihitung.
 

@@ -387,12 +387,12 @@ function buildLlms() {
 
 Lokasi: Kampung Inggris, Pare, Kediri, Jawa Timur, Indonesia.
 Kontak: WhatsApp ${site.contact.whatsappDisplay}${site.contact.email ? " · " + site.contact.email : ""}
-Ketentuan biaya dan sertifikat: harga program ditulis sebagai harga mulai; camp di Pare Rp500.000 untuk 4 minggu (sekitar Rp125.000 per minggu). Modul dan sertifikat fisik sudah termasuk setelah peserta menyelesaikan program dan penilaian. Bila kelas dibuka online, termasuk modul dan e-sertifikat; sertifikat fisik bisa diminta dengan ongkos kirim ditanggung peserta. Paket sekolah/rombongan: harga mulai sudah termasuk camp selama kegiatan di Pare dan sertifikat fisik; transport dan tiket hanya termasuk bila tertulis di proposal.
+Ketentuan biaya dan sertifikat: harga program ditulis sebagai harga mulai; camp 4 minggu di Pare sudah termasuk di harga. Modul dan sertifikat fisik sudah termasuk setelah peserta menyelesaikan program dan penilaian. Bila kelas dibuka online, termasuk modul dan e-sertifikat; sertifikat fisik bisa diminta dengan ongkos kirim ditanggung peserta. Paket sekolah/rombongan: harga mulai sudah termasuk camp selama kegiatan di Pare dan sertifikat fisik; transport dan tiket hanya termasuk bila tertulis di proposal.
 
 ## Halaman utama
 - [Beranda](${chrome.absoluteUrl("/")}): ringkasan program kursus kapal pesiar dan perhotelan di Kampung Inggris Pare.
 - [Program](${chrome.absoluteUrl("/program/")}): daftar semua program pelatihan.
-- [Biaya](${chrome.absoluteUrl("/biaya/")}): biaya Tahap 1 (4 minggu, Rp1.490.000–1.990.000) dan rencana biaya program 12 minggu Rp9.990.000 yang belum dibuka.
+- [Biaya](${chrome.absoluteUrl("/biaya/")}): biaya Tahap 1 (4 minggu, Rp1.790.000, camp sudah termasuk) dan rencana biaya program 12 minggu Rp10.290.000 yang belum dibuka.
 - [Kalkulator Biaya Total](${chrome.absoluteUrl("/kalkulator-biaya/")}): estimasi biaya program plus dokumen pelaut (paspor, BST, SAT, CCM, medical, visa) dan checklist dokumen.
 - [Paket untuk Sekolah](${chrome.absoluteUrl("/paket-sekolah/")}): Hotel Experience Day, edu-trip, camp, Career Day, kalkulator estimasi, dan permintaan proposal untuk SMK/SMA.
 - [Cek Kelayakan 1 Menit](${chrome.absoluteUrl("/pendaftaran/")}): cek awal calon peserta sebelum konsultasi WhatsApp dan tes speaking singkat.

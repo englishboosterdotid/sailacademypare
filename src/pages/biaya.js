@@ -9,7 +9,9 @@ const { schoolPackages } = require("../content/school.js");
 const biayaFaq = [
   {
     q: "Berapa biaya yang bisa saya bayar sekarang?",
-    a: "Tahap 1 — Bahasa Inggris Kru Kapal Pesiar: Rp1.490.000 tanpa camp atau Rp1.990.000 dengan camp. Dibayar dua tahap: DP Rp500.000 setelah lolos konsultasi dan tes speaking, lalu pelunasan Rp990.000 sebelum kelas dimulai. Tambahan camp Rp500.000 dibayar bersama pelunasan.",
+    a: `Tahap 1 — Bahasa Inggris Kru Kapal Pesiar: ${rp(pricing.tahap1.priceFrom)}, camp 4 minggu di Pare sudah termasuk. Dibayar dua tahap: DP ${rp(
+      pricing.tahap1.stages[0].amount
+    )} setelah lolos konsultasi dan tes speaking, lalu pelunasan ${rp(pricing.tahap1.stages[1].amount)} sebelum kelas dimulai.`,
   },
   {
     q: "Kenapa biaya program 12 minggu belum bisa dibayar?",
@@ -17,11 +19,19 @@ const biayaFaq = [
   },
   {
     q: "Berapa rencana biaya program 12 minggu?",
-    a: "Rp9.990.000 tanpa camp atau Rp10.490.000 dengan camp. Dibayar per tahap: Tahap 1 Rp1.490.000, Tahap 2 Rp4.500.000, Tahap 3 dan pendampingan OJT Rp4.000.000. Tahap 2 dan 3 baru ditagih setelah tahapnya resmi dibuka dan kamu memutuskan lanjut.",
+    a: `${rp(pricing.main.programPrice)}, camp sudah termasuk. Dibayar per tahap: Tahap 1 ${rp(
+      pricing.main.stages[0].amount
+    )}, Tahap 2 ${rp(pricing.main.stages[1].amount)}, Tahap 3 dan pendampingan OJT ${rp(
+      pricing.main.stages[2].amount
+    )}. Tahap 2 dan 3 baru ditagih setelah tahapnya resmi dibuka dan kamu memutuskan lanjut.`,
   },
   {
     q: "Kalau saya sudah bayar Tahap 1 lalu lanjut ke Tahap 2, bagaimana hitungannya?",
-    a: "Biaya Tahap 1 dihitung sebagai bagian dari biaya Program 12 Minggu, bukan tambahan. Jadi kalau kamu lanjut, yang dibayar berikutnya hanya Tahap 2 Rp4.500.000 dan Tahap 3 Rp4.000.000. Totalnya tetap Rp9.990.000 (atau Rp10.490.000 dengan camp), bukan Rp11.480.000.",
+    a: `Biaya Tahap 1 dihitung sebagai bagian dari biaya Program 12 Minggu, bukan tambahan. Jadi kalau kamu lanjut, yang dibayar berikutnya hanya Tahap 2 ${rp(
+      pricing.main.stages[1].amount
+    )} dan Tahap 3 ${rp(
+      pricing.main.stages[2].amount
+    )}. Totalnya tetap ${rp(pricing.main.programPrice)}, bukan ${rp(pricing.main.programPrice + pricing.main.stages[0].amount)}.`,
   },
   {
     q: "Apa saja yang belum termasuk?",
@@ -57,7 +67,9 @@ const biayaFaq = [
   },
   {
     q: "Bagaimana kalau dibandingkan program diploma 1 tahun di Pare?",
-    a: "Di poster publiknya, diploma 1 tahun di Pare dijual Rp13.500.000–14.500.000 plus pendaftaran Rp500.000 untuk 3 bulan kelas, 6 bulan OJT, dan 2 bulan pendalaman. Program 12 minggu kami Rp9.990.000, atau Rp10.490.000 dengan camp, untuk 12 minggu kelas dan OJT 3–6 bulan. Kalau dihitung per bulan, program 1 tahun terlihat lebih murah karena waktunya lebih panjang; kalau dihitung total dan waktu sampai bisa melamar, 12 minggu lebih ringan. Cek juga izin, akreditasi, dan janji OJT tertulis di lembaga mana pun.",
+    a: `Di poster publiknya, diploma 1 tahun di Pare dijual Rp13.500.000–14.500.000 plus pendaftaran Rp500.000 untuk 3 bulan kelas, 6 bulan OJT, dan 2 bulan pendalaman. Program 12 minggu kami ${rp(
+      pricing.main.programPrice
+    )}, camp sudah termasuk, untuk 12 minggu kelas dan OJT 3–6 bulan. Kalau dihitung per bulan, program 1 tahun terlihat lebih murah karena waktunya lebih panjang; kalau dihitung total dan waktu sampai bisa melamar, 12 minggu lebih ringan. Cek juga izin, akreditasi, dan janji OJT tertulis di lembaga mana pun.`,
   },
   {
     q: "Kenapa 12 minggu, bukan 6 bulan atau 1 tahun?",
@@ -75,9 +87,9 @@ function biayaPage() {
     crumbs,
     eyebrow: "Biaya program",
     h1: "Biaya Program SAIL Academy Pare",
-    lead: `Yang bisa dibayar sekarang hanya Tahap 1: ${rp(pricing.tahap1.priceFrom)} tanpa camp, ${rp(
-      pricing.tahap1.priceTo
-    )} dengan camp. Rencana biaya program 12 minggu sebesar ${rp(
+    lead: `Yang bisa dibayar sekarang hanya Tahap 1: ${rp(
+      pricing.tahap1.priceFrom
+    )}, camp 4 minggu di Pare sudah termasuk. Rencana biaya program 12 minggu sebesar ${rp(
       pricing.main.programPrice
     )} baru ditagih setelah Tahap 2 dibuka. Semua yang belum termasuk juga ditulis di halaman ini.`,
   })}
@@ -92,8 +104,7 @@ function biayaPage() {
           ${pricing.tahap1.stages
             .map((x) => `<tr><th scope="row">${chrome.esc(x.label)}</th><td>${rp(x.amount)}</td></tr>`)
             .join("\n          ")}
-          <tr><th scope="row">Total tanpa camp</th><td><strong>${rp(pricing.tahap1.priceFrom)}</strong></td></tr>
-          <tr><th scope="row">Total dengan camp</th><td><strong>${rp(pricing.tahap1.priceTo)}</strong></td></tr>
+          <tr><th scope="row">Total (camp sudah termasuk)</th><td><strong>${rp(pricing.tahap1.priceFrom)}</strong></td></tr>
         </tbody>
       </table></div>
       <p>${chrome.esc(pricing.tahap1.refund)} Kursi angkatan terkunci setelah DP terverifikasi. Ketentuan pembatalan oleh peserta, pindah angkatan, dan proses refund ada di <a href="/syarat-ketentuan/">Syarat &amp; Ketentuan dan Kebijakan Refund</a>.</p>
@@ -106,8 +117,7 @@ function biayaPage() {
           ${pricing.main.stages
             .map((x) => `<tr><th scope="row">${chrome.esc(x.label)}</th><td>${rp(x.amount)}</td></tr>`)
             .join("\n          ")}
-          <tr><th scope="row">Total tanpa camp</th><td><strong>${rp(pricing.main.programPrice)}</strong></td></tr>
-          <tr><th scope="row">Total dengan camp</th><td><strong>${rp(pricing.main.programPriceWithCamp)}</strong></td></tr>
+          <tr><th scope="row">Total (camp sudah termasuk)</th><td><strong>${rp(pricing.main.programPrice)}</strong></td></tr>
         </tbody>
       </table></div>
       <p>Biaya Tahap 1 yang kamu bayar sekarang dihitung sebagai bagian dari angka di atas, bukan tambahan. Kalau kamu lanjut, yang dibayar berikutnya hanya Tahap 2 dan Tahap 3.</p>
@@ -118,14 +128,12 @@ function biayaPage() {
         <div class="info-card">
           <p class="eyebrow">Bisa dibayar sekarang</p>
           <h3>${rp(pricing.tahap1.priceFrom)}</h3>
-          <p>Tahap 1, 4 minggu kelas intensif di Pare, maksimal 12 peserta. Tanpa camp. Dengan camp ${rp(
-            pricing.tahap1.priceTo
-          )}.</p>
+          <p>Tahap 1, 4 minggu kelas intensif di Pare, maksimal 12 peserta. Camp 4 minggu sudah termasuk.</p>
         </div>
         <div class="info-card">
           <p class="eyebrow">Rencana program 12 minggu</p>
           <h3>${rp(pricing.main.programPrice)}</h3>
-          <p>Dibayar tiga tahap setelah Tahap 2 dibuka. Setara ±Rp3.330.000 per bulan untuk 12 minggu, yang kira-kira 3 bulan.</p>
+          <p>Dibayar tiga tahap setelah Tahap 2 dibuka. Setara ±Rp3.430.000 per bulan untuk 12 minggu, yang kira-kira 3 bulan.</p>
         </div>
         <div class="info-card">
           <p class="eyebrow">Waktu yang dipakai</p>
@@ -152,7 +160,7 @@ function biayaPage() {
         <tbody>
           <tr><th scope="row"><a href="/program/${pricing.tahap1.slug}/">${chrome.esc(pricing.tahap1.name)}</a></th><td>4 minggu</td><td>${rp(
             pricing.tahap1.priceFrom
-          )}–${rp(pricing.tahap1.priceTo)}</td></tr>
+          )}</td></tr>
           ${pricing.supporting
             .map(
               (x) =>
@@ -167,7 +175,7 @@ function biayaPage() {
           <tr><th scope="row"><a href="/program/food-beverage/">Jalur F&amp;B Service</a> / <a href="/program/housekeeping/">Housekeeping</a></th><td>6 minggu</td><td>Masuk biaya program (Tahap 2, belum dibuka)</td></tr>
         </tbody>
       </table></div>
-      <p>Kelas offline di Pare memakai camp sebagai tambahan Rp500.000 untuk 4 minggu, atau sekitar Rp125.000 per minggu. Kalau kamu sudah tinggal di Pare atau dapat kos sendiri, ambil harga tanpa camp. Modul dan sertifikat fisik sudah termasuk.</p>
+      <p>Camp 4 minggu di Pare sudah termasuk di harga dan tidak dijual terpisah, karena latihan speaking berjalan terus di luar jam kelas. Modul dan sertifikat fisik juga sudah termasuk.</p>
 
       <h2>Bandingkan dengan program kursus kapal pesiar lain</h2>
       ${compareBlock({ heading: false })}
@@ -195,7 +203,7 @@ function biayaPage() {
       <p>Rincian tiap paket, rundown, dan permintaan proposal ada di <a href="/paket-sekolah/">halaman paket sekolah</a>.</p>
 
       <h2>Perkiraan biaya hidup di Pare</h2>
-      <p>Modul dan sertifikat fisik sudah termasuk. Camp di Pare Rp500.000 untuk 4 minggu. Selain biaya program, siapkan anggaran makan (kecuali makan tambahan yang kamu minta dan dikonfirmasi tertulis), transport, laundry, dan pulsa selama kelas. Rinciannya ada di <a href="/blog/biaya-hidup-di-kampung-inggris-pare/">artikel biaya hidup di Kampung Inggris Pare</a>.</p>
+      <p>Camp 4 minggu, modul, dan sertifikat fisik sudah termasuk di biaya program. Selain itu, siapkan anggaran makan (kecuali makan tambahan yang kamu minta dan dikonfirmasi tertulis), transport, laundry, dan pulsa selama kelas. Rinciannya ada di <a href="/blog/biaya-hidup-di-kampung-inggris-pare/">artikel biaya hidup di Kampung Inggris Pare</a>.</p>
     </div>
     <div class="inline-cta" style="margin-top:2rem">
       <div>
@@ -215,7 +223,7 @@ ${chrome.ctaBand({ waMsg: "Halo SAIL Academy Pare, saya ingin tanya biaya progra
   return chrome.layout({
     title: "Biaya Program Tahap 1 & Program 12 Minggu | SAIL Academy",
     description:
-      "Biaya SAIL Academy Pare: Tahap 1 (4 minggu) Rp1.490.000–1.990.000 bisa didaftarkan sekarang. Rencana biaya program 12 minggu Rp9.990.000 belum dibuka.",
+      "Biaya SAIL Academy Pare: Tahap 1 (4 minggu) Rp1.790.000, camp sudah termasuk, bisa didaftarkan sekarang. Rencana biaya program 12 minggu Rp10.290.000 belum dibuka.",
     path: "/biaya/",
     active: "biaya",
     jsonLd: [schema.organization(), schema.breadcrumb(crumbs), schema.faqPage(biayaFaq)],

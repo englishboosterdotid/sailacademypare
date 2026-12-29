@@ -11,17 +11,17 @@ const pricing = {
   updated: "30 Desember 2026",
 
   // Tahap 1 — bisa didaftarkan sekarang.
+  // Camp di Pare sudah menyatu di harga, tidak dijual terpisah: belajar 4 minggu
+  // tanpa tinggal di lingkungan camp membuat kelas pagi kehilangan separuh latihannya.
   tahap1: {
     slug: "bahasa-inggris-kapal-pesiar",
     name: "Tahap 1 — Bahasa Inggris Kru Kapal Pesiar",
     duration: "4 minggu kelas intensif di Pare",
     capacity: "Maksimal 12 peserta per angkatan",
-    priceFrom: 1490000,
-    priceTo: 1990000,
+    priceFrom: 1790000,
     stages: [
       { label: "DP (uang muka) setelah lolos konsultasi dan tes speaking", amount: 500000 },
-      { label: "Pelunasan sebelum kelas dimulai (tanpa camp)", amount: 990000 },
-      { label: "Tambahan bila ikut camp di Pare", amount: 500000 },
+      { label: "Pelunasan sebelum kelas dimulai", amount: 1290000 },
     ],
     refund:
       "DP kembali penuh bila kelas dibatalkan lembaga atau jadwal yang dijanjikan tidak tersedia.",
@@ -34,11 +34,10 @@ const pricing = {
     name: "Program Kru Kapal Pesiar 12 Minggu",
     duration: "12 minggu kelas intensif di Pare, lalu OJT hotel 3–6 bulan",
     capacity: "Maksimal 12 peserta per angkatan",
-    programPrice: 9990000,
-    programPriceWithCamp: 10490000,
+    programPrice: 10290000,
     status: "waitlist",
     stages: [
-      { label: "Tahap 1 — Bahasa Inggris layanan tamu (4 minggu)", amount: 1490000 },
+      { label: "Tahap 1 — Bahasa Inggris layanan tamu (4 minggu)", amount: 1790000 },
       { label: "Tahap 2 — Praktik departemen, F&B Service atau Housekeeping (6 minggu)", amount: 4500000 },
       { label: "Tahap 3 — Interview, dokumen, dan pendampingan OJT (2 minggu + OJT)", amount: 4000000 },
     ],
@@ -63,7 +62,7 @@ const pricing = {
     "Latihan menjawab pertanyaan interview dalam bahasa Inggris",
     "Simulasi Marlins Test",
     "Perbaikan CV dan panduan menyiapkan dokumen",
-    "Camp di Pare selama 4 minggu (tambahan Rp500.000, opsional)",
+    "Camp di Pare selama 4 minggu (sudah termasuk)",
     "Modul program",
     "Sertifikat fisik setelah menyelesaikan program dan penilaian sesuai ketentuan",
   ],
@@ -81,14 +80,14 @@ const pricing = {
     {
       name: "Tahap 1 SAIL — Bahasa Inggris Kru Kapal Pesiar",
       time: "4 minggu",
-      costLabel: "Rp1.490.000 (dengan camp Rp1.990.000)",
+      costLabel: "Rp1.790.000, camp sudah termasuk",
       note: "Bisa didaftarkan sekarang",
       ours: true,
     },
     {
       name: "Program Kru Kapal Pesiar 12 Minggu (SAIL)",
       time: "12 minggu kelas + OJT 3–6 bulan",
-      costLabel: "Rp9.990.000 (dengan camp Rp10.490.000)",
+      costLabel: "Rp10.290.000, camp sudah termasuk",
       note: "Tahap 1 dibuka, Tahap 2–3 daftar tunggu",
       ours: true,
     },
@@ -113,7 +112,7 @@ const pricing = {
   ],
 
   terms: [
-    "Biaya Tahap 1 Rp1.490.000 (tanpa camp) sampai Rp1.990.000 (dengan camp).",
+    "Biaya Tahap 1 Rp1.790.000, camp 4 minggu di Pare sudah termasuk.",
     "Pembayaran dua tahap: DP Rp500.000 setelah lolos konsultasi dan tes speaking, sisanya sebelum kelas dimulai.",
     "DP kembali penuh bila kelas dibatalkan lembaga atau jadwal yang dijanjikan tidak tersedia.",
     "Tidak ada biaya penempatan. Kami tidak menjanjikan diterima kerja, kapal tertentu, gaji tertentu, atau tanggal berangkat.",
@@ -140,9 +139,7 @@ function priceSummary() {
   return (
     "Program Kru Kapal Pesiar 12 minggu. Tahap 1 (bahasa Inggris, 4 minggu) bisa didaftarkan sekarang: " +
     rp(pricing.tahap1.priceFrom) +
-    "–" +
-    rp(pricing.tahap1.priceTo) +
-    "."
+    ", camp sudah termasuk."
   );
 }
 

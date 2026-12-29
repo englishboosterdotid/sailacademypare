@@ -57,11 +57,11 @@ function termsPage() {
       <h2>2. Tahap 1: DP (uang muka) dan pembatalan</h2>
       <p>Yang bisa didaftarkan sekarang adalah Tahap 1 — Bahasa Inggris Kru Kapal Pesiar, 4 minggu: ${rp(
         pricing.tahap1.priceFrom
-      )} tanpa camp atau ${rp(pricing.tahap1.priceTo)} dengan camp. Dibayar dua tahap: DP ${rp(
+      )}, camp 4 minggu di Pare sudah termasuk. Dibayar dua tahap: DP ${rp(
         pricing.tahap1.stages[0].amount
       )} setelah lolos konsultasi dan tes speaking, lalu pelunasan ${rp(
         pricing.tahap1.stages[1].amount
-      )} sebelum kelas dimulai. Tambahan camp ${rp(pricing.tahap1.stages[2].amount)} dibayar bersama pelunasan. Rincian tahapnya ada di <a href="/biaya/">halaman Biaya</a>.</p>
+      )} sebelum kelas dimulai. Rincian tahapnya ada di <a href="/biaya/">halaman Biaya</a>.</p>
       <p>DP SAIL ini berbeda dari DP program offline English Booster. Di SAIL, DP Tahap 1 adalah Rp500.000 dan kursi angkatan terkunci setelah DP terverifikasi; ketentuan refund-nya mengikuti tabel di bawah. DP English Booster (30%, minimal Rp250.000, sisa dibayar maksimal 3 hari sebelum kelas) berlaku untuk program English Booster dan tidak dipakai di SAIL.</p>
       <div class="table-wrap"><table>
         <thead><tr><th scope="col">Tahap pembatalan</th><th scope="col">Ketentuan</th></tr></thead>
@@ -78,9 +78,7 @@ function termsPage() {
 
       <h2>3. Program 12 minggu: belum dibuka</h2>
       <p>Program Kru Kapal Pesiar 12 Minggu terdiri dari Tahap 1 (4 minggu), Tahap 2 (6 minggu), Tahap 3 (2 minggu), dan OJT hotel 3–6 bulan. Saat ini baru Tahap 1 yang dibuka untuk pendaftaran. Tahap 2–3 dan OJT belum bisa didaftarkan karena izin LKP English Booster masih untuk Kursus dan Pelatihan Bahasa Inggris dan perluasan izin sedang diajukan.</p>
-      <p>Biaya program 12 minggu adalah ${rp(pricing.main.programPrice)} tanpa camp atau ${rp(
-        pricing.main.programPriceWithCamp
-      )} dengan camp, dibayar per tahap: ${rp(pricing.main.stages[0].amount)} (Tahap 1, dibayar saat mendaftar Tahap 1), ${rp(
+      <p>Biaya program 12 minggu adalah ${rp(pricing.main.programPrice)}, camp sudah termasuk, dibayar per tahap: ${rp(pricing.main.stages[0].amount)} (Tahap 1, dibayar saat mendaftar Tahap 1), ${rp(
         pricing.main.stages[1].amount
       )} (Tahap 2, ditagih saat Tahap 2 dibuka dan kamu memutuskan lanjut), dan ${rp(
         pricing.main.stages[2].amount
