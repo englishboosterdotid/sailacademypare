@@ -18,7 +18,7 @@ module.exports = {
     },
     {
       q: "Apakah biaya hidup sudah termasuk biaya kursus?",
-      a: "Untuk program offline SAIL Academy Pare di Pare, camp, modul, dan sertifikat fisik sudah termasuk biaya program. Makan peserta individu belum termasuk, tetapi bisa ditambah bila diminta dengan biaya dan ketentuan yang dikonfirmasi tertulis. Transport dan laundry disiapkan sendiri. Bila kelas dibuka online, yang termasuk modul dan e-sertifikat, tanpa camp.",
+      a: "Untuk program offline SAIL Academy Pare di Pare, camp, modul, dan sertifikat fisik sudah termasuk biaya program. Makan peserta individu belum termasuk, tetapi bisa ditambah bila diminta dengan biaya dan ketentuan yang dikonfirmasi tertulis. Transport dan laundry disiapkan sendiri.",
     },
     {
       q: "Berapa total uang yang perlu disiapkan untuk kursus 1 bulan di Pare?",

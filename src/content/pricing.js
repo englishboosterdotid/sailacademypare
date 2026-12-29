@@ -71,7 +71,6 @@ const pricing = {
     "Makan peserta individu selama di Pare; bisa ditambah bila diminta, dengan biaya dan ketentuan yang dikonfirmasi tertulis",
     "Dokumen pelaut, medikal, dan visa",
     "Biaya hidup selama menunggu jadwal interview atau keberangkatan",
-    "Ongkos kirim sertifikat fisik (hard certificate) bila kelas diikuti online dan peserta meminta versi fisiknya",
   ],
 
   // Pembanding pasar: diambil dari poster publik lembaga kursus kapal pesiar di

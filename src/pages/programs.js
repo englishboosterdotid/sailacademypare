@@ -59,7 +59,7 @@ function priceNote(p) {
     )} sebelum kelas dimulai. Modul dan sertifikat fisik sudah termasuk setelah kamu menyelesaikan program dan penilaian. Makan bisa ditambah bila diminta, dengan biaya yang dikonfirmasi tertulis; dokumen pelaut, medikal, dan visa belum termasuk. Tidak ada biaya penempatan.`;
   }
   if (p.status === "open") {
-    return "Harga mengikuti format kelas yang dibuka. Peserta offline di Pare mendapat modul dan sertifikat fisik setelah menyelesaikan program dan penilaian; camp dihitung terpisah dan dikonfirmasi admin sebelum pendaftaran. Bila diikuti online, yang termasuk modul dan e-sertifikat; sertifikat fisik bisa diminta dengan ongkos kirim ditanggung peserta. Rincian biaya ada di halaman Biaya.";
+    return "Harga mengikuti kebutuhan remedial. Kelas berjalan offline di Pare; modul dan sertifikat fisik sudah termasuk setelah menyelesaikan program dan penilaian, camp dihitung terpisah dan dikonfirmasi admin sebelum pendaftaran. Rincian biaya ada di halaman Biaya.";
   }
   return `Pendaftaran tahap ini <strong>belum dibuka</strong>. Rencana biaya Program 12 Minggu adalah ${rp(
     pricing.main.programPrice

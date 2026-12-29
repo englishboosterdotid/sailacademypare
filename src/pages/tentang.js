@@ -50,7 +50,7 @@ function tentangPage() {
   )}</span></li>
           ${site.contact.hours ? `<li>${icon("clock")}<span>${chrome.esc(site.contact.hours)}</span></li>` : ""}
           <li>${icon("users")}<span>Program utama maks. 12 peserta</span></li>
-          <li>${icon("file")}<span>Offline: camp, modul &amp; sertifikat fisik termasuk · Online bila dibuka: modul &amp; e-sertifikat</span></li>
+          <li>${icon("file")}<span>Semua kelas offline di Pare: modul &amp; sertifikat fisik termasuk</span></li>
         </ul>
       </div>
       <div class="info-card">

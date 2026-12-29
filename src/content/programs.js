@@ -387,7 +387,7 @@ const programs = [
     eyebrow: "Kelas singkat · 2–4 minggu",
     lead: "Sudah punya pengalaman hotel, tetapi pernah gagal Marlins atau interview? Kelas singkat ini fokus memperbaiki bagian yang masih kurang, tanpa mengulang materi dasar.",
     cardDesc: "Kelas singkat 2–4 minggu: simulasi Marlins, jawaban interview, CV, dan mock interview terekam.",
-    cardIncludes: "Offline: camp, modul & sertifikat fisik · Online bila dibuka: modul & e-sertifikat",
+    cardIncludes: "Offline di Pare: modul & sertifikat fisik termasuk",
     metaTitle: "Marlins & Interview Sprint | SAIL Academy Pare",
     metaDescription: "Kelas Marlins dan interview 2–4 minggu di Pare untuk yang berpengalaman hotel atau pernah gagal seleksi. Biaya Rp999.000–1.490.000.",
     metaDuration: "2–4 minggu",
@@ -430,7 +430,7 @@ const programs = [
       },
       {
         q: "Berapa biayanya?",
-        a: "Rp999.000–1.490.000 untuk 2–4 minggu, mengikuti format dan kebutuhan remedial. Peserta offline di Pare mendapat modul dan sertifikat fisik setelah menyelesaikan program dan penilaian; camp dihitung terpisah dan dikonfirmasi admin sebelum pendaftaran. Bila diikuti online, yang termasuk modul dan e-sertifikat; sertifikat fisik bisa diminta dengan ongkos kirim ditanggung peserta. Admin mengonfirmasi format kelas dan harga final sebelum pendaftaran.",
+        a: "Rp999.000–1.490.000 untuk 2–4 minggu, mengikuti kebutuhan remedial. Kelasnya offline di Pare; modul dan sertifikat fisik sudah termasuk setelah menyelesaikan program dan penilaian, camp dihitung terpisah dan dikonfirmasi admin sebelum pendaftaran.",
       },
     ],
     related: ["tips-lolos-interview-kapal-pesiar", "syarat-kerja-di-kapal-pesiar"],

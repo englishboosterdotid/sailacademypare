@@ -35,15 +35,19 @@ const biayaFaq = [
   },
   {
     q: "Apa saja yang belum termasuk?",
-    a: "Untuk kelas offline di Pare, camp, modul, dan sertifikat fisik sudah termasuk. Makan peserta individu bisa ditambah bila diminta, dengan biaya dan ketentuan yang dikonfirmasi tertulis. Dokumen pelaut, medikal, visa, dan kebutuhan pribadi selama masa tunggu belum termasuk. Bila kelas diikuti online, ongkos kirim sertifikat fisik (hard certificate) yang diminta peserta juga belum termasuk.",
+    a: "Camp, modul, dan sertifikat fisik sudah termasuk. Makan peserta individu bisa ditambah bila diminta, dengan biaya dan ketentuan yang dikonfirmasi tertulis. Dokumen pelaut, medikal, visa, dan biaya hidup selama masa tunggu belum termasuk.",
   },
   {
     q: "Apakah camp dan makan termasuk?",
-    a: "Camp, modul, dan sertifikat fisik sudah termasuk untuk kelas offline di Pare. Makan peserta individu bisa ditambah bila diminta, dengan biaya dan ketentuan yang dikonfirmasi tertulis. Peserta online tidak mendapat camp. Untuk paket sekolah, camp rombongan yang kegiatannya di Pare sudah termasuk; makan mengikuti paket rombongan atau ditambah bila diminta, sesuai proposal.",
+    a: "Camp, modul, dan sertifikat fisik sudah termasuk di biaya Tahap 1. Makan peserta individu bisa ditambah bila diminta, dengan biaya dan ketentuan yang dikonfirmasi tertulis. Untuk paket sekolah, camp rombongan yang kegiatannya di Pare sudah termasuk; makan mengikuti paket rombongan atau ditambah bila diminta, sesuai proposal.",
   },
   {
-    q: "Sertifikatnya fisik atau e-sertifikat?",
-    a: "Peserta kelas offline di Pare mendapat sertifikat fisik yang sudah termasuk biaya program, setelah menyelesaikan program dan penilaian sesuai ketentuan. Bila kelas dibuka online, peserta mendapat e-sertifikat dan modul; sertifikat fisik (hard certificate) bisa diminta dengan ongkos kirim ditanggung peserta. Untuk paket sekolah/rombongan offline, sertifikat fisik sudah termasuk sesuai proposal.",
+    q: "Apakah ada kelas online?",
+    a: "Belum. Tahap 1 dan Marlins Sprint berjalan offline di Pare, karena 40 dari 96 jam Tahap 1 ada di kelas camp pagi dan malam. Kelas online tidak dibuka selama formatnya masih begitu.",
+  },
+  {
+    q: "Apakah sertifikatnya fisik?",
+    a: "Ya, fisik dan sudah termasuk biaya program. Diberikan setelah kamu menyelesaikan program dan penilaian sesuai ketentuan. Untuk paket sekolah/rombongan, sertifikat fisik sudah termasuk sesuai proposal.",
   },
   {
     q: "Apakah ada biaya penempatan?",
@@ -77,7 +81,7 @@ const biayaFaq = [
   },
   {
     q: "Berapa biaya kelas lain?",
-    a: "Marlins & Interview Sprint 2–4 minggu: Rp999.000–1.490.000. Harga final mengikuti format kelas yang dibuka. Peserta offline di Pare mendapat modul dan sertifikat fisik; camp dihitung terpisah dan dikonfirmasi admin sebelum pendaftaran. Peserta online termasuk modul dan e-sertifikat, sedangkan sertifikat fisik bisa diminta dengan ongkos kirim ditanggung peserta.",
+    a: "Marlins & Interview Sprint 2–4 minggu: Rp999.000–1.490.000. Harga final mengikuti kebutuhan remedial. Kelasnya offline di Pare; modul dan sertifikat fisik sudah termasuk, camp dihitung terpisah dan dikonfirmasi admin sebelum pendaftaran.",
   },
 ];
 
