@@ -70,7 +70,7 @@ Tidak wajib. Yang penting adalah kemampuan bahasa Inggris yang benar-benar dipak
 
 Di [program 12 minggu SAIL Academy Pare](/program/kapal-pesiar/), peserta berlatih bahasa Inggris layanan tamu, praktik departemen, dan simulasi Marlins sebelum menghadapi wawancara.
 
-Baca juga [25 pertanyaan interview kapal pesiar](/blog/pertanyaan-interview-kapal-pesiar-dan-jawaban/) dan [7 cara latihan interview bahasa Inggris](/blog/latihan-interview-bahasa-inggris-7-cara/).
+Baca juga [25 pertanyaan interview kapal pesiar](/blog/pertanyaan-interview-kapal-pesiar-dan-jawaban/) dan [tips lolos interview kapal pesiar](/blog/tips-lolos-interview-kapal-pesiar/).
 
 {{cta}}
 

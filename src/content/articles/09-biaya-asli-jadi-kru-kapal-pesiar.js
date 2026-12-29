@@ -103,7 +103,7 @@ Pos-pos ini bisa menambah Rp1–3 juta. Karena itu sebaiknya kamu menyiapkan dan
 - **Jaminan lowongan.** Tidak ada jaminan resmi yang dijual. Semua seleksi melalui wawancara.
 - **Kursus wajib dari pihak yang tidak jelas.** Pastikan lembaganya berizin.
 
-Baca juga [aturan MLC 2006 tentang biaya penempatan](/blog/biaya-penempatan-dilarang-mlc-2006/) dan [cara cek agensi resmi](/blog/cara-cek-agensi-resmi-siukak/).
+Baca juga [cara memilih lembaga kursus kapal pesiar](/blog/memilih-lembaga-kursus-kapal-pesiar/) dan [biaya hidup di Kampung Inggris Pare](/blog/biaya-hidup-di-kampung-inggris-pare/).
 
 {{cta}}
 

@@ -73,7 +73,7 @@ Pengecekan lima menit jauh lebih murah daripada memperbaiki masalah yang butuh b
 
 Setelah yakin agennya resmi, barulah kamu fokus pada hal yang bisa kamu kendalikan: kemampuan bahasa Inggris, keterampilan departemen, dan kesiapan wawancara. Itu tiga hal yang menentukan apakah kamu lolos seleksi.
 
-Baca juga [aturan biaya penempatan menurut MLC 2006](/blog/biaya-penempatan-dilarang-mlc-2006/) dan [7 modus penipuan lowongan kapal pesiar](/blog/modus-penipuan-lowongan-kapal-pesiar/).
+Baca juga [aturan biaya penempatan menurut MLC 2006](/blog/biaya-penempatan-dilarang-mlc-2006/) dan [rincian biaya dokumen kru kapal pesiar](/blog/biaya-asli-jadi-kru-kapal-pesiar/).
 
 {{cta}}
 

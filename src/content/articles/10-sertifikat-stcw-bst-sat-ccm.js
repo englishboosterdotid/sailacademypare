@@ -79,7 +79,7 @@ Karena itu, kalau kamu serius, siapkan paspor dan BST lebih dulu, lalu lanjutkan
 - Simpan salinan digital semua sertifikat.
 - Cek apakah agen atau perusahaan menerima sertifikat dari penyelenggara tersebut.
 
-Baca juga [rincian biaya dokumen kru kapal pesiar](/blog/biaya-asli-jadi-kru-kapal-pesiar/) dan [berapa lama proses sampai on board](/blog/berapa-lama-proses-sampai-on-board/).
+Baca juga [rincian biaya dokumen kru kapal pesiar](/blog/biaya-asli-jadi-kru-kapal-pesiar/) dan [syarat kerja di kapal pesiar](/blog/syarat-kerja-di-kapal-pesiar/).
 
 {{cta}}
 

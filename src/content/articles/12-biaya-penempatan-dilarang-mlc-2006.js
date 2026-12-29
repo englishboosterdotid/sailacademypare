@@ -68,12 +68,12 @@ Kalau kamu menemukan permintaan seperti itu, ada tiga hal yang bisa dilakukan: m
 - Kamu sebaiknya menyiapkan dana untuk pelatihan dan dokumen, bukan untuk "jaminan".
 - Simpan semua bukti pembayaran yang sah.
 
-Baca juga [cara cek agensi resmi](/blog/cara-cek-agensi-resmi-siukak/) dan [7 modus penipuan lowongan kapal pesiar](/blog/modus-penipuan-lowongan-kapal-pesiar/).
+Baca juga [rincian biaya dokumen kru kapal pesiar](/blog/biaya-asli-jadi-kru-kapal-pesiar/) dan [cara memilih lembaga kursus kapal pesiar](/blog/memilih-lembaga-kursus-kapal-pesiar/).
 
 {{cta}}
 
 ## Langkah berikutnya
 
-Kalau kamu ingin menyiapkan diri untuk seleksi tanpa janji palsu, lihat [program pelatihan 12 minggu](/program/kapal-pesiar/) dan baca [kontrak kerja kru serta hakmu](/blog/kontrak-kerja-kru-pkl-mlc/).
+Kalau kamu ingin menyiapkan diri untuk seleksi tanpa janji palsu, lihat [program pelatihan 12 minggu](/program/kapal-pesiar/) dan baca [syarat kerja di kapal pesiar](/blog/syarat-kerja-di-kapal-pesiar/).
 `,
 };

@@ -100,7 +100,7 @@ Untuk pertanyaan situasional, gunakan urutan **dengar–maaf–solusi–lapor**.
 - Tidak bisa menjelaskan tugas posisi yang dilamar.
 - Tidak bertanya apa pun di akhir wawancara.
 
-Baca juga [cara menjawab tell me about yourself](/blog/cara-menjawab-tell-me-about-yourself/) dan [apa itu Marlins Test](/blog/apa-itu-marlins-test/).
+Baca juga [7 modus penipuan lowongan kapal pesiar](/blog/modus-penipuan-lowongan-kapal-pesiar/) dan [tips lolos interview kapal pesiar](/blog/tips-lolos-interview-kapal-pesiar/).
 
 {{cta}}
 

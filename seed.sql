@@ -78,7 +78,7 @@ Pos-pos ini bisa menambah Rp1–3 juta. Karena itu sebaiknya kamu menyiapkan dan
 - **Jaminan lowongan.** Tidak ada jaminan resmi yang dijual. Semua seleksi melalui wawancara.
 - **Kursus wajib dari pihak yang tidak jelas.** Pastikan lembaganya berizin.
 
-Baca juga [aturan MLC 2006 tentang biaya penempatan](/blog/biaya-penempatan-dilarang-mlc-2006/) dan [cara cek agensi resmi](/blog/cara-cek-agensi-resmi-siukak/).
+Baca juga [cara memilih lembaga kursus kapal pesiar](/blog/memilih-lembaga-kursus-kapal-pesiar/) dan [biaya hidup di Kampung Inggris Pare](/blog/biaya-hidup-di-kampung-inggris-pare/).
 
 {{cta}}
 
@@ -471,7 +471,7 @@ Di posisi ini kamu membantu tamu check-in, menjawab pertanyaan fasilitas, mengur
 Kesalahan umum pelamar adalah langsung menargetkan posisi waiter atau guest services padahal bahasa Inggris dan pengalaman belum memadai. Lebih baik masuk lewat posisi entry-level yang peluangnya lebih besar, lalu naik setelah satu kontrak. Catatan kerja yang baik selama kontrak pertama membantu saat kamu melamar posisi yang lebih tinggi.
 
 Untuk memahami apa yang perlu disiapkan, baca [cara jadi crew kapal pesiar](/blog/cara-jadi-crew-kapal-pesiar/) dan lihat [kisaran gajinya per posisi](/blog/gaji-crew-kapal-pesiar/).
-', 'Karier Kapal Pesiar', 'published', 'Daftar Posisi di Kapal Pesiar & Tugasnya untuk Pemula', 'Kenali departemen dan posisi di kapal pesiar: housekeeping, waiter, bartender, cook, guest services, laundry, entertainment. Lengkap dengan tugas dan jalur masuknya.', '2026-11-26T08:00:00.000Z', '2026-11-26T08:00:00.000Z', '2026-12-08T08:00:00.000Z');
+', 'Karier Kapal Pesiar', 'published', 'Daftar Posisi di Kapal Pesiar & Tugasnya untuk Pemula', 'Kenali departemen dan posisi di kapal pesiar: housekeeping, waiter, bartender, cook, guest services, laundry, entertainment, plus jalur masuknya.', '2026-11-26T08:00:00.000Z', '2026-11-26T08:00:00.000Z', '2026-12-08T08:00:00.000Z');
 -- 2026-11-21: Gaji Crew Kapal Pesiar per Posisi: Kisaran Terbaru & Cara Menabung
 INSERT OR IGNORE INTO posts (slug, title, excerpt, content, category, status, meta_title, meta_description, published_at, created_at, updated_at)
 VALUES ('gaji-crew-kapal-pesiar', 'Gaji Crew Kapal Pesiar per Posisi: Kisaran Terbaru & Cara Menabung', 'Berapa gaji crew kapal pesiar? Lihat kisaran per posisi, bedanya gaji pokok dan tips, faktor yang mempengaruhi, plus simulasi tabungan selama kontrak.', 'Pertanyaan yang paling sering ditanyakan calon crew adalah berapa gaji di kapal pesiar. Kisaran untuk posisi utility mulai sekitar **USD 1.200 per bulan**, sedangkan perwira dan manajer senior bisa belasan ribu dolar.
@@ -765,7 +765,7 @@ Karena itu, kalau kamu serius, siapkan paspor dan BST lebih dulu, lalu lanjutkan
 - Simpan salinan digital semua sertifikat.
 - Cek apakah agen atau perusahaan menerima sertifikat dari penyelenggara tersebut.
 
-Baca juga [rincian biaya dokumen kru kapal pesiar](/blog/biaya-asli-jadi-kru-kapal-pesiar/) dan [berapa lama proses sampai on board](/blog/berapa-lama-proses-sampai-on-board/).
+Baca juga [rincian biaya dokumen kru kapal pesiar](/blog/biaya-asli-jadi-kru-kapal-pesiar/) dan [syarat kerja di kapal pesiar](/blog/syarat-kerja-di-kapal-pesiar/).
 
 {{cta}}
 
@@ -872,13 +872,13 @@ Kalau kamu menemukan permintaan seperti itu, ada tiga hal yang bisa dilakukan: m
 - Kamu sebaiknya menyiapkan dana untuk pelatihan dan dokumen, bukan untuk "jaminan".
 - Simpan semua bukti pembayaran yang sah.
 
-Baca juga [cara cek agensi resmi](/blog/cara-cek-agensi-resmi-siukak/) dan [7 modus penipuan lowongan kapal pesiar](/blog/modus-penipuan-lowongan-kapal-pesiar/).
+Baca juga [rincian biaya dokumen kru kapal pesiar](/blog/biaya-asli-jadi-kru-kapal-pesiar/) dan [cara memilih lembaga kursus kapal pesiar](/blog/memilih-lembaga-kursus-kapal-pesiar/).
 
 {{cta}}
 
 ## Langkah berikutnya
 
-Kalau kamu ingin menyiapkan diri untuk seleksi tanpa janji palsu, lihat [program pelatihan 12 minggu](/program/kapal-pesiar/) dan baca [kontrak kerja kru serta hakmu](/blog/kontrak-kerja-kru-pkl-mlc/).
+Kalau kamu ingin menyiapkan diri untuk seleksi tanpa janji palsu, lihat [program pelatihan 12 minggu](/program/kapal-pesiar/) dan baca [syarat kerja di kapal pesiar](/blog/syarat-kerja-di-kapal-pesiar/).
 ', 'Agensi & Legal', 'published', 'Biaya Penempatan Kru Dilarang: Aturan MLC 2006', 'MLC 2006 melarang agen memungut biaya rekrutmen dari pelaut, dan Indonesia meratifikasinya lewat UU 15/2016. Ini artinya bagi kamu dan agen.', '2027-01-05T08:00:00.000Z', '2027-01-05T08:00:00.000Z', '2027-01-05T08:00:00.000Z');
 -- 2027-01-07 (terjadwal): Cara Cek Agensi Kapal Pesiar Resmi (SIUKAK) Sebelum Bayar
 INSERT OR IGNORE INTO posts (slug, title, excerpt, content, category, status, meta_title, meta_description, published_at, created_at, updated_at)
@@ -926,7 +926,7 @@ Pengecekan lima menit jauh lebih murah daripada memperbaiki masalah yang butuh b
 
 Setelah yakin agennya resmi, barulah kamu fokus pada hal yang bisa kamu kendalikan: kemampuan bahasa Inggris, keterampilan departemen, dan kesiapan wawancara. Itu tiga hal yang menentukan apakah kamu lolos seleksi.
 
-Baca juga [aturan biaya penempatan menurut MLC 2006](/blog/biaya-penempatan-dilarang-mlc-2006/) dan [7 modus penipuan lowongan kapal pesiar](/blog/modus-penipuan-lowongan-kapal-pesiar/).
+Baca juga [aturan biaya penempatan menurut MLC 2006](/blog/biaya-penempatan-dilarang-mlc-2006/) dan [rincian biaya dokumen kru kapal pesiar](/blog/biaya-asli-jadi-kru-kapal-pesiar/).
 
 {{cta}}
 
@@ -1074,7 +1074,7 @@ Untuk pertanyaan situasional, gunakan urutan **dengar–maaf–solusi–lapor**.
 - Tidak bisa menjelaskan tugas posisi yang dilamar.
 - Tidak bertanya apa pun di akhir wawancara.
 
-Baca juga [cara menjawab tell me about yourself](/blog/cara-menjawab-tell-me-about-yourself/) dan [apa itu Marlins Test](/blog/apa-itu-marlins-test/).
+Baca juga [7 modus penipuan lowongan kapal pesiar](/blog/modus-penipuan-lowongan-kapal-pesiar/) dan [tips lolos interview kapal pesiar](/blog/tips-lolos-interview-kapal-pesiar/).
 
 {{cta}}
 
@@ -1125,7 +1125,7 @@ Tidak wajib. Yang penting adalah kemampuan bahasa Inggris yang benar-benar dipak
 
 Di [program 12 minggu SAIL Academy Pare](/program/kapal-pesiar/), peserta berlatih bahasa Inggris layanan tamu, praktik departemen, dan simulasi Marlins sebelum menghadapi wawancara.
 
-Baca juga [25 pertanyaan interview kapal pesiar](/blog/pertanyaan-interview-kapal-pesiar-dan-jawaban/) dan [7 cara latihan interview bahasa Inggris](/blog/latihan-interview-bahasa-inggris-7-cara/).
+Baca juga [25 pertanyaan interview kapal pesiar](/blog/pertanyaan-interview-kapal-pesiar-dan-jawaban/) dan [tips lolos interview kapal pesiar](/blog/tips-lolos-interview-kapal-pesiar/).
 
 {{cta}}
 
@@ -1181,7 +1181,7 @@ Perhatikan: singkat, konkret, dan menyebut posisi yang dilamar.
 
 Siapkan jawaban singkat untuk ketiganya, karena biasanya ditanyakan tepat setelah perkenalan.
 
-Baca juga [25 pertanyaan interview kapal pesiar](/blog/pertanyaan-interview-kapal-pesiar-dan-jawaban/) dan [7 cara latihan interview bahasa Inggris](/blog/latihan-interview-bahasa-inggris-7-cara/).
+Baca juga [25 pertanyaan interview kapal pesiar](/blog/pertanyaan-interview-kapal-pesiar-dan-jawaban/) dan [apa itu Marlins Test](/blog/apa-itu-marlins-test/).
 
 {{cta}}
 
@@ -1239,41 +1239,17 @@ Baca juga [25 pertanyaan interview kapal pesiar](/blog/pertanyaan-interview-kapa
 ', 'Interview & Marlins', 'published', '7 Cara Latihan Interview Bahasa Inggris Kru Kapal Pesiar', 'Tujuh cara latihan interview bahasa Inggris yang efektif: rekam diri, shadowing, mock interview, bank cerita STAR, dan kebiasaan 15 menit sehari.', '2027-01-19T08:00:00.000Z', '2027-01-19T08:00:00.000Z', '2027-01-19T08:00:00.000Z');
 -- 2027-01-21 (terjadwal): Housekeeping vs F&B Service: Jalur Mana yang Cocok?
 INSERT OR IGNORE INTO posts (slug, title, excerpt, content, category, status, meta_title, meta_description, published_at, created_at, updated_at)
-VALUES ('housekeeping-vs-fb-service', 'Housekeeping vs F&B Service: Jalur Mana yang Cocok?', 'Dua jalur paling banyak dibuka untuk pemula: Housekeeping dan F&B Service. Bandingkan tugas, tempo kerja, jenjang, dan cara memilihnya.', 'Kalau kamu memutuskan ingin bekerja di kapal pesiar, pertanyaan berikutnya biasanya: department apa? Dua jalur yang paling banyak dibuka untuk pemula adalah Housekeeping dan F&B Service.
+VALUES ('housekeeping-vs-fb-service', 'Housekeeping vs F&B Service: Jalur Mana yang Cocok?', 'Dua jalur paling banyak dibuka untuk pemula: Housekeeping dan F&B Service. Bandingkan ritme kerja, jenjang, dan cara memilihnya.', 'Kalau kamu sudah yakin ingin bekerja di kapal pesiar, pertanyaan berikutnya biasanya: departemen apa? Dua pintu yang paling banyak dibuka untuk pemula adalah Housekeeping dan F&B Service.
 
-Keduanya sama-sama jalur layanan tamu, tetapi ritme kerja, jenis tugas, dan jenis kepribadian yang cocok berbeda. Berikut perbandingannya.
+Artikel ini bukan panduan tugas per departemen. Tugas harian F&B Service — mulai dari beda waiter dan assistant waiter sampai sequence of service — sudah dibahas terpisah di [panduan F&B Service di kapal pesiar](/blog/fb-service-kapal-pesiar/). Di sini fokusnya satu: membantumu memilih jalur, supaya tidak salah masuk lalu berhenti di tengah jalan.
 
-## Housekeeping
+## Beda inti keduanya
 
-Housekeeping bertanggung jawab atas kebersihan dan kenyamanan kamar tamu serta area publik.
+**Housekeeping** menjual kenyamanan kamar dan area publik. Ukuran keberhasilannya adalah apakah tamu masuk ke kamar yang bersih, rapi, dan berfungsi — tanpa perlu bertanya apa pun.
 
-**Tugas harian:**
+**F&B Service** menjual pengalaman makan. Ukuran keberhasilannya adalah apakah tamu merasa dilayani dengan cepat, ramah, dan tanpa salah pesanan, sering kali sambil restoran penuh.
 
-- Membersihkan kamar tamu sesuai standar (making bed, bathroom cleaning, vacuuming).
-- Mengganti linen dan amenities.
-- Membersihkan area publik seperti koridor, lift, dan lounge.
-- Melaporkan kerusakan atau kehilangan barang.
-- Membantu permintaan tamu seperti bantal tambahan atau handuk.
-
-**Cocok untuk:** orang yang teliti, sabar, suka bekerja dengan prosedur jelas, dan nyaman bekerja lebih mandiri.
-
-**Tantangan:** target kamar per shift, kerja fisik, dan jam kerja yang padat saat hari keberangkatan.
-
-## F&B Service
-
-F&B Service bertanggung jawab melayani tamu di restoran, bar, dan area layanan makanan.
-
-**Tugas harian:**
-
-- Menyiapkan meja dan peralatan (table setup).
-- Menerima pesanan dan mengantar makanan atau minuman.
-- Menjelaskan menu dan rekomendasi.
-- Menangani keluhan tamu dengan sopan.
-- Bekerja sama dengan dapur dan bar.
-
-**Cocok untuk:** orang yang suka berbicara, ramah, cepat tanggap, dan nyaman berinteraksi dengan banyak orang.
-
-**Tantangan:** jam kerja panjang, tekanan saat ramai, dan tuntutan bahasa Inggris yang lebih aktif.
+Perbedaan itu yang menentukan ritme kerja harianmu. Housekeeping lebih banyak bekerja mandiri dengan target jumlah kamar, sedangkan F&B Service bekerja dalam tim kecil dengan ritme yang mengikuti jam makan tamu.
 
 ## Perbandingan singkat
 
@@ -1283,28 +1259,45 @@ F&B Service bertanggung jawab melayani tamu di restoran, bar, dan area layanan m
 | Bahasa Inggris aktif | Sedang | Tinggi |
 | Kerja fisik | Tinggi | Sedang–tinggi |
 | Kerja tim | Sedang | Tinggi |
-| Jenjang awal | Room attendant, public area | Assistant waiter, bar utility |
+| Jalur masuk pemula | Room attendant, public area attendant | Assistant waiter, bar utility |
 | Jenjang berikutnya | Supervisor, asst. manager | Waiter, bartender, supervisor |
+| Tekanan utama | Target kamar per shift | Restoran ramai dan jam padat |
+
+## Kalau kamu memilih F&B Service
+
+Kamu akan banyak berbicara: menjelaskan menu, menanyakan alergi, menangani keluhan, dan menjawab pertanyaan tamu dalam bahasa Inggris. Posisi pemula yang realistis adalah assistant waiter, bukan waiter — waiter biasanya butuh pengalaman fine dining lebih dulu.
+
+Tugas harian, urutan layanan, istilah restoran, dan checklist persiapan F&B dibahas lengkap di [F&B Service di kapal pesiar: tugas waiter dan cara menyiapkan diri](/blog/fb-service-kapal-pesiar/). Jalur pelatihannya ada di [program F&B Service](/program/food-beverage/).
+
+## Kalau kamu memilih Housekeeping
+
+Kamu bekerja dengan standar yang jelas dan hasil yang terlihat: kamar selesai dalam waktu tertentu, rapi, dan sesuai urutan. Cocok kalau kamu teliti, sabar, nyaman bekerja dengan prosedur, dan lebih suka menyelesaikan pekerjaan sendiri.
+
+Jenjangnya jelas: room attendant atau public area attendant, lalu supervisor, asisten manajer, dan manajer departemen. Jalur pelatihannya ada di [program Housekeeping](/program/housekeeping/).
 
 ## Cara memilih
 
-Tanyakan pada dirimu:
+Tanyakan pada dirimu, jujur saja:
 
-- Kamu lebih nyaman bekerja mandiri atau berkelompok?
-- Kamu lebih suka prosedur jelas atau percakapan dinamis?
+- Kamu lebih nyaman bekerja mandiri atau dalam tim kecil yang terus berinteraksi?
+- Kamu lebih suka prosedur jelas yang berulang atau percakapan yang berubah setiap saat?
 - Kamu nyaman berbicara bahasa Inggris sepanjang shift?
-- Kamu teliti dengan detail kecil?
+- Kamu teliti dengan detail kecil, atau lebih kuat di keramahan dan kecepatan?
 
-Kalau kamu suka ketelitian dan prosedur, Housekeeping bisa lebih cocok. Kalau kamu suka berbicara dan bergaul, F&B Service bisa lebih pas.
+Kalau suka ketelitian dan prosedur, Housekeeping lebih cocok. Kalau suka berbicara dan bergaul, F&B Service lebih pas.
 
-## Apa pun pilihannya
+## Yang sama di kedua jalur
 
-Keduanya membutuhkan latihan praktik, bukan hanya teori. Di [program 12 minggu](/program/kapal-pesiar/) peserta memilih satu jalur sejak awal dan berlatih praktik departemen sesuai standar hotel.
+Apa pun pilihannya, tiga hal ini tetap berlaku:
 
-Baca juga [posisi di kapal pesiar](/blog/posisi-di-kapal-pesiar/) dan [prospek kerja perhotelan](/blog/prospek-kerja-perhotelan/).
+- **Bahasa Inggris praktis** dipakai di dua-duanya, hanya porsinya berbeda.
+- **Latihan praktik** lebih menentukan daripada teori. Di [program 12 minggu](/program/kapal-pesiar/) peserta memilih satu jalur sejak awal dan berlatih praktik departemen sesuai standar hotel.
+- **Dokumen dan biaya** sama untuk kedua jalur. Rinciannya ada di [halaman biaya](/biaya/), dan totalnya bisa dihitung di [kalkulator biaya](/kalkulator-biaya/).
+
+Daftar posisi lain di kapal beserta tugasnya bisa kamu baca di [posisi di kapal pesiar](/blog/posisi-di-kapal-pesiar/), dan gambaran karier di darat ada di [prospek kerja perhotelan](/blog/prospek-kerja-perhotelan/). Kalau masih ragu, mulai dari [cek kelayakan 1 menit](/pendaftaran/).
 
 {{cta}}
-', 'Karier Kapal Pesiar', 'published', 'Housekeeping vs F&B Service: Pilih Jalur Mana?', 'Bandingkan jalur Housekeeping dan F&B Service di kapal pesiar: tugas harian, syarat, jenjang karier, dan cara memilih sesuai kepribadian.', '2027-01-21T08:00:00.000Z', '2027-01-21T08:00:00.000Z', '2027-01-21T08:00:00.000Z');
+', 'Karier Kapal Pesiar', 'published', 'Housekeeping vs F&B Service: Pilih Jalur Mana?', 'Bandingkan ritme kerja, jenjang, dan tekanan harian Housekeeping vs F&B Service di kapal pesiar, plus cara memilih jalur sesuai kepribadianmu.', '2027-01-21T08:00:00.000Z', '2027-01-21T08:00:00.000Z', '2027-01-21T08:00:00.000Z');
 -- 2027-01-23 (terjadwal): Kontrak Kerja Kru Kapal Pesiar: PKL, MLC 2006, dan Hakmu
 INSERT OR IGNORE INTO posts (slug, title, excerpt, content, category, status, meta_title, meta_description, published_at, created_at, updated_at)
 VALUES ('kontrak-kerja-kru-pkl-mlc', 'Kontrak Kerja Kru Kapal Pesiar: PKL, MLC 2006, dan Hakmu', 'Sebelum tanda tangan kontrak, pahami dulu: apa itu PKL, isi kontrak kru kapal pesiar, jam kerja, cuti, repatriasi, dan hak menurut MLC 2006.', 'Kontrak kerja adalah hal yang paling sering dilewati karena dibaca tergesa-gesa saat sudah ingin berangkat. Padahal kontrak adalah satu-satunya dokumen yang melindungi kamu selama berbulan-bulan di laut.

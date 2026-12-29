@@ -75,7 +75,7 @@ Perhatikan: singkat, konkret, dan menyebut posisi yang dilamar.
 
 Siapkan jawaban singkat untuk ketiganya, karena biasanya ditanyakan tepat setelah perkenalan.
 
-Baca juga [25 pertanyaan interview kapal pesiar](/blog/pertanyaan-interview-kapal-pesiar-dan-jawaban/) dan [7 cara latihan interview bahasa Inggris](/blog/latihan-interview-bahasa-inggris-7-cara/).
+Baca juga [25 pertanyaan interview kapal pesiar](/blog/pertanyaan-interview-kapal-pesiar-dan-jawaban/) dan [apa itu Marlins Test](/blog/apa-itu-marlins-test/).
 
 {{cta}}
 

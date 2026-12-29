@@ -3,7 +3,7 @@ module.exports = {
   title: "Daftar Posisi di Kapal Pesiar dan Tugasnya (Lengkap)",
   metaTitle: "Daftar Posisi di Kapal Pesiar & Tugasnya untuk Pemula",
   metaDescription:
-    "Kenali departemen dan posisi di kapal pesiar: housekeeping, waiter, bartender, cook, guest services, laundry, entertainment. Lengkap dengan tugas dan jalur masuknya.",
+    "Kenali departemen dan posisi di kapal pesiar: housekeeping, waiter, bartender, cook, guest services, laundry, entertainment, plus jalur masuknya.",
   excerpt:
     "Panduan memilih posisi di kapal pesiar: daftar departemen, posisi entry-level, tugas harian, dan cara menentukan posisi yang cocok dengan latar belakangmu.",
   category: "Karier Kapal Pesiar",
