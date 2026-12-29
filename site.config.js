@@ -22,6 +22,9 @@ module.exports = {
   tagline: "12 Minggu, Bukan 12 Bulan",
   locale: "id_ID",
   language: "id",
+  // Kunci IndexNow (Bing, Yandex, Seznam, Naver). Build menulis file
+  // /<kunci>.txt berisi kunci ini; dipakai saat mengirim URL ke IndexNow.
+  indexNowKey: "b6dae09c3cbfd2b7c32d4659d01c181b",
   description:
     "SAIL Academy Pare, program pelatihan hospitality & kapal pesiar di Kampung Inggris Pare. Program Kru Kapal Pesiar 12 minggu: 4 minggu bahasa Inggris, 6 minggu praktik departemen, 2 minggu interview, lalu OJT hotel. Tahap 1 berjalan 4 minggu di Pare dengan camp.",
 

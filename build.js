@@ -539,6 +539,8 @@ function build() {
   write("robots.txt", buildRobots());
   write("llms.txt", buildLlms());
   write("site.webmanifest", buildManifest());
+  // File verifikasi IndexNow: /<kunci>.txt harus berisi kunci itu sendiri.
+  if (site.indexNowKey) write(`${site.indexNowKey}.txt`, site.indexNowKey);
   write("_headers", buildHeaders());
   write("_redirects", "/daftar /pendaftaran/ 301\n/daftar/ /pendaftaran/ 301\n/kebijakan-refund /syarat-ketentuan/ 301\n/kebijakan-refund/ /syarat-ketentuan/ 301\n/program/front-office /program/bahasa-inggris-kapal-pesiar/ 301\n/program/front-office/ /program/bahasa-inggris-kapal-pesiar/ 301\n/program/perhotelan /program/bahasa-inggris-kapal-pesiar/ 301\n/program/perhotelan/ /program/bahasa-inggris-kapal-pesiar/ 301\n");
   write("data/posts.json", buildPostsManifest());
