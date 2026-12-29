@@ -403,6 +403,8 @@ Ketentuan biaya dan sertifikat: harga program ditulis sebagai harga mulai; camp 
 ## Program
 ${programs.map((p) => `- [${p.title}](${chrome.absoluteUrl("/program/" + p.slug + "/")}): ${p.cardDesc}`).join("\n")}
 
+Jadwal Tahap 1: Senin–Kamis 4 pertemuan per hari (kelas camp pagi 60 menit, dua main class masing-masing 90 menit, kelas camp malam 90 menit), Jumat exam mingguan 2 jam. Total 24 jam per minggu, 96 jam untuk 4 minggu.
+
 ## Artikel pilihan
 ${articles.slice(0, 8).map((a) => `- [${a.title}](${chrome.absoluteUrl("/blog/" + a.slug + "/")}): ${a.excerpt}`).join("\n")}
 `;

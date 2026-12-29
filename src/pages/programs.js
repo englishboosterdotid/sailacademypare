@@ -95,6 +95,29 @@ function afterSection(p) {
 </section>`;
 }
 
+function scheduleSection(s) {
+  return `<section class="section section-white" id="jadwal">
+  <div class="container narrow">
+    <p class="eyebrow">${chrome.esc(s.eyebrow)}</p>
+    <h2>${chrome.esc(s.title)}</h2>
+    <p>${chrome.esc(s.lead)}</p>
+    <div class="table-wrap"><table>
+      <thead><tr><th scope="col">Waktu</th><th scope="col">Sesi</th><th scope="col">Isi</th></tr></thead>
+      <tbody>
+        ${s.rows
+          .map(
+            (r) =>
+              `<tr><th scope="row">${chrome.esc(r.time)}</th><td><strong>${chrome.esc(r.label)}</strong></td><td>${chrome.esc(r.desc)}</td></tr>`
+          )
+          .join("\n        ")}
+      </tbody>
+    </table></div>
+    <p class="disclaimer-small">${chrome.esc(s.note)}</p>
+  </div>
+</section>
+`;
+}
+
 function programPage(p, { articleBySlug, bySlug } = {}) {
   const path = `/program/${p.slug}/`;
   const crumbs = [{ name: "Beranda", href: "/" }, { name: "Program", href: "/program/" }, { name: p.navTitle || p.title }];
@@ -173,6 +196,7 @@ ${afterSection(p)}
   </div>
 </section>
 
+${p.schedule ? scheduleSection(p.schedule) : ""}
 <section class="section section-white">
   <div class="container">
     ${chrome.sectionHead({ eyebrow: "Prospek karier", title: "Posisi yang bisa kamu lamar", lead: "Posisi entry-level yang relevan dengan jalur ini. Penerimaan tetap keputusan perusahaan dan agen resmi." })}

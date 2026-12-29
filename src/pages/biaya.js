@@ -175,7 +175,7 @@ function biayaPage() {
           <tr><th scope="row"><a href="/program/food-beverage/">Jalur F&amp;B Service</a> / <a href="/program/housekeeping/">Housekeeping</a></th><td>6 minggu</td><td>Masuk biaya program (Tahap 2, belum dibuka)</td></tr>
         </tbody>
       </table></div>
-      <p>Camp 4 minggu di Pare sudah termasuk di harga dan tidak dijual terpisah, karena latihan speaking berjalan terus di luar jam kelas. Modul dan sertifikat fisik juga sudah termasuk.</p>
+      <p>Camp 4 minggu di Pare sudah termasuk di harga dan tidak dijual terpisah. Isinya kamar di asrama camp, kelas camp pagi (vocabulary dan drill), dan kelas camp malam (speaking practice). Main class dipegang tutor SAIL. Modul dan sertifikat fisik juga sudah termasuk.</p>
 
       <h2>Bandingkan dengan program kursus kapal pesiar lain</h2>
       ${compareBlock({ heading: false })}

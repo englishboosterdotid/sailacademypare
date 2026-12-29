@@ -137,19 +137,33 @@ const programs = [
     metaDuration: "4 minggu",
     metaMode: "Kampung Inggris, Pare",
     level: "Pemula–menengah",
-    workload: "PT40H",
+    workload: "PT96H",
     image: "/assets/layanan-tamu.webp",
     thumb: "/assets/layanan-tamu-thumb.webp",
     imageAlt: "Staf hospitality Indonesia melayani tamu hotel dalam bahasa Inggris",
     status: "open",
     stage: 1,
     facts: [
-      { icon: "clock", label: "Durasi", value: "4 minggu kelas intensif" },
+      { icon: "clock", label: "Durasi", value: "4 minggu, 96 jam belajar" },
+      { icon: "calendar", label: "Jadwal", value: "Senin–Kamis 4 pertemuan, Jumat exam mingguan" },
       { icon: "users", label: "Kuota", value: "Maksimal 12 peserta" },
       { icon: "mapPin", label: "Lokasi", value: "Kampung Inggris, Pare, Kediri" },
       { icon: "wallet", label: "Biaya", value: "Rp1.990.000, camp sudah termasuk" },
       { icon: "target", label: "Status", value: "Dibuka untuk pendaftaran" },
     ],
+    schedule: {
+      eyebrow: "Jadwal harian",
+      title: "Pagi di camp, main class, malam di camp",
+      lead: "Pola ini yang berjalan di Kampung Inggris: kelas camp di pagi hari, main class setelahnya, lalu ditutup kelas camp lagi malam hari. Jumat dipakai untuk exam mingguan.",
+      rows: [
+        { time: "07.30–08.30", label: "Kelas camp pagi", desc: "Vocabulary, pronunciation drill, dan pemanasan speaking" },
+        { time: "08.45–10.15", label: "Main class 1", desc: "Materi baru: kalimat layanan tamu sesuai tema minggu itu" },
+        { time: "10.30–12.00", label: "Main class 2", desc: "Latihan berpasangan, role-play, dan koreksi pengucapan" },
+        { time: "19.30–21.00", label: "Kelas camp malam", desc: "Speaking practice, simulasi situasi tamu, dan review hari itu" },
+        { time: "Jumat 08.00–10.00", label: "Exam mingguan", desc: "Tes lisan dan tulis materi sepekan, lalu pembahasan" },
+      ],
+      note: "Senin–Kamis 4 pertemuan, Jumat exam. Total 24 jam per minggu dan 96 jam untuk 4 minggu: 48 jam main class, 40 jam kelas camp, 8 jam exam. Exam minggu ke-4 sekaligus penilaian akhir dan simulasi Marlins.",
+    },
     intro: [
       "Tahap 1 adalah kelas bahasa Inggris untuk orang yang targetnya bekerja di kapal pesiar atau hotel. Materinya bukan grammar umum, tetapi kalimat yang dipakai saat melayani tamu: menyapa, menjelaskan menu, memberi arah, menangani keluhan, dan menjawab pertanyaan interview.",
       "Setelah lulus Tahap 1, kamu melanjutkan ke Tahap 2 (praktik F&B Service atau Housekeeping, 6 minggu) dan Tahap 3 (interview dan dokumen, 2 minggu), lalu OJT hotel 3–6 bulan. Tahap 2–3 dan OJT dibuka setelah izin program hospitality diperluas — sampai saat itu, lulusan Tahap 1 masuk daftar tunggu tanpa biaya.",
@@ -189,6 +203,10 @@ const programs = [
       { title: "Cabin Steward Assistant", desc: "Membantu perawatan kabin tamu di kapal pesiar." },
     ],
     faq: [
+      {
+        q: "Sehari berapa kali pertemuan?",
+        a: "Senin–Kamis empat pertemuan: kelas camp pagi 60 menit, dua main class masing-masing 90 menit, lalu kelas camp malam 90 menit. Jumat exam mingguan 2 jam. Totalnya 24 jam per minggu dan 96 jam untuk 4 minggu.",
+      },
       {
         q: "Apakah Tahap 1 sama dengan Program 12 Minggu?",
         a: "Bukan. Tahap 1 adalah bagian pertama (4 minggu) dari Program Kru Kapal Pesiar 12 Minggu. Saat ini baru Tahap 1 yang bisa didaftarkan. Tahap 2–3 dan OJT dibuka setelah izin program hospitality diperluas.",
