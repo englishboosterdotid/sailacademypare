@@ -103,7 +103,7 @@ const programs = [
       },
       {
         q: "Berapa biaya program 12 minggu?",
-        a: "Rencana biaya program 12 minggu adalah Rp9.990.000, dibayar tiga tahap: Rp1.000.000 setelah lolos konsultasi, Rp4.500.000 sebelum kelas Tahap 2, dan Rp4.490.000 sebelum OJT. Angka ini belum ditagihkan sekarang karena Tahap 2–3 dan OJT belum dibuka. Yang berjalan sekarang hanya biaya Tahap 1: Rp1.490.000 tanpa camp atau Rp1.990.000 dengan camp. Rinciannya ada di halaman Biaya.",
+        a: "Rp9.990.000 tanpa camp atau Rp10.490.000 dengan camp, dibayar per tahap: Tahap 1 Rp1.490.000, Tahap 2 Rp4.500.000, Tahap 3 dan pendampingan OJT Rp4.000.000. Biaya Tahap 1 yang kamu bayar sekarang sudah termasuk di angka itu, bukan tambahan. Tahap 2–3 belum ditagih karena belum dibuka. Rinciannya ada di halaman Biaya.",
       },
       {
         q: "Apakah harus sudah mahir bahasa Inggris?",

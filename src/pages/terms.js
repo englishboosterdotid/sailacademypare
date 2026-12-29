@@ -78,11 +78,13 @@ function termsPage() {
 
       <h2>3. Program 12 minggu: belum dibuka</h2>
       <p>Program Kru Kapal Pesiar 12 Minggu terdiri dari Tahap 1 (4 minggu), Tahap 2 (6 minggu), Tahap 3 (2 minggu), dan OJT hotel 3–6 bulan. Saat ini baru Tahap 1 yang dibuka untuk pendaftaran. Tahap 2–3 dan OJT belum bisa didaftarkan karena izin LKP English Booster masih untuk Kursus dan Pelatihan Bahasa Inggris dan perluasan izin sedang diajukan.</p>
-      <p>Rencana biaya program 12 minggu adalah ${rp(
-        pricing.main.programPrice
-      )}, dibayar tiga tahap setelah Tahap 2 resmi dibuka: ${rp(pricing.main.stages[0].amount)} setelah lolos konsultasi, ${rp(
+      <p>Biaya program 12 minggu adalah ${rp(pricing.main.programPrice)} tanpa camp atau ${rp(
+        pricing.main.programPriceWithCamp
+      )} dengan camp, dibayar per tahap: ${rp(pricing.main.stages[0].amount)} (Tahap 1, dibayar saat mendaftar Tahap 1), ${rp(
         pricing.main.stages[1].amount
-      )} sebelum kelas Tahap 2, dan ${rp(pricing.main.stages[2].amount)} sebelum OJT. Tidak ada tagihan untuk tahap yang belum dibuka, dan daftar tunggunya gratis.</p>
+      )} (Tahap 2, ditagih saat Tahap 2 dibuka dan kamu memutuskan lanjut), dan ${rp(
+        pricing.main.stages[2].amount
+      )} (Tahap 3 dan pendampingan OJT, ditagih saat Tahap 3 dibuka). Biaya Tahap 1 dihitung sebagai bagian dari biaya program, bukan tambahan. Tidak ada tagihan untuk tahap yang belum dibuka, dan daftar tunggunya gratis.</p>
 
       <h2>4. Kehadiran minimum 85% dan gerbang program</h2>
       <p>Kehadiran minimum peserta adalah <strong>85%</strong>. Kehadiran ini menjadi gerbang untuk menyelesaikan Tahap 1 dan melanjutkan ke tahap berikutnya. Bila kehadiran atau penilaianmu belum memenuhi gerbang, kami sampaikan pilihan remedial, pengulangan, atau pindah jadwal secara tertulis. Tidak memenuhi gerbang tidak otomatis berarti refund; ketentuan refund mengikuti tabel pada bagian 2.</p>

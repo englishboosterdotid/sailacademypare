@@ -1,0 +1,14 @@
+# Proyek Cloudflare Pages terpisah untuk meninjau hasil rebuild sebelum menimpa
+# situs produksi. Deploy selalu dengan SITE_NOINDEX=1 (lihat scripts/preview-deploy.sh).
+name = "sail-academy-pare-preview"
+compatibility_date = "2026-12-01"
+pages_build_output_dir = "dist"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "sail-academy-db"
+database_id = "18bc8b72-2226-41de-84ea-3a2e1d8303e0"
+
+[vars]
+SITE_URL = "https://sail-academy-pare-preview.pages.dev"
+SITE_NOINDEX = "1"

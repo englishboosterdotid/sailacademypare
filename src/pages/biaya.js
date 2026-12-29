@@ -16,11 +16,11 @@ const biayaFaq = [
   },
   {
     q: "Berapa rencana biaya program 12 minggu?",
-    a: "Rp9.990.000, dibayar tiga tahap: Rp1.000.000 setelah lolos konsultasi, Rp4.500.000 sebelum kelas Tahap 2, dan Rp4.490.000 sebelum OJT. Angka ini baru ditagih setelah Tahap 2 resmi dibuka dan kamu memutuskan lanjut.",
+    a: "Rp9.990.000 tanpa camp atau Rp10.490.000 dengan camp. Dibayar per tahap: Tahap 1 Rp1.490.000, Tahap 2 Rp4.500.000, Tahap 3 dan pendampingan OJT Rp4.000.000. Tahap 2 dan 3 baru ditagih setelah tahapnya resmi dibuka dan kamu memutuskan lanjut.",
   },
   {
     q: "Kalau saya sudah bayar Tahap 1 lalu lanjut ke Tahap 2, bagaimana hitungannya?",
-    a: "Biaya Tahap 1 adalah biaya kelas 4 minggu. Ketentuan pengurangan atau penggabungannya dengan biaya Program 12 Minggu ditulis saat Tahap 2 dibuka, dan kamu menerimanya sebelum membayar tahap berikutnya.",
+    a: "Biaya Tahap 1 dihitung sebagai bagian dari biaya Program 12 Minggu, bukan tambahan. Jadi kalau kamu lanjut, yang dibayar berikutnya hanya Tahap 2 Rp4.500.000 dan Tahap 3 Rp4.000.000. Totalnya tetap Rp9.990.000 (atau Rp10.490.000 dengan camp), bukan Rp11.480.000.",
   },
   {
     q: "Apa saja yang belum termasuk?",
@@ -101,10 +101,12 @@ function biayaPage() {
           ${pricing.main.stages
             .map((x) => `<tr><th scope="row">${chrome.esc(x.label)}</th><td>${rp(x.amount)}</td></tr>`)
             .join("\n          ")}
-          <tr><th scope="row">Total rencana biaya program</th><td><strong>${rp(pricing.main.programPrice)}</strong></td></tr>
+          <tr><th scope="row">Total tanpa camp</th><td><strong>${rp(pricing.main.programPrice)}</strong></td></tr>
+          <tr><th scope="row">Total dengan camp</th><td><strong>${rp(pricing.main.programPriceWithCamp)}</strong></td></tr>
         </tbody>
       </table></div>
-      <p class="disclaimer-small">Angka di atas adalah rencana, bukan tagihan. Tidak ada pembayaran di muka untuk tahap yang belum dibuka.</p>
+      <p>Biaya Tahap 1 yang kamu bayar sekarang dihitung sebagai bagian dari angka di atas, bukan tambahan. Kalau kamu lanjut, yang dibayar berikutnya hanya Tahap 2 dan Tahap 3.</p>
+      <p class="disclaimer-small">Tahap 2 dan Tahap 3 belum ditagih. Tidak ada pembayaran di muka untuk tahap yang belum dibuka.</p>
 
       <h2>Biaya dalam tiga angka</h2>
       <div class="grid grid-3">
@@ -123,10 +125,10 @@ function biayaPage() {
         <div class="info-card">
           <p class="eyebrow">Waktu yang dipakai</p>
           <h3>3 bulan, bukan 12</h3>
-          <p>Program 1 tahun menunda penghasilan sekitar 8 bulan lebih lama. Selisih itulah yang paling sering tidak ikut dihitung saat membandingkan biaya.</p>
+          <p>Program 1 tahun menunda penghasilan sekitar 8 bulan lebih lama. Dengan gaji awal kru Rp10 juta per bulan, selisih 8 bulan itu sekitar Rp80 juta — jauh lebih besar daripada selisih biaya programnya.</p>
         </div>
       </div>
-      <p>Untuk menghitung biaya program plus dokumen pelaut dalam satu angka, buka <a href="/kalkulator-biaya/">kalkulator biaya total</a>.</p>
+      <p>Harga di halaman ini kami tulis terbuka. Di Kampung Inggris banyak lembaga baru menyebut biaya setelah kamu chat, jadi angka di atas bisa langsung kamu bandingkan. Untuk menghitung biaya program plus dokumen pelaut dalam satu angka, buka <a href="/kalkulator-biaya/">kalkulator biaya total</a>.</p>
 
       <h2>Yang sudah termasuk di Tahap 1</h2>
       <ul>

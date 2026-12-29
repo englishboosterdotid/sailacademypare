@@ -28,16 +28,19 @@ const pricing = {
   },
 
   // Program 12 minggu lengkap. Belum bisa menerima pendaftaran.
+  // Biaya dipecah per tahap dan jumlahnya sama persis dengan harga program:
+  // Tahap 1 yang dibayar sekarang BUKAN tambahan, tapi cicilan pertama.
   main: {
     name: "Program Kru Kapal Pesiar 12 Minggu",
-    duration: "12 minggu kelas intensif di Pare",
+    duration: "12 minggu kelas intensif di Pare, lalu OJT hotel 3–6 bulan",
     capacity: "Maksimal 12 peserta per angkatan",
     programPrice: 9990000,
+    programPriceWithCamp: 10490000,
     status: "waitlist",
     stages: [
-      { label: "Deposit setelah lolos konsultasi dan tes speaking", amount: 1000000 },
-      { label: "Sebelum kelas dimulai", amount: 4500000 },
-      { label: "Sebelum OJT", amount: 4490000 },
+      { label: "Tahap 1 — Bahasa Inggris layanan tamu (4 minggu)", amount: 1490000 },
+      { label: "Tahap 2 — Praktik departemen, F&B Service atau Housekeeping (6 minggu)", amount: 4500000 },
+      { label: "Tahap 3 — Interview, dokumen, dan pendampingan OJT (2 minggu + OJT)", amount: 4000000 },
     ],
     refund:
       "Deposit kembali bila program dibatalkan atau OJT yang dijanjikan tidak tersedia.",
@@ -78,6 +81,7 @@ const pricing = {
     "Deposit kembali penuh bila kelas dibatalkan lembaga atau jadwal yang dijanjikan tidak tersedia.",
     "Tidak ada biaya penempatan. Kami tidak menjanjikan diterima kerja, kapal tertentu, gaji tertentu, atau tanggal berangkat.",
     "Tahap 2–3 dan OJT pada Program 12 Minggu belum dibuka untuk pendaftaran. Daftar tunggu gratis sampai izin diperluas.",
+    "Biaya Tahap 1 dihitung sebagai bagian dari biaya Program 12 Minggu, bukan tambahan. Bila kamu lanjut, sisa yang dibayar adalah Tahap 2 dan Tahap 3.",
   ],
 };
 

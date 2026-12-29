@@ -24,7 +24,7 @@ const homeFaq = [
   },
   {
     q: "Berapa biayanya?",
-    a: "Tahap 1: Rp1.490.000 tanpa camp atau Rp1.990.000 dengan camp, dibayar dua tahap — deposit Rp500.000 setelah lolos konsultasi dan tes speaking, lalu pelunasan Rp990.000 sebelum kelas. Camp, modul, dan sertifikat fisik sudah termasuk; makan peserta, dokumen pelaut, medikal, dan visa belum termasuk. Rencana biaya program 12 minggu adalah Rp9.990.000 dan baru ditagih setelah Tahap 2 dibuka.",
+    a: "Tahap 1: Rp1.490.000 tanpa camp atau Rp1.990.000 dengan camp, dibayar dua tahap — deposit Rp500.000 setelah lolos konsultasi dan tes speaking, lalu pelunasan Rp990.000 sebelum kelas. Camp, modul, dan sertifikat fisik sudah termasuk; makan peserta, dokumen pelaut, medikal, dan visa belum termasuk. Program 12 minggu: Rp9.990.000 tanpa camp atau Rp10.490.000 dengan camp, dibayar per tahap, dan biaya Tahap 1 sudah termasuk di dalamnya.",
   },
   {
     q: "Apakah izinnya sudah mencakup program hospitality?",
@@ -232,7 +232,7 @@ ${chrome.ctaBand({
   return chrome.layout({
     title: "SAIL Academy Pare — Pelatihan Hospitality & Kapal Pesiar",
     description:
-      "Program Kru Kapal Pesiar 12 minggu di Pare: 4 minggu bahasa Inggris, 6 minggu F&B atau Housekeeping, 2 minggu interview, lalu OJT hotel. Tahap 1 bisa didaftarkan sekarang.",
+      "Program Kru Kapal Pesiar 12 minggu di Pare: 4 minggu bahasa Inggris, 6 minggu F&B atau Housekeeping, 2 minggu interview, lalu OJT hotel. Tahap 1 sudah dibuka.",
     path: "/",
     active: "home",
     jsonLd: [schema.organization(), schema.website(), schema.faqPage(homeFaq)],

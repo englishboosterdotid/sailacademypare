@@ -14,6 +14,9 @@ export function initSite(env, request) {
     }
   }
   chrome.setBaseUrl(String(base).replace(/\/+$/, ""));
+  // Deploy preview: env.SITE_NOINDEX="1" -> halaman yang dirender Function
+  // (blog, rss, sitemap) ikut membawa meta robots noindex.
+  chrome.setNoindex(Boolean(env && String(env.SITE_NOINDEX || "") === "1"));
   // footer program links need the program list
   site.__programs = programsModule.programs;
   return chrome.base();
