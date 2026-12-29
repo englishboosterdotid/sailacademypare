@@ -17,13 +17,13 @@ module.exports = {
   organizerNote: "SAIL Academy Pare adalah unit program LKP English Booster.",
   parentName: "English Booster Pare",
   parentUrl: "https://kampunginggrisbooster.com",
-  descriptor: "Sekolah Hospitality & Kapal Pesiar",
+  descriptor: "Program Pelatihan Hospitality & Kapal Pesiar",
   expansion: "School of Accommodation, Interview, and Language",
   tagline: "Siap Interview Kapal Pesiar",
   locale: "id_ID",
   language: "id",
   description:
-    "SAIL Academy Pare, Sekolah Hospitality & Kapal Pesiar di Kampung Inggris Pare. Program 12 minggu F&B Service atau Housekeeping, maks. 12 peserta, dengan praktik departemen dan mock interview.",
+    "SAIL Academy Pare, program pelatihan Hospitality & Kapal Pesiar di Kampung Inggris Pare. Program 12 minggu F&B Service atau Housekeeping, maks. 12 peserta, dengan praktik departemen dan mock interview.",
 
   contact: {
     // [GANTI] Nomor WhatsApp format internasional tanpa + atau spasi, contoh: 6281234567890

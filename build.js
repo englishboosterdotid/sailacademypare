@@ -13,7 +13,7 @@ const { icon } = require("./lib/icons.js");
 const { renderMarkdown } = require("./lib/markdown.js");
 const { articlePage, blogIndexPage, normalizePost } = require("./lib/blog.js");
 const { programs, bySlug } = require("./src/content/programs.js");
-const { articles, articleBySlug } = require("./src/content/articles/index.js");
+const { articles, scheduled, articleBySlug } = require("./src/content/articles/index.js");
 const { pricing, rp, programPrice, priceSummary, priceMin } = require("./src/content/pricing.js");
 
 const ROOT = __dirname;
@@ -26,7 +26,7 @@ programs.forEach((p, i) => {
   p.priceFrom = priceMin(p.slug);
 });
 
-const TODAY = "2026-12-25";
+const TODAY = new Date(Date.now() + 7 * 3600 * 1000).toISOString().slice(0, 10);
 
 /* ------------------------------ fs helpers ------------------------------ */
 function rmrf(dir) {
@@ -132,7 +132,7 @@ function homePage() {
   const body = `<section class="hero">
   <div class="container hero-grid">
     <div class="hero-copy">
-      <p class="eyebrow">SAIL Academy Pare — Sekolah Hospitality &amp; Kapal Pesiar</p>
+      <p class="eyebrow">SAIL Academy Pare — Program Pelatihan Hospitality &amp; Kapal Pesiar</p>
       <h1>Siap Interview Kapal Pesiar</h1>
       <p class="hero-lead">Sudah punya dasar bahasa Inggris, tetapi belum pernah praktik melayani tamu atau interview untuk posisi kapal pesiar? Di program 12 minggu ini kamu berlatih praktik F&amp;B Service atau Housekeeping, bahasa Inggris layanan tamu, simulasi Marlins, dan mock interview. Maksimal 12 peserta per angkatan di Kampung Inggris Pare.</p>
       <div class="hero-actions">
@@ -271,9 +271,9 @@ ${chrome.ctaBand({
 })}`;
 
   return chrome.layout({
-    title: "SAIL Academy Pare — Sekolah Hospitality & Kapal Pesiar",
+    title: "SAIL Academy Pare — Pelatihan Hospitality & Kapal Pesiar",
     description:
-      "SAIL Academy Pare, Sekolah Hospitality & Kapal Pesiar di Pare. Program 12 minggu F&B Service/Housekeeping, maks. 12 peserta, siap interview kapal pesiar.",
+      "SAIL Academy Pare, program pelatihan Hospitality & Kapal Pesiar di Pare. 12 minggu, jalur F&B Service atau Housekeeping, maks. 12 peserta, siap interview.",
     path: "/",
     active: "home",
     jsonLd: [schema.organization(), schema.website(), schema.faqPage(homeFaq)],
@@ -501,6 +501,14 @@ const biayaFaq = [
     a: "Tidak. Deposit SAIL Academy Pare tetap Rp1.000.000 untuk program utama 12 minggu, dibayar setelah lolos konsultasi dan tes speaking, dan kursi angkatan terkunci setelah deposit terverifikasi. DP 30% minimal Rp250.000 dengan sisa maksimal 3 hari sebelum kelas adalah ketentuan program offline English Booster, bukan SAIL. Refund deposit SAIL mengikuti halaman Syarat & Ketentuan dan Kebijakan Refund.",
   },
   {
+    q: "Kenapa 12 minggu, bukan 6 bulan atau 1 tahun?",
+    a: "Karena yang dibandingkan bukan hanya tarif per bulan. Program 12 minggu selesai lebih cepat sehingga kamu bisa segera masuk tahap OJT dan melamar, sementara program yang lebih panjang menunda penghasilan pertama. Biaya program juga dipecah tiga tahap supaya risikonya kecil. Kalau kamu merasa perlu waktu lebih untuk bahasa Inggris, ambil kelas pelengkap Speaking for Hospitality Work sebelum atau sesudah program utama.",
+  },
+  {
+    q: "Kapan OJT dimulai setelah kelas selesai?",
+    a: "OJT ditargetkan mulai paling lambat 60 hari setelah penilaian akhir kelas, mengikuti ketersediaan hotel mitra dan kesepakatan tertulis. Kalau OJT yang dijanjikan tidak tersedia, deposit Rp1.000.000 dikembalikan penuh sesuai kebijakan refund. Selama masa tunggu, kamu tetap mendapat pendampingan interview dan arahan menyiapkan dokumen.",
+  },
+  {
     q: "Berapa biaya program pelengkap?",
     a: "Speaking for Hospitality Work 4 minggu Rp1.490.000–1.990.000. Marlins & Interview Sprint 2–4 minggu Rp999.000–1.490.000. Harga final mengikuti format kelas yang dibuka. Peserta offline di Pare sudah termasuk camp, modul, dan sertifikat fisik; peserta online termasuk modul dan e-sertifikat, sedangkan hard certificate bisa diminta dengan ongkos kirim ditanggung peserta.",
   },
@@ -530,6 +538,26 @@ function biayaPage() {
         </tbody>
       </table></div>
       <p>Deposit SAIL tetap Rp1.000.000 (berbeda dari DP program offline English Booster) dan kursi angkatan terkunci setelah deposit terverifikasi. Deposit kembali penuh bila program dibatalkan lembaga atau OJT yang dijanjikan tidak tersedia. Ketentuan pembatalan oleh peserta, pindah angkatan, dan proses refund ada di <a href="/syarat-ketentuan/">Syarat &amp; Ketentuan dan Kebijakan Refund</a>.</p>
+
+      <h2>Biaya dalam tiga angka</h2>
+      <div class="grid grid-3">
+        <div class="info-card">
+          <p class="eyebrow">Total program</p>
+          <h3>Rp9.990.000</h3>
+          <p>Untuk 12 minggu kelas intensif di Pare, maksimal 12 peserta, dibayar tiga tahap. Camp, modul, dan sertifikat fisik sudah termasuk.</p>
+        </div>
+        <div class="info-card">
+          <p class="eyebrow">Setara per bulan</p>
+          <h3>± Rp3.330.000</h3>
+          <p>12 minggu sekitar 3 bulan. Program yang lebih panjang memang bisa terlihat lebih murah per bulan, tetapi total yang keluar lebih besar dan penghasilan pertama datang lebih lambat.</p>
+        </div>
+        <div class="info-card">
+          <p class="eyebrow">Waktu yang dipakai</p>
+          <h3>3 bulan, bukan 12</h3>
+          <p>Program 1 tahun menunda penghasilan sekitar 8 bulan lebih lama. Selisih itulah yang paling sering tidak ikut dihitung saat membandingkan biaya.</p>
+        </div>
+      </div>
+      <p>Ada juga <strong>opsi tanpa camp</strong> bagi peserta yang punya kerabat di Pare; besaran pengurangannya dikonfirmasi tertulis sebelum pembayaran. Untuk menghitung biaya program plus dokumen pelaut dalam satu angka, buka <a href="/kalkulator-biaya/">kalkulator biaya total</a>.</p>
 
       <h2>Yang sudah termasuk</h2>
       <ul>
@@ -584,6 +612,132 @@ ${chrome.ctaBand({ waMsg: "Halo SAIL Academy Pare, saya ingin tanya biaya progra
 }
 
 /* ======================================================================
+   KALKULATOR BIAYA
+   ====================================================================== */
+function kalkulatorPage() {
+  const crumbs = [
+    { name: "Beranda", href: "/" },
+    { name: "Biaya", href: "/biaya/" },
+    { name: "Kalkulator Biaya" },
+  ];
+  const items = [
+    { id: "paspor", label: "Paspor", note: "Wajib. Masa berlaku minimal 6–12 bulan.", min: 650000, max: 950000, price: "Rp650–950 rb", checked: true },
+    { id: "bst", label: "STCW Basic Safety Training (BST)", note: "Wajib semua kru. Berlaku 5 tahun.", min: 1800000, max: 3500000, price: "Rp1,8–3,5 jt", checked: true },
+    { id: "buku-pelaut", label: "Buku pelaut", note: "Butuh BST dan ijazah.", min: 100000, max: 300000, price: "Rp100–300 rb", checked: false },
+    { id: "sat", label: "Security Awareness Training (SAT/SDSD)", note: "Sesuai ISPS Code.", min: 600000, max: 1200000, price: "Rp600 rb–1,2 jt", checked: false },
+    { id: "ccm", label: "Crowd & Crisis Management (CCM)", note: "Untuk posisi yang berhubungan dengan penumpang.", min: 750000, max: 1500000, price: "Rp750 rb–1,5 jt", checked: false },
+    { id: "peme", label: "Medical check-up (PEME)", note: "Di klinik yang disetujui perusahaan.", min: 2500000, max: 4800000, price: "Rp2,5–4,8 jt", checked: true },
+    { id: "c1d", label: "Visa C1/D (Amerika Serikat)", note: "Sekitar USD 185. Sering diganti perusahaan setelah on board.", min: 2900000, max: 3250000, price: "± Rp3 jt", checked: false },
+    { id: "mcv", label: "Visa MCV (Australia)", note: "Biaya pemerintah AUD 0.", min: 0, max: 0, price: "Gratis", checked: false },
+    { id: "cadangan", label: "Dana cadangan transport & penginapan", note: "Untuk ke klinik, pusat pelatihan, dan masa tunggu.", min: 1000000, max: 3000000, price: "Rp1–3 jt", checked: false },
+    { id: "program", label: "Program 12 minggu (opsional)", note: "Rp9.990.000, dibayar tiga tahap. Camp, modul, dan sertifikat fisik termasuk.", min: 9990000, max: 9990000, price: "Rp9,99 jt", checked: false },
+    { id: "speaking", label: "Speaking for Hospitality Work 4 minggu", note: "Program pelengkap untuk bahasa Inggris kerja.", min: 1490000, max: 1990000, price: "Rp1,49–1,99 jt", checked: false },
+    { id: "marlins", label: "Marlins & Interview Sprint", note: "Program pelengkap 2–4 minggu untuk tes dan interview.", min: 999000, max: 1490000, price: "Rp999 rb–1,49 jt", checked: false },
+  ];
+  const faq = [
+    {
+      q: "Apakah estimasi ini harga resmi?",
+      a: "Bukan. Ini kisaran pasar 2026 untuk membantu kamu menghitung total sebelum memutuskan. Harga tiap kota, klinik, dan pusat pelatihan bisa berbeda. Biaya program SAIL sendiri mengikuti halaman biaya.",
+    },
+    {
+      q: "Kenapa biaya dokumen tidak termasuk biaya program?",
+      a: "Karena paspor, BST, SAT, CCM, medical, dan visa dibayar ke pihak lain, bukan ke lembaga pelatihan. Program pelatihan menyiapkan kamu untuk wawancara, bukan menggantikan biaya dokumen.",
+    },
+    {
+      q: "Apakah visa C1/D pasti diganti perusahaan?",
+      a: "Tidak pasti. Banyak perusahaan kapal pesiar mengganti biaya visa setelah on board, tetapi kebijakan tiap perusahaan berbeda. Simpan kuitansi asli dan konfirmasi tertulis.",
+    },
+    {
+      q: "Apakah ada biaya penempatan?",
+      a: "Tidak. Agen rekrutmen yang sah tidak memungut biaya penempatan dari pelaut. Kalau ada yang meminta, itu tanda bahaya.",
+    },
+  ];
+
+  const listHtml = items
+    .map(
+      (it) => `<label class="cost-item" for="cost-${it.id}">
+          <input type="checkbox" id="cost-${it.id}" value="${it.id}" data-min="${it.min}" data-max="${it.max}" data-label="${chrome.esc(it.label)}"${it.checked ? " checked" : ""}>
+          <span class="cost-body"><span class="cost-name">${chrome.esc(it.label)}</span><small>${chrome.esc(it.note)}</small></span>
+          <span class="cost-price">${chrome.esc(it.price)}</span>
+        </label>`
+    )
+    .join("\n        ");
+
+  const body = `${pageHero({
+    crumbs,
+    eyebrow: "Kalkulator biaya",
+    h1: "Kalkulator Biaya Jadi Kru Kapal Pesiar",
+    lead: "Hitung perkiraan total biaya dari nol sampai siap melamar: paspor, BST, SAT, CCM, medical, visa, dan program pelatihan. Centang komponen yang kamu perlukan, lalu kirim estimasinya ke admin lewat WhatsApp.",
+  })}
+<section class="section section-white">
+  <div class="container">
+    <div class="cost-grid" id="cost-calculator" data-wa="${chrome.esc(site.contact.whatsapp)}">
+      <div>
+        <h2>Pilih komponen biaya</h2>
+        <p>Centang komponen yang kamu perlukan. Kisaran harga mengikuti pasar 2026; angka tiap kota dan penyedia bisa berbeda.</p>
+        <div class="cost-list">
+        ${listHtml}
+        </div>
+      </div>
+      <div class="cost-panel">
+        <div class="calc-result" aria-live="polite">
+          <span>Estimasi total</span><br><strong id="cost-total">Rp5.550.000 – Rp9.250.000</strong>
+          <p id="cost-detail">Centang komponen untuk melihat estimasi.</p>
+          <p class="cost-note">Belum termasuk biaya hidup selama menunggu jadwal dan pengeluaran pribadi.</p>
+        </div>
+        <div class="cost-actions">
+          <a class="btn btn-wa btn-block" id="cost-wa" href="${chrome.waLink("Halo SAIL Academy Pare, saya sudah hitung estimasi biaya. Saya ingin konsultasi langkah berikutnya.")}" target="_blank" rel="noopener" data-track="whatsapp" data-track-location="kalkulator_biaya">${icon("whatsapp")} Kirim Estimasi via WhatsApp</a>
+          <a class="btn btn-primary btn-block" href="/pendaftaran/">Cek Kelayakan 1 Menit</a>
+        </div>
+        <p class="disclaimer-small">Estimasi ini bukan penawaran resmi. Biaya program SAIL Academy Pare dijelaskan di halaman <a href="/biaya/">Biaya</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section section-sand">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">Checklist</p>
+      <h2>Checklist dokumen sebelum melamar</h2>
+      <p>Siapkan dokumen berikut lebih awal supaya tidak kehilangan jadwal wawancara.</p>
+    </div>
+    <div class="check-grid">
+      <ul class="check-list dark">
+        <li>${icon("checkCircle")} Paspor (masa berlaku minimal 6–12 bulan)</li>
+        <li>${icon("checkCircle")} STCW Basic Safety Training (BST)</li>
+        <li>${icon("checkCircle")} Buku pelaut</li>
+        <li>${icon("checkCircle")} Security Awareness Training (SAT/SDSD)</li>
+        <li>${icon("checkCircle")} Crowd &amp; Crisis Management (CCM)</li>
+        <li>${icon("checkCircle")} Medical check-up (PEME) di klinik yang disetujui</li>
+      </ul>
+      <ul class="check-list dark">
+        <li>${icon("checkCircle")} Visa C1/D (jika akan ke Amerika) atau MCV (Australia)</li>
+        <li>${icon("checkCircle")} KTP, KK, ijazah, dan transkrip</li>
+        <li>${icon("checkCircle")} Pas foto terbaru</li>
+        <li>${icon("checkCircle")} CV bahasa Inggris</li>
+        <li>${icon("checkCircle")} Sertifikat pelatihan (jika sudah ada)</li>
+        <li>${icon("checkCircle")} Salinan digital semua dokumen</li>
+      </ul>
+    </div>
+    <p class="disclaimer-small">Urutan yang disarankan: paspor, BST, buku pelaut, SAT dan CCM, medical, lalu visa. Baca penjelasannya di <a href="/blog/sertifikat-stcw-bst-sat-ccm/">artikel sertifikat STCW, BST, SAT, dan CCM</a>.</p>
+  </div>
+</section>
+${chrome.faqBlock(faq, { eyebrow: "FAQ kalkulator", title: "Pertanyaan seputar estimasi biaya", id: "faq" })}
+${chrome.ctaBand({ title: "Sudah tahu total biayamu?", text: "Kirim estimasinya ke admin lewat WhatsApp. Admin akan menjelaskan urutan dokumen, jadwal terdekat, dan apakah program pelatihan cocok untukmu. Konsultasi awal belum berbayar.", waMsg: "Halo SAIL Academy Pare, saya sudah hitung estimasi biaya dan ingin konsultasi langkah berikutnya." })}
+<script src="/scripts/kalkulator.js?v=20261229" defer></script>`;
+
+  return chrome.layout({
+    title: "Kalkulator Biaya Jadi Kru Kapal Pesiar | SAIL Academy",
+    description:
+      "Hitung estimasi total biaya jadi kru kapal pesiar: paspor, BST, SAT, CCM, medical, visa, dan program pelatihan. Lengkap dengan checklist dokumen.",
+    path: "/kalkulator-biaya/",
+    active: "biaya",
+    jsonLd: [schema.organization(), schema.breadcrumb(crumbs), schema.faqPage(faq)],
+    body,
+  });
+}
+
+/* ======================================================================
    TENTANG
    ====================================================================== */
 function tentangPage() {
@@ -600,8 +754,8 @@ function tentangPage() {
   const body = `${pageHero({
     crumbs,
     eyebrow: "Tentang kami",
-    h1: "SAIL Academy Pare — Sekolah Hospitality &amp; Kapal Pesiar",
-    lead: "SAIL Academy Pare adalah Sekolah Hospitality & Kapal Pesiar di Kampung Inggris Pare. Programnya untuk pemula yang ingin menyiapkan diri bekerja di hotel atau kapal pesiar: latihan departemen, bahasa Inggris layanan tamu, dan latihan interview.",
+    h1: "SAIL Academy Pare — Program Pelatihan Hospitality &amp; Kapal Pesiar",
+    lead: "SAIL Academy Pare adalah program pelatihan Hospitality & Kapal Pesiar di Kampung Inggris Pare. Programnya untuk pemula yang ingin menyiapkan diri bekerja di hotel atau kapal pesiar: latihan departemen, bahasa Inggris layanan tamu, dan latihan interview.",
   })}
 <section class="section section-white">
   <div class="container about-grid">
@@ -672,9 +826,9 @@ function tentangPage() {
 ${chrome.ctaBand({ title: "Ingin datang dan melihat kelasnya?", text: "Datang langsung ke lokasi kami di Kampung Inggris Pare, atau chat admin dulu untuk membuat janji agar ada yang menyambut dan menjelaskan programnya.", waMsg: "Halo SAIL Academy Pare, saya ingin berkunjung ke lokasi." })}`;
 
   return chrome.layout({
-    title: "Tentang SAIL — Sekolah Hospitality & Kapal Pesiar",
+    title: "Tentang SAIL — Program Pelatihan Hospitality & Kapal Pesiar",
     description:
-      "Kenali SAIL Academy Pare, Sekolah Hospitality & Kapal Pesiar di Kampung Inggris Pare: kepanjangan SAIL, cara mengajar, prinsip, program, dan paket sekolah.",
+      "Kenali SAIL Academy Pare, program pelatihan Hospitality & Kapal Pesiar di Kampung Inggris Pare: kepanjangan SAIL, cara mengajar, prinsip, program, dan paket sekolah.",
     path: "/tentang/",
     active: "tentang",
     jsonLd: [schema.organization(), schema.breadcrumb(crumbs)],
@@ -1048,7 +1202,7 @@ function termsPage() {
     crumbs,
     eyebrow: "Syarat & Ketentuan",
     h1: "Syarat & Ketentuan dan Kebijakan Refund",
-    lead: "Ketentuan pendaftaran, deposit, pembatalan, pindah angkatan, kehadiran, dan refund SAIL Academy Pare — Sekolah Hospitality & Kapal Pesiar. Baca halaman ini sebelum membayar, supaya tidak ada yang mengejutkan di tengah jalan.",
+    lead: "Ketentuan pendaftaran, deposit, pembatalan, pindah angkatan, kehadiran, dan refund SAIL Academy Pare — Program Pelatihan Hospitality & Kapal Pesiar. Baca halaman ini sebelum membayar, supaya tidak ada yang mengejutkan di tengah jalan.",
   })}
 <section class="section section-white">
   <div class="container narrow">
@@ -1124,7 +1278,7 @@ ${chrome.ctaBand({ title: "Masih ragu sebelum membayar?", text: "Tanyakan dulu l
 
   return chrome.layout({
     title: "Syarat & Ketentuan dan Kebijakan Refund | SAIL Academy Pare",
-    description: "Syarat dan ketentuan SAIL Academy Pare, Sekolah Hospitality & Kapal Pesiar: deposit, pembatalan, pindah angkatan, kehadiran minimum 85%, rombongan, dan proses refund.",
+    description: "Syarat dan ketentuan SAIL Academy Pare: deposit, pembatalan, pindah angkatan, kehadiran minimum 85%, rombongan, dan proses refund.",
     path: "/syarat-ketentuan/",
     active: "",
     jsonLd: [schema.organization(), schema.breadcrumb(crumbs), schema.faqPage(termsFaq)],
@@ -1246,6 +1400,7 @@ function buildSitemap() {
     { loc: "/program/", lastmod: TODAY, priority: "0.9", changefreq: "weekly" },
     ...programs.map((p) => ({ loc: `/program/${p.slug}/`, lastmod: TODAY, priority: "0.9", changefreq: "monthly" })),
     { loc: "/biaya/", lastmod: TODAY, priority: "0.9", changefreq: "monthly" },
+    { loc: "/kalkulator-biaya/", lastmod: TODAY, priority: "0.8", changefreq: "monthly" },
     { loc: "/paket-sekolah/", lastmod: TODAY, priority: "0.9", changefreq: "monthly" },
     { loc: "/pendaftaran/", lastmod: TODAY, priority: "0.8", changefreq: "monthly" },
     { loc: "/tentang/", lastmod: TODAY, priority: "0.6", changefreq: "monthly" },
@@ -1324,6 +1479,8 @@ Ketentuan sertifikat: program offline di Pare termasuk camp, modul, dan sertifik
 - [Beranda](${chrome.absoluteUrl("/")}): ringkasan program kursus kapal pesiar dan perhotelan di Kampung Inggris Pare.
 - [Program](${chrome.absoluteUrl("/program/")}): daftar semua program pelatihan.
 - [Biaya](${chrome.absoluteUrl("/biaya/")}): komponen biaya kursus dan cara mendapatkan rincian harga terbaru.
+- [Kalkulator Biaya Total](${chrome.absoluteUrl("/kalkulator-biaya/")}): estimasi biaya program plus dokumen pelaut (paspor, BST, SAT, CCM, medical, visa) dan checklist dokumen.
+- [Kalkulator Biaya Total](${chrome.absoluteUrl("/kalkulator-biaya/")}): estimasi biaya program plus dokumen pelaut (paspor, BST, SAT, CCM, medical, visa) dan checklist dokumen.
 - [Paket untuk Sekolah](${chrome.absoluteUrl("/paket-sekolah/")}): Hotel Experience Day, edu-trip, camp, Career Day, kalkulator estimasi, dan permintaan proposal untuk SMK/SMA.
 - [Cek Kelayakan 1 Menit](${chrome.absoluteUrl("/pendaftaran/")}): cek awal calon peserta sebelum konsultasi WhatsApp dan tes speaking singkat.
 - [Tentang](${chrome.absoluteUrl("/tentang/")}): profil dan prinsip lembaga.
@@ -1409,12 +1566,19 @@ function sqlEscape(s) {
 }
 
 function buildSeedSql() {
-  const rows = articles.map((a) => {
+  // Terbit + terjadwal. Artikel terjadwal ikut di-seed dengan published_at di
+  // masa depan; query publik di functions/_lib/schedule.js yang menahan mereka
+  // sampai tanggalnya tiba, jadi tidak perlu ada cron atau edit DB lagi.
+  const all = articles.concat(scheduled);
+  const rows = all.map((a) => {
     const norm = normalizePost(a);
-    return `INSERT OR IGNORE INTO posts (slug, title, excerpt, content, category, status, meta_title, meta_description, published_at, created_at, updated_at)
+    const due = a.date > TODAY ? " (terjadwal)" : "";
+    return `-- ${a.date}${due}: ${a.title}\nINSERT OR IGNORE INTO posts (slug, title, excerpt, content, category, status, meta_title, meta_description, published_at, created_at, updated_at)
 VALUES ('${sqlEscape(a.slug)}', '${sqlEscape(a.title)}', '${sqlEscape(a.excerpt)}', '${sqlEscape(a.body)}', '${sqlEscape(a.category)}', 'published', '${sqlEscape(norm.metaTitle)}', '${sqlEscape(norm.metaDescription)}', '${sqlEscape(a.date)}T08:00:00.000Z', '${sqlEscape(a.date)}T08:00:00.000Z', '${sqlEscape((a.updated || a.date) + "T08:00:00.000Z")}');`;
   });
-  return `-- Seed 8 artikel bawaan ke tabel posts (opsional, aman dijalankan berulang).
+  return `-- Seed artikel ke tabel posts. Aman dijalankan berulang (INSERT OR IGNORE).
+-- Berisi ${articles.length} artikel terbit dan ${scheduled.length} artikel terjadwal (published_at di masa depan).
+-- Artikel terjadwal otomatis tampil saat tanggalnya tiba — lihat functions/_lib/schedule.js.
 -- Jalankan: wrangler d1 execute sail-academy-db --remote --file=./seed.sql
 ${rows.join("\n")}
 `;
@@ -1439,6 +1603,7 @@ function build() {
   route("/program/", programIndexPage());
   programs.forEach((p) => route(`/program/${p.slug}/`, programPage(p)));
   route("/biaya/", biayaPage());
+  route("/kalkulator-biaya/", kalkulatorPage());
   route("/paket-sekolah/", paketSekolahPage());
   route("/tentang/", tentangPage());
   route("/kontak/", kontakPage());

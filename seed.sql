@@ -1,5 +1,92 @@
--- Seed 8 artikel bawaan ke tabel posts (opsional, aman dijalankan berulang).
+-- Seed artikel ke tabel posts. Aman dijalankan berulang (INSERT OR IGNORE).
+-- Berisi 9 artikel terbit dan 11 artikel terjadwal (published_at di masa depan).
+-- Artikel terjadwal otomatis tampil saat tanggalnya tiba — lihat functions/_lib/schedule.js.
 -- Jalankan: wrangler d1 execute sail-academy-db --remote --file=./seed.sql
+-- 2026-12-29: Berapa Biaya Asli Jadi Kru Kapal Pesiar? Rincian per Dokumen
+INSERT OR IGNORE INTO posts (slug, title, excerpt, content, category, status, meta_title, meta_description, published_at, created_at, updated_at)
+VALUES ('biaya-asli-jadi-kru-kapal-pesiar', 'Berapa Biaya Asli Jadi Kru Kapal Pesiar? Rincian per Dokumen', 'Rincian biaya dokumen kru kapal pesiar 2026: paspor, buku pelaut, BST/STCW, SAT, CCM, medical, visa C1/D — total Rp9–15 juta di luar kursus.', 'Kalau kamu bertanya "berapa total biaya jadi kru kapal pesiar", jawaban yang paling sering keluar dari mulut orang adalah angka kursus. Padahal kursus hanya satu bagian. Ada biaya dokumen yang wajib dibayar sendiri, dan jumlahnya sering lebih besar daripada yang kamu bayangkan.
+
+Artikel ini merinci komponennya satu per satu, berdasarkan kisaran harga pasar 2026. Angka bisa berbeda menurut kota dan penyedia, jadi pakai sebagai patokan awal, bukan harga mati.
+
+## Ringkasan cepat
+
+| Komponen | Kisaran biaya | Keterangan |
+| --- | --- | --- |
+| Paspor | Rp650.000–950.000 | Wajib, sisa masa berlaku minimal 6–12 bulan |
+| Buku pelaut | Rp100.000–300.000 | Butuh BST dan ijazah |
+| STCW Basic Safety Training (BST) | Rp1.800.000–3.500.000 | Wajib semua kru, berlaku 5 tahun |
+| Security Awareness (SAT/SDSD) | Rp600.000–1.200.000 | Sesuai ISPS Code |
+| Crowd & Crisis Management (CCM) | Rp750.000–1.500.000 | Untuk posisi yang berhubungan dengan penumpang |
+| Medical check-up (PEME) | Rp2.500.000–4.800.000 | Di klinik yang disetujui perusahaan |
+| Visa C1/D (AS) | ± Rp3.000.000 (USD 185) | Sering diganti perusahaan setelah on board |
+| Visa MCV Australia | Gratis | Biaya pemerintah AUD 0 |
+
+Total di luar kursus: **sekitar Rp9–15 juta**. Belum termasuk biaya hidup selama menunggu, transport ke klinik, dan penginapan saat tes.
+
+## Kenapa angka ini jarang disebut
+
+Karena pertanyaannya jarang dijawab dengan tabel. Lembaga pelatihan menjual program, bukan tagihan lengkap. Padahal calon kru butuh tahu total uang yang harus keluar sebelum memutuskan, bukan hanya biaya kelas.
+
+Kalau kamu sedang membandingkan beberapa lembaga, tanyakan tiga hal: apakah dokumen termasuk, apakah ada biaya penempatan, dan berapa perkiraan total sampai on board. Lembaga yang jujur akan menjawab dengan angka, bukan dengan janji.
+
+## Komponen satu per satu
+
+### Paspor
+
+Ini pintu pertama. Tanpa paspor, kamu tidak bisa lanjut ke tahap visa. Urus di kantor imigrasi setempat; biaya tergantung jenis dan lokasi. Pastikan masa berlakunya masih minimal 6–12 bulan saat kamu berangkat.
+
+### Buku pelaut
+
+Dokumen identitas pelaut yang dikeluarkan Direktorat Jenderal Perhubungan Laut. Pengajuannya bisa online, tetapi butuh BST dan ijazah sebagai syarat. Biayanya relatif kecil, tetapi prosesnya menunggu.
+
+### STCW Basic Safety Training (BST)
+
+Ini sertifikat keselamatan dasar yang wajib untuk semua kru, bukan hanya pelaut. Isinya antara lain personal survival techniques, fire prevention and fire fighting, elementary first aid, dan personal safety and social responsibility. Masa berlakunya 5 tahun dan harus diperpanjang.
+
+### SAT dan CCM
+
+SAT (Security Awareness Training) dan CCM (Crowd and Crisis Management) adalah sertifikat tambahan yang diminta untuk posisi tertentu, terutama yang berhubungan langsung dengan penumpang. Tidak semua posisi membutuhkannya sejak awal, tetapi banyak agen meminta keduanya sebagai nilai tambah.
+
+### Medical check-up
+
+Disebut juga PEME (Pre-Employment Medical Examination). Harus dilakukan di klinik yang disetujui perusahaan atau agen. Jangan melakukan medical di klinik sembarangan karena hasilnya bisa ditolak dan kamu harus mengulang.
+
+### Visa
+
+Untuk kapal yang berlayar ke Amerika, kamu butuh visa C1/D. Biayanya sekitar USD 185. Banyak perusahaan mengganti biaya ini setelah on board, jadi simpan kuitansi asli. Untuk Australia, visa MCV (Maritime Crew Visa) tidak dipungut biaya pemerintah.
+
+## Yang sering dilupakan
+
+- Transportasi ke klinik medical dan pusat pelatihan BST, yang bisa di luar kota.
+- Penginapan selama beberapa hari saat mengurus dokumen.
+- Cetak, fotokopi, dan legalisasi berkas.
+- Penerjemah tersumpah untuk dokumen tertentu.
+- Biaya hidup selama masa tunggu antara lolos interview dan jadwal kapal.
+
+Pos-pos ini bisa menambah Rp1–3 juta. Karena itu sebaiknya kamu menyiapkan dana cadangan, bukan hanya dana pas-pasan.
+
+## Cara menekan biaya tanpa mengorbankan keamanan
+
+- Urus sendiri dokumen yang bisa diurus sendiri, seperti paspor dan buku pelaut.
+- Bandingkan harga pusat pelatihan BST di kota terdekat; selisihnya bisa jutaan rupiah.
+- Ikut kelas pelatihan yang menyediakan simulasi interview, supaya tidak perlu bayar kelas terpisah.
+- Simpan semua kuitansi, terutama untuk visa dan medical yang mungkin diganti perusahaan.
+
+## Yang tidak boleh kamu bayar
+
+- **Biaya penempatan.** Agen yang sah tidak memungut biaya rekrutmen dari pelaut.
+- **Jaminan lowongan.** Tidak ada jaminan resmi yang dijual. Semua seleksi melalui wawancara.
+- **Kursus wajib dari pihak yang tidak jelas.** Pastikan lembaganya berizin.
+
+Baca juga [aturan MLC 2006 tentang biaya penempatan](/blog/biaya-penempatan-dilarang-mlc-2006/) dan [cara cek agensi resmi](/blog/cara-cek-agensi-resmi-siukak/).
+
+{{cta}}
+
+## Langkah berikutnya
+
+Hitung total biayamu dengan [kalkulator biaya total](/kalkulator-biaya/), lalu bandingkan dengan program pelatihan yang menyiapkan kamu untuk wawancara. Di [program 12 minggu SAIL Academy Pare](/program/kapal-pesiar/), praktik departemen, bahasa Inggris layanan tamu, dan simulasi interview disiapkan sebelum kamu melamar.
+', 'Biaya & Dokumen', 'published', 'Biaya Asli Jadi Kru Kapal Pesiar: Rincian per Dokumen', 'Rincian biaya jadi kru kapal pesiar: paspor, buku pelaut, BST, SAT, CCM, medical, dan visa. Total Rp9–15 juta di luar biaya kursus.', '2026-12-29T08:00:00.000Z', '2026-12-29T08:00:00.000Z', '2026-12-29T08:00:00.000Z');
+-- 2026-12-16: Cara Memilih Lembaga Kursus Kapal Pesiar yang Terpercaya
 INSERT OR IGNORE INTO posts (slug, title, excerpt, content, category, status, meta_title, meta_description, published_at, created_at, updated_at)
 VALUES ('memilih-lembaga-kursus-kapal-pesiar', 'Cara Memilih Lembaga Kursus Kapal Pesiar yang Terpercaya', 'Panduan memilih lembaga kursus kapal pesiar: dokumen legalitas yang dicek, pertanyaan yang wajib diajukan, dan ciri-ciri lembaga yang perlu diwaspadai.', 'Mencari lembaga kursus kapal pesiar di internet bisa membingungkan. Banyak iklan menjanjikan "dijamin berangkat", "langsung kerja", atau "biaya murah". Di bidang ini juga ada penipuan yang memanfaatkan keinginan orang bekerja di luar negeri.
 
@@ -77,6 +164,7 @@ Harga murah dan janji manis tidak cukup. Pilih lembaga yang informasinya jelas, 
 
 Di [SAIL Academy Pare](/tentang/), program, biaya, dan lokasi kami tulis di situs ini. Kalau masih ada yang belum jelas, [hubungi admin](/kontak/) lewat WhatsApp dan tanya dulu sebelum mendaftar.
 ', 'Info Kursus', 'published', 'Cara Memilih Lembaga Kursus Kapal Pesiar yang Terpercaya', 'Bingung memilih lembaga kursus kapal pesiar? Cek legalitas, kurikulum, biaya, dan klaim penyaluran kerja. Panduan lengkap plus daftar ciri lembaga bermasalah.', '2026-12-16T08:00:00.000Z', '2026-12-16T08:00:00.000Z', '2026-12-21T08:00:00.000Z');
+-- 2026-12-10: Biaya Hidup di Kampung Inggris Pare: Estimasi & Tips Hemat
 INSERT OR IGNORE INTO posts (slug, title, excerpt, content, category, status, meta_title, meta_description, published_at, created_at, updated_at)
 VALUES ('biaya-hidup-di-kampung-inggris-pare', 'Biaya Hidup di Kampung Inggris Pare: Estimasi & Tips Hemat', 'Berapa biaya hidup di Kampung Inggris Pare per bulan? Rincian kost, makan, transport, laundry, dan tips hemat sebelum memutuskan kursus di Pare.', 'Di Kampung Inggris Pare, Kabupaten Kediri, ada banyak kursus bahasa Inggris dengan biaya lebih rendah dibanding kota besar. Pelajar dan pekerja dari berbagai daerah datang untuk kursus beberapa minggu sampai beberapa bulan.
 
@@ -134,6 +222,7 @@ Untuk program utama 12 minggu SAIL yang offline di Pare, camp, modul, dan sertif
 
 Untuk melihat program yang tersedia beserta komponen biayanya, kunjungi halaman [biaya kursus](/biaya/) atau [program pelatihan](/program/).
 ', 'Info Kampung Inggris', 'published', 'Biaya Hidup di Kampung Inggris Pare: Estimasi per Bulan', 'Estimasi biaya hidup di Kampung Inggris Pare: kost, makan, transport, laundry, dan kebutuhan belajar. Plus tips hemat untuk pelajar kursus.', '2026-12-10T08:00:00.000Z', '2026-12-10T08:00:00.000Z', '2026-12-20T08:00:00.000Z');
+-- 2026-12-05: Prospek Kerja Perhotelan & Jenjang Kariernya untuk Lulusan SMA/SMK
 INSERT OR IGNORE INTO posts (slug, title, excerpt, content, category, status, meta_title, meta_description, published_at, created_at, updated_at)
 VALUES ('prospek-kerja-perhotelan', 'Prospek Kerja Perhotelan & Jenjang Kariernya untuk Lulusan SMA/SMK', 'Mau kerja di hotel? Lihat prospek kerja perhotelan, posisi yang bisa dimasuki pemula, jalur karier dari staf ke manajer, dan keterampilan yang paling dicari.', 'Hotel, resort, restoran, apartemen servis, dan kapal pesiar membutuhkan banyak staf layanan. Sebagian posisinya bisa dilamar lulusan SMA/SMK yang belum punya pengalaman kerja.
 
@@ -215,6 +304,7 @@ Sertifikat kompetensi berbasis SKKNI bisa membantu saat melamar. Sertifikasi ini
 
 Kalau belum punya pengalaman, pelatihan perhotelan bisa membantumu menyiapkan dasar kerjanya. Di [SAIL Academy Pare](/program/kapal-pesiar/), program utama 12 minggu melatih jalur F&B Service atau Housekeeping, bahasa Inggris layanan tamu, dan interview. Tanya admin dulu lewat WhatsApp untuk cek apakah programnya cocok; konsultasi awal belum berbayar.
 ', 'Karier Perhotelan', 'published', 'Prospek Kerja Perhotelan & Jenjang Karier (Lengkap)', 'Prospek kerja perhotelan untuk lulusan SMA/SMK: posisi entry-level, jenjang karier, kisaran gaji, keterampilan yang dicari, dan sertifikasi yang relevan.', '2026-12-05T08:00:00.000Z', '2026-12-05T08:00:00.000Z', '2026-12-15T08:00:00.000Z');
+-- 2026-12-01: Tips Lolos Interview Kapal Pesiar untuk Pemula
 INSERT OR IGNORE INTO posts (slug, title, excerpt, content, category, status, meta_title, meta_description, published_at, created_at, updated_at)
 VALUES ('tips-lolos-interview-kapal-pesiar', 'Tips Lolos Interview Kapal Pesiar untuk Pemula', 'Panduan menghadapi interview kapal pesiar: apa yang dinilai penguji, pertanyaan umum dalam bahasa Inggris, latihan tes praktik, dan tips penampilan.', 'Banyak pelamar keterampilannya cukup, tetapi gugur di interview karena bahasa Inggrisnya kaku, jawabannya terlalu singkat, atau terlihat kurang percaya diri.
 
@@ -300,6 +390,7 @@ Untuk posisi housekeeping dan F&B, latihan praktik di rumah sangat membantu: mer
 
 Di [program utama 12 minggu](/program/kapal-pesiar/) dan [Marlins & Interview Sprint](/program/bahasa-inggris-hospitality/), peserta berlatih simulasi interview bahasa Inggris dan memperbaiki CV. Kalau kamu sering grogi saat interview, latihan berulang seperti ini membantu. Konsultasi awalnya belum berbayar. Untuk gambaran lengkap prosesnya, baca [cara jadi crew kapal pesiar](/blog/cara-jadi-crew-kapal-pesiar/).
 ', 'Karier Kapal Pesiar', 'published', 'Tips Lolos Interview Kapal Pesiar: Pertanyaan & Jawaban', 'Persiapan interview kapal pesiar: format seleksi, pertanyaan yang sering muncul, contoh jawaban, tes praktik, dan kesalahan yang membuat gugur.', '2026-12-01T08:00:00.000Z', '2026-12-01T08:00:00.000Z', '2026-12-19T08:00:00.000Z');
+-- 2026-11-26: Daftar Posisi di Kapal Pesiar dan Tugasnya (Lengkap)
 INSERT OR IGNORE INTO posts (slug, title, excerpt, content, category, status, meta_title, meta_description, published_at, created_at, updated_at)
 VALUES ('posisi-di-kapal-pesiar', 'Daftar Posisi di Kapal Pesiar dan Tugasnya (Lengkap)', 'Panduan memilih posisi di kapal pesiar: daftar departemen, posisi entry-level, tugas harian, dan cara menentukan posisi yang cocok dengan latar belakangmu.', 'Kapal pesiar pada dasarnya hotel besar yang beroperasi di laut. Di dalamnya ada restoran, kafe, bar, laundry, spa, toko, sampai ruang mesin. Posisi kerjanya banyak, dan tidak semuanya membutuhkan latar belakang pelayaran.
 
@@ -381,6 +472,7 @@ Kesalahan umum pelamar adalah langsung menargetkan posisi waiter atau guest serv
 
 Untuk memahami apa yang perlu disiapkan, baca [cara jadi crew kapal pesiar](/blog/cara-jadi-crew-kapal-pesiar/) dan lihat [kisaran gajinya per posisi](/blog/gaji-crew-kapal-pesiar/).
 ', 'Karier Kapal Pesiar', 'published', 'Daftar Posisi di Kapal Pesiar & Tugasnya untuk Pemula', 'Kenali departemen dan posisi di kapal pesiar: housekeeping, waiter, bartender, cook, guest services, laundry, entertainment. Lengkap dengan tugas dan jalur masuknya.', '2026-11-26T08:00:00.000Z', '2026-11-26T08:00:00.000Z', '2026-12-08T08:00:00.000Z');
+-- 2026-11-21: Gaji Crew Kapal Pesiar per Posisi: Kisaran Terbaru & Cara Menabung
 INSERT OR IGNORE INTO posts (slug, title, excerpt, content, category, status, meta_title, meta_description, published_at, created_at, updated_at)
 VALUES ('gaji-crew-kapal-pesiar', 'Gaji Crew Kapal Pesiar per Posisi: Kisaran Terbaru & Cara Menabung', 'Berapa gaji crew kapal pesiar? Lihat kisaran per posisi, bedanya gaji pokok dan tips, faktor yang mempengaruhi, plus simulasi tabungan selama kontrak.', 'Pertanyaan yang paling sering ditanyakan calon crew adalah berapa gaji di kapal pesiar. Kisaran untuk posisi utility mulai sekitar **USD 1.200 per bulan**, sedangkan perwira dan manajer senior bisa belasan ribu dolar.
 
@@ -455,6 +547,7 @@ Angka ini bukan jaminan, karena pengeluaran saat singgah di pelabuhan dan kebutu
 
 Gaji besar di kapal pesiar dibayar dengan jam kerja panjang dan jauh dari keluarga. Sebelum memutuskan, pastikan kamu siap dengan gaya hidupnya. Jika ya, mulailah dengan menyiapkan keterampilan dan bahasa Inggris. Lihat [program utama 12 minggu SAIL Academy Pare](/program/kapal-pesiar/) atau baca [cara jadi crew kapal pesiar](/blog/cara-jadi-crew-kapal-pesiar/) untuk gambaran prosesnya.
 ', 'Karier Kapal Pesiar', 'published', 'Gaji Crew Kapal Pesiar per Posisi 2026 (Kisaran USD)', 'Kisaran gaji crew kapal pesiar per posisi: waiter, cabin steward, bartender, utility, front office. Plus penjelasan gaji pokok vs tips dan simulasi tabungan.', '2026-11-21T08:00:00.000Z', '2026-11-21T08:00:00.000Z', '2026-12-22T08:00:00.000Z');
+-- 2026-11-14: Syarat Kerja di Kapal Pesiar & Dokumen yang Wajib Disiapkan
 INSERT OR IGNORE INTO posts (slug, title, excerpt, content, category, status, meta_title, meta_description, published_at, created_at, updated_at)
 VALUES ('syarat-kerja-di-kapal-pesiar', 'Syarat Kerja di Kapal Pesiar & Dokumen yang Wajib Disiapkan', 'Apa saja syarat jadi crew kapal pesiar dan dokumen apa yang perlu disiapkan? Panduan lengkap paspor, MCU, seaman book, BST/STCW, SKCK, sampai visa.', 'Banyak pelamar sebenarnya lolos interview, tetapi gagal berangkat karena dokumennya belum siap. Padahal perusahaan kapal pesiar biasanya butuh crew dalam waktu singkat setelah seleksi.
 
@@ -533,6 +626,7 @@ Banyak calon crew bingung membedakan keduanya. **Pelatihan hospitality** (housek
 
 SAIL Academy Pare melatih keterampilan departemen dan kesiapan interview. Untuk dokumen pelaut, kami menjelaskan alur dan persyaratannya agar kamu mengurusnya melalui lembaga resmi. Pelajari [program utama 12 minggu](/program/kapal-pesiar/) untuk melihat materi yang dipelajari.
 ', 'Karier Kapal Pesiar', 'published', 'Syarat Kerja di Kapal Pesiar & Dokumen Lengkap (2026)', 'Daftar syarat kerja di kapal pesiar dan dokumen yang harus disiapkan: paspor, MCU, seaman book, BST/STCW, SKCK, hingga visa. Plus urutan prosesnya.', '2026-11-14T08:00:00.000Z', '2026-11-14T08:00:00.000Z', '2026-12-12T08:00:00.000Z');
+-- 2026-11-10: Cara Jadi Crew Kapal Pesiar: Panduan Lengkap untuk Pemula
 INSERT OR IGNORE INTO posts (slug, title, excerpt, content, category, status, meta_title, meta_description, published_at, created_at, updated_at)
 VALUES ('cara-jadi-crew-kapal-pesiar', 'Cara Jadi Crew Kapal Pesiar: Panduan Lengkap untuk Pemula', 'Langkah demi langkah menjadi crew kapal pesiar: memilih departemen, bahasa Inggris, pelatihan, dokumen, CV, jalur melamar yang aman, sampai interview.', 'Banyak lulusan SMA/SMK ingin bekerja di kapal pesiar karena gajinya dibayar dalam dolar, makan dan tempat tinggal ditanggung selama kontrak, dan ada kesempatan singgah di berbagai negara. Namun seleksinya ketat dan tidak ada jalan pintas.
 
@@ -619,3 +713,656 @@ Modus penipuan yang paling umum adalah meminta biaya besar di muka untuk "kursus
 
 Kalau targetmu bekerja di kapal pesiar, mulai dari bahasa Inggris, pelatihan hospitality, dan dokumen. Di [SAIL Academy Pare](/program/kapal-pesiar/), ketiganya disiapkan dalam program 12 minggu di Kampung Inggris Pare: praktik departemen, bahasa Inggris layanan tamu, dan latihan interview. Konsultasi awalnya belum berbayar, jadi kamu bisa tanya dulu apakah programnya cocok.
 ', 'Karier Kapal Pesiar', 'published', 'Cara Jadi Crew Kapal Pesiar: Panduan Lengkap 2026', 'Panduan cara jadi crew kapal pesiar dari nol: pilih posisi, kuasai bahasa Inggris, siapkan dokumen, CV, dan interview. Langkah praktis untuk pemula.', '2026-11-10T08:00:00.000Z', '2026-11-10T08:00:00.000Z', '2026-12-18T08:00:00.000Z');
+-- 2026-12-31 (terjadwal): STCW, BST, SAT, dan CCM: Sertifikat Wajib Kru Kapal Pesiar
+INSERT OR IGNORE INTO posts (slug, title, excerpt, content, category, status, meta_title, meta_description, published_at, created_at, updated_at)
+VALUES ('sertifikat-stcw-bst-sat-ccm', 'STCW, BST, SAT, dan CCM: Sertifikat Wajib Kru Kapal Pesiar', 'Panduan sertifikat keselamatan kru kapal pesiar: STCW, BST, SAT, dan CCM — fungsi, biaya, masa berlaku, dan urutan mengurusnya.', 'Kalau kamu membaca lowongan kru kapal pesiar, kamu akan melihat singkatan yang sama berulang: STCW, BST, SAT, CCM. Bagi pemula, ini terdengar seperti syarat administratif yang rumit. Padahal semuanya bisa dijelaskan dalam satu halaman.
+
+## STCW: payung aturannya
+
+STCW adalah singkatan dari Standards of Training, Certification and Watchkeeping for Seafarers. Ini konvensi internasional yang mengatur standar pelatihan dan sertifikasi pelaut, termasuk kru kapal yang bekerja di bagian keselamatan dan pelayanan.
+
+Di bawah STCW ada beberapa pelatihan dasar yang wajib diikuti. Yang paling sering diminta untuk kru kapal pesiar adalah BST, SAT, dan CCM.
+
+## BST: Basic Safety Training
+
+BST adalah pelatihan keselamatan dasar yang wajib untuk semua kru. Materinya biasanya mencakup:
+
+- Teknik bertahan hidup di laut (personal survival techniques)
+- Pencegahan dan pemadaman kebakaran (fire prevention and fire fighting)
+- Pertolongan pertama dasar (elementary first aid)
+- Keselamatan pribadi dan tanggung jawab sosial (personal safety and social responsibility)
+
+Durasi pelatihan umumnya beberapa hari, dengan kombinasi teori dan praktik di kolam, ruang asap, dan area pemadam. Biaya di pasar berkisar Rp1,8–3,5 juta, tergantung kota dan penyelenggara. Sertifikat berlaku 5 tahun.
+
+## SAT: Security Awareness Training
+
+SAT atau SDSD adalah pelatihan kesadaran keamanan sesuai ISPS Code. Tujuannya agar kru memahami prosedur keamanan kapal, mengenali ancaman, dan tahu cara melapor. Biayanya sekitar Rp600 ribu–1,2 juta.
+
+## CCM: Crowd and Crisis Management
+
+CCM adalah pelatihan manajemen massa dan krisis. Materinya tentang cara mengevakuasi penumpang, mengatur alur orang di dek, dan berkomunikasi saat darurat. Pelatihan ini terutama diminta untuk posisi yang berhubungan langsung dengan penumpang. Biayanya sekitar Rp750 ribu–1,5 juta.
+
+## Urutan yang disarankan
+
+1. **Paspor** — urus lebih dulu karena butuh waktu.
+2. **BST** — setelah punya BST, kamu bisa mengurus buku pelaut.
+3. **Buku pelaut** — dokumen identitas pelaut.
+4. **SAT dan CCM** — lengkapi sebelum atau sesaat setelah lolos wawancara.
+5. **Medical check-up** — biasanya setelah ada instruksi dari agen atau perusahaan.
+
+Urutan ini bukan aturan mutlak, tetapi membantu karena banyak dokumen saling bergantung.
+
+## Apakah harus lengkap sebelum melamar?
+
+Tidak selalu. Sebagian kandidat melamar dalam kondisi BST belum selesai, lalu melengkapinya setelah lolos. Namun ada keuntungan nyata kalau dokumen sudah siap lebih awal: agen dan perusahaan biasanya butuh kru dalam waktu singkat. Kandidat yang dokumennya lengkap lebih mudah ditempatkan pada jadwal kapal terdekat.
+
+Karena itu, kalau kamu serius, siapkan paspor dan BST lebih dulu, lalu lanjutkan ke SAT, CCM, dan medical.
+
+## Jangan tertipu "sertifikat instan"
+
+- Sertifikat harus diterbitkan oleh penyelenggara yang diakui.
+- Jangan percaya sertifikat yang bisa didapat tanpa pelatihan.
+- Simpan salinan digital semua sertifikat.
+- Cek apakah agen atau perusahaan menerima sertifikat dari penyelenggara tersebut.
+
+Baca juga [rincian biaya dokumen kru kapal pesiar](/blog/biaya-asli-jadi-kru-kapal-pesiar/) dan [berapa lama proses sampai on board](/blog/berapa-lama-proses-sampai-on-board/).
+
+{{cta}}
+
+## Langkah berikutnya
+
+Kalau kamu ingin menyiapkan diri sambil mengurus dokumen, [program 12 minggu SAIL Academy Pare](/program/kapal-pesiar/) memberi latihan praktik departemen, bahasa Inggris layanan tamu, dan simulasi interview. Hitung dulu total biayamu di [kalkulator biaya](/kalkulator-biaya/).
+', 'Biaya & Dokumen', 'published', 'STCW, BST, SAT, CCM: Sertifikat Wajib Kru Kapal Pesiar', 'Apa itu STCW, BST, SAT, dan CCM, berapa biayanya, berapa lama berlaku, dan urutan mengurusnya sebelum melamar kerja di kapal pesiar.', '2026-12-31T08:00:00.000Z', '2026-12-31T08:00:00.000Z', '2026-12-31T08:00:00.000Z');
+-- 2027-01-02 (terjadwal): Berapa Lama Proses dari Nol sampai On Board?
+INSERT OR IGNORE INTO posts (slug, title, excerpt, content, category, status, meta_title, meta_description, published_at, created_at, updated_at)
+VALUES ('berapa-lama-proses-sampai-on-board', 'Berapa Lama Proses dari Nol sampai On Board?', 'Dari belum bisa bahasa Inggris sampai berdiri di dek kapal: perkiraan waktu tiap tahap, dari belajar, dokumen, wawancara, sampai menunggu jadwal kapal.', 'Pertanyaan ini hampir selalu muncul setelah pertanyaan biaya: "kalau saya mulai hari ini, kapan bisa berangkat?" Jawaban jujurnya: tidak ada yang bisa menjamin tanggal. Tetapi ada urutan tahap yang bisa diperkirakan, dan itu cukup untuk membuat rencana.
+
+## Ringkasan timeline
+
+| Tahap | Perkiraan waktu | Yang terjadi |
+| --- | --- | --- |
+| Belajar dan latihan | 2–4 bulan | Bahasa Inggris layanan tamu, praktik departemen, simulasi interview |
+| Dokumen | 1–3 bulan | Paspor, BST, buku pelaut, SAT, CCM |
+| Wawancara agen | 2–8 minggu | Seleksi, tes bahasa, wawancara teknis |
+| Menunggu jadwal | 1–6 bulan | Medical, visa, kontrak, tiket |
+| On board | — | Kontrak 3–9 bulan |
+
+Total rata-rata: **6–12 bulan**, dengan variasi besar tergantung kesiapanmu.
+
+## Tahap 1: belajar dan latihan (2–4 bulan)
+
+Kalau bahasa Inggrismu masih pasif, tahap ini yang paling menentukan. Fokusnya bukan menghafal grammar, tetapi kemampuan melayani tamu: menyapa, menjelaskan menu, menangani keluhan, dan menjawab pertanyaan wawancara.
+
+Kalau kamu memilih program pelatihan, pastikan ada praktik departemen dan simulasi interview, bukan hanya kelas teori. Baca juga [tips lolos interview kapal pesiar](/blog/tips-lolos-interview-kapal-pesiar/).
+
+## Tahap 2: dokumen (1–3 bulan)
+
+Paspor bisa selesai dalam hitungan hari sampai minggu. BST butuh beberapa hari pelatihan, lalu sertifikat menyusul. Buku pelaut menunggu BST. SAT dan CCM biasanya lebih singkat. Medical dilakukan belakangan setelah ada instruksi.
+
+Kalau kamu mengurus semuanya sambil belajar, tahap 1 dan 2 bisa berjalan paralel. Itu cara paling efisien. Rincian biayanya ada di [artikel biaya dokumen](/blog/biaya-asli-jadi-kru-kapal-pesiar/).
+
+## Tahap 3: wawancara agen (2–8 minggu)
+
+Setelah dokumen dasar siap, agen akan menjadwalkan wawancara. Prosesnya bisa terdiri dari wawancara bahasa Inggris, wawancara teknis sesuai departemen, dan tes praktik sederhana. Kalau lolos, namamu masuk daftar kandidat yang menunggu penempatan.
+
+## Tahap 4: menunggu jadwal (1–6 bulan)
+
+Ini tahap yang paling tidak bisa dikontrol. Kapal butuh kru sesuai jadwal dan musim. Medical, visa, dan kontrak dikerjakan pada periode ini. Kandidat yang dokumennya lengkap dan bahasanya siap biasanya lebih cepat dipanggil.
+
+## Yang memperlambat proses
+
+- Bahasa Inggris belum siap saat wawancara.
+- Paspor atau BST belum diurus.
+- Dokumen tidak konsisten (nama, tanggal lahir, ejaan).
+- Salah memilih agen atau tertipu penyalur tanpa izin.
+- Menunggu momen "nanti saja" tanpa tenggat.
+
+## Yang mempercepat proses
+
+- Mulai belajar dan urus paspor di minggu yang sama.
+- Ambil BST lebih awal.
+- Latihan interview berulang sampai lancar.
+- Lengkapi SAT dan CCM sebelum diminta.
+- Simpan semua dokumen dalam bentuk digital dan fisik.
+
+{{cta}}
+
+## Langkah berikutnya
+
+Kalau kamu ingin mulai dari bahasa Inggris dan praktik departemen sekaligus, lihat [program 12 minggu](/program/kapal-pesiar/) di Kampung Inggris Pare. Untuk menghitung total biaya dokumen, buka [kalkulator biaya](/kalkulator-biaya/).
+', 'Biaya & Dokumen', 'published', 'Berapa Lama Proses Jadi Kru Kapal Pesiar? Timeline Realistis', 'Timeline realistis dari nol sampai on board: belajar, dokumen, BST, wawancara agen, visa, dan menunggu jadwal kapal. Perkiraan 6–12 bulan.', '2027-01-02T08:00:00.000Z', '2027-01-02T08:00:00.000Z', '2027-01-02T08:00:00.000Z');
+-- 2027-01-05 (terjadwal): Biaya Penempatan Dilarang: Aturan MLC 2006 yang Wajib Kamu Tahu
+INSERT OR IGNORE INTO posts (slug, title, excerpt, content, category, status, meta_title, meta_description, published_at, created_at, updated_at)
+VALUES ('biaya-penempatan-dilarang-mlc-2006', 'Biaya Penempatan Dilarang: Aturan MLC 2006 yang Wajib Kamu Tahu', 'MLC 2006 melarang biaya rekrutmen dibebankan ke pelaut. Apa isi aturannya, bagaimana Indonesia menerapkannya, dan apa yang harus kamu lakukan.', 'Banyak calon kru kapal pesiar menganggap biaya jutaan rupiah ke agen adalah hal wajar: "namanya juga cari kerja." Padahal ada aturan internasional yang secara tegas melarang biaya itu dibebankan kepada pelaut. Indonesia sudah meratifikasinya.
+
+## Apa isi aturannya
+
+MLC 2006 (Maritime Labour Convention 2006) adalah konvensi Organisasi Perburuhan Internasional (ILO) yang mengatur hak dan kondisi kerja pelaut. Salah satu prinsipnya: **biaya rekrutmen tidak boleh dibebankan kepada pelaut**.
+
+Artinya, agen atau perantara tidak boleh memungut biaya dari pelaut untuk mendapatkan pekerjaan di kapal. Biaya rekrutmen menjadi tanggung jawab pemilik kapal atau agen yang mendapat komisi dari mereka.
+
+## Bagaimana dengan Indonesia
+
+Indonesia meratifikasi MLC 2006 melalui **Undang-Undang Nomor 15 Tahun 2016**, dan ratifikasinya tercatat di ILO pada Juni 2017. Sejak itu, ketentuan konvensi menjadi bagian dari kerangka hukum nasional.
+
+Selain MLC, penempatan pelaut di Indonesia diatur oleh regulator pelayaran. Hanya agen yang memiliki izin (SIUKAK) yang boleh menyalurkan pelaut. Daftarnya dipublikasikan di portal resmi Direktorat Jenderal Perhubungan Laut.
+
+## Jadi, biaya apa yang wajar?
+
+| Jenis biaya | Wajar? | Catatan |
+| --- | --- | --- |
+| Paspor, buku pelaut | Wajar | Dokumen pribadi, diurus sendiri |
+| BST, SAT, CCM | Wajar | Pelatihan keselamatan yang memang wajib |
+| Medical check-up | Wajar | Di klinik yang disetujui |
+| Visa C1/D | Wajar | Sering diganti perusahaan setelah on board |
+| Biaya penempatan | **Tidak** | Dilarang dibebankan ke pelaut |
+| "Jaminan lowongan" | **Tidak** | Tidak ada jaminan resmi yang dijual |
+| "Kursus wajib" dari pihak tak jelas | **Hati-hati** | Pastikan lembaganya berizin dan programnya jelas |
+
+## Kenapa praktik pelanggaran masih ada
+
+Karena banyak calon kru tidak tahu aturannya, dan karena tekanan untuk "segera berangkat" membuat orang mau membayar apa saja. Modusnya beragam: biaya administrasi, biaya jaminan, biaya "kursus wajib", sampai penahanan dokumen.
+
+Kalau kamu menemukan permintaan seperti itu, ada tiga hal yang bisa dilakukan: minta rincian tertulis, cek izin agen, dan bandingkan dengan agen lain. Jangan menyerahkan dokumen asli tanpa tanda terima.
+
+## Apa artinya untukmu
+
+- Kamu punya dasar untuk menolak biaya penempatan.
+- Kamu bisa menanyakan izin agen sebelum membayar apa pun.
+- Kamu sebaiknya menyiapkan dana untuk pelatihan dan dokumen, bukan untuk "jaminan".
+- Simpan semua bukti pembayaran yang sah.
+
+Baca juga [cara cek agensi resmi](/blog/cara-cek-agensi-resmi-siukak/) dan [7 modus penipuan lowongan kapal pesiar](/blog/modus-penipuan-lowongan-kapal-pesiar/).
+
+{{cta}}
+
+## Langkah berikutnya
+
+Kalau kamu ingin menyiapkan diri untuk seleksi tanpa janji palsu, lihat [program pelatihan 12 minggu](/program/kapal-pesiar/) dan baca [kontrak kerja kru serta hakmu](/blog/kontrak-kerja-kru-pkl-mlc/).
+', 'Agensi & Legal', 'published', 'Biaya Penempatan Kru Dilarang: Aturan MLC 2006', 'MLC 2006 melarang agen memungut biaya rekrutmen dari pelaut, dan Indonesia meratifikasinya lewat UU 15/2016. Ini artinya bagi kamu dan agen.', '2027-01-05T08:00:00.000Z', '2027-01-05T08:00:00.000Z', '2027-01-05T08:00:00.000Z');
+-- 2027-01-07 (terjadwal): Cara Cek Agensi Kapal Pesiar Resmi (SIUKAK) Sebelum Bayar
+INSERT OR IGNORE INTO posts (slug, title, excerpt, content, category, status, meta_title, meta_description, published_at, created_at, updated_at)
+VALUES ('cara-cek-agensi-resmi-siukak', 'Cara Cek Agensi Kapal Pesiar Resmi (SIUKAK) Sebelum Bayar', 'Cara memastikan agen penyalur kru kapal pesiar benar-benar berizin: cek SIUKAK, minta dokumen, dan kenali ciri agen resmi versus bodong.', 'Sebelum kamu membayar kursus, dokumen, atau apa pun kepada sebuah agen, ada satu pengecekan yang tidak boleh dilewatkan: apakah agen itu punya izin resmi. Ini bukan formalitas. Agen tanpa izin adalah sumber utama penipuan dan masalah hukum.
+
+## Apa itu SIUKAK
+
+SIUKAK adalah izin usaha untuk kegiatan penyaluran pelaut. Izin ini dikeluarkan oleh regulator pelayaran, dan hanya agen yang memilikinya yang boleh menyalurkan pelaut ke kapal, termasuk kapal pesiar.
+
+Daftar agen berizin dipublikasikan di portal dokumen pelaut Direktorat Jenderal Perhubungan Laut. Portal itu juga menjadi rujukan untuk mengecek status izin.
+
+## Cara cek dalam lima langkah
+
+1. **Minta nama lengkap perusahaan** dan nomor izinnya, bukan hanya nama merek atau nama akun media sosial.
+2. **Cek di portal resmi** Direktorat Jenderal Perhubungan Laut. Cocokkan nama, alamat, dan status izin.
+3. **Cek alamat kantor** lewat peta. Pastikan ada kantor fisik yang bisa dikunjungi.
+4. **Minta rincian tertulis** biaya yang diminta. Jika ada biaya penempatan, itu tanda bahaya.
+5. **Simpan bukti** berupa tangkapan layar, nomor izin, dan kontak resmi.
+
+## Ciri agen resmi
+
+- Mempunyai izin yang bisa diverifikasi.
+- Kantor fisik jelas, bukan hanya nomor WhatsApp.
+- Menjelaskan tahapan seleksi secara terbuka.
+- Tidak menjanjikan "pasti berangkat".
+- Tidak meminta biaya penempatan dari pelaut.
+- Memberikan bukti tanda terima saat menerima dokumen.
+
+## Ciri agen yang perlu dicurigai
+
+- Menjanjikan keberangkatan cepat tanpa seleksi.
+- Meminta transfer ke rekening pribadi.
+- Menekan kamu untuk segera membayar hari itu juga.
+- Menahan paspor atau ijazah asli.
+- Tidak mau menyebut nama perusahaan dan nomor izin.
+- Menawarkan "kursus wajib" yang mahal tanpa rincian.
+
+## Kenapa pengecekan ini penting
+
+Karena kerugiannya bukan hanya uang. Ada kandidat yang kehilangan dokumen asli, tertahan di luar negeri tanpa kontrak yang jelas, atau bekerja dengan upah yang tidak sesuai janji. Semuanya berawal dari agen yang tidak terverifikasi.
+
+Pengecekan lima menit jauh lebih murah daripada memperbaiki masalah yang butuh bertahun-tahun.
+
+## Setelah agen terverifikasi
+
+Setelah yakin agennya resmi, barulah kamu fokus pada hal yang bisa kamu kendalikan: kemampuan bahasa Inggris, keterampilan departemen, dan kesiapan wawancara. Itu tiga hal yang menentukan apakah kamu lolos seleksi.
+
+Baca juga [aturan biaya penempatan menurut MLC 2006](/blog/biaya-penempatan-dilarang-mlc-2006/) dan [7 modus penipuan lowongan kapal pesiar](/blog/modus-penipuan-lowongan-kapal-pesiar/).
+
+{{cta}}
+
+## Langkah berikutnya
+
+Siapkan dirimu sebelum agen membuka seleksi: [program 12 minggu](/program/kapal-pesiar/) di Kampung Inggris Pare melatih praktik departemen, bahasa Inggris layanan tamu, dan simulasi interview.
+', 'Agensi & Legal', 'published', 'Cara Cek Agensi Kapal Pesiar Resmi via SIUKAK', 'Langkah mengecek apakah agen penyalur kru kapal pesiar punya izin SIUKAK di Ditjen Hubla, plus ciri agen resmi dan agen tanpa izin.', '2027-01-07T08:00:00.000Z', '2027-01-07T08:00:00.000Z', '2027-01-07T08:00:00.000Z');
+-- 2027-01-09 (terjadwal): 7 Modus Penipuan Lowongan Kapal Pesiar dan Cara Mengenalnya
+INSERT OR IGNORE INTO posts (slug, title, excerpt, content, category, status, meta_title, meta_description, published_at, created_at, updated_at)
+VALUES ('modus-penipuan-lowongan-kapal-pesiar', '7 Modus Penipuan Lowongan Kapal Pesiar dan Cara Mengenalnya', 'Dari ''pasti berangkat'' sampai penahanan dokumen asli: tujuh modus penipuan lowongan kapal pesiar dan cara mengenalinya sebelum kamu kehilangan uang.', 'Lowongan kapal pesiar adalah lahan subur bagi penipu: korbannya banyak, prosesnya lama, dan calon krunya sering tidak tahu aturan. Berikut tujuh modus yang paling sering muncul, beserta ciri yang bisa kamu kenali.
+
+## 1. "Dijamin berangkat"
+
+Penipu menjanjikan kamu pasti berangkat, tanpa seleksi, asalkan membayar sejumlah uang. Padahal tidak ada pihak yang bisa menjamin keberangkatan. Semua seleksi melalui wawancara dan keputusan perusahaan.
+
+**Ciri:** ada kata "dijamin", "pasti berangkat", "tanpa seleksi", "kuota terbatas".
+
+## 2. Biaya penempatan
+
+Mereka meminta biaya penempatan atau biaya jaminan dengan alasan "untuk administrasi agen". Padahal agen yang sah tidak memungut biaya rekrutmen dari pelaut.
+
+**Ciri:** nominal jutaan rupiah, diminta setelah kamu dinyatakan lolos.
+
+## 3. Kursus wajib dari pihak tak jelas
+
+Kamu diminta mengikuti "kursus wajib" yang mahal di lembaga tertentu sebelum bisa melamar. Lembaganya tidak jelas, tidak berizin, dan sertifikatnya tidak diakui.
+
+**Ciri:** kursus hanya bisa di tempat itu, tidak ada pilihan lain, dan harganya jauh di atas pasar.
+
+## 4. Tiket dan visa di muka
+
+Mereka meminta uang untuk tiket pesawat atau visa sebelum ada kontrak dan jaminan kerja. Setelah dibayar, mereka menghilang atau menunda tanpa batas.
+
+**Ciri:** kamu diminta transfer untuk tiket, padahal belum ada dokumen resmi apa pun.
+
+## 5. Penahanan dokumen asli
+
+Paspor atau ijazah asli diminta "untuk diproses", lalu ditahan. Kamu kehilangan kendali atas dokumenmu dan ditekan untuk membayar lebih.
+
+**Ciri:** mereka menolak memberikan tanda terima, atau melarang kamu memfotokopi dokumen.
+
+## 6. Lowongan palsu dengan nama perusahaan besar
+
+Mereka memasang nama perusahaan kapal pesiar ternama di iklan, padahal tidak ada hubungan resmi. Korbannya percaya karena namanya besar.
+
+**Ciri:** alamat email bukan domain resmi perusahaan, nomor kontak pribadi, dan tidak ada tautan ke kanal karier resmi.
+
+## 7. Investasi atau titipan
+
+Mereka menawarkan "investasi" untuk biaya keberangkatan yang nanti dikembalikan, atau meminta titipan uang dengan janji keuntungan. Ini modus yang paling merugikan.
+
+**Ciri:** ada janji pengembalian uang, skema berjenjang, dan tekanan untuk merekrut orang lain.
+
+## Cara melindungi diri
+
+- Cek izin agen sebelum membayar apa pun.
+- Minta rincian biaya tertulis dan bandingkan dengan agen lain.
+- Jangan menyerahkan dokumen asli tanpa tanda terima.
+- Jangan transfer ke rekening pribadi.
+- Simpan semua bukti percakapan dan pembayaran.
+- Ingat: biaya penempatan bukan hal wajar.
+
+## Kalau kamu merasa tertipu
+
+Kumpulkan bukti, catat kronologi, lalu laporkan ke kepolisian atau lembaga perlindungan konsumen. Jangan mencoba menyelesaikan sendiri dengan cara yang melanggar hukum.
+
+Baca juga [cara cek agensi resmi](/blog/cara-cek-agensi-resmi-siukak/) dan [aturan MLC 2006 tentang biaya penempatan](/blog/biaya-penempatan-dilarang-mlc-2006/).
+
+{{cta}}
+
+## Langkah berikutnya
+
+Daripada mengejar janji, siapkan dirimu untuk seleksi yang sebenarnya: [program 12 minggu](/program/kapal-pesiar/) melatih praktik departemen, bahasa Inggris layanan tamu, dan simulasi interview.
+', 'Agensi & Legal', 'published', '7 Modus Penipuan Lowongan Kapal Pesiar', 'Tujuh modus penipuan lowongan kapal pesiar: jaminan berangkat, kursus wajib, tiket, dokumen ditahan. Kenali cirinya dan cara melindungi diri.', '2027-01-09T08:00:00.000Z', '2027-01-09T08:00:00.000Z', '2027-01-09T08:00:00.000Z');
+-- 2027-01-12 (terjadwal): 25 Pertanyaan Interview Kapal Pesiar dan Contoh Jawaban
+INSERT OR IGNORE INTO posts (slug, title, excerpt, content, category, status, meta_title, meta_description, published_at, created_at, updated_at)
+VALUES ('pertanyaan-interview-kapal-pesiar-dan-jawaban', '25 Pertanyaan Interview Kapal Pesiar dan Contoh Jawaban', '25 pertanyaan interview kapal pesiar yang paling sering muncul, dikelompokkan per jenis, lengkap dengan kerangka jawaban dan contoh singkat.', 'Interview kapal pesiar tidak jauh berbeda dengan interview hotel: yang dicari adalah orang yang bisa melayani tamu dengan ramah, bekerja dalam tim, dan tahan tekanan. Bedanya, semuanya dilakukan dalam bahasa Inggris dan biasanya lewat beberapa tahap.
+
+Berikut 25 pertanyaan yang paling sering muncul, dikelompokkan supaya mudah dilatih.
+
+## A. Pertanyaan pembuka
+
+1. **Tell me about yourself.** Jawab 45–60 detik: siapa kamu, pengalaman atau pelatihan yang relevan, dan kenapa melamar posisi ini.
+2. **Why do you want to work on a cruise ship?** Sebut alasan yang spesifik: suka melayani tamu, ingin bekerja dengan orang dari berbagai negara, ingin mengembangkan karier.
+3. **Why should we hire you?** Jawab dengan dua kekuatan yang relevan dengan posisi dan satu bukti.
+4. **What do you know about our company?** Sebut nama perusahaan, jenis kapal, dan rute utama.
+5. **What do you know about this position?** Jelaskan tugas utama posisi yang dilamar.
+
+## B. Pertanyaan pengalaman dan keterampilan
+
+6. **Describe your work experience.** Fokus pada tugas yang relevan dengan posisi.
+7. **Have you worked in a team?** Beri contoh singkat dan hasilnya.
+8. **What is your biggest strength?** Pilih satu yang berhubungan dengan layanan tamu.
+9. **What is your weakness?** Sebut kelemahan nyata dan langkah yang kamu lakukan untuk memperbaikinya.
+10. **Are you comfortable working long hours?** Jawab jujur, sebut kesiapan fisik dan pengalamanmu.
+11. **How do you handle stress?** Beri contoh situasi sibuk dan cara kamu tetap tenang.
+12. **What would you do if a guest complains?** Dengarkan, minta maaf, cari solusi, laporkan.
+
+## C. Pertanyaan situasional
+
+13. **A guest is angry about the room. What do you do?**
+14. **You see a colleague doing something wrong. What do you do?**
+15. **A guest asks for something you cannot provide. How do you respond?**
+16. **Your supervisor gives an instruction you do not understand. What do you do?**
+17. **You have two tasks at the same time. How do you prioritize?**
+
+## D. Pertanyaan kepribadian dan kesiapan
+
+18. **Are you willing to work far from home for months?**
+19. **How do you adapt to a new culture?**
+20. **Do you have any health conditions we should know about?**
+21. **Are you willing to share a cabin?**
+22. **What do you do in your free time?**
+
+## E. Pertanyaan penutup
+
+23. **Why did you leave your previous job?**
+24. **Where do you see yourself in three years?**
+25. **Do you have any questions for us?** Siapkan satu atau dua pertanyaan tentang pelatihan atau jadwal.
+
+## Kerangka jawaban yang aman
+
+Gunakan pola **situasi–tugas–tindakan–hasil** untuk pertanyaan pengalaman:
+
+- **Situasi:** kapan dan di mana.
+- **Tugas:** apa tanggung jawabmu.
+- **Tindakan:** apa yang kamu lakukan.
+- **Hasil:** apa dampaknya.
+
+Untuk pertanyaan situasional, gunakan urutan **dengar–maaf–solusi–lapor**.
+
+## Yang dinilai pewawancara
+
+- Kejelasan berbicara, bukan aksen.
+- Keramahan dan senyum.
+- Kejujuran, termasuk saat tidak tahu jawaban.
+- Kesiapan mental bekerja jauh dari keluarga.
+- Pengetahuan dasar tentang posisi yang dilamar.
+
+## Kesalahan yang sering terjadi
+
+- Menghafal jawaban sampai terdengar kaku.
+- Menjawab terlalu panjang tanpa inti.
+- Mengklaim pengalaman yang tidak dimiliki.
+- Tidak bisa menjelaskan tugas posisi yang dilamar.
+- Tidak bertanya apa pun di akhir wawancara.
+
+Baca juga [cara menjawab tell me about yourself](/blog/cara-menjawab-tell-me-about-yourself/) dan [apa itu Marlins Test](/blog/apa-itu-marlins-test/).
+
+{{cta}}
+
+## Langkah berikutnya
+
+Latih jawabanmu dengan simulasi interview. Di [program 12 minggu](/program/kapal-pesiar/) kamu berlatih mock interview dan bahasa Inggris layanan tamu sebelum menghadapi wawancara sebenarnya.
+', 'Interview & Marlins', 'published', '25 Pertanyaan Interview Kapal Pesiar + Contoh Jawaban', 'Daftar 25 pertanyaan interview kapal pesiar yang sering keluar, dari perkenalan sampai pertanyaan situasional, beserta kerangka jawabannya.', '2027-01-12T08:00:00.000Z', '2027-01-12T08:00:00.000Z', '2027-01-12T08:00:00.000Z');
+-- 2027-01-14 (terjadwal): Apa Itu Marlins Test dan Kenapa Diminta Saat Interview?
+INSERT OR IGNORE INTO posts (slug, title, excerpt, content, category, status, meta_title, meta_description, published_at, created_at, updated_at)
+VALUES ('apa-itu-marlins-test', 'Apa Itu Marlins Test dan Kenapa Diminta Saat Interview?', 'Mengenal Marlins Test: tes bahasa Inggris maritim yang dipakai industri pelayaran dan kapal pesiar, isi tesnya, dan cara mempersiapkan diri.', 'Kalau kamu pernah melihat persyaratan lowongan kru kapal pesiar yang menyebut "Marlins", itu bukan nama perusahaan pelayaran. Itu nama tes bahasa Inggris yang dipakai di industri maritim.
+
+## Apa itu Marlins Test
+
+Marlins Test adalah tes bahasa Inggris yang dirancang untuk industri pelayaran, termasuk kapal pesiar. Tes ini dikembangkan oleh Marlins dan kini menjadi bagian dari Ocean Technologies Group. Ada beberapa versi, antara lain untuk pelaut, untuk pekerja lepas pantai, dan untuk kru kapal pesiar.
+
+Tes ini diakui di industri dan digunakan sebagai salah satu cara mengukur kemampuan bahasa Inggris calon kru. Karena itu banyak agen dan perusahaan memintanya, terutama untuk posisi yang berhubungan langsung dengan tamu.
+
+## Kenapa dipakai
+
+Karena di kapal, bahasa Inggris bukan hanya soal percakapan sehari-hari. Kru harus memahami instruksi keselamatan, prosedur darurat, istilah teknis, dan permintaan tamu dari berbagai negara. Marlins mengukur kemampuan bahasa Inggris dalam konteks itu.
+
+## Apa yang diuji
+
+Secara umum, tes ini mencakup:
+
+- **Pemahaman instruksi** dan prosedur keselamatan.
+- **Kosakata maritim dan layanan** yang dipakai sehari-hari di kapal.
+- **Pemahaman percakapan** dalam situasi kerja.
+- **Tata bahasa dan kosakata umum** dalam konteks profesional.
+
+Soalnya bertema maritim, jadi kamu perlu terbiasa dengan istilah seperti muster station, safety drill, gangway, cabin, galley, dan sebagainya.
+
+## Bedanya dengan tes bahasa Inggris biasa
+
+Tes bahasa Inggris umum mengukur kemampuan akademik atau percakapan sehari-hari. Marlins lebih spesifik: konteksnya kapal dan layanan. Karena itu, orang yang bahasa Inggrisnya lumayan bisa kesulitan kalau tidak terbiasa dengan istilah teknisnya.
+
+## Cara mempersiapkan diri
+
+1. **Kuasai kosakata departemen** yang kamu lamar: housekeeping, F&B service, atau galley.
+2. **Biasakan mendengar** instruksi keselamatan dan percakapan layanan dalam bahasa Inggris.
+3. **Latihan soal** dari platform resmi Marlins bila tersedia.
+4. **Latih menjawab** pertanyaan wawancara dengan kalimat sederhana yang jelas.
+5. **Jangan menghafal**, tetapi pahami pola pertanyaan.
+
+## Apakah harus ambil les khusus Marlins
+
+Tidak wajib. Yang penting adalah kemampuan bahasa Inggris yang benar-benar dipakai di kapal. Program pelatihan yang baik biasanya sudah memasukkan latihan bahasa Inggris layanan tamu dan simulasi tes ke dalam kurikulum.
+
+Di [program 12 minggu SAIL Academy Pare](/program/kapal-pesiar/), peserta berlatih bahasa Inggris layanan tamu, praktik departemen, dan simulasi Marlins sebelum menghadapi wawancara.
+
+Baca juga [25 pertanyaan interview kapal pesiar](/blog/pertanyaan-interview-kapal-pesiar-dan-jawaban/) dan [7 cara latihan interview bahasa Inggris](/blog/latihan-interview-bahasa-inggris-7-cara/).
+
+{{cta}}
+
+## Langkah berikutnya
+
+Kalau kamu ingin tahu apakah kemampuan bahasa Inggrismu sudah cukup untuk interview, mulai dari [cek kelayakan 1 menit](/pendaftaran/) atau lihat [program Marlins & Interview Sprint](/program/bahasa-inggris-hospitality/).
+', 'Interview & Marlins', 'published', 'Apa Itu Marlins Test? Panduan Tes Bahasa Inggris Kru', 'Marlins Test adalah tes bahasa Inggris maritim yang dipakai industri kapal pesiar. Kenapa diuji, apa isinya, dan cara berlatih sebelum interview.', '2027-01-14T08:00:00.000Z', '2027-01-14T08:00:00.000Z', '2027-01-14T08:00:00.000Z');
+-- 2027-01-16 (terjadwal): Cara Menjawab "Tell Me About Yourself" di Interview Kapal Pesiar
+INSERT OR IGNORE INTO posts (slug, title, excerpt, content, category, status, meta_title, meta_description, published_at, created_at, updated_at)
+VALUES ('cara-menjawab-tell-me-about-yourself', 'Cara Menjawab "Tell Me About Yourself" di Interview Kapal Pesiar', 'Pertanyaan pertama yang paling sering membuat gugup: tell me about yourself. Ini kerangka 45–60 detik dan contoh jawaban untuk dua jalur.', '"Tell me about yourself" hampir selalu menjadi pertanyaan pertama. Ini juga pertanyaan yang paling sering dijawab terlalu panjang, terlalu pribadi, atau terlalu gugup. Padahal strukturnya sederhana.
+
+## Kerangka 45–60 detik
+
+Gunakan pola **present – past – future**:
+
+- **Present:** siapa kamu sekarang dan apa yang sedang kamu siapkan.
+- **Past:** pengalaman, pelatihan, atau praktik yang relevan.
+- **Future:** kenapa kamu melamar posisi ini dan apa kontribusimu.
+
+Tiga bagian itu cukup. Jangan bercerita tentang keluarga, hobi, atau riwayat sekolah dari SD.
+
+## Contoh untuk jalur F&B Service
+
+> Good morning. My name is [nama], I am 21 years old and I come from [kota]. I have just finished a 12-week hospitality training program in Pare, where I practiced F&B service, table setup, and guest service English. Before that, I helped at my uncle''s restaurant for six months, taking orders and serving guests. I am applying for the assistant waiter position because I enjoy working with people and I want to build my career on a cruise ship.
+
+Perhatikan: singkat, konkret, dan menyebut posisi yang dilamar.
+
+## Contoh untuk jalur Housekeeping
+
+> Good morning. My name is [nama], I am 20 years old. I recently completed a hospitality training program where I learned room cleaning standards, bed making, and guest service English. I also did an internship at a hotel in [kota] for three months, where I handled guest rooms and public areas. I would like to join as a room attendant because I am detail-oriented and I enjoy making guests comfortable.
+
+## Kesalahan yang harus dihindari
+
+- Bercerita terlalu panjang sampai lebih dari dua menit.
+- Membaca catatan atau terlihat menghafal.
+- Menyebut gaji atau fasilitas di awal.
+- Mengklaim pengalaman yang tidak benar.
+- Tidak menyebut posisi yang dilamar.
+
+## Cara berlatih
+
+1. Tulis jawabanmu dalam tiga bagian tadi.
+2. Baca keras-keras, lalu rekam.
+3. Dengarkan rekamanmu: apakah terlalu cepat, terlalu pelan, atau berbelit.
+4. Latih di depan teman atau instruktur.
+5. Ulangi sampai terdengar natural, bukan hafalan.
+
+## Pertanyaan lanjutan yang mungkin muncul
+
+- "Why do you want to work on a cruise ship?"
+- "What do you know about this position?"
+- "What is your biggest strength?"
+
+Siapkan jawaban singkat untuk ketiganya, karena biasanya ditanyakan tepat setelah perkenalan.
+
+Baca juga [25 pertanyaan interview kapal pesiar](/blog/pertanyaan-interview-kapal-pesiar-dan-jawaban/) dan [7 cara latihan interview bahasa Inggris](/blog/latihan-interview-bahasa-inggris-7-cara/).
+
+{{cta}}
+
+## Langkah berikutnya
+
+Latih perkenalanmu dengan umpan balik langsung. Di [program 12 minggu](/program/kapal-pesiar/) kamu berlatih mock interview bersama instruktur sebelum menghadapi wawancara sebenarnya.
+', 'Interview & Marlins', 'published', 'Cara Menjawab Tell Me About Yourself Interview Kapal Pesiar', 'Kerangka jawaban Tell Me About Yourself untuk interview kapal pesiar: present, past, future, 45–60 detik, plus contoh untuk waiter dan housekeeping.', '2027-01-16T08:00:00.000Z', '2027-01-16T08:00:00.000Z', '2027-01-16T08:00:00.000Z');
+-- 2027-01-19 (terjadwal): 7 Cara Latihan Interview Bahasa Inggris Sebelum Wawancara Agen
+INSERT OR IGNORE INTO posts (slug, title, excerpt, content, category, status, meta_title, meta_description, published_at, created_at, updated_at)
+VALUES ('latihan-interview-bahasa-inggris-7-cara', '7 Cara Latihan Interview Bahasa Inggris Sebelum Wawancara Agen', 'Latihan interview bahasa Inggris tidak harus mahal. Tujuh cara ini bisa kamu mulai hari ini, dari merekam diri sampai bank cerita STAR.', 'Banyak kandidat sudah bisa bahasa Inggris, tetapi tetap gugup saat interview karena tidak terbiasa menjawab pertanyaan dalam situasi tertekan. Masalahnya bukan kemampuan, melainkan latihan. Tujuh cara berikut bisa kamu mulai hari ini.
+
+## 1. Rekam diri sendiri
+
+Rekam jawabanmu dengan ponsel. Dengarkan ulang. Kamu akan sadar bagian mana yang terlalu cepat, terlalu panjang, atau terdengar ragu. Ini cara termurah untuk memperbaiki diri.
+
+## 2. Pakai kerangka, bukan hafalan
+
+Hafalan membuat jawaban terdengar kaku dan mudah blank. Pakai kerangka, misalnya situasi–tugas–tindakan–hasil untuk pertanyaan pengalaman. Dengan kerangka, kamu bisa menjawab variasi pertanyaan tanpa menghafal.
+
+## 3. Buat bank cerita
+
+Siapkan 4–5 cerita pengalaman yang bisa dipakai untuk berbagai pertanyaan: kerja tim, menangani tamu sulit, bekerja di bawah tekanan, belajar hal baru, dan kegagalan yang membuatmu belajar. Satu cerita bisa dipakai untuk beberapa pertanyaan.
+
+## 4. Shadowing
+
+Dengarkan percakapan atau video interview dalam bahasa Inggris, lalu ulangi kalimatnya dengan intonasi yang sama. Teknik ini membantu kelancaran dan pengucapan tanpa perlu les mahal.
+
+## 5. Latihan dengan teman atau kelompok
+
+Minta teman bertanya secara acak, bukan berurutan. Ini melatihmu menjawab tanpa persiapan. Kalau tidak ada teman, ikut kelompok belajar atau kelas daring.
+
+## 6. Simulasi interview penuh
+
+Lakukan simulasi dari awal sampai akhir: sapa, perkenalan, pertanyaan teknis, pertanyaan situasional, sampai kamu bertanya balik. Simulasi penuh membantu mengurangi gugup saat wawancara sebenarnya.
+
+## 7. Kebiasaan 15 menit sehari
+
+Lebih baik 15 menit setiap hari daripada 3 jam sekali seminggu. Gunakan waktu untuk mengulang jawaban, kosakata departemen, atau mendengar percakapan.
+
+## Kesalahan latihan yang harus dihindari
+
+- Menghafal jawaban kata per kata.
+- Latihan hanya sekali sebelum wawancara.
+- Tidak pernah merekam atau mendengar ulang.
+- Fokus pada grammar sampai lupa isi jawaban.
+- Tidak berlatih pertanyaan teknis sesuai departemen.
+
+## Latihan yang terarah lebih cepat
+
+Kalau kamu ingin umpan balik langsung, [program 12 minggu](/program/kapal-pesiar/) menyiapkan mock interview, bahasa Inggris layanan tamu, dan simulasi Marlins. Untuk yang ingin fokus interview saja, lihat [Marlins & Interview Sprint](/program/bahasa-inggris-hospitality/).
+
+Baca juga [25 pertanyaan interview kapal pesiar](/blog/pertanyaan-interview-kapal-pesiar-dan-jawaban/) dan [cara menjawab tell me about yourself](/blog/cara-menjawab-tell-me-about-yourself/).
+
+{{cta}}
+', 'Interview & Marlins', 'published', '7 Cara Latihan Interview Bahasa Inggris Kru Kapal Pesiar', 'Tujuh cara latihan interview bahasa Inggris yang efektif: rekam diri, shadowing, mock interview, bank cerita STAR, dan kebiasaan 15 menit sehari.', '2027-01-19T08:00:00.000Z', '2027-01-19T08:00:00.000Z', '2027-01-19T08:00:00.000Z');
+-- 2027-01-21 (terjadwal): Housekeeping vs F&B Service: Jalur Mana yang Cocok?
+INSERT OR IGNORE INTO posts (slug, title, excerpt, content, category, status, meta_title, meta_description, published_at, created_at, updated_at)
+VALUES ('housekeeping-vs-fb-service', 'Housekeeping vs F&B Service: Jalur Mana yang Cocok?', 'Dua jalur paling banyak dibuka untuk pemula: Housekeeping dan F&B Service. Bandingkan tugas, tempo kerja, jenjang, dan cara memilihnya.', 'Kalau kamu memutuskan ingin bekerja di kapal pesiar, pertanyaan berikutnya biasanya: department apa? Dua jalur yang paling banyak dibuka untuk pemula adalah Housekeeping dan F&B Service.
+
+Keduanya sama-sama jalur layanan tamu, tetapi ritme kerja, jenis tugas, dan jenis kepribadian yang cocok berbeda. Berikut perbandingannya.
+
+## Housekeeping
+
+Housekeeping bertanggung jawab atas kebersihan dan kenyamanan kamar tamu serta area publik.
+
+**Tugas harian:**
+
+- Membersihkan kamar tamu sesuai standar (making bed, bathroom cleaning, vacuuming).
+- Mengganti linen dan amenities.
+- Membersihkan area publik seperti koridor, lift, dan lounge.
+- Melaporkan kerusakan atau kehilangan barang.
+- Membantu permintaan tamu seperti bantal tambahan atau handuk.
+
+**Cocok untuk:** orang yang teliti, sabar, suka bekerja dengan prosedur jelas, dan nyaman bekerja lebih mandiri.
+
+**Tantangan:** target kamar per shift, kerja fisik, dan jam kerja yang padat saat hari keberangkatan.
+
+## F&B Service
+
+F&B Service bertanggung jawab melayani tamu di restoran, bar, dan area layanan makanan.
+
+**Tugas harian:**
+
+- Menyiapkan meja dan peralatan (table setup).
+- Menerima pesanan dan mengantar makanan atau minuman.
+- Menjelaskan menu dan rekomendasi.
+- Menangani keluhan tamu dengan sopan.
+- Bekerja sama dengan dapur dan bar.
+
+**Cocok untuk:** orang yang suka berbicara, ramah, cepat tanggap, dan nyaman berinteraksi dengan banyak orang.
+
+**Tantangan:** jam kerja panjang, tekanan saat ramai, dan tuntutan bahasa Inggris yang lebih aktif.
+
+## Perbandingan singkat
+
+| Aspek | Housekeeping | F&B Service |
+| --- | --- | --- |
+| Interaksi dengan tamu | Sedang | Tinggi |
+| Bahasa Inggris aktif | Sedang | Tinggi |
+| Kerja fisik | Tinggi | Sedang–tinggi |
+| Kerja tim | Sedang | Tinggi |
+| Jenjang awal | Room attendant, public area | Assistant waiter, bar utility |
+| Jenjang berikutnya | Supervisor, asst. manager | Waiter, bartender, supervisor |
+
+## Cara memilih
+
+Tanyakan pada dirimu:
+
+- Kamu lebih nyaman bekerja mandiri atau berkelompok?
+- Kamu lebih suka prosedur jelas atau percakapan dinamis?
+- Kamu nyaman berbicara bahasa Inggris sepanjang shift?
+- Kamu teliti dengan detail kecil?
+
+Kalau kamu suka ketelitian dan prosedur, Housekeeping bisa lebih cocok. Kalau kamu suka berbicara dan bergaul, F&B Service bisa lebih pas.
+
+## Apa pun pilihannya
+
+Keduanya membutuhkan latihan praktik, bukan hanya teori. Di [program 12 minggu](/program/kapal-pesiar/) peserta memilih satu jalur sejak awal dan berlatih praktik departemen sesuai standar hotel.
+
+Baca juga [posisi di kapal pesiar](/blog/posisi-di-kapal-pesiar/) dan [prospek kerja perhotelan](/blog/prospek-kerja-perhotelan/).
+
+{{cta}}
+', 'Karier Kapal Pesiar', 'published', 'Housekeeping vs F&B Service: Pilih Jalur Mana?', 'Bandingkan jalur Housekeeping dan F&B Service di kapal pesiar: tugas harian, syarat, jenjang karier, dan cara memilih sesuai kepribadian.', '2027-01-21T08:00:00.000Z', '2027-01-21T08:00:00.000Z', '2027-01-21T08:00:00.000Z');
+-- 2027-01-23 (terjadwal): Kontrak Kerja Kru Kapal Pesiar: PKL, MLC 2006, dan Hakmu
+INSERT OR IGNORE INTO posts (slug, title, excerpt, content, category, status, meta_title, meta_description, published_at, created_at, updated_at)
+VALUES ('kontrak-kerja-kru-pkl-mlc', 'Kontrak Kerja Kru Kapal Pesiar: PKL, MLC 2006, dan Hakmu', 'Sebelum tanda tangan kontrak, pahami dulu: apa itu PKL, isi kontrak kru kapal pesiar, jam kerja, cuti, repatriasi, dan hak menurut MLC 2006.', 'Kontrak kerja adalah hal yang paling sering dilewati karena dibaca tergesa-gesa saat sudah ingin berangkat. Padahal kontrak adalah satu-satunya dokumen yang melindungi kamu selama berbulan-bulan di laut.
+
+## Apa itu PKL
+
+PKL (Perjanjian Kerja Laut) adalah perjanjian kerja tertulis antara pelaut dan pemilik kapal atau perwakilannya. Di Indonesia, penempatan pelaut harus didasarkan pada PKL yang sah. Jadi jangan mau diberangkatkan hanya dengan janji lisan atau pesan WhatsApp.
+
+## Isi kontrak yang wajib ada
+
+- Identitas kamu dan pemilik kapal atau perusahaan.
+- Nama kapal dan posisi yang kamu tempati.
+- Upah pokok, tunjangan, dan cara pembayaran.
+- Jam kerja dan waktu istirahat.
+- Durasi kontrak.
+- Cuti tahunan.
+- Repatriasi (pemulangan) ke negara asal.
+- Asuransi dan layanan kesehatan.
+- Prosedur pengaduan di atas kapal.
+
+Kalau ada yang kosong atau tidak jelas, tanyakan sebelum tanda tangan. Jangan pernah menandatangani kontrak berbahasa asing yang tidak kamu pahami tanpa terjemahan.
+
+## Jam kerja dan istirahat
+
+MLC 2006 menetapkan batas jam kerja dan waktu istirahat: minimal 10 jam istirahat dalam 24 jam, dan 77 jam dalam 7 hari. Jam kerja di kapal memang padat, tetapi ada batas yang harus dihormati.
+
+## Cuti dan repatriasi
+
+Cuti tahunan minimal 2,5 hari kalender per bulan kerja. Pemulangan ke negara asal menjadi tanggungan pemilik kapal, dengan batas waktu maksimal masa kerja sebelum repatriasi.
+
+## Upah
+
+Upah harus dibayar minimal sebulan sekali, disertai rincian gaji dan potongan. Simpan setiap slip gaji. Kalau upah yang dibayarkan berbeda dari kontrak, segera tanyakan secara tertulis.
+
+## Prosedur pengaduan
+
+Kapal wajib memiliki prosedur pengaduan di atas kapal. Kamu berhak mengajukan keluhan tanpa takut pembalasan. Salinan prosedur ini seharusnya diberikan bersamaan dengan kontrak.
+
+## Kesalahan yang sering terjadi
+
+- Menandatangani kontrak tanpa membaca.
+- Tidak menyimpan salinan kontrak.
+- Menerima janji lisan yang tidak tertulis.
+- Tidak mengecek nama kapal dan posisi.
+- Tidak mencatat jam kerja dan istirahat.
+
+## Sebelum berangkat
+
+- Simpan salinan digital kontrak dan dokumen.
+- Catat kontak perusahaan dan perwakilan agen.
+- Pahami hak dan kewajibanmu.
+- Jangan menyerahkan paspor ke pihak yang tidak berwenang.
+
+Baca juga [aturan biaya penempatan](/blog/biaya-penempatan-dilarang-mlc-2006/) dan [cara cek agensi resmi](/blog/cara-cek-agensi-resmi-siukak/).
+
+{{cta}}
+
+## Langkah berikutnya
+
+Siapkan dirimu sebelum sampai ke tahap kontrak: [program 12 minggu](/program/kapal-pesiar/) melatih praktik departemen, bahasa Inggris layanan tamu, dan simulasi interview.
+', 'Agensi & Legal', 'published', 'Kontrak Kerja Kru Kapal Pesiar: PKL dan Hak Kru', 'Mengenal Perjanjian Kerja Laut (PKL), kontrak kru kapal pesiar, jam kerja, cuti, dan hak menurut MLC 2006. Yang wajib dicek sebelum tanda tangan.', '2027-01-23T08:00:00.000Z', '2027-01-23T08:00:00.000Z', '2027-01-23T08:00:00.000Z');

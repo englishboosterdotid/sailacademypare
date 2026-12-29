@@ -2672,3 +2672,25 @@ body.nav-open .wa-float,body.nav-open .back-to-top{display:none!important}
   body.nav-open .nav-toggle-open{display:none}
   body.nav-open .nav-toggle-close{display:inline-flex}
 }
+
+/* ---------- Kalkulator biaya total (/kalkulator-biaya/) ---------- */
+.cost-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:1.2rem;align-items:start}
+.cost-list{display:grid;gap:.55rem}
+.cost-item{display:flex;gap:.7rem;align-items:flex-start;padding:.7rem .85rem;border:1px solid var(--line);border-radius:var(--radius);background:var(--white);cursor:pointer;transition:border-color .15s,box-shadow .15s}
+.cost-item:hover{border-color:var(--line-strong)}
+.cost-item input{margin-top:.22rem;accent-color:var(--red-600);flex:0 0 auto}
+.cost-item .cost-body{display:flex;flex-direction:column;gap:.1rem;min-width:0}
+.cost-item .cost-name{font-weight:600;color:var(--text);font-size:.95rem}
+.cost-item small{color:var(--muted);font-size:.78rem;line-height:1.4}
+.cost-item .cost-price{margin-left:auto;white-space:nowrap;font-weight:700;font-size:.84rem;color:var(--ink-900)}
+.cost-item.is-checked{border-color:var(--red-600);box-shadow:0 0 0 2px rgba(200,16,46,.08)}
+.cost-panel{position:sticky;top:calc(var(--header-h) + 16px);display:grid;gap:.6rem}
+.cost-panel .calc-result{margin-top:0}
+.cost-panel .calc-result .cost-note{font-size:.78rem;color:rgba(255,255,255,.7);margin-top:.4rem}
+.cost-actions{display:grid;gap:.5rem}
+.check-grid{display:grid;grid-template-columns:1fr 1fr;gap:.5rem 1.4rem}
+@media(max-width:860px){
+  .cost-grid{grid-template-columns:1fr}
+  .cost-panel{position:static}
+  .check-grid{grid-template-columns:1fr}
+}

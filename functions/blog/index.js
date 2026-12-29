@@ -1,6 +1,7 @@
 import { initSite, htmlResponse } from "../_lib/render.js";
 import { blogIndexPage } from "../../lib/blog.js";
 import { readingTime } from "../../lib/markdown.js";
+import { LIVE_SQL } from "../_lib/schedule.js";
 
 // GET /blog/ — server-rendered index combining seed articles (static manifest) and D1 posts.
 export async function onRequestGet(context) {
@@ -19,7 +20,7 @@ export async function onRequestGet(context) {
   if (env.DB) {
     try {
       const r = await env.DB.prepare(
-        "SELECT slug, title, excerpt, image, category, icon, published_at, updated_at, content FROM posts WHERE status = 'published' ORDER BY published_at DESC"
+        "SELECT slug, title, excerpt, image, category, icon, published_at, updated_at, content FROM posts WHERE " + LIVE_SQL + " ORDER BY published_at DESC"
       ).all();
       rows = (r.results || []).map((p) => ({
         slug: p.slug,
