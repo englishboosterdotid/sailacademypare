@@ -107,6 +107,7 @@ function kalkulatorPage() {
       </ul>
     </div>
     <p class="disclaimer-small">Urutan yang disarankan: paspor, BST, buku pelaut, SAT dan CCM, medical, lalu visa. Baca penjelasannya di <a href="/blog/sertifikat-stcw-bst-sat-ccm/">artikel sertifikat STCW, BST, SAT, dan CCM</a>.</p>
+    <p style="margin-top:1.1rem"><a class="btn btn-outline" href="/checklist-dokumen-pelaut/">Buka Checklist Dokumen Pelaut ${icon("file")}</a></p>
   </div>
 </section>
 ${chrome.faqBlock(faq, { eyebrow: "FAQ kalkulator", title: "Pertanyaan seputar estimasi biaya", id: "faq" })}

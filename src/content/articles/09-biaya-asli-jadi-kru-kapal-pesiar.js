@@ -31,7 +31,7 @@ module.exports = {
   ],
   body: `Kalau kamu bertanya "berapa total biaya jadi kru kapal pesiar", jawaban yang paling sering keluar dari mulut orang adalah angka kursus. Padahal kursus hanya satu bagian. Ada biaya dokumen yang wajib dibayar sendiri, dan jumlahnya sering lebih besar daripada yang kamu bayangkan.
 
-Artikel ini merinci komponennya satu per satu, berdasarkan kisaran harga pasar 2026. Angka bisa berbeda menurut kota dan penyedia, jadi pakai sebagai patokan awal, bukan harga mati.
+Artikel ini merinci komponennya satu per satu, berdasarkan kisaran harga pasar 2026. Angka bisa berbeda menurut kota dan penyedia, jadi pakai sebagai patokan awal, bukan harga mati. Daftar dokumen yang perlu disiapkan ada di [Checklist Dokumen Pelaut](/checklist-dokumen-pelaut/), dan totalnya bisa dihitung di [kalkulator biaya](/kalkulator-biaya/).
 
 ## Ringkasan cepat
 

@@ -29,7 +29,7 @@ module.exports = {
       a: "Di pusat pelatihan yang diakui untuk pelatihan keselamatan pelayaran. Pastikan penyelenggara dan sertifikatnya diterima oleh agen atau perusahaan yang akan kamu lamar.",
     },
   ],
-  body: `Kalau kamu membaca lowongan kru kapal pesiar, kamu akan melihat singkatan yang sama berulang: STCW, BST, SAT, CCM. Bagi pemula, ini terdengar seperti syarat administratif yang rumit. Padahal semuanya bisa dijelaskan dalam satu halaman.
+  body: `Kalau kamu membaca lowongan kru kapal pesiar, kamu akan melihat singkatan yang sama berulang: STCW, BST, SAT, CCM. Bagi pemula, ini terdengar seperti syarat administratif yang rumit. Padahal semuanya bisa dijelaskan dalam satu halaman. Urutan mengurusnya, bersama dokumen lain, ada di [Checklist Dokumen Pelaut](/checklist-dokumen-pelaut/).
 
 ## STCW: payung aturannya
 

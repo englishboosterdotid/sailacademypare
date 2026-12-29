@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Checklist Dokumen Pelaut — SAIL Academy Pare</title>
+<style>
+  @page { size: A4; margin: 0; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { background: #fff; }
+  body { font-family: "Segoe UI", Arial, sans-serif; color: #0a1b2c; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+
+  .page { width: 210mm; height: 297mm; position: relative; overflow: hidden; page-break-after: always; background: #fff; }
+  .page:last-child { page-break-after: auto; }
+
+  /* ---------- header ---------- */
+  .band { background: #0a1b2c; color: #fff; padding: 12mm 15mm 8.5mm; }
+  .brand { display: flex; align-items: center; gap: 3mm; }
+  .brand img { width: 11mm; height: 11mm; }
+  .brand span { font-size: 10pt; font-weight: 700; letter-spacing: 2.2pt; text-transform: uppercase; }
+  .eyebrow { margin-top: 9mm; font-size: 8.5pt; font-weight: 700; letter-spacing: 2.4pt; text-transform: uppercase; color: #e8b04b; }
+  h1 { font-family: Georgia, "Times New Roman", serif; font-size: 26pt; line-height: 1.08; font-weight: 700; margin-top: 2.4mm; }
+  .lead { margin-top: 3.4mm; font-size: 10pt; line-height: 1.5; color: rgba(255,255,255,.82); max-width: 150mm; }
+
+  /* ---------- body ---------- */
+  .body { padding: 9mm 15mm 0; }
+  .kicker { font-size: 8pt; font-weight: 700; letter-spacing: 1.8pt; text-transform: uppercase; color: #b07d20; margin-bottom: 2.2mm; }
+  h2 { font-family: Georgia, "Times New Roman", serif; font-size: 14.5pt; font-weight: 700; line-height: 1.2; margin-bottom: 3mm; }
+  .section { margin-bottom: 7mm; }
+  .section p.intro { font-size: 9.4pt; line-height: 1.55; color: #3c4b5a; margin-bottom: 3mm; }
+
+  /* ---------- tables ---------- */
+  table { width: 100%; border-collapse: collapse; border: 0.3mm solid #dfe5ec; border-radius: 2mm; overflow: hidden; }
+  thead th { background: #10263a; color: #fff; font-size: 7.2pt; font-weight: 700; letter-spacing: 1pt; text-transform: uppercase; text-align: left; padding: 2.2mm 2.6mm; }
+  tbody td { padding: 2mm 2.6mm; vertical-align: top; border-bottom: 0.25mm solid #e4e9ef; font-size: 8.4pt; line-height: 1.42; color: #263646; }
+  tbody tr:nth-child(even) td { background: #f7f9fb; }
+  tbody tr:last-child td { border-bottom: 0; }
+  td.name { font-weight: 700; color: #0a1b2c; }
+  td.name small { display: block; font-weight: 400; font-size: 7.6pt; color: #5a6a7a; margin-top: 0.6mm; line-height: 1.35; }
+  .col-doc { width: 34%; }
+  .col-by { width: 27%; }
+  .col-note { width: 39%; }
+  .cost td { padding: 1.25mm 2.4mm; font-size: 8pt; }
+  .cost td.amount { white-space: nowrap; font-weight: 700; color: #0a1b2c; }
+  .cost td.dok { font-weight: 700; color: #0a1b2c; }
+  .tick { display: inline-block; width: 3.4mm; height: 3.4mm; border: 0.35mm solid #b6c1cd; border-radius: 0.7mm; vertical-align: -0.6mm; margin-right: 1.6mm; }
+
+  /* ---------- steps ---------- */
+  .steps { list-style: none; counter-reset: step; }
+  .steps li { counter-increment: step; position: relative; padding-left: 9.5mm; font-size: 9.4pt; line-height: 1.5; color: #263646; margin-bottom: 2.8mm; }
+  .steps li:last-child { margin-bottom: 0; }
+  .steps li::before {
+    content: counter(step); position: absolute; left: 0; top: -0.3mm;
+    width: 6.4mm; height: 6.4mm; border-radius: 50%; background: #0a1b2c; color: #e8b04b;
+    font-size: 8pt; font-weight: 700; text-align: center; line-height: 6.4mm;
+  }
+
+  /* ---------- two column ---------- */
+  .two { display: flex; gap: 6mm; align-items: flex-start; }
+  .two > div { flex: 1; }
+  .bullets { list-style: none; }
+  .bullets li { position: relative; padding-left: 5mm; font-size: 9.2pt; line-height: 1.55; color: #263646; margin-bottom: 2.4mm; }
+  .bullets li::before { content: ""; position: absolute; left: 0; top: 2.1mm; width: 1.6mm; height: 1.6mm; border-radius: 50%; background: #e8b04b; }
+
+  .warn { background: #fdf3f3; border-left: 1.1mm solid #E5212D; border-radius: 0 2mm 2mm 0; padding: 4mm 4.5mm; }
+  .warn h3 { font-size: 9.6pt; font-weight: 700; color: #9a1620; margin-bottom: 2.4mm; }
+  .warn .bullets li { font-size: 8.6pt; margin-bottom: 1.6mm; }
+  .warn .bullets li::before { background: #E5212D; top: 1.9mm; }
+
+  .note { background: #f6f1e7; border-left: 1.1mm solid #e8b04b; border-radius: 0 2mm 2mm 0; padding: 3.4mm 4.2mm; font-size: 8.2pt; line-height: 1.5; color: #4a4233; }
+
+  /* ---------- footer / cta ---------- */
+  .cta { position: absolute; left: 0; right: 0; bottom: 0; background: #E5212D; color: #fff; padding: 4.6mm 15mm; display: flex; align-items: center; justify-content: space-between; }
+  .cta strong { display: block; font-size: 12.5pt; font-weight: 700; line-height: 1.25; }
+  .cta span { display: block; font-size: 8.6pt; opacity: .92; margin-top: 1mm; }
+  .cta .right { text-align: right; font-size: 9.6pt; font-weight: 700; line-height: 1.45; }
+  .cta .right small { display: block; font-weight: 400; font-size: 8pt; opacity: .9; margin-top: 1mm; }
+
+  .page2 .section { margin-bottom: 5.5mm; }
+  .pfoot { position: absolute; left: 15mm; right: 15mm; bottom: 5.5mm; display: flex; justify-content: space-between; font-size: 7.4pt; color: #8391a0; letter-spacing: .3pt; }
+  .pfoot b { color: #0a1b2c; font-weight: 700; }
+</style>
+</head>
+<body>
+
+<!-- ============================ PAGE 1 ============================ -->
+<div class="page">
+  <div class="band">
+    <div class="brand"><img src="../../src/assets/sail-logo-white.png" alt=""><span>SAIL Academy Pare</span></div>
+    <div class="eyebrow">Panduan gratis · Calon kru kapal pesiar</div>
+    <h1>Checklist Dokumen Pelaut</h1>
+    <p class="lead">Dokumen apa saja yang perlu disiapkan untuk melamar kerja di kapal pesiar, siapa yang menerbitkan, dan urutan mengurusnya. Centang tiap baris yang sudah selesai.</p>
+  </div>
+
+  <div class="body">
+    <div class="section">
+      <div class="kicker">Bagian 1</div>
+      <h2>Dokumen pribadi</h2>
+      <table>
+        <thead>
+          <tr><th class="col-doc">Dokumen</th><th class="col-by">Diterbitkan oleh</th><th class="col-note">Catatan</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="name"><span class="tick"></span>KTP<small>Identitas dasar untuk semua pendaftaran</small></td>
+            <td>Dinas Kependudukan dan Pencatatan Sipil</td>
+            <td>Pastikan nama dan tanggal lahir sama persis dengan dokumen lain</td>
+          </tr>
+          <tr>
+            <td class="name"><span class="tick"></span>Kartu Keluarga<small>Berkas administrasi agen dan perusahaan</small></td>
+            <td>Dinas Kependudukan dan Pencatatan Sipil</td>
+            <td>Fotokopi satu lembar, nama kepala keluarga jelas</td>
+          </tr>
+          <tr>
+            <td class="name"><span class="tick"></span>Paspor<small>Identitas perjalanan dan syarat utama melamar</small></td>
+            <td>Kantor Imigrasi</td>
+            <td>Masa berlaku sebaiknya masih 18–24 bulan saat melamar</td>
+          </tr>
+          <tr>
+            <td class="name"><span class="tick"></span>Ijazah dan transkrip<small>Bukti pendidikan terakhir</small></td>
+            <td>Sekolah atau perguruan tinggi</td>
+            <td>Legalisir bila diminta agen</td>
+          </tr>
+          <tr>
+            <td class="name"><span class="tick"></span>SKCK<small>Surat keterangan catatan kepolisian</small></td>
+            <td>Polres setempat</td>
+            <td>Masa berlaku terbatas, urus mendekati waktu melamar</td>
+          </tr>
+          <tr>
+            <td class="name"><span class="tick"></span>Surat keterangan sehat<small>Kesehatan umum</small></td>
+            <td>Puskesmas atau klinik</td>
+            <td>Beberapa agen meminta hasil laboratorium dasar</td>
+          </tr>
+          <tr>
+            <td class="name"><span class="tick"></span>Foto<small>Berkas lamaran dan dokumen pelaut</small></td>
+            <td>Studio foto</td>
+            <td>Latar merah dan putih, ukuran 3x4 dan 4x6, pakaian formal</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="section">
+      <div class="kicker">Bagian 2</div>
+      <h2>Dokumen pelaut</h2>
+      <table>
+        <thead>
+          <tr><th class="col-doc">Dokumen</th><th class="col-by">Diterbitkan oleh</th><th class="col-note">Catatan</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="name"><span class="tick"></span>Buku pelaut<small>Seaman book, buku identitas pelaut, wajib untuk bekerja di kapal</small></td>
+            <td>Kantor Kesyahbandaran dan Otoritas Pelabuhan (Kemenhub)</td>
+            <td>Alur dan biaya mengikuti kantor setempat; bawa dokumen pribadi lengkap</td>
+          </tr>
+          <tr>
+            <td class="name"><span class="tick"></span>Sertifikat BST/STCW<small>Pelatihan keselamatan dasar pelaut</small></td>
+            <td>Lembaga pelatihan yang disetujui</td>
+            <td>Masa berlaku terbatas dan perlu diperbarui berkala</td>
+          </tr>
+          <tr>
+            <td class="name"><span class="tick"></span>Sertifikat medis pelaut<small>Kelayakan kesehatan untuk bekerja di kapal</small></td>
+            <td>Klinik atau dokter yang ditunjuk</td>
+            <td>Periksa daftar klinik yang diterima agen tujuan</td>
+          </tr>
+          <tr>
+            <td class="name"><span class="tick"></span>Sertifikat pelatihan<small>Bukti kursus bahasa dan hospitality</small></td>
+            <td>SAIL Academy Pare dan lembaga terkait</td>
+            <td>Sertifikat fisik Tahap 1, Tahap 2, Tahap 3, dan Marlins bila diambil</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+  </div>
+
+  <div class="pfoot"><span><b>SAIL Academy Pare</b> · Kampung Inggris, Pare, Kediri</span><span>Halaman 1 dari 2</span></div>
+</div>
+
+<!-- ============================ PAGE 2 ============================ -->
+<div class="page page2">
+  <div class="body" style="padding-top:16mm">
+    <div class="section">
+      <div class="kicker">Bagian 3</div>
+      <h2>Urutan yang disarankan</h2>
+      <ol class="steps">
+        <li>Rapikan KTP, KK, ijazah, dan foto. Ini paling cepat dan tidak bergantung orang lain.</li>
+        <li>Urus paspor lebih awal; prosesnya butuh waktu dan menjadi syarat dokumen lain.</li>
+        <li>Urus SKCK dan surat sehat mendekati waktu melamar, karena masa berlakunya terbatas.</li>
+        <li>Buku pelaut dan BST/STCW diurus setelah ada kepastian agen atau perusahaan yang dituju, supaya jenis dan masa berlakunya sesuai permintaan.</li>
+        <li>Pemeriksaan medis pelaut dilakukan setelah ada instruksi agen.</li>
+        <li>Visa dan tiket diurus setelah dinyatakan diterima, biasanya dibantu agen.</li>
+      </ol>
+    </div>
+
+    <div class="section two">
+      <div>
+        <div class="kicker">Bagian 4</div>
+        <h2>Berkas digital</h2>
+        <ul class="bullets">
+          <li>Scan semua dokumen dalam format PDF, warna, terbaca jelas, ukuran wajar.</li>
+          <li>Beri nama file yang seragam: NAMA_Dokumen_Tahun.pdf.</li>
+          <li>Simpan satu folder cadangan di penyimpanan awan, bukan hanya di ponsel.</li>
+          <li>CV dan surat lamaran disimpan dalam format PDF terpisah, bukan hasil scan.</li>
+        </ul>
+      </div>
+      <div>
+        <div class="kicker">Bagian 5</div>
+        <h2>Kewaspadaan</h2>
+        <div class="warn">
+          <h3>Hindari penipuan berkedok agen</h3>
+          <ul class="bullets">
+            <li>Jangan menyerahkan dokumen asli ke agen tanpa tanda terima tertulis.</li>
+            <li>Periksa legalitas agen sebelum membayar biaya apa pun; tanyakan nomor izin dan alamat kantornya.</li>
+            <li>Lembaga tidak meminta PIN, OTP, atau password. Jangan pernah mengirimkannya.</li>
+            <li>Biaya dokumen dibayar langsung ke penerbit atau agen resmi, bukan lewat perantara pribadi.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="kicker">Bagian 6</div>
+      <h2>Perkiraan biaya dokumen</h2>
+      <table class="cost">
+        <thead><tr><th>Komponen</th><th>Kisaran 2026</th><th>Catatan</th></tr></thead>
+        <tbody>
+          <tr><td class="dok">Paspor</td><td class="amount">Rp650–950 ribu</td><td>Wajib, masa berlaku minimal 6–12 bulan</td></tr>
+          <tr><td class="dok">STCW Basic Safety Training (BST)</td><td class="amount">Rp1,8–3,5 juta</td><td>Wajib semua kru, berlaku 5 tahun</td></tr>
+          <tr><td class="dok">Buku pelaut</td><td class="amount">Rp100–300 ribu</td><td>Butuh BST dan ijazah</td></tr>
+          <tr><td class="dok">Security Awareness Training (SAT/SDSD)</td><td class="amount">Rp600 ribu–1,2 juta</td><td>Sesuai ISPS Code</td></tr>
+          <tr><td class="dok">Crowd &amp; Crisis Management (CCM)</td><td class="amount">Rp750 ribu–1,5 juta</td><td>Untuk posisi yang berhubungan dengan penumpang</td></tr>
+          <tr><td class="dok">Medical check-up (PEME)</td><td class="amount">Rp2,5–4,8 juta</td><td>Di klinik yang disetujui perusahaan</td></tr>
+          <tr><td class="dok">Visa C1/D (Amerika Serikat)</td><td class="amount">± Rp3 juta</td><td>Sekitar USD 185, sering diganti perusahaan setelah on board</td></tr>
+          <tr><td class="dok">Visa MCV (Australia)</td><td class="amount">Gratis</td><td>Biaya pemerintah AUD 0</td></tr>
+          <tr><td class="dok">Dana cadangan transport &amp; penginapan</td><td class="amount">Rp1–3 juta</td><td>Untuk ke klinik, pusat pelatihan, dan masa tunggu</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="section">
+      <div class="note">Dokumen pelaut, medikal, dan visa diterbitkan pihak lain dan tidak termasuk biaya program pelatihan. Kisaran di atas adalah pasar 2026, bisa berbeda antar-kantor; konfirmasi ke penerbit atau agen tujuan sebelum membayar. Checklist ini bukan jaminan diterima bekerja: penerimaan dan jadwal berangkat adalah keputusan perusahaan kapal pesiar dan agen resmi.</div>
+    </div>
+  </div>
+
+  <div class="cta">
+    <div>
+      <strong>Berkasmu sudah lengkap?</strong>
+      <span>Kirim daftar yang sudah selesai, admin bantu periksa urutannya.</span>
+    </div>
+    <div class="right">WhatsApp 0822-3105-0400<small>sail.englishbooster.id</small></div>
+  </div>
+
+</div>
+
+</body>
+</html>

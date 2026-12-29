@@ -6,7 +6,7 @@
 INSERT OR IGNORE INTO posts (slug, title, excerpt, content, category, status, meta_title, meta_description, published_at, created_at, updated_at)
 VALUES ('biaya-asli-jadi-kru-kapal-pesiar', 'Berapa Biaya Asli Jadi Kru Kapal Pesiar? Rincian per Dokumen', 'Rincian biaya dokumen kru kapal pesiar 2026: paspor, buku pelaut, BST/STCW, SAT, CCM, medical, visa C1/D — total Rp9–15 juta di luar kursus.', 'Kalau kamu bertanya "berapa total biaya jadi kru kapal pesiar", jawaban yang paling sering keluar dari mulut orang adalah angka kursus. Padahal kursus hanya satu bagian. Ada biaya dokumen yang wajib dibayar sendiri, dan jumlahnya sering lebih besar daripada yang kamu bayangkan.
 
-Artikel ini merinci komponennya satu per satu, berdasarkan kisaran harga pasar 2026. Angka bisa berbeda menurut kota dan penyedia, jadi pakai sebagai patokan awal, bukan harga mati.
+Artikel ini merinci komponennya satu per satu, berdasarkan kisaran harga pasar 2026. Angka bisa berbeda menurut kota dan penyedia, jadi pakai sebagai patokan awal, bukan harga mati. Daftar dokumen yang perlu disiapkan ada di [Checklist Dokumen Pelaut](/checklist-dokumen-pelaut/), dan totalnya bisa dihitung di [kalkulator biaya](/kalkulator-biaya/).
 
 ## Ringkasan cepat
 
@@ -551,7 +551,7 @@ Gaji besar di kapal pesiar dibayar dengan jam kerja panjang dan jauh dari keluar
 INSERT OR IGNORE INTO posts (slug, title, excerpt, content, category, status, meta_title, meta_description, published_at, created_at, updated_at)
 VALUES ('syarat-kerja-di-kapal-pesiar', 'Syarat Kerja di Kapal Pesiar & Dokumen yang Wajib Disiapkan', 'Apa saja syarat jadi crew kapal pesiar dan dokumen apa yang perlu disiapkan? Panduan lengkap paspor, MCU, seaman book, BST/STCW, SKCK, sampai visa.', 'Banyak pelamar sebenarnya lolos interview, tetapi gagal berangkat karena dokumennya belum siap. Padahal perusahaan kapal pesiar biasanya butuh crew dalam waktu singkat setelah seleksi.
 
-Jadi, pisahkan dokumen yang bisa diurus sekarang dari yang menunggu setelah lolos seleksi. Daftarnya ada di bawah ini.
+Jadi, pisahkan dokumen yang bisa diurus sekarang dari yang menunggu setelah lolos seleksi. Daftarnya ada di bawah ini, dan versi ringkasnya bisa dibaca atau diunduh gratis di [Checklist Dokumen Pelaut](/checklist-dokumen-pelaut/).
 
 ## Syarat personal yang dicari perusahaan
 
@@ -625,7 +625,7 @@ Visa diurus oleh perusahaan atau agen resmi sesuai negara bendera kapal dan rute
 Banyak calon crew bingung membedakan keduanya. **Pelatihan hospitality** (housekeeping, F&B, front office, English) melatih keterampilan yang dinilai saat seleksi. **Dokumen pelaut** (seaman book, BST/STCW) adalah persyaratan legal untuk bekerja di kapal dan diterbitkan oleh lembaga resmi. Ketentuan pokok pelatihan keselamatan pelaut mengacu pada konvensi STCW; ringkasannya tersedia di [situs resmi IMO](https://www.imo.org/en/OurWork/HumanElement/Pages/STCW-Convention.aspx).
 
 SAIL Academy Pare melatih keterampilan departemen dan kesiapan interview. Untuk dokumen pelaut, kami menjelaskan alur dan persyaratannya agar kamu mengurusnya melalui lembaga resmi. Pelajari [program utama 12 minggu](/program/kapal-pesiar/) untuk melihat materi yang dipelajari.
-', 'Karier Kapal Pesiar', 'published', 'Syarat Kerja di Kapal Pesiar & Dokumen Lengkap (2026)', 'Daftar syarat kerja di kapal pesiar dan dokumen yang harus disiapkan: paspor, MCU, seaman book, BST/STCW, SKCK, hingga visa. Plus urutan prosesnya.', '2026-11-14T08:00:00.000Z', '2026-11-14T08:00:00.000Z', '2026-12-12T08:00:00.000Z');
+', 'Karier Kapal Pesiar', 'published', 'Syarat Kerja di Kapal Pesiar & Dokumen Lengkap (2026)', 'Daftar syarat kerja di kapal pesiar dan dokumen yang harus disiapkan: paspor, MCU, seaman book, BST/STCW, SKCK, hingga visa. Plus urutan prosesnya.', '2026-11-14T08:00:00.000Z', '2026-11-14T08:00:00.000Z', '2026-12-30T08:00:00.000Z');
 -- 2026-11-10: Cara Jadi Crew Kapal Pesiar: Panduan Lengkap untuk Pemula
 INSERT OR IGNORE INTO posts (slug, title, excerpt, content, category, status, meta_title, meta_description, published_at, created_at, updated_at)
 VALUES ('cara-jadi-crew-kapal-pesiar', 'Cara Jadi Crew Kapal Pesiar: Panduan Lengkap untuk Pemula', 'Langkah demi langkah menjadi crew kapal pesiar: memilih departemen, bahasa Inggris, pelatihan, dokumen, CV, jalur melamar yang aman, sampai interview.', 'Banyak lulusan SMA/SMK ingin bekerja di kapal pesiar karena gajinya dibayar dalam dolar, makan dan tempat tinggal ditanggung selama kontrak, dan ada kesempatan singgah di berbagai negara. Namun seleksinya ketat dan tidak ada jalan pintas.
@@ -715,7 +715,7 @@ Kalau targetmu bekerja di kapal pesiar, mulai dari bahasa Inggris, pelatihan hos
 ', 'Karier Kapal Pesiar', 'published', 'Cara Jadi Crew Kapal Pesiar: Panduan Lengkap 2026', 'Panduan cara jadi crew kapal pesiar dari nol: pilih posisi, kuasai bahasa Inggris, siapkan dokumen, CV, dan interview. Langkah praktis untuk pemula.', '2026-11-10T08:00:00.000Z', '2026-11-10T08:00:00.000Z', '2026-12-18T08:00:00.000Z');
 -- 2026-12-31 (terjadwal): STCW, BST, SAT, dan CCM: Sertifikat Wajib Kru Kapal Pesiar
 INSERT OR IGNORE INTO posts (slug, title, excerpt, content, category, status, meta_title, meta_description, published_at, created_at, updated_at)
-VALUES ('sertifikat-stcw-bst-sat-ccm', 'STCW, BST, SAT, dan CCM: Sertifikat Wajib Kru Kapal Pesiar', 'Panduan sertifikat keselamatan kru kapal pesiar: STCW, BST, SAT, dan CCM — fungsi, biaya, masa berlaku, dan urutan mengurusnya.', 'Kalau kamu membaca lowongan kru kapal pesiar, kamu akan melihat singkatan yang sama berulang: STCW, BST, SAT, CCM. Bagi pemula, ini terdengar seperti syarat administratif yang rumit. Padahal semuanya bisa dijelaskan dalam satu halaman.
+VALUES ('sertifikat-stcw-bst-sat-ccm', 'STCW, BST, SAT, dan CCM: Sertifikat Wajib Kru Kapal Pesiar', 'Panduan sertifikat keselamatan kru kapal pesiar: STCW, BST, SAT, dan CCM — fungsi, biaya, masa berlaku, dan urutan mengurusnya.', 'Kalau kamu membaca lowongan kru kapal pesiar, kamu akan melihat singkatan yang sama berulang: STCW, BST, SAT, CCM. Bagi pemula, ini terdengar seperti syarat administratif yang rumit. Padahal semuanya bisa dijelaskan dalam satu halaman. Urutan mengurusnya, bersama dokumen lain, ada di [Checklist Dokumen Pelaut](/checklist-dokumen-pelaut/).
 
 ## STCW: payung aturannya
 

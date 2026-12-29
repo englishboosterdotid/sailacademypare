@@ -29,14 +29,15 @@ function pendaftaranPage() {
         <button class="btn btn-wa btn-lg" type="submit">${icon("whatsapp")} Kirim &amp; Konsultasi via WhatsApp</button>
       </div>
       <div class="form-status" id="eligibility-status" role="status" aria-live="polite"></div>
-      <p class="disclaimer-small">Jawabanmu disusun menjadi pesan WhatsApp. Kamu tetap bisa mengubahnya sebelum mengirim.</p>
+      <p class="disclaimer-small">Jawabanmu disusun menjadi pesan WhatsApp. Kamu tetap bisa mengubahnya sebelum mengirim. Setelah itu admin mengirim <a href="/checklist-dokumen-pelaut/">checklist dokumen pelaut</a> dan perkiraan biayanya, gratis.</p>
     </form>
     <aside class="form-aside">
       <div class="info-card">
         <h3>Urutan prosesnya</h3>
         <ol style="margin:0;padding-left:1.1em;font-size:.92rem;color:var(--muted)">
           <li>Cek kelayakan 1 menit.</li>
-          <li>Konsultasi WhatsApp soal program, jadwal, dan biaya.</li>
+          <li>Admin kirim checklist dokumen pelaut dan perkiraan biaya lewat WhatsApp.</li>
+          <li>Konsultasi soal program, jadwal, dan biaya.</li>
           <li>Tes speaking singkat.</li>
           <li>DP Rp500.000 bila kamu memutuskan mendaftar Tahap 1.</li>
         </ol>
