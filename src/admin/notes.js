@@ -78,6 +78,7 @@ window.SAIL_NOTES = {
         ["Kos pasar Pare (tanpa kerja sama)", "Rp400–700 ribu per bulan, kamar AC/kamar mandi dalam bisa lebih"],
         ["Tarif kos kerja sama lembaga", "Rp200–350 ribu per bulan (internal, jangan ditulis di situs)"],
         ["Pembanding pasar (poster publik, Des 2026)", "Diploma 1 tahun Rp13,5–14,5 jt + 500 rb; Executive 10 bulan Rp12–12,5 jt + 250 rb; EFCS 2 bulan Rp7 jt + 150 rb"],
+        ["Notifikasi pendaftar baru", "Email ke sailacademypare@gmail.com lewat Resend, pengirim notif@englishbooster.id. Uji lewat Pengaturan → Kirim email uji"],
       ],
     },
     {
@@ -89,7 +90,6 @@ window.SAIL_NOTES = {
         "Konfirmasi bahwa kelas camp dipegang tutor camp dan sudah termasuk biaya camp.",
         "Tanggal perluasan izin program hospitality: setelah keluar, semua kalimat \"setelah izin diperluas\" bisa dihapus permanen.",
         "Google Search Console dan GA4: ID belum dipasang.",
-        "API key Resend untuk notifikasi pendaftar baru ke email admin (sudah ada endpoint dan tombol uji di Pengaturan).",
       ],
     },
   ],
