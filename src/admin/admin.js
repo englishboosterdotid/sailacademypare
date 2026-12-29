@@ -113,6 +113,7 @@
       trash: '<path d="M4 7h16"/><path d="M9 7V4h6v3"/><path d="M6 7l1 13h10l1-13"/>',
       upload: '<path d="M12 16V5"/><path d="m7 10 5-5 5 5"/><path d="M4 19h16"/>',
       image: '<rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8.5" cy="9.5" r="1.5"/><path d="m21 15-5-5L5 20"/>',
+      book: '<path d="M4 5a2 2 0 0 1 2-2h11v16H6a2 2 0 0 0-2 2z"/><path d="M4 19a2 2 0 0 0 2 2h11"/><path d="M8 7h6M8 11h6"/>',
       settings: '<circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/>',
     };
     return '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + (p[name] || "") + "</svg>";
@@ -180,6 +181,7 @@
     var parts = h.split("/").filter(Boolean);
     if (parts[0] === "pendaftaran") return { name: "pendaftaran" };
     if (parts[0] === "pengaturan") return { name: "pengaturan" };
+    if (parts[0] === "catatan") return { name: "catatan" };
     if (parts[0] === "blog") {
       if (parts[1] === "baru") return { name: "post-new" };
       if (parts[1] === "edit" && parts[2]) return { name: "post-edit", id: parts[2] };
@@ -245,6 +247,7 @@
       navItem("#/dashboard", "Dashboard", "grid", r === "dashboard", null) +
       navItem("#/pendaftaran", "Pendaftaran", "inbox", r === "pendaftaran", newCount, newCount === 0) +
       navItem("#/blog", "Artikel", "file", r === "blog" || r === "post-new" || r === "post-edit", postCount, postCount === 0) +
+      navItem("#/catatan", "Catatan", "book", r === "catatan", null) +
       navItem("#/pengaturan", "Pengaturan", "settings", r === "pengaturan", null) +
       "</nav>" +
       '<div class="side-bottom">' +
@@ -463,6 +466,30 @@
   }
 
   /* ---------------- settings ---------------- */
+  /* ---------------- catatan internal ---------------- */
+  function notesView() {
+    var n = window.SAIL_NOTES || { updated: "", intro: "", sections: [] };
+    var html = '<div class="card"><div class="card-pad"><p class="muted small">Diperbarui ' + esc(n.updated) + "</p><p>" + esc(n.intro) + "</p></div></div>";
+    n.sections.forEach(function (s) {
+      var body = "";
+      if (s.type === "table") {
+        body = '<div class="table-wrap"><table class="tbl"><thead><tr>' +
+          s.head.map(function (h) { return "<th>" + esc(h) + "</th>"; }).join("") +
+          "</tr></thead><tbody>" +
+          s.rows.map(function (r) {
+            return "<tr>" + r.map(function (c) { return "<td>" + esc(c) + "</td>"; }).join("") + "</tr>";
+          }).join("") +
+          "</tbody></table></div>";
+      } else {
+        body = '<ul class="note-list">' + s.items.map(function (i) { return "<li>" + esc(i) + "</li>"; }).join("") + "</ul>";
+      }
+      html += '<div class="card"><div class="card-head"><h2>' + esc(s.title) + "</h2>" +
+        (s.note ? '<span class="muted small">' + esc(s.note) + "</span>" : "") +
+        '</div><div class="card-pad">' + body + "</div></div>";
+    });
+    return shell("Catatan internal", html);
+  }
+
   function settingsView() {
     var s = state.settings;
     if (!s) {
@@ -580,6 +607,7 @@
     else if (r === "blog") html = blogView();
     else if (r === "post-new") html = editorView(true);
     else if (r === "post-edit") html = editorView(false);
+    else if (r === "catatan") html = notesView();
     else if (r === "pengaturan") html = settingsView();
     else html = dashboardView();
 
