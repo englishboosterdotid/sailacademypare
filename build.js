@@ -224,7 +224,7 @@ function homePage() {
   </div>
 </section>
 
-${(site.testimonials || []).length ? `<section class="section section-sand" id="testimoni"><div class="container">${chrome.sectionHead({ eyebrow: "Kata alumni", title: "Pengalaman peserta", align: "center" })}<div class="grid grid-3">${site.testimonials.map((t) => `<figure class="value-card" style="margin:0"><blockquote style="margin:0 0 .8rem;font-size:.95rem">“${chrome.esc(t.quote)}”</blockquote><figcaption><strong>${chrome.esc(t.name)}</strong><br><span style="font-size:.82rem;color:var(--muted)">${chrome.esc(t.role || t.program || "")}</span></figcaption></figure>`).join("")}</div></div></section>` : ""}
+${(site.testimonials || []).length ? `<section class="section section-sand" id="testimoni"><div class="container">${chrome.sectionHead({ eyebrow: "Jejak alumni", title: "Dari kelas bahasa Inggris ke kapal pesiar", lead: "Alumni kelas Bahasa Inggris English Booster — lembaga yang menaungi SAIL Academy Pare.", align: "center" })}<div class="testi-grid">${site.testimonials.map((t) => `<figure class="testi-card">${(t.images || []).length ? `<div class="testi-media">${t.images.map((src, i) => `<img src="${chrome.esc(src)}" alt="${chrome.esc(t.name)} — ${i === 0 ? "saat belajar di English Booster" : "sekarang bekerja di kapal pesiar"}" loading="lazy" width="720" height="1280">`).join("")}</div>` : ""}<div class="testi-body"><p class="testi-caption">${chrome.esc(t.caption || t.quote || "")}</p><figcaption><strong>${chrome.esc(t.name)}</strong><span>${chrome.esc([t.role, t.program].filter(Boolean).join(" · "))}</span></figcaption></div></figure>`).join("")}</div></div></section>` : ""}
 
 <section class="section" id="paket-sekolah">
   <div class="container school-hero-grid">
@@ -770,7 +770,7 @@ function tentangPage() {
       <p>Minggu 1–4 fondasi layanan dan guest-service English. Minggu 5–8 praktik departemen. Minggu 9–12 CV, dokumen, mock interview, dan penilaian akhir sebelum OJT.</p>
     </div>
     <aside class="form-aside">
-      ${site.permit.number ? `<div class="legal-box" id="legalitas"><h3>Legalitas &amp; Penyelenggara</h3><p>${chrome.esc(site.organizerNote)} ${chrome.esc(site.permit.label)} No. ${chrome.esc(site.permit.number)}.</p></div>` : `<div class="info-card"><h3>Untuk rombongan sekolah</h3><p>Hotel Experience Day, edu-trip, camp, dan Career Day untuk SMK/SMA.</p><p><a href="/paket-sekolah/">Lihat Paket untuk Sekolah →</a></p></div>`}
+      ${site.permit.number ? `<div class="legal-box" id="legalitas"><h3>Legalitas &amp; Penyelenggara</h3><p>${chrome.esc(site.organizerNote)} ${chrome.esc(site.permit.label)} No. ${chrome.esc(site.permit.number)}${site.permit.validUntil ? `, berlaku ${chrome.esc(site.permit.issued)}–${chrome.esc(site.permit.validUntil)}` : ""}.</p>${site.permit.scopeNote ? `<p>${chrome.esc(site.permit.scopeNote)}</p>` : ""}</div>` : `<div class="info-card"><h3>Untuk rombongan sekolah</h3><p>Hotel Experience Day, edu-trip, camp, dan Career Day untuk SMK/SMA.</p><p><a href="/paket-sekolah/">Lihat Paket untuk Sekolah →</a></p></div>`}
       <div class="info-card">
         <h3>Informasi singkat</h3>
         <ul class="check-list dark">

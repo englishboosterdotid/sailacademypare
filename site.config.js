@@ -100,14 +100,28 @@ module.exports = {
   // [OPSIONAL] Nomor izin / NIB lembaga (opsional, ditampilkan di halaman Tentang & footer)
   // Jika sudah ada, isi dan bagian ini akan tampil sebagai bukti legalitas.
   permit: {
-    label: "Izin operasional LKP English Booster (Bahasa Inggris; penambahan program hospitality dalam proses pengajuan)",
+    label: "Izin operasional LKP English Booster — Kursus dan Pelatihan Bahasa Inggris",
     number: "421.9/7987/418.20/2024",
+    issued: "30 Desember 2024",
+    validUntil: "29 Desember 2027",
+    // Ditulis apa adanya: izin yang ada hanya untuk Bahasa Inggris.
+    scopeNote:
+      "Cakupan izin saat ini adalah Kursus dan Pelatihan Bahasa Inggris. Program hospitality dan kapal pesiar belum tercakup dalam izin ini.",
   },
 
   // [GANTI] Testimoni alumni asli. Kosongkan array jika belum ada.
-  // Contoh format:
-  // { name: "Nama Alumni", program: "Kelas Kapal Pesiar", role: "Cabin Steward, Cruise Line", quote: "..." }
-  testimonials: [],
+  // Tulis apa adanya: program yang diikuti harus sesuai kenyataan.
+  // Field opsional: images (array, tampil berdampingan sebagai sebelum/sesudah).
+  testimonials: [
+    {
+      name: "Rian",
+      role: "Kru kapal pesiar",
+      program: "Kelas Bahasa Inggris English Booster",
+      caption:
+        "Belajar bahasa Inggris di English Booster, sekarang sudah diterima kerja di kapal pesiar dan melanglang buana ke luar negeri.",
+      images: ["/assets/testimoni-rian-sebelum.webp", "/assets/testimoni-rian-sesudah.webp"],
+    },
+  ],
 
   // [GANTI] Angka faktual lembaga (jumlah alumni, hiring partner, dll).
   // Hanya isi jika benar-benar bisa dipertanggungjawabkan. Yang kosong tidak ditampilkan.

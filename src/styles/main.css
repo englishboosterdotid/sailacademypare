@@ -2694,3 +2694,25 @@ body.nav-open .wa-float,body.nav-open .back-to-top{display:none!important}
   .cost-panel{position:static}
   .check-grid{grid-template-columns:1fr}
 }
+
+/* Testimoni dengan bukti sebelum/sesudah */
+.testi-grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));max-width:760px;margin:0 auto}
+.testi-card{margin:0;background:var(--white);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.testi-media{display:grid;grid-template-columns:1fr 1fr;gap:2px;background:var(--line)}
+.testi-media img{width:100%;height:100%;aspect-ratio:3/5;object-fit:cover;object-position:center 28%;display:block}
+.testi-body{padding:1.1rem 1.2rem 1.2rem;display:flex;flex-direction:column;gap:.65rem;flex:1}
+.testi-caption{margin:0;font-size:.97rem;line-height:1.55;color:var(--text)}
+.testi-body figcaption{margin-top:auto;font-size:.85rem;color:var(--muted);line-height:1.45}
+.testi-body figcaption strong{display:block;color:var(--text);font-size:.93rem}
+@media(max-width:560px){.testi-media{grid-template-columns:1fr 1fr}.testi-body{padding:.9rem 1rem 1rem}}
+
+/* Testimoni dengan bukti sebelum/sesudah */
+.testi-grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));max-width:760px;margin:0 auto}
+.testi-card{margin:0;background:var(--white);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.testi-media{display:grid;grid-template-columns:1fr 1fr;gap:2px;background:var(--line)}
+.testi-media img{width:100%;height:100%;aspect-ratio:3/5;object-fit:cover;object-position:center 28%;display:block}
+.testi-body{padding:1.1rem 1.2rem 1.2rem;display:flex;flex-direction:column;gap:.65rem;flex:1}
+.testi-caption{margin:0;font-size:.97rem;line-height:1.55;color:var(--text)}
+.testi-body figcaption{margin-top:auto;font-size:.85rem;color:var(--muted);line-height:1.45}
+.testi-body figcaption strong{display:block;color:var(--text);font-size:.93rem}
+@media(max-width:560px){.testi-media{grid-template-columns:1fr 1fr}.testi-body{padding:.9rem 1rem 1rem}}
