@@ -2734,3 +2734,8 @@ body.nav-open .wa-float,body.nav-open .back-to-top{display:none!important}
 .roadmap-note{margin:1.4rem auto 0;max-width:780px;font-size:.88rem;color:var(--muted);text-align:center}
 @media (max-width:980px){.roadmap{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:600px){.roadmap{grid-template-columns:1fr}}
+
+/* ---------- Tabel pembanding biaya ---------- */
+.compare-table tr.is-ours{background:var(--paper-3)}
+.compare-table th small{display:block;font-weight:500;font-size:.78rem;color:var(--muted);margin-top:.15rem}
+.compare-table td{vertical-align:top}

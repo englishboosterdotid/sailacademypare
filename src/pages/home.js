@@ -16,7 +16,7 @@ const homeFaq = [
   },
   {
     q: "Kenapa 12 minggu, bukan 12 bulan?",
-    a: "Karena yang dihitung bukan hanya tarif per bulan. 12 minggu kira-kira 3 bulan, jadi kamu bisa segera masuk tahap OJT dan melamar, sementara program yang lebih panjang menunda penghasilan pertama. Biayanya juga dipecah per tahap supaya risikonya kecil.",
+    a: "Karena yang dihitung bukan hanya tarif per bulan. 12 minggu kira-kira 3 bulan, jadi kamu bisa segera masuk tahap OJT dan melamar, sementara program yang lebih panjang menunda penghasilan pertama. Di poster publiknya, diploma 1 tahun di Pare dijual Rp13,5–14,5 juta plus pendaftaran Rp500 ribu untuk 11 bulan; program 12 minggu kami Rp9,99 juta, atau Rp10,49 juta dengan camp.",
   },
   {
     q: "Program apa yang bisa saya daftarkan sekarang?",

@@ -2,7 +2,7 @@
 const chrome = require("../../lib/chrome.js");
 const schema = require("../../lib/schema.js");
 const { icon } = require("../../lib/icons.js");
-const { pageHero, stripHeroBreadcrumb, roadmapSection } = require("../../lib/ui.js");
+const { pageHero, stripHeroBreadcrumb, roadmapSection, compareBlock } = require("../../lib/ui.js");
 const { programs } = require("../content/programs.js");
 const { pricing, rp } = require("../content/pricing.js");
 
@@ -144,6 +144,17 @@ function programPage(p, { articleBySlug, bySlug } = {}) {
 </section>
 
 ${p.roadmap ? roadmapSection({ sand: true }) : ""}
+${
+  p.compare
+    ? `<section class="section section-white" id="bandingkan">
+  <div class="container narrow">
+    <div class="prose">
+      ${compareBlock()}
+    </div>
+  </div>
+</section>`
+    : ""
+}
 ${afterSection(p)}
 
 <section class="section section-sand">

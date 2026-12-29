@@ -29,6 +29,7 @@ const programs = [
     imageAlt: "Peserta pelatihan hospitality Indonesia mengenakan seragam navy dan merah di dek kapal pesiar",
     status: "waitlist",
     roadmap: true,
+    compare: true,
     facts: [
       { icon: "clock", label: "Durasi", value: "12 minggu kelas + OJT 3–6 bulan" },
       { icon: "users", label: "Kuota", value: "Maksimal 12 peserta per angkatan" },

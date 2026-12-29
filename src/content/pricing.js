@@ -75,6 +75,43 @@ const pricing = {
     "Ongkos kirim sertifikat fisik (hard certificate) bila kelas diikuti online dan peserta meminta versi fisiknya",
   ],
 
+  // Pembanding pasar: diambil dari poster publik lembaga kursus kapal pesiar di
+  // Pare (Instagram, Desember 2026). Nama lembaga tidak ditulis di halaman.
+  compare: [
+    {
+      name: "Tahap 1 SAIL — Bahasa Inggris Kru Kapal Pesiar",
+      time: "4 minggu",
+      costLabel: "Rp1.490.000 (dengan camp Rp1.990.000)",
+      note: "Bisa didaftarkan sekarang",
+      ours: true,
+    },
+    {
+      name: "Program Kru Kapal Pesiar 12 Minggu (SAIL)",
+      time: "12 minggu kelas + OJT 3–6 bulan",
+      costLabel: "Rp9.990.000 (dengan camp Rp10.490.000)",
+      note: "Tahap 1 dibuka, Tahap 2–3 daftar tunggu",
+      ours: true,
+    },
+    {
+      name: "Kursus English for cruise, 2 bulan",
+      time: "2 bulan",
+      costLabel: "Rp7.000.000 + pendaftaran Rp150.000",
+      note: "Syarat: pengalaman hotel minimal 6–12 bulan",
+    },
+    {
+      name: "Diploma 1 tahun perhotelan & kapal pesiar",
+      time: "3 bulan kelas + 6 bulan OJT + 2 bulan pendalaman",
+      costLabel: "Rp13.500.000–14.500.000 + pendaftaran Rp500.000",
+      note: "Usia 17–22 tahun",
+    },
+    {
+      name: "Program Executive 10 bulan",
+      time: "3 bulan kelas + 6 bulan OJT + 1 bulan pendalaman",
+      costLabel: "Rp12.000.000–12.500.000 + pendaftaran Rp250.000",
+      note: "Usia 23–33 tahun",
+    },
+  ],
+
   terms: [
     "Biaya Tahap 1 Rp1.490.000 (tanpa camp) sampai Rp1.990.000 (dengan camp).",
     "Pembayaran dua tahap: deposit Rp500.000 setelah lolos konsultasi dan tes speaking, sisanya sebelum kelas dimulai.",

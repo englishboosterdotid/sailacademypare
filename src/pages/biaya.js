@@ -2,7 +2,7 @@
 const chrome = require("../../lib/chrome.js");
 const schema = require("../../lib/schema.js");
 const { icon } = require("../../lib/icons.js");
-const { pageHero } = require("../../lib/ui.js");
+const { pageHero, compareBlock } = require("../../lib/ui.js");
 const { pricing, rp } = require("../content/pricing.js");
 
 const biayaFaq = [
@@ -53,6 +53,10 @@ const biayaFaq = [
   {
     q: "Apakah deposit SAIL sama dengan DP English Booster?",
     a: "Tidak. Deposit SAIL untuk Tahap 1 adalah Rp500.000, dibayar setelah lolos konsultasi dan tes speaking, dan kursi angkatan terkunci setelah deposit terverifikasi. DP 30% minimal Rp250.000 dengan sisa maksimal 3 hari sebelum kelas adalah ketentuan program offline English Booster, bukan SAIL.",
+  },
+  {
+    q: "Bagaimana kalau dibandingkan program diploma 1 tahun di Pare?",
+    a: "Di poster publiknya, diploma 1 tahun di Pare dijual Rp13.500.000–14.500.000 plus pendaftaran Rp500.000 untuk 3 bulan kelas, 6 bulan OJT, dan 2 bulan pendalaman. Program 12 minggu kami Rp9.990.000, atau Rp10.490.000 dengan camp, untuk 12 minggu kelas dan OJT 3–6 bulan. Kalau dihitung per bulan, program 1 tahun terlihat lebih murah karena waktunya lebih panjang; kalau dihitung total dan waktu sampai bisa melamar, 12 minggu lebih ringan. Cek juga izin, akreditasi, dan janji OJT tertulis di lembaga mana pun.",
   },
   {
     q: "Kenapa 12 minggu, bukan 6 bulan atau 1 tahun?",
@@ -163,6 +167,9 @@ function biayaPage() {
         </tbody>
       </table></div>
       <p>Harga final mengikuti format kelas yang dibuka. Peserta offline di Pare sudah termasuk camp, modul, dan sertifikat fisik setelah menyelesaikan program dan penilaian sesuai ketentuan. Bila kelas dibuka online, biayanya termasuk modul dan e-sertifikat; sertifikat fisik (hard certificate) bisa diminta dengan ongkos kirim ditanggung peserta, dan camp tidak termasuk.</p>
+
+      <h2>Bandingkan dengan program lain di Pare</h2>
+      ${compareBlock({ heading: false })}
 
       <h2>Paket untuk sekolah</h2>
       <p>Harga paket sekolah berikut adalah harga mulai: Hotel Experience Day mulai Rp279.000 per siswa (minimal 30 siswa), One Day Edu-Trip mulai Rp349.000 per siswa, Hospitality Edu-Trip 2D1N mulai Rp749.000 per siswa, Hospitality English Camp mulai Rp1.250.000 per siswa, dan Career Day di Sekolah mulai Rp3.000.000 per rombongan. Camp untuk paket rombongan yang kegiatannya di Pare sudah termasuk; makan mengikuti paket rombongan atau ditambah bila diminta. Harga final dipengaruhi durasi, hotel, kebutuhan makan, transport, dan jumlah peserta, lalu ditulis dalam proposal. Paket sekolah/rombongan offline sudah termasuk sertifikat fisik sesuai proposal setelah peserta menyelesaikan kegiatan dan penilaian sesuai ketentuan. Lihat <a href="/paket-sekolah/">paket rombongan sekolah</a> untuk rincian edu-trip, camp, dan Career Day.</p>
