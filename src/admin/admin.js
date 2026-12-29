@@ -44,6 +44,22 @@
       return d.toISOString().slice(0, 16).replace("T", " ");
     }
   }
+  // Artikel terjadwal = sudah "published" tapi tanggal terbitnya di masa depan.
+  // Gerbang tanggalnya ada di functions/_lib/schedule.js (D1) dan build.js (statis).
+  function isScheduled(p) {
+    if (!p || p.status !== "published" || !p.published_at) return false;
+    var d = new Date(p.published_at);
+    return !isNaN(d.getTime()) && d.getTime() > Date.now();
+  }
+
+  function toLocalInput(iso) {
+    if (!iso) return "";
+    var d = new Date(iso);
+    if (isNaN(d.getTime())) return "";
+    var pad = function (n) { return (n < 10 ? "0" : "") + n; };
+    return d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate()) + "T" + pad(d.getHours()) + ":" + pad(d.getMinutes());
+  }
+
   function fmtDateShort(iso) {
     if (!iso) return "—";
     var d = new Date(iso);
@@ -265,7 +281,7 @@
       ? recentPosts.map(function (p) {
           return "<tr>" +
             '<td><div class="name">' + esc(p.title) + '</div><div class="sub">' + esc(p.category || "Artikel") + "</div></td>" +
-            '<td><span class="badge-status st-' + esc(p.status) + '">' + (p.status === "published" ? "Terbit" : "Draft") + "</span></td>" +
+            '<td><span class="badge-status st-' + esc(p.status) + '">' + (p.status === "published" ? (isScheduled(p) ? "Terjadwal" : "Terbit") : "Draft") + "</span></td>" +
             '<td class="sub">' + esc(fmtDateShort(p.updated_at || p.created_at)) + "</td>" +
             "</tr>";
         }).join("")
@@ -370,10 +386,10 @@
   function blogView() {
     var rows = state.posts.items.length
       ? state.posts.items.map(function (p) {
-          var live = p.status === "published";
+          var live = p.status === "published" && !isScheduled(p);
           return "<tr>" +
             '<td><div class="name">' + esc(p.title) + '</div><div class="sub">/blog/' + esc(p.slug) + "/</div></td>" +
-            '<td><span class="badge-status st-' + esc(p.status) + '">' + (live ? "Terbit" : "Draft") + "</span></td>" +
+            '<td><span class="badge-status st-' + esc(p.status) + '">' + (p.status === "published" ? (isScheduled(p) ? "Terjadwal" : "Terbit") : "Draft") + "</span></td>" +
             "<td>" + esc(p.category || "Artikel") + "</td>" +
             '<td class="sub">' + esc(fmtDateShort(p.published_at || p.created_at)) + "</td>" +
             '<td class="actions">' +
@@ -389,7 +405,7 @@
       '<div class="card-head"><h2>Daftar Artikel</h2><a class="btn btn-navy" href="#/blog/baru">' + icon("plus") + " Tulis Artikel</a></div>" +
       '<div class="table-wrap"><table class="tbl"><thead><tr><th>Judul</th><th>Status</th><th>Kategori</th><th>Tanggal</th><th></th></tr></thead><tbody>' + rows + "</tbody></table></div>" +
       "</div>" +
-      '<p class="small muted mt-16">Artikel berstatus <strong>Terbit</strong> langsung tampil di /blog/, masuk sitemap.xml, dan bisa diakses di /blog/&lt;slug&gt;/.</p>'
+      '<p class="small muted mt-16">Artikel berstatus <strong>Terbit</strong> langsung tampil di /blog/, masuk sitemap.xml, dan bisa diakses di /blog/&lt;slug&gt;/. Kalau <strong>Tanggal terbit</strong> diisi tanggal mendatang, artikel berstatus <strong>Terjadwal</strong> dan baru muncul saat tanggalnya tiba.</p>'
     );
   }
 
@@ -430,8 +446,9 @@
       "</ul></div>" +
       '<div class="grid-2 mt-16">' +
       '<div class="field"><label for="f-mt">Meta title (SEO)</label><input class="input" id="f-mt" name="meta_title" value="' + esc(p.meta_title || "") + '" maxlength="70" placeholder="Kosongkan = judul + | SAIL Academy Pare" data-count="70"><div class="counter" data-counter-for="f-mt">' + String(p.meta_title || "").length + "/70</div><span class=\"help\">Idealnya 50–60 karakter.</span></div>" +
-      '<div class="field"><label for="f-status">Status</label><select class="select" id="f-status" name="status"><option value="draft"' + (p.status !== "published" ? " selected" : "") + '>Draft (belum tampil)</option><option value="published"' + (p.status === "published" ? " selected" : "") + '>Terbit (tampil di blog)</option></select><span class="help">Saat pertama kali diterbitkan, tanggal publish diisi otomatis.</span></div>' +
+      '<div class="field"><label for="f-status">Status</label><select class="select" id="f-status" name="status"><option value="draft"' + (p.status !== "published" ? " selected" : "") + '>Draft (belum tampil)</option><option value="published"' + (p.status === "published" ? " selected" : "") + '>Terbit (tampil di blog)</option></select><span class="help">Kalau tanggal terbit dibiarkan kosong, tanggal publish diisi otomatis saat pertama kali diterbitkan.</span></div>' +
       "</div>" +
+      '<div class="field" style="margin-top:16px"><label for="f-pub">Tanggal terbit</label><input class="input" type="datetime-local" id="f-pub" name="published_at" value="' + esc(toLocalInput(p.published_at)) + '"><span class="help">Isi tanggal di masa depan untuk menjadwalkan artikel. Artikel berstatus Terbit dengan tanggal mendatang tampil sebagai <strong>Terjadwal</strong> dan baru muncul di /blog/, sitemap, dan RSS saat tanggal itu tiba.</span></div>' +
       '<div class="field"><label for="f-md">Meta description (SEO)</label><textarea class="textarea" id="f-md" name="meta_description" maxlength="180" style="min-height:70px" placeholder="Kosongkan = memakai ringkasan. Idealnya 140–155 karakter." data-count="180">' + esc(p.meta_description || "") + '</textarea><div class="counter" data-counter-for="f-md">' + String(p.meta_description || "").length + "/180</div></div>" +
       '<div class="row between mt-16">' +
       '<div class="row">' +
@@ -610,6 +627,9 @@
       status: form.elements["status"].value,
       meta_title: form.elements["meta_title"].value.trim(),
       meta_description: form.elements["meta_description"].value.trim(),
+      published_at: form.elements["published_at"] && form.elements["published_at"].value
+        ? new Date(form.elements["published_at"].value).toISOString()
+        : "",
     };
     if (!payload.title || !payload.content) {
       toast("Judul dan konten wajib diisi.", "err");
