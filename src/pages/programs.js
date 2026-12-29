@@ -52,7 +52,7 @@ function priceNote(p) {
   if (p.slug === pricing.tahap1.slug) {
     return `Biaya Tahap 1 <strong>${rp(pricing.tahap1.priceFrom)}</strong> tanpa camp sampai <strong>${rp(
       pricing.tahap1.priceTo
-    )}</strong> dengan camp, dibayar dua tahap: deposit ${rp(pricing.tahap1.stages[0].amount)} setelah lolos konsultasi dan tes speaking, lalu pelunasan ${rp(
+    )}</strong> dengan camp, dibayar dua tahap: DP ${rp(pricing.tahap1.stages[0].amount)} setelah lolos konsultasi dan tes speaking, lalu pelunasan ${rp(
       pricing.tahap1.stages[1].amount
     )} sebelum kelas dimulai. Program offline di Pare ini sudah termasuk camp, modul, dan sertifikat fisik setelah menyelesaikan program dan penilaian sesuai ketentuan. Makan peserta individu bisa ditambah bila diminta, dengan biaya dan ketentuan yang dikonfirmasi tertulis; dokumen pelaut, medikal, dan visa belum termasuk. Tidak ada biaya penempatan.`;
   }

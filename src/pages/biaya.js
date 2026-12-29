@@ -4,11 +4,12 @@ const schema = require("../../lib/schema.js");
 const { icon } = require("../../lib/icons.js");
 const { pageHero, compareBlock } = require("../../lib/ui.js");
 const { pricing, rp } = require("../content/pricing.js");
+const { schoolPackages } = require("../content/school.js");
 
 const biayaFaq = [
   {
     q: "Berapa biaya yang bisa saya bayar sekarang?",
-    a: "Tahap 1 — Bahasa Inggris Kru Kapal Pesiar: Rp1.490.000 tanpa camp atau Rp1.990.000 dengan camp. Dibayar dua tahap: deposit Rp500.000 setelah lolos konsultasi dan tes speaking, lalu pelunasan Rp990.000 sebelum kelas dimulai. Tambahan camp Rp500.000 dibayar bersama pelunasan.",
+    a: "Tahap 1 — Bahasa Inggris Kru Kapal Pesiar: Rp1.490.000 tanpa camp atau Rp1.990.000 dengan camp. Dibayar dua tahap: DP Rp500.000 setelah lolos konsultasi dan tes speaking, lalu pelunasan Rp990.000 sebelum kelas dimulai. Tambahan camp Rp500.000 dibayar bersama pelunasan.",
   },
   {
     q: "Kenapa biaya program 12 minggu belum bisa dibayar?",
@@ -40,19 +41,19 @@ const biayaFaq = [
   },
   {
     q: "Bagaimana jika kelas dibatalkan lembaga?",
-    a: "Seluruh pembayaran untuk layanan yang belum diterima dikembalikan 100%, termasuk deposit Rp500.000, tanpa biaya admin. Ketentuan yang sama berlaku bila jadwal yang dijanjikan tidak tersedia.",
+    a: "Seluruh pembayaran untuk layanan yang belum diterima dikembalikan 100%, termasuk DP Rp500.000, tanpa biaya admin. Ketentuan yang sama berlaku bila jadwal yang dijanjikan tidak tersedia.",
   },
   {
     q: "Kalau saya batal atau ingin pindah angkatan, bagaimana?",
-    a: "Batal lebih dari 14 hari kalender sebelum kelas: deposit kembali dikurangi biaya admin Rp100.000 dan pembayaran tahap lain kembali dikurangi biaya pihak ketiga yang terbukti tidak bisa dikembalikan. Batal 7–14 hari: deposit kembali 50%. Batal kurang dari 7 hari: deposit tidak kembali, tetapi bisa dialihkan satu kali ke angkatan berikutnya dalam 6 bulan. Setelah kelas berjalan tidak ada refund tunai untuk tahap yang sedang berjalan; keadaan darurat yang terbukti bisa diajukan untuk pembekuan atau pindah angkatan satu kali. Rincian lengkap ada di halaman Syarat & Ketentuan dan Kebijakan Refund.",
+    a: "Batal lebih dari 14 hari kalender sebelum kelas: DP kembali dikurangi biaya admin Rp100.000 dan pembayaran tahap lain kembali dikurangi biaya pihak ketiga yang terbukti tidak bisa dikembalikan. Batal 7–14 hari: DP kembali 50%. Batal kurang dari 7 hari: DP tidak kembali, tetapi bisa dialihkan satu kali ke angkatan berikutnya dalam 6 bulan. Setelah kelas berjalan tidak ada refund tunai untuk tahap yang sedang berjalan; keadaan darurat yang terbukti bisa diajukan untuk pembekuan atau pindah angkatan satu kali. Rincian lengkap ada di halaman Syarat & Ketentuan dan Kebijakan Refund.",
   },
   {
     q: "Bagaimana cara mengajukan refund dan berapa lama prosesnya?",
     a: "Ajukan tertulis lewat WhatsApp resmi SAIL 082231050400 dengan nama, program, nomor invoice, alasan, dan pilihan refund atau pindah jadwal. Keputusan dan rincian perhitungan dikirim tertulis maksimal 3 hari kerja setelah data lengkap. Refund yang disetujui diproses maksimal 7 hari kerja untuk transfer langsung dan 14 hari kerja untuk Midtrans, terhitung sejak data rekening tujuan lengkap dan keputusan final.",
   },
   {
-    q: "Apakah deposit SAIL sama dengan DP English Booster?",
-    a: "Tidak. Deposit SAIL untuk Tahap 1 adalah Rp500.000, dibayar setelah lolos konsultasi dan tes speaking, dan kursi angkatan terkunci setelah deposit terverifikasi. DP 30% minimal Rp250.000 dengan sisa maksimal 3 hari sebelum kelas adalah ketentuan program offline English Booster, bukan SAIL.",
+    q: "Apakah DP SAIL sama dengan DP English Booster?",
+    a: "Tidak. DP SAIL untuk Tahap 1 adalah Rp500.000, dibayar setelah lolos konsultasi dan tes speaking, dan kursi angkatan terkunci setelah DP terverifikasi. DP 30% minimal Rp250.000 dengan sisa maksimal 3 hari sebelum kelas adalah ketentuan program offline English Booster, bukan SAIL.",
   },
   {
     q: "Bagaimana kalau dibandingkan program diploma 1 tahun di Pare?",
@@ -95,7 +96,7 @@ function biayaPage() {
           <tr><th scope="row">Total dengan camp</th><td><strong>${rp(pricing.tahap1.priceTo)}</strong></td></tr>
         </tbody>
       </table></div>
-      <p>${chrome.esc(pricing.tahap1.refund)} Kursi angkatan terkunci setelah deposit terverifikasi. Ketentuan pembatalan oleh peserta, pindah angkatan, dan proses refund ada di <a href="/syarat-ketentuan/">Syarat &amp; Ketentuan dan Kebijakan Refund</a>.</p>
+      <p>${chrome.esc(pricing.tahap1.refund)} Kursi angkatan terkunci setelah DP terverifikasi. Ketentuan pembatalan oleh peserta, pindah angkatan, dan proses refund ada di <a href="/syarat-ketentuan/">Syarat &amp; Ketentuan dan Kebijakan Refund</a>.</p>
 
       <h2>Program 12 minggu — rencana biaya, belum dibuka</h2>
       <p>Program lengkapnya berjalan 12 minggu kelas di Pare lalu OJT hotel 3–6 bulan. Tahap 2 (praktik F&amp;B Service atau Housekeeping), Tahap 3 (interview dan dokumen), dan OJT belum dibuka karena izin program hospitality masih diajukan. Biaya di bawah ini belum ditagih dan tidak perlu dibayar untuk masuk daftar tunggu.</p>
@@ -168,11 +169,30 @@ function biayaPage() {
       </table></div>
       <p>Harga final mengikuti format kelas yang dibuka. Peserta offline di Pare sudah termasuk camp, modul, dan sertifikat fisik setelah menyelesaikan program dan penilaian sesuai ketentuan. Bila kelas dibuka online, biayanya termasuk modul dan e-sertifikat; sertifikat fisik (hard certificate) bisa diminta dengan ongkos kirim ditanggung peserta, dan camp tidak termasuk.</p>
 
-      <h2>Bandingkan dengan program lain di Pare</h2>
+      <h2>Bandingkan dengan program kursus kapal pesiar lain</h2>
       ${compareBlock({ heading: false })}
 
       <h2>Paket untuk sekolah</h2>
-      <p>Harga paket sekolah berikut adalah harga mulai: Hotel Experience Day mulai Rp279.000 per siswa (minimal 30 siswa), One Day Edu-Trip mulai Rp349.000 per siswa, Hospitality Edu-Trip 2D1N mulai Rp749.000 per siswa, Hospitality English Camp mulai Rp1.250.000 per siswa, dan Career Day di Sekolah mulai Rp3.000.000 per rombongan. Camp untuk paket rombongan yang kegiatannya di Pare sudah termasuk; makan mengikuti paket rombongan atau ditambah bila diminta. Harga final dipengaruhi durasi, hotel, kebutuhan makan, transport, dan jumlah peserta, lalu ditulis dalam proposal. Paket sekolah/rombongan offline sudah termasuk sertifikat fisik sesuai proposal setelah peserta menyelesaikan kegiatan dan penilaian sesuai ketentuan. Lihat <a href="/paket-sekolah/">paket rombongan sekolah</a> untuk rincian edu-trip, camp, dan Career Day.</p>
+      <p>Untuk rombongan SMK/SMA. Angka di bawah adalah harga mulai; harga final ditulis di proposal setelah tanggal, jumlah siswa, dan kebutuhan makan jelas.</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th scope="col">Paket</th><th scope="col">Durasi</th><th scope="col">Minimal</th><th scope="col">Harga mulai</th></tr></thead>
+        <tbody>
+          ${schoolPackages
+            .map(
+              (pkg) =>
+                `<tr><th scope="row"><a href="/paket-sekolah/#${pkg.id}">${chrome.esc(pkg.name)}</a></th><td>${chrome.esc(
+                  pkg.duration
+                )}</td><td>${pkg.minimum} siswa</td><td>${chrome.esc(pkg.priceLabel)} ${chrome.esc(pkg.unit)}</td></tr>`
+            )
+            .join("\n          ")}
+        </tbody>
+      </table></div>
+      <ul>
+        <li>Camp rombongan sudah termasuk untuk kegiatan di Pare. Makan mengikuti paket atau ditambah bila diminta, dan ditulis di proposal.</li>
+        <li>Transport dari sekolah belum termasuk, kecuali tertulis lain di proposal.</li>
+        <li>Sertifikat fisik sudah termasuk sesuai proposal, diberikan setelah siswa menyelesaikan kegiatan dan penilaian.</li>
+      </ul>
+      <p>Rincian tiap paket, rundown, dan permintaan proposal ada di <a href="/paket-sekolah/">halaman paket sekolah</a>.</p>
 
       <h2>Perkiraan biaya hidup di Pare</h2>
       <p>Camp selama program offline di Pare sudah termasuk, begitu juga modul dan sertifikat fisiknya. Selain biaya program, siapkan anggaran makan (kecuali makan tambahan yang kamu minta dan dikonfirmasi tertulis), transport, laundry, dan pulsa selama kelas. Rinciannya ada di <a href="/blog/biaya-hidup-di-kampung-inggris-pare/">artikel biaya hidup di Kampung Inggris Pare</a>.</p>

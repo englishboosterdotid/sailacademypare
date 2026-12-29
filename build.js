@@ -70,88 +70,15 @@ function copyDir(src, dest) {
 /* ======================================================================
    PAKET SEKOLAH
    ====================================================================== */
-const schoolPackages = [
-  {
-    id: "hotel-experience-day",
-    image: "paket-sekolah",
-    imageAlt: "Rombongan siswa Indonesia belajar table manner bersama instruktur",
-    name: "Hotel Experience Day",
-    duration: "1 hari",
-    minimum: 30,
-    priceFrom: 279000,
-    priceLabel: "Mulai Rp279.000",
-    unit: "per siswa",
-    featured: true,
-    description: "Table manner menu bertahap, hotel tour, service etiquette, grooming, dan English for guest service dalam satu hari.",
-    includes: ["Table manner dengan menu bertahap", "Hotel tour sesuai izin dan area yang tersedia", "Service etiquette dan grooming", "English for guest service", "Sertifikat fisik sesuai proposal setelah menyelesaikan kegiatan dan penilaian sesuai ketentuan, dokumentasi, dan laporan singkat", "Guru pendamping gratis 1 per 20 siswa"],
-    note: "Belum termasuk transport dari sekolah.",
-  },
-  {
-    id: "one-day-edu-trip",
-    image: "kelas-english",
-    imageAlt: "Siswa Indonesia mengikuti kelas speaking hospitality",
-    name: "One Day Edu-Trip",
-    duration: "1 hari",
-    minimum: 35,
-    priceFrom: 349000,
-    priceLabel: "Mulai Rp349.000",
-    unit: "per siswa",
-    description: "Hotel Experience Day ditambah Kampung Inggris, trial speaking, dan rekreasi ringan di Kediri bila waktu cukup.",
-    includes: ["Seluruh isi Hotel Experience Day", "Tur Kampung Inggris Pare", "Trial speaking class", "Simpang Lima Gumul untuk foto/rekreasi ringan bila waktu", "Sertifikat fisik sesuai proposal setelah menyelesaikan kegiatan dan penilaian sesuai ketentuan, dokumentasi, dan laporan singkat"],
-    note: "Belum termasuk bus dari kota asal.",
-  },
-  {
-    id: "hospitality-edu-trip-2d1n",
-    image: "layanan-tamu",
-    imageAlt: "Staf hospitality Indonesia melayani tamu hotel",
-    name: "Hospitality Edu-Trip 2D1N",
-    duration: "2 hari 1 malam",
-    minimum: 35,
-    priceFrom: 749000,
-    priceLabel: "Mulai Rp749.000",
-    unit: "per siswa",
-    description: "Dua hari untuk sekolah luar Kediri: Kampung Inggris, pengalaman hotel, praktik dasar, dan rekreasi Kediri.",
-    includes: ["Kampung Inggris dan speaking challenge", "Hotel experience dan table manner", "Praktik dasar F&B/Housekeeping atau career session", "Rekreasi Kediri sesuai rundown", "Sertifikat fisik sesuai proposal setelah menyelesaikan kegiatan dan penilaian sesuai ketentuan, dokumentasi, dan laporan singkat"],
-    note: "Camp rombongan sudah termasuk. Makan mengikuti paket rombongan atau ditambah bila diminta, dan dirinci dalam proposal. Belum termasuk bus kota asal; harga final tergantung kebutuhan makan, tiket, dan transport lokal.",
-  },
-  {
-    id: "hospitality-english-camp",
-    image: "fb-service",
-    imageAlt: "Peserta pelatihan Indonesia mempraktikkan table setup dan tray service di restoran hotel",
-    name: "Hospitality English Camp",
-    duration: "5 hari",
-    minimum: 25,
-    priceFrom: 1250000,
-    priceLabel: "Mulai Rp1.250.000",
-    unit: "per siswa",
-    description: "Camp lima hari untuk speaking hospitality, praktik departemen, grooming, interview dasar, dan final role-play.",
-    includes: ["Speaking hospitality setiap hari", "Praktik dasar F&B Service dan Housekeeping", "Grooming dan interview dasar", "Table manner dan hotel tour", "Final role-play", "Sertifikat fisik sesuai proposal setelah menyelesaikan kegiatan dan penilaian sesuai ketentuan", "Camp rombongan sudah termasuk", "Makan mengikuti paket rombongan atau ditambah bila diminta, dengan biaya dan ketentuan dalam proposal final", "Modul, dokumentasi, dan laporan"],
-    note: "Belum termasuk transport dari sekolah.",
-  },
-  {
-    id: "career-day",
-    image: "simulasi-interview",
-    imageAlt: "Siswa Indonesia berlatih menjawab pertanyaan interview hospitality dalam bahasa Inggris",
-    name: "Career Day di Sekolah",
-    duration: "Setengah hari",
-    minimum: 50,
-    priceFrom: 3000000,
-    priceLabel: "Mulai Rp3.000.000",
-    unit: "per rombongan",
-    description: "Tim datang ke sekolah untuk mengenalkan karier hotel dan kapal pesiar, English interview dasar, dan simulasi layanan tamu.",
-    includes: ["Pengenalan karier hotel dan kapal pesiar", "English interview dasar", "Simulasi menyapa dan melayani tamu", "Table setting sederhana", "Sesi tanya jawab untuk siswa dan guru", "Sertifikat fisik sesuai proposal setelah menyelesaikan kegiatan dan penilaian sesuai ketentuan"],
-    note: "Belum termasuk transport tim ke sekolah.",
-  },
-];
-
+const { schoolPackages } = require("./src/content/school.js");
 const schoolFaq = [
-  { q: "Apakah peserta mendapat sertifikat?", a: "Ya. Paket sekolah/rombongan offline SAIL sudah termasuk sertifikat fisik sesuai proposal, diberikan setelah peserta menyelesaikan kegiatan dan penilaian sesuai ketentuan. Makan mengikuti paket rombongan atau ditambah bila diminta, dan dirinci dalam proposal." },
+  { q: "Apakah peserta mendapat sertifikat?", a: "Ya. Sertifikat fisik diberikan setelah siswa menyelesaikan kegiatan dan penilaian. Makan mengikuti paket rombongan; kalau perlu ditambah, ditulis di proposal." },
   { q: "Sekolah apa saja yang cocok mengikuti paket ini?", a: "Terutama SMK Perhotelan, Kuliner/Tata Boga, dan Usaha Layanan Wisata. SMA juga bisa, terutama untuk Hotel Experience Day, edu-trip, dan Career Day." },
   { q: "Apakah harga sudah termasuk bus dari sekolah?", a: "Belum, kecuali tertulis dalam proposal final. Sekolah bisa memakai transport sendiri. Bila perlu bantuan mencarikan transport, sampaikan saat meminta proposal." },
   { q: "Apakah guru pendamping membayar?", a: "Untuk Hotel Experience Day, guru pendamping gratis dengan rasio 1 per 20 siswa. Rasio paket lain mengikuti proposal final." },
   { q: "Bagaimana dengan alergi makanan dan kondisi kesehatan siswa?", a: "Sekolah mengirim daftar alergi dan kondisi kesehatan penting sebelum kegiatan. Menu dan aktivitas disesuaikan dengan daftar tersebut dan dikonfirmasi dalam proposal." },
   { q: "Apakah siswa boleh difoto dan divideo?", a: "Dokumentasi dilakukan mengikuti izin sekolah dan orang tua/wali. Sekolah menyampaikan batasan foto/video sebelum kegiatan dimulai." },
-  { q: "Kapan harga final disepakati?", a: "Setelah durasi, jumlah siswa, tanggal, rundown, hotel yang dipilih, kebutuhan makan, transport, dan tiket jelas. Camp rombongan yang kegiatannya di Pare dan sertifikat fisik peserta sudah termasuk sesuai proposal; makan mengikuti paket atau ditambah bila diminta. Harga di halaman ini adalah harga mulai; harga dan fasilitas final ditulis dalam proposal." },
+  { q: "Kapan harga final disepakati?", a: "Setelah tanggal, jumlah siswa, durasi, hotel, dan kebutuhan makan jelas. Angka di halaman ini adalah harga mulai; harga dan fasilitas final ada di proposal." },
   { q: "Bagaimana ketentuan pembatalan rombongan?", a: "Ketentuan final ditulis dalam proposal atau perjanjian. Bila proposal belum mengaturnya: batal lebih dari 30 hari kalender refund 100% dikurangi biaya pihak ketiga yang terbukti, 15–30 hari refund 75%, 7–14 hari refund 50%, kurang dari 7 hari refund 25% atau pindah tanggal satu kali dalam 6 bulan bila kapasitas tersedia. Rinciannya ada di halaman Syarat & Ketentuan dan Kebijakan Refund." },
   { q: "Apakah sekolah harus langsung setuju setelah meminta proposal?", a: "Tidak. Proposal merinci rundown, fasilitas, dan harga final. Sekolah bisa memeriksanya dulu dan berdiskusi dengan guru atau orang tua sebelum memutuskan." },
 ];
@@ -176,7 +103,7 @@ function paketSekolahPage() {
       ${stripHeroBreadcrumb(crumbs)}
       <p class="eyebrow">Untuk SMK &amp; SMA</p>
       <h1>Paket Hospitality untuk Rombongan Sekolah</h1>
-      <p class="lead">Siswa belajar langsung di hotel: table manner, hotel tour, English for guest service, dan pengenalan karier hospitality. Untuk kegiatan di Kediri dan Pare, guru menerima dokumentasi dan laporan singkat setelah kegiatan. Pilih kegiatan satu hari di Kediri, edu-trip, camp lima hari, atau Career Day di sekolah.</p>
+      <p class="lead">Siswa belajar langsung di hotel: table manner, hotel tour, English for guest service, dan pengenalan karier hospitality. Guru menerima dokumentasi dan laporan singkat setelah kegiatan.</p>
       <div class="hero-actions">
         <a class="btn btn-wa btn-lg" href="#minta-proposal">${icon("whatsapp")} Minta Proposal</a>
         <a class="btn btn-outline-light btn-lg" href="#kalkulator">Hitung Estimasi</a>
@@ -188,9 +115,9 @@ function paketSekolahPage() {
 
 <section class="section">
   <div class="container">
-    ${chrome.sectionHead({ eyebrow: "Pilihan paket", title: "Lima format kegiatan", lead: "Harga di bawah ini adalah harga mulai per siswa, bukan harga final. Harga final dipengaruhi durasi, hotel yang dipilih, kebutuhan makan, transport, dan jumlah peserta, lalu kami tulis dalam proposal sebelum sekolah memutuskan. Camp rombongan yang kegiatannya di Pare dan sertifikat fisik peserta sudah termasuk sesuai proposal; makan mengikuti paket atau ditambah bila diminta.", align: "center" })}
+    ${chrome.sectionHead({ eyebrow: "Pilihan paket", title: "Lima format kegiatan", lead: "Harga di bawah adalah harga mulai. Harga final ditulis di proposal, setelah tanggal, jumlah siswa, dan kebutuhan makan jelas.", align: "center" })}
     <div class="school-packages">${cards}</div>
-    <p class="disclaimer-small">Harga final dipengaruhi durasi, ketersediaan dan kelas hotel, kebutuhan makan, transport, tiket, dokumentasi, dan jumlah peserta. Camp rombongan yang kegiatannya di Pare dan sertifikat fisik peserta sudah termasuk sesuai proposal; makan mengikuti paket rombongan atau ditambah bila diminta, dan dirinci dalam proposal. Transport dan tiket hanya termasuk bila tertulis dalam proposal.</p>
+    <p class="disclaimer-small">Harga mulai sudah termasuk camp selama kegiatan di Pare dan sertifikat fisik. Transport dan tiket hanya termasuk bila tertulis di proposal.</p>
   </div>
 </section>
 
@@ -256,7 +183,7 @@ function paketSekolahPage() {
       <div class="form-actions">
         <a class="btn btn-wa btn-lg" id="calc-wa" href="${chrome.waLink("Halo SAIL Academy Pare, kami ingin meminta proposal Paket untuk Sekolah.")}" target="_blank" rel="noopener" data-track="whatsapp" data-track-location="school_calculator">${icon("whatsapp")} Kirim Estimasi via WhatsApp</a>
       </div>
-      <p class="disclaimer-small">Estimasi ini memakai harga mulai dan jumlah minimum paket. Camp rombongan yang kegiatannya di Pare sudah termasuk. Harga final dipengaruhi durasi, hotel, kebutuhan makan, transport, dan jumlah peserta, lalu ditulis dalam proposal.</p>
+      <p class="disclaimer-small">Estimasi memakai harga mulai dan jumlah minimum. Harga final ditulis di proposal.</p>
     </form>
 
     <form class="form-card" id="school-proposal-form">
@@ -471,7 +398,7 @@ Ketentuan sertifikat: program offline di Pare termasuk camp, modul, dan sertifik
 - [Cek Kelayakan 1 Menit](${chrome.absoluteUrl("/pendaftaran/")}): cek awal calon peserta sebelum konsultasi WhatsApp dan tes speaking singkat.
 - [Tentang](${chrome.absoluteUrl("/tentang/")}): profil, legalitas, dan prinsip lembaga.
 - [Kontak](${chrome.absoluteUrl("/kontak/")}): WhatsApp, lokasi Kampung Inggris Pare, dan peta.
-- [Syarat & Ketentuan dan Kebijakan Refund](${chrome.absoluteUrl("/syarat-ketentuan/")}): ketentuan deposit Tahap 1 Rp500.000, pembatalan, pindah angkatan, kehadiran minimum 85%, rombongan, dan proses refund SAIL Academy Pare, berlaku 30 Desember 2026.
+- [Syarat & Ketentuan dan Kebijakan Refund](${chrome.absoluteUrl("/syarat-ketentuan/")}): ketentuan DP (uang muka) Tahap 1 Rp500.000, pembatalan, pindah angkatan, kehadiran minimum 85%, rombongan, dan proses refund SAIL Academy Pare, berlaku 30 Desember 2026.
 
 ## Program
 ${programs.map((p) => `- [${p.title}](${chrome.absoluteUrl("/program/" + p.slug + "/")}): ${p.cardDesc}`).join("\n")}

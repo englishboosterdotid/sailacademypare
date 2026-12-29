@@ -24,7 +24,7 @@ const homeFaq = [
   },
   {
     q: "Berapa biayanya?",
-    a: "Tahap 1: Rp1.490.000 tanpa camp atau Rp1.990.000 dengan camp, dibayar dua tahap — deposit Rp500.000 setelah lolos konsultasi dan tes speaking, lalu pelunasan Rp990.000 sebelum kelas. Camp, modul, dan sertifikat fisik sudah termasuk; makan peserta, dokumen pelaut, medikal, dan visa belum termasuk. Program 12 minggu: Rp9.990.000 tanpa camp atau Rp10.490.000 dengan camp, dibayar per tahap, dan biaya Tahap 1 sudah termasuk di dalamnya.",
+    a: "Tahap 1: Rp1.490.000 tanpa camp atau Rp1.990.000 dengan camp, dibayar dua tahap — DP Rp500.000 setelah lolos konsultasi dan tes speaking, lalu pelunasan Rp990.000 sebelum kelas. Camp, modul, dan sertifikat fisik sudah termasuk; makan peserta, dokumen pelaut, medikal, dan visa belum termasuk. Program 12 minggu: Rp9.990.000 tanpa camp atau Rp10.490.000 dengan camp, dibayar per tahap, dan biaya Tahap 1 sudah termasuk di dalamnya.",
   },
   {
     q: "Apakah izinnya sudah mencakup program hospitality?",
@@ -44,11 +44,11 @@ const homeFaq = [
   },
   {
     q: "Bagaimana cara mendaftar?",
-    a: "Mulai dari Cek Kelayakan 1 Menit, lanjut konsultasi WhatsApp, tes speaking singkat, lalu deposit Rp500.000 bila kamu memutuskan mendaftar Tahap 1.",
+    a: "Mulai dari Cek Kelayakan 1 Menit, lanjut konsultasi WhatsApp, tes speaking singkat, lalu DP Rp500.000 bila kamu memutuskan mendaftar Tahap 1.",
   },
   {
     q: "Bagaimana ketentuan refund dan pindah jadwal?",
-    a: "Deposit Rp500.000 kembali penuh bila kelas dibatalkan lembaga atau jadwal yang dijanjikan tidak tersedia. Pembatalan oleh peserta mengikuti tahapnya: lebih dari 14 hari sebelum kelas deposit kembali dikurangi biaya admin Rp100.000, 7–14 hari deposit kembali 50%, kurang dari 7 hari deposit tidak kembali tetapi bisa dialihkan satu kali ke angkatan berikutnya dalam 6 bulan. Rinciannya ada di halaman Syarat & Ketentuan dan Kebijakan Refund.",
+    a: "DP Rp500.000 kembali penuh bila kelas dibatalkan lembaga atau jadwal yang dijanjikan tidak tersedia. Pembatalan oleh peserta mengikuti tahapnya: lebih dari 14 hari sebelum kelas DP kembali dikurangi biaya admin Rp100.000, 7–14 hari DP kembali 50%, kurang dari 7 hari DP tidak kembali tetapi bisa dialihkan satu kali ke angkatan berikutnya dalam 6 bulan. Rinciannya ada di halaman Syarat & Ketentuan dan Kebijakan Refund.",
   },
 ];
 

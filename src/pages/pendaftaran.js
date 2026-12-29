@@ -38,7 +38,7 @@ function pendaftaranPage() {
           <li>Cek kelayakan 1 menit.</li>
           <li>Konsultasi WhatsApp soal program, jadwal, dan biaya.</li>
           <li>Tes speaking singkat.</li>
-          <li>Deposit Rp500.000 bila kamu memutuskan mendaftar Tahap 1.</li>
+          <li>DP Rp500.000 bila kamu memutuskan mendaftar Tahap 1.</li>
         </ol>
       </div>
       <div class="info-card">

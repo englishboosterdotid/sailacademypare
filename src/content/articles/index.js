@@ -21,6 +21,7 @@ const raw = [
   require("./18-latihan-interview-bahasa-inggris-7-cara.js"),
   require("./19-housekeeping-vs-fb-service.js"),
   require("./20-kontrak-kerja-kru-pkl-mlc.js"),
+  require("./21-biaya-kursus-kapal-pesiar.js"),
 ];
 
 // Thumbnail per artikel: foto relevan, bukan ikon generik.
@@ -45,6 +46,7 @@ const THUMBS = {
   "latihan-interview-bahasa-inggris-7-cara": ["simulasi-interview", "Peserta Indonesia berlatih interview hospitality dalam bahasa Inggris"],
   "housekeeping-vs-fb-service": ["fb-service", "Peserta pelatihan Indonesia mempraktikkan table setup dan tray service di restoran hotel"],
   "kontrak-kerja-kru-pkl-mlc": ["front-office", "Staf front office Indonesia menyiapkan dokumen kedatangan tamu hotel"],
+  "biaya-kursus-kapal-pesiar-bandingkan-model": ["layanan-tamu", "Staf hospitality Indonesia melayani tamu di area restoran hotel"],
 };
 
 // Tanggal hari ini menurut WIB. Artikel dengan date > hari ini dianggap terjadwal:

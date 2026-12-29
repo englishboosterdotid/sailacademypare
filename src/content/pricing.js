@@ -19,12 +19,12 @@ const pricing = {
     priceFrom: 1490000,
     priceTo: 1990000,
     stages: [
-      { label: "Deposit setelah lolos konsultasi dan tes speaking", amount: 500000 },
+      { label: "DP (uang muka) setelah lolos konsultasi dan tes speaking", amount: 500000 },
       { label: "Pelunasan sebelum kelas dimulai (tanpa camp)", amount: 990000 },
       { label: "Tambahan bila ikut camp di Pare", amount: 500000 },
     ],
     refund:
-      "Deposit kembali penuh bila kelas dibatalkan lembaga atau jadwal yang dijanjikan tidak tersedia.",
+      "DP kembali penuh bila kelas dibatalkan lembaga atau jadwal yang dijanjikan tidak tersedia.",
   },
 
   // Program 12 minggu lengkap. Belum bisa menerima pendaftaran.
@@ -43,7 +43,7 @@ const pricing = {
       { label: "Tahap 3 — Interview, dokumen, dan pendampingan OJT (2 minggu + OJT)", amount: 4000000 },
     ],
     refund:
-      "Deposit kembali bila program dibatalkan atau OJT yang dijanjikan tidak tersedia.",
+      "DP kembali bila program dibatalkan atau OJT yang dijanjikan tidak tersedia.",
   },
 
   supporting: [
@@ -114,8 +114,8 @@ const pricing = {
 
   terms: [
     "Biaya Tahap 1 Rp1.490.000 (tanpa camp) sampai Rp1.990.000 (dengan camp).",
-    "Pembayaran dua tahap: deposit Rp500.000 setelah lolos konsultasi dan tes speaking, sisanya sebelum kelas dimulai.",
-    "Deposit kembali penuh bila kelas dibatalkan lembaga atau jadwal yang dijanjikan tidak tersedia.",
+    "Pembayaran dua tahap: DP Rp500.000 setelah lolos konsultasi dan tes speaking, sisanya sebelum kelas dimulai.",
+    "DP kembali penuh bila kelas dibatalkan lembaga atau jadwal yang dijanjikan tidak tersedia.",
     "Tidak ada biaya penempatan. Kami tidak menjanjikan diterima kerja, kapal tertentu, gaji tertentu, atau tanggal berangkat.",
     "Tahap 2–3 dan OJT pada Program 12 Minggu belum dibuka untuk pendaftaran. Daftar tunggu gratis sampai izin diperluas.",
     "Biaya Tahap 1 dihitung sebagai bagian dari biaya Program 12 Minggu, bukan tambahan. Bila kamu lanjut, sisa yang dibayar adalah Tahap 2 dan Tahap 3.",

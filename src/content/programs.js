@@ -195,7 +195,7 @@ const programs = [
       },
       {
         q: "Berapa biaya Tahap 1?",
-        a: "Rp1.490.000 tanpa camp, atau Rp1.990.000 bila ikut camp di Pare. Dibayar dua tahap: deposit Rp500.000 setelah lolos konsultasi dan tes speaking, lalu pelunasan Rp990.000 sebelum kelas dimulai. Tambahan camp Rp500.000 dibayar bersama pelunasan. Camp, modul, dan sertifikat fisik sudah termasuk; makan peserta, dokumen pelaut, medikal, dan visa belum termasuk.",
+        a: "Rp1.490.000 tanpa camp, atau Rp1.990.000 bila ikut camp di Pare. Dibayar dua tahap: DP Rp500.000 setelah lolos konsultasi dan tes speaking, lalu pelunasan Rp990.000 sebelum kelas dimulai. Tambahan camp Rp500.000 dibayar bersama pelunasan. Camp, modul, dan sertifikat fisik sudah termasuk; makan peserta, dokumen pelaut, medikal, dan visa belum termasuk.",
       },
       {
         q: "Setelah lulus Tahap 1, saya bisa langsung kerja?",
@@ -206,8 +206,8 @@ const programs = [
         a: "Tidak harus mahir. Kamu perlu dasar yang cukup untuk mengikuti latihan percakapan. Ada tes speaking singkat sebelum pendaftaran agar admin bisa menyarankan jalur yang sesuai.",
       },
       {
-        q: "Bagaimana ketentuan deposit dan refund?",
-        a: "Deposit Rp500.000 kembali penuh bila kelas dibatalkan lembaga atau jadwal yang dijanjikan tidak tersedia. Pembatalan oleh peserta mengikuti tahapnya: lebih dari 14 hari sebelum kelas deposit kembali dikurangi biaya admin Rp100.000, 7–14 hari deposit kembali 50%, kurang dari 7 hari deposit tidak kembali tetapi bisa dialihkan satu kali ke angkatan berikutnya dalam 6 bulan. Rinciannya ada di halaman Syarat & Ketentuan dan Kebijakan Refund.",
+        q: "Bagaimana ketentuan DP dan refund?",
+        a: "DP Rp500.000 kembali penuh bila kelas dibatalkan lembaga atau jadwal yang dijanjikan tidak tersedia. Pembatalan oleh peserta mengikuti tahapnya: lebih dari 14 hari sebelum kelas DP kembali dikurangi biaya admin Rp100.000, 7–14 hari DP kembali 50%, kurang dari 7 hari DP tidak kembali tetapi bisa dialihkan satu kali ke angkatan berikutnya dalam 6 bulan. Rinciannya ada di halaman Syarat & Ketentuan dan Kebijakan Refund.",
       },
     ],
     related: ["cara-jadi-crew-kapal-pesiar", "syarat-kerja-di-kapal-pesiar", "biaya-hidup-di-kampung-inggris-pare"],

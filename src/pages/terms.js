@@ -6,12 +6,12 @@ const { pricing, rp } = require("../content/pricing.js");
 
 const termsFaq = [
   {
-    q: "Apakah deposit bisa kembali?",
-    a: "Bisa, mengikuti tahap pembatalannya. Batal lebih dari 14 hari kalender sebelum kelas: deposit kembali dikurangi biaya admin Rp100.000. Batal 7–14 hari: deposit kembali 50%. Batal kurang dari 7 hari: deposit tidak kembali, tetapi bisa dialihkan satu kali ke angkatan berikutnya dalam 6 bulan. Bila lembaga yang membatalkan kelas atau jadwal yang dijanjikan tidak tersedia, deposit kembali 100% tanpa biaya admin.",
+    q: "Apakah DP bisa kembali?",
+    a: "Bisa, mengikuti tahap pembatalannya. Batal lebih dari 14 hari kalender sebelum kelas: DP kembali dikurangi biaya admin Rp100.000. Batal 7–14 hari: DP kembali 50%. Batal kurang dari 7 hari: DP tidak kembali, tetapi bisa dialihkan satu kali ke angkatan berikutnya dalam 6 bulan. Bila lembaga yang membatalkan kelas atau jadwal yang dijanjikan tidak tersedia, DP kembali 100% tanpa biaya admin.",
   },
   {
-    q: "Apakah deposit SAIL sama dengan DP English Booster?",
-    a: "Tidak. Deposit SAIL untuk Tahap 1 adalah Rp500.000 dan kursi angkatan terkunci setelah deposit terverifikasi. DP 30% minimal Rp250.000 adalah ketentuan program offline English Booster dan tidak berlaku untuk SAIL; refund deposit SAIL mengikuti tabel pada halaman ini.",
+    q: "Apakah DP SAIL sama dengan DP English Booster?",
+    a: "Tidak. DP SAIL untuk Tahap 1 adalah Rp500.000 dan kursi angkatan terkunci setelah DP terverifikasi. DP 30% minimal Rp250.000 adalah ketentuan program offline English Booster dan tidak berlaku untuk SAIL; refund DP SAIL mengikuti tabel pada halaman ini.",
   },
   {
     q: "Apakah saya bisa membayar tahap 2 atau OJT sekarang?",
@@ -37,7 +37,7 @@ function termsPage() {
     crumbs,
     eyebrow: "Syarat & Ketentuan",
     h1: "Syarat & Ketentuan dan Kebijakan Refund",
-    lead: "Ketentuan pendaftaran, deposit, pembatalan, pindah angkatan, kehadiran, dan refund SAIL Academy Pare — Program Pelatihan Hospitality & Kapal Pesiar. Baca halaman ini sebelum membayar, supaya tidak ada yang mengejutkan di tengah jalan.",
+    lead: "Ketentuan pendaftaran, DP, pembatalan, pindah angkatan, kehadiran, dan refund SAIL Academy Pare — Program Pelatihan Hospitality & Kapal Pesiar. Baca halaman ini sebelum membayar, supaya tidak ada yang mengejutkan di tengah jalan.",
   })}
 <section class="section section-white">
   <div class="container narrow">
@@ -54,23 +54,23 @@ function termsPage() {
         <li>Keputusan di luar ketentuan halaman ini hanya diambil pimpinan lembaga dan dicatat tertulis.</li>
       </ul>
 
-      <h2>2. Tahap 1: deposit dan pembatalan</h2>
+      <h2>2. Tahap 1: DP (uang muka) dan pembatalan</h2>
       <p>Yang bisa didaftarkan sekarang adalah Tahap 1 — Bahasa Inggris Kru Kapal Pesiar, 4 minggu: ${rp(
         pricing.tahap1.priceFrom
-      )} tanpa camp atau ${rp(pricing.tahap1.priceTo)} dengan camp. Dibayar dua tahap: deposit ${rp(
+      )} tanpa camp atau ${rp(pricing.tahap1.priceTo)} dengan camp. Dibayar dua tahap: DP ${rp(
         pricing.tahap1.stages[0].amount
       )} setelah lolos konsultasi dan tes speaking, lalu pelunasan ${rp(
         pricing.tahap1.stages[1].amount
       )} sebelum kelas dimulai. Tambahan camp ${rp(pricing.tahap1.stages[2].amount)} dibayar bersama pelunasan. Rincian tahapnya ada di <a href="/biaya/">halaman Biaya</a>.</p>
-      <p>Deposit SAIL ini berbeda dari DP program offline English Booster. Di SAIL, deposit Tahap 1 adalah Rp500.000 dan kursi angkatan terkunci setelah deposit terverifikasi; ketentuan refund-nya mengikuti tabel di bawah. DP English Booster (30%, minimal Rp250.000, sisa dibayar maksimal 3 hari sebelum kelas) berlaku untuk program English Booster dan tidak dipakai di SAIL.</p>
+      <p>DP SAIL ini berbeda dari DP program offline English Booster. Di SAIL, DP Tahap 1 adalah Rp500.000 dan kursi angkatan terkunci setelah DP terverifikasi; ketentuan refund-nya mengikuti tabel di bawah. DP English Booster (30%, minimal Rp250.000, sisa dibayar maksimal 3 hari sebelum kelas) berlaku untuk program English Booster dan tidak dipakai di SAIL.</p>
       <div class="table-wrap"><table>
         <thead><tr><th scope="col">Tahap pembatalan</th><th scope="col">Ketentuan</th></tr></thead>
         <tbody>
-          <tr><th scope="row">Batal sebelum kelas, lebih dari 14 hari kalender</th><td>Deposit kembali 100% dikurangi biaya admin Rp100.000. Pembayaran tahap lain kembali 100% dikurangi biaya pihak ketiga yang terbukti tidak dapat dikembalikan.</td></tr>
-          <tr><th scope="row">Batal 7–14 hari kalender sebelum kelas</th><td>Deposit kembali 50%. Pembayaran di atas deposit kembali 100% dikurangi layanan yang sudah diterima dan biaya pihak ketiga yang terbukti.</td></tr>
-          <tr><th scope="row">Batal kurang dari 7 hari kalender sebelum kelas</th><td>Deposit tidak kembali, tetapi dapat dialihkan satu kali ke angkatan berikutnya dalam 6 bulan. Pembayaran di atas deposit kembali dikurangi layanan yang sudah diterima dan biaya pihak ketiga yang terbukti.</td></tr>
+          <tr><th scope="row">Batal sebelum kelas, lebih dari 14 hari kalender</th><td>DP kembali 100% dikurangi biaya admin Rp100.000. Pembayaran tahap lain kembali 100% dikurangi biaya pihak ketiga yang terbukti tidak dapat dikembalikan.</td></tr>
+          <tr><th scope="row">Batal 7–14 hari kalender sebelum kelas</th><td>DP kembali 50%. Pembayaran di atas DP kembali 100% dikurangi layanan yang sudah diterima dan biaya pihak ketiga yang terbukti.</td></tr>
+          <tr><th scope="row">Batal kurang dari 7 hari kalender sebelum kelas</th><td>DP tidak kembali, tetapi dapat dialihkan satu kali ke angkatan berikutnya dalam 6 bulan. Pembayaran di atas DP kembali dikurangi layanan yang sudah diterima dan biaya pihak ketiga yang terbukti.</td></tr>
           <tr><th scope="row">Setelah kelas berjalan</th><td>Tidak ada refund tunai untuk tahap yang sedang berjalan. Sisa tahap yang belum dimulai dapat dibekukan atau pindah angkatan satu kali karena keadaan darurat yang terbukti.</td></tr>
-          <tr><th scope="row">Lembaga membatalkan kelas atau jadwal yang dijanjikan tidak tersedia</th><td>Seluruh pembayaran untuk layanan yang belum diterima dikembalikan 100%, termasuk deposit, tanpa biaya admin.</td></tr>
+          <tr><th scope="row">Lembaga membatalkan kelas atau jadwal yang dijanjikan tidak tersedia</th><td>Seluruh pembayaran untuk layanan yang belum diterima dikembalikan 100%, termasuk DP, tanpa biaya admin.</td></tr>
           <tr><th scope="row">Peserta tidak memenuhi gerbang program</th><td>Bukan otomatis refund. Pilihan remedial, pengulangan, atau pindah jadwal diputuskan tertulis.</td></tr>
         </tbody>
       </table></div>
@@ -91,7 +91,7 @@ function termsPage() {
 
       <h2>5. Pindah angkatan dan perubahan jadwal</h2>
       <ul>
-        <li>Deposit pada pembatalan kurang dari 7 hari sebelum kelas dapat dialihkan satu kali ke angkatan berikutnya dalam 6 bulan.</li>
+        <li>DP pada pembatalan kurang dari 7 hari sebelum kelas dapat dialihkan satu kali ke angkatan berikutnya dalam 6 bulan.</li>
         <li>Setelah kelas berjalan, pembekuan atau pindah angkatan satu kali dapat diajukan untuk sisa tahap yang belum dimulai bila ada keadaan darurat yang terbukti, mengikuti ketersediaan kuota angkatan tujuan.</li>
         <li>Bila lembaga mengubah hari atau jam secara material, perubahan diumumkan tertulis sesegera mungkin. Peserta yang tidak dapat mengikuti jadwal baru dapat memilih kelas pengganti, pindah angkatan, atau refund proporsional untuk bagian yang belum berjalan tanpa biaya admin.</li>
         <li>Kelas yang batal karena lembaga atau pengajar diganti penuh, bukan dihapus.</li>
@@ -125,12 +125,12 @@ function termsPage() {
   </div>
 </section>
 ${chrome.faqBlock(termsFaq, { eyebrow: "FAQ refund", title: "Pertanyaan seputar refund dan pindah jadwal", id: "faq" })}
-${chrome.ctaBand({ title: "Masih ragu sebelum membayar?", text: "Tanyakan dulu lewat WhatsApp. Admin menjelaskan tahap pembayaran, ketentuan deposit, dan jadwal angkatan berikutnya sebelum kamu memutuskan.", waMsg: "Halo SAIL Academy Pare, saya ingin tanya ketentuan deposit dan refund Tahap 1." })}`;
+${chrome.ctaBand({ title: "Masih ragu sebelum membayar?", text: "Tanyakan dulu lewat WhatsApp. Admin menjelaskan tahap pembayaran, ketentuan DP, dan jadwal angkatan berikutnya sebelum kamu memutuskan.", waMsg: "Halo SAIL Academy Pare, saya ingin tanya ketentuan DP dan refund Tahap 1." })}`;
 
   return chrome.layout({
     title: "Syarat & Ketentuan dan Kebijakan Refund | SAIL Academy Pare",
     description:
-      "Syarat dan ketentuan SAIL Academy Pare: deposit Tahap 1 Rp500.000, pembatalan, pindah angkatan, kehadiran minimum 85%, rombongan, dan proses refund.",
+      "Syarat dan ketentuan SAIL Academy Pare: DP Tahap 1 Rp500.000, pembatalan, pindah angkatan, kehadiran minimum 85%, rombongan, dan proses refund.",
     path: "/syarat-ketentuan/",
     active: "",
     jsonLd: [schema.organization(), schema.breadcrumb(crumbs), schema.faqPage(termsFaq)],
