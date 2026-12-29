@@ -10,7 +10,7 @@ module.exports = {
   icon: "hotel",
   date: "2026-12-05",
   updated: "2026-12-15",
-  related: ["perhotelan", "biaya-hidup-di-kampung-inggris-pare", "cara-jadi-crew-kapal-pesiar"],
+  related: ["bahasa-inggris-kapal-pesiar", "biaya-hidup-di-kampung-inggris-pare", "cara-jadi-crew-kapal-pesiar"],
   faq: [
     {
       q: "Apa prospek kerja lulusan kursus perhotelan?",

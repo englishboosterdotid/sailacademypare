@@ -3,7 +3,8 @@
   "use strict";
 
   var PROGRAMS = {
-    "kapal-pesiar": "Kelas Kapal Pesiar",
+    "kapal-pesiar": "Program 12 Minggu (daftar tunggu)",
+    "bahasa-inggris-kapal-pesiar": "Tahap 1 — Bahasa Inggris",
     "perhotelan": "Kelas Perhotelan",
     "housekeeping": "Housekeeping & Cabin Service",
     "food-beverage": "Food & Beverage Service",

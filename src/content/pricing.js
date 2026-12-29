@@ -1,16 +1,39 @@
 // Harga program SAIL Academy Pare — satu sumber untuk /biaya/, halaman program, FAQ, schema.
-// Program utama 12 minggu, maks. 12 peserta, biaya program Rp9.990.000.
+//
+// Posisi: program 12 minggu adalah flagship. Yang bisa didaftarkan sekarang adalah
+// Tahap 1 (bahasa Inggris, 4 minggu) — masih dalam cakupan izin LKP English Booster
+// ("Kursus dan Pelatihan Bahasa Inggris"). Tahap 2–3 dan OJT menunggu perluasan izin.
 function rp(n) {
   return "Rp" + String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ".");
 }
 
 const pricing = {
-  updated: "24 Desember 2026",
+  updated: "30 Desember 2026",
+
+  // Tahap 1 — bisa didaftarkan sekarang.
+  tahap1: {
+    slug: "bahasa-inggris-kapal-pesiar",
+    name: "Tahap 1 — Bahasa Inggris Kru Kapal Pesiar",
+    duration: "4 minggu kelas intensif di Pare",
+    capacity: "Maksimal 12 peserta per angkatan",
+    priceFrom: 1490000,
+    priceTo: 1990000,
+    stages: [
+      { label: "Deposit setelah lolos konsultasi dan tes speaking", amount: 500000 },
+      { label: "Pelunasan sebelum kelas dimulai (tanpa camp)", amount: 990000 },
+      { label: "Tambahan bila ikut camp di Pare", amount: 500000 },
+    ],
+    refund:
+      "Deposit kembali penuh bila kelas dibatalkan lembaga atau jadwal yang dijanjikan tidak tersedia.",
+  },
+
+  // Program 12 minggu lengkap. Belum bisa menerima pendaftaran.
   main: {
-    name: "Program Utama Hospitality & Kapal Pesiar",
+    name: "Program Kru Kapal Pesiar 12 Minggu",
     duration: "12 minggu kelas intensif di Pare",
     capacity: "Maksimal 12 peserta per angkatan",
     programPrice: 9990000,
+    status: "waitlist",
     stages: [
       { label: "Deposit setelah lolos konsultasi dan tes speaking", amount: 1000000 },
       { label: "Sebelum kelas dimulai", amount: 4500000 },
@@ -19,14 +42,8 @@ const pricing = {
     refund:
       "Deposit kembali bila program dibatalkan atau OJT yang dijanjikan tidak tersedia.",
   },
+
   supporting: [
-    {
-      slug: "perhotelan",
-      name: "Speaking for Hospitality Work",
-      duration: "4 minggu",
-      priceLabel: "Rp1.490.000–1.990.000",
-      priceFrom: 1490000,
-    },
     {
       slug: "bahasa-inggris-hospitality",
       name: "Marlins & Interview Sprint",
@@ -35,39 +52,41 @@ const pricing = {
       priceFrom: 999000,
     },
   ],
+
+  // Rincian Tahap 1 (yang bisa didaftarkan sekarang).
   included: [
-    "Kelas intensif 12 minggu di Pare, maksimal 12 peserta",
-    "Praktik F&B Service atau Housekeeping sesuai jalur",
-    "Latihan guest-service English, grooming, dan etiket layanan",
-    "Simulasi Marlins Test dan mock interview",
+    "Kelas 4 minggu di Pare, maksimal 12 peserta",
+    "Bahasa Inggris layanan tamu: menyapa tamu, menjelaskan menu, menangani keluhan, dan menjawab telepon",
+    "Latihan menjawab pertanyaan interview dalam bahasa Inggris",
+    "Simulasi Marlins Test",
     "Perbaikan CV dan panduan menyiapkan dokumen",
     "Camp selama program offline di Pare",
     "Modul program",
-    "Pendampingan interview setelah kelas dan OJT",
-    "Sertifikat fisik setelah menyelesaikan program offline dan penilaian sesuai ketentuan",
+    "Sertifikat fisik setelah menyelesaikan program dan penilaian sesuai ketentuan",
   ],
+
   notIncluded: [
     "Makan peserta individu selama di Pare; bisa ditambah bila diminta, dengan biaya dan ketentuan yang dikonfirmasi tertulis",
     "Dokumen pelaut, medikal, dan visa",
-    "Kebutuhan pribadi dan transport selama OJT",
     "Biaya hidup selama menunggu jadwal interview atau keberangkatan",
     "Ongkos kirim sertifikat fisik (hard certificate) bila kelas diikuti online dan peserta meminta versi fisiknya",
   ],
+
   terms: [
-    "Biaya program Rp9.990.000 dibayar bertahap: deposit Rp1.000.000 setelah lolos konsultasi dan tes speaking, Rp4.500.000 sebelum kelas, Rp4.490.000 sebelum OJT.",
-    "Deposit kembali bila program dibatalkan atau OJT yang dijanjikan tidak tersedia.",
-    "Tidak ada biaya penempatan.",
-    "Program offline di Pare sudah termasuk camp, modul, dan sertifikat fisik setelah peserta menyelesaikan program dan penilaian sesuai ketentuan.",
-    "Bila kelas pelengkap dibuka online, biayanya termasuk modul dan e-sertifikat setelah peserta menyelesaikan program dan penilaian sesuai ketentuan. Sertifikat fisik (hard certificate) bisa diminta dengan ongkos kirim ditanggung peserta; camp tidak termasuk untuk peserta online.",
-    "Makan rombongan mengikuti paketnya, sedangkan makan peserta individu hanya tersedia bila diminta dengan biaya dan ketentuan yang dikonfirmasi tertulis.",
-    "OJT hotel 3–6 bulan mengikuti ketersediaan, hasil penilaian akhir kelas, dan kesepakatan tertulis dengan hotel.",
+    "Biaya Tahap 1 Rp1.490.000 (tanpa camp) sampai Rp1.990.000 (dengan camp).",
+    "Pembayaran dua tahap: deposit Rp500.000 setelah lolos konsultasi dan tes speaking, sisanya sebelum kelas dimulai.",
+    "Deposit kembali penuh bila kelas dibatalkan lembaga atau jadwal yang dijanjikan tidak tersedia.",
+    "Tidak ada biaya penempatan. Kami tidak menjanjikan diterima kerja, kapal tertentu, gaji tertentu, atau tanggal berangkat.",
+    "Tahap 2–3 dan OJT pada Program 12 Minggu belum dibuka untuk pendaftaran. Daftar tunggu gratis sampai izin diperluas.",
   ],
 };
 
 // Kompatibilitas dengan pemanggil lama di build.js.
 function programPrice(slug) {
-  if (slug === "kapal-pesiar" || slug === "food-beverage" || slug === "housekeeping") {
-    return [{ duration: "12 minggu", price: pricing.main.programPrice }];
+  // Hanya Tahap 1 dan Marlins Sprint yang punya harga jual saat ini.
+  // Program 12 Minggu (kapal-pesiar), F&B, dan Housekeeping belum dibuka -> tanpa harga.
+  if (slug === pricing.tahap1.slug) {
+    return [{ duration: "4 minggu", price: pricing.tahap1.priceFrom }];
   }
   const s = pricing.supporting.find((x) => x.slug === slug);
   return s ? [{ duration: s.duration, price: s.priceFrom }] : [];
@@ -77,7 +96,13 @@ function priceMin(slug) {
   return list.length ? Math.min(...list.map((x) => x.price)) : 0;
 }
 function priceSummary() {
-  return "Program utama 12 minggu: biaya program " + rp(pricing.main.programPrice) + ", dibayar bertahap.";
+  return (
+    "Program Kru Kapal Pesiar 12 minggu. Tahap 1 (bahasa Inggris, 4 minggu) bisa didaftarkan sekarang: " +
+    rp(pricing.tahap1.priceFrom) +
+    "–" +
+    rp(pricing.tahap1.priceTo) +
+    "."
+  );
 }
 
 module.exports = { pricing, rp, programPrice, priceSummary, priceMin };

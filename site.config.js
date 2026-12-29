@@ -19,11 +19,11 @@ module.exports = {
   parentUrl: "https://kampunginggrisbooster.com",
   descriptor: "Program Pelatihan Hospitality & Kapal Pesiar",
   expansion: "School of Accommodation, Interview, and Language",
-  tagline: "Siap Interview Kapal Pesiar",
+  tagline: "12 Minggu, Bukan 12 Bulan",
   locale: "id_ID",
   language: "id",
   description:
-    "SAIL Academy Pare, program pelatihan Hospitality & Kapal Pesiar di Kampung Inggris Pare. Program 12 minggu F&B Service atau Housekeeping, maks. 12 peserta, dengan praktik departemen dan mock interview.",
+    "SAIL Academy Pare, program pelatihan hospitality & kapal pesiar di Kampung Inggris Pare. Program Kru Kapal Pesiar 12 minggu: 4 minggu bahasa Inggris, 6 minggu praktik departemen, 2 minggu interview, lalu OJT hotel. Tahap 1 bisa didaftarkan sekarang.",
 
   contact: {
     // [GANTI] Nomor WhatsApp format internasional tanpa + atau spasi, contoh: 6281234567890
@@ -92,9 +92,9 @@ module.exports = {
   // Sesuaikan dengan kondisi nyata (fasilitas, metode, siapa pengajarnya).
   highlights: [
     { icon: "users", title: "Maksimal 12 peserta", text: "Kelas kecil agar setiap peserta dapat giliran praktik dan umpan balik saat mock interview." },
-    { icon: "target", title: "Dua jalur yang jelas", text: "Peserta memilih satu jalur sejak awal: F&B Service atau Housekeeping." },
+    { icon: "target", title: "Empat tahap yang berurutan", text: "Bahasa Inggris dulu, lalu praktik F&B Service atau Housekeeping, lalu interview dan dokumen, lalu OJT hotel." },
     { icon: "message", title: "Latihan dan penilaian", text: "Praktik departemen, percakapan layanan tanpa membaca teks, simulasi Marlins, dan mock interview." },
-    { icon: "wallet", title: "Biaya dirinci di awal", text: "Biaya program offline Rp9.990.000, dibayar bertahap, termasuk camp, modul, dan sertifikat fisik. Makan bisa ditambah bila diminta; dokumen, medikal, dan visa belum termasuk." },
+    { icon: "wallet", title: "Biaya dirinci di awal", text: "Tahap 1 Rp1.490.000–1.990.000, dibayar dua tahap, termasuk camp, modul, dan sertifikat fisik. Rencana biaya program 12 minggu Rp9.990.000 ditulis terbuka, dan tahap yang belum dibuka tidak ditagih." },
   ],
 
   // [OPSIONAL] Nomor izin / NIB lembaga (opsional, ditampilkan di halaman Tentang & footer)

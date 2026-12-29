@@ -10,7 +10,7 @@ module.exports = {
   icon: "mapPin",
   date: "2026-12-10",
   updated: "2026-12-20",
-  related: ["perhotelan", "memilih-lembaga-kursus-kapal-pesiar", "cara-jadi-crew-kapal-pesiar"],
+  related: ["bahasa-inggris-kapal-pesiar", "memilih-lembaga-kursus-kapal-pesiar", "cara-jadi-crew-kapal-pesiar"],
   faq: [
     {
       q: "Berapa biaya kost di Kampung Inggris Pare per bulan?",

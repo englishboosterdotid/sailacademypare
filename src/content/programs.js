@@ -1,610 +1,426 @@
 // Program SAIL Academy Pare — satu sumber untuk kartu, halaman detail, schema, footer, dropdown.
-// Positioning hasil riset: program utama 12 minggu F&B Service/Housekeeping + program pelengkap.
+//
+// Urutan di sini = urutan kartu di beranda & halaman /program/:
+//  1. kapal-pesiar            -> flagship 12 minggu (Tahap 1 dibuka, Tahap 2-3 daftar tunggu)
+//  2. bahasa-inggris-kapal-pesiar -> Tahap 1, satu-satunya yang bisa didaftarkan sekarang
+//  3. food-beverage           -> jalur Tahap 2
+//  4. housekeeping            -> jalur Tahap 2
+//  5. bahasa-inggris-hospitality -> Marlins & Interview Sprint (pelengkap)
 const programs = [
   {
-    "slug": "kapal-pesiar",
-    "icon": "ship",
-    "badge": "Program utama",
-    "title": "Program Utama Hospitality & Kapal Pesiar",
-    "navTitle": "Program Utama",
-    "h1": "Siap Interview Kapal Pesiar: Program 12 Minggu di Pare",
-    "eyebrow": "Program utama · F&B Service & Housekeeping",
-    "lead": "Ingin melamar kerja di hotel atau kapal pesiar, tetapi belum punya pengalaman departemen? Program 12 minggu di Kampung Inggris Pare ini untuk pemula: pilih jalur F&B Service atau Housekeeping, latih bahasa Inggris layanan tamu, dan siapkan interview. Maksimal 12 peserta per angkatan.",
-    "cardDesc": "Program utama 12 minggu, maks. 12 peserta. Jalur F&B Service atau Housekeeping, praktik departemen, Marlins, dan mock interview.",
-    "cardIncludes": "Offline di Pare: camp, modul & sertifikat fisik termasuk",
-    "metaTitle": "Kursus Kapal Pesiar di Pare | Program 12 Minggu SAIL Academy",
-    "metaDescription": "Program persiapan hospitality dan kapal pesiar 12 minggu di Pare, maks. 12 peserta. Jalur F&B Service dan Housekeeping, biaya program Rp9.990.000 bertahap.",
-    "metaDuration": "12 minggu",
-    "metaMode": "Kampung Inggris, Pare",
-    "level": "Pemula",
-    "workload": "PT240H",
-    "image": "/assets/hero-kapal-pesiar.webp",
-    "thumb": "/assets/hero-kapal-pesiar-thumb.webp",
-    "imageAlt": "Peserta pelatihan hospitality Indonesia mengenakan seragam navy dan merah di dek kapal pesiar",
-    "facts": [
-      {
-        "icon": "clock",
-        "label": "Durasi",
-        "value": "12 minggu kelas intensif"
-      },
-      {
-        "icon": "users",
-        "label": "Kuota",
-        "value": "Maksimal 12 peserta"
-      },
-      {
-        "icon": "mapPin",
-        "label": "Lokasi",
-        "value": "Kampung Inggris, Pare, Kediri"
-      },
-      {
-        "icon": "wallet",
-        "label": "Biaya program",
-        "value": "Rp9.990.000, bertahap"
-      },
-      {
-        "icon": "target",
-        "label": "Jalur",
-        "value": "F&B Service atau Housekeeping"
-      }
+    slug: "kapal-pesiar",
+    icon: "ship",
+    badge: "Program utama",
+    title: "Program Kru Kapal Pesiar 12 Minggu",
+    navTitle: "Program 12 Minggu",
+    h1: "Program Kru Kapal Pesiar 12 Minggu di Pare",
+    eyebrow: "Program utama · 4 + 6 + 2 minggu, lalu OJT",
+    lead: "Dari bahasa Inggris ke praktik departemen, lalu interview dan OJT hotel. Program ini dibangun untuk pemula yang belum punya pengalaman hospitality. Pendaftaran dibuka bertahap: Tahap 1 (4 minggu) bisa kamu mulai sekarang, Tahap 2–3 dan OJT menyusul setelah izin program hospitality diperluas.",
+    cardDesc: "Program utama 12 minggu: 4 minggu bahasa Inggris, 6 minggu praktik departemen, 2 minggu interview, lalu OJT hotel 3–6 bulan. Maks. 12 peserta.",
+    cardIncludes: "Tahap 1 bisa didaftarkan sekarang",
+    metaTitle: "Program Kru Kapal Pesiar 12 Minggu | SAIL Academy Pare",
+    metaDescription: "Program kru kapal pesiar 12 minggu di Pare: 4 minggu bahasa Inggris, 6 minggu F&B atau Housekeeping, 2 minggu interview, lalu OJT hotel.",
+    metaDuration: "12 minggu + OJT",
+    metaMode: "Kampung Inggris, Pare",
+    level: "Pemula",
+    workload: "PT240H",
+    image: "/assets/hero-kapal-pesiar.webp",
+    thumb: "/assets/hero-kapal-pesiar-thumb.webp",
+    imageAlt: "Peserta pelatihan hospitality Indonesia mengenakan seragam navy dan merah di dek kapal pesiar",
+    status: "waitlist",
+    roadmap: true,
+    facts: [
+      { icon: "clock", label: "Durasi", value: "12 minggu kelas + OJT 3–6 bulan" },
+      { icon: "users", label: "Kuota", value: "Maksimal 12 peserta per angkatan" },
+      { icon: "mapPin", label: "Lokasi", value: "Kampung Inggris, Pare, Kediri" },
+      { icon: "wallet", label: "Biaya", value: "Tahap 1 Rp1.490.000–1.990.000" },
+      { icon: "target", label: "Status", value: "Tahap 1 dibuka · Tahap 2–3 daftar tunggu" },
     ],
-    "intro": [
-      "Saat interview kapal pesiar, agen menilai keterampilan departemen, bahasa Inggris layanan tamu, serta penampilan dan sikap kerja. Program ini melatih ketiganya dalam kelas kecil, maksimal 12 peserta.",
-      "Minggu 1–4 fondasi layanan, grooming, guest-service English, dan simulasi Marlins awal. Minggu 5–8 keterampilan departemen sesuai jalur. Minggu 9–12 CV, dokumen, mock interview, dan penilaian akhir. Peserta yang lulus penilaian akhir melanjutkan OJT hotel 3–6 bulan mengikuti ketersediaan dan kesepakatan tertulis."
+    intro: [
+      "Banyak orang ingin bekerja di kapal pesiar atau hotel, tetapi berhenti di tengah jalan: bahasa Inggrisnya belum cukup, praktik departemennya belum pernah, dan dokumennya belum tahu urutannya. Program 12 minggu ini menyusun ketiganya dalam satu jalur yang berurutan, bukan tiga kursus terpisah.",
+      "Urutannya: 4 minggu bahasa Inggris layanan tamu (Tahap 1), 6 minggu praktik F&B Service atau Housekeeping (Tahap 2), 2 minggu interview dan dokumen (Tahap 3), lalu OJT hotel 3–6 bulan (Tahap 4). Saat ini baru Tahap 1 yang bisa didaftarkan, karena izin LKP English Booster masih untuk Kursus dan Pelatihan Bahasa Inggris. Tahap 2–3 dan OJT dibuka setelah izin diperluas.",
     ],
-    "audience": [
-      "Lulusan SMA/SMK yang ingin menyiapkan diri untuk kerja hospitality atau kapal pesiar.",
-      "Pekerja hotel, restoran, atau kafe yang ingin memperbaiki standar layanan dan berlatih interview dalam bahasa Inggris.",
+    audience: [
+      "Lulusan SMA/SMK yang belum punya pengalaman departemen dan ingin mulai dari bahasa Inggris dulu.",
+      "Pekerja hotel, restoran, atau kafe yang ingin memperbaiki bahasa Inggris layanan tamu sebelum masuk tahap praktik.",
       "Kamu yang pernah gagal interview atau Marlins dan ingin memperbaiki bagian yang masih kurang.",
-      "Kamu yang siap tinggal di Pare selama 12 minggu dan mengikuti OJT setelah kelas."
+      "Kamu yang siap tinggal di Pare untuk kelas intensif dan mengikuti OJT setelah lulus penilaian akhir.",
     ],
-    "modules": [
+    modules: [
       {
-        "icon": "globe",
-        "title": "Minggu 1–4: Fondasi layanan",
-        "desc": "Grooming, etiket kerja, guest-service English, kosakata F&B dan Housekeeping, instruksi keselamatan dasar, dan simulasi Marlins awal."
+        icon: "globe",
+        title: "Tahap 1 · Minggu 1–4: Bahasa Inggris layanan tamu",
+        desc: "Menyapa tamu, menjelaskan menu dan fasilitas, menangani keluhan, menjawab telepon, dan latihan interview dalam bahasa Inggris. Ditutup dengan simulasi Marlins.",
       },
       {
-        "icon": "utensils",
-        "title": "Minggu 5–8: Jalur F&B Service",
-        "desc": "Table setup, table manner, mengambil pesanan, menjelaskan menu dan alergi, tray service, clearing dan resetting, buffet, room service, dan menangani keluhan tamu."
+        icon: "utensils",
+        title: "Tahap 2 · Minggu 5–10: Jalur F&B Service",
+        desc: "Table setup, table manner, mengambil pesanan, menjelaskan menu dan alergi, tray service, clearing dan resetting, buffet, room service, dan menangani keluhan tamu.",
       },
       {
-        "icon": "bed",
-        "title": "Minggu 5–8: Jalur Housekeeping",
-        "desc": "Urutan membersihkan kamar dan kamar mandi, making bed, linen dan amenities, trolley, lost and found, privasi tamu, keselamatan bahan kimia, dan inspeksi kamar."
+        icon: "bed",
+        title: "Tahap 2 · Minggu 5–10: Jalur Housekeeping",
+        desc: "Urutan membersihkan kamar dan kamar mandi, making bed, linen dan amenities, trolley, lost and found, privasi tamu, keselamatan bahan kimia, dan inspeksi kamar.",
       },
       {
-        "icon": "message",
-        "title": "Minggu 9–12: Interview",
-        "desc": "CV bahasa Inggris, jawaban interview posisi dan perilaku, mock interview terekam, dan umpan balik per peserta."
+        icon: "message",
+        title: "Tahap 3 · Minggu 11–12: Interview dan dokumen",
+        desc: "CV bahasa Inggris, jawaban interview posisi dan perilaku, mock interview terekam, dan panduan urutan dokumen: paspor, buku pelaut, BST, SAT, CCM, medical, visa.",
       },
       {
-        "icon": "file",
-        "title": "Dokumen dan alur resmi",
-        "desc": "Paspor, Seaman Book, BST, SAT, CCM, SKCK, medikal, dan visa: fungsi, urutan, dan biaya yang perlu disiapkan sendiri."
+        icon: "briefcase",
+        title: "Tahap 4 · Setelah lulus: OJT hotel 3–6 bulan",
+        desc: "Praktik kerja di hotel mitra sesuai kesepakatan tertulis, lalu pendampingan melamar lewat agen resmi. Belum dibuka sampai kesepakatan hotel mitra tersedia.",
       },
       {
-        "icon": "target",
-        "title": "Penilaian akhir",
-        "desc": "Kehadiran minimal 85%, praktik departemen, percakapan layanan tanpa membaca teks, simulasi Marlins, mock interview, grooming, dan sikap kerja."
-      }
+        icon: "target",
+        title: "Penilaian akhir",
+        desc: "Kehadiran minimal 85%, praktik departemen, percakapan layanan tanpa membaca teks, simulasi Marlins, mock interview, grooming, dan sikap kerja.",
+      },
     ],
-    "careers": [
-      {
-        "title": "Assistant Waiter / F&B Service",
-        "desc": "Posisi awal di departemen restoran hotel dan kapal pesiar."
-      },
-      {
-        "title": "Housekeeping Attendant",
-        "desc": "Membersihkan dan merapikan kamar tamu serta area publik."
-      },
-      {
-        "title": "Cabin Steward Assistant",
-        "desc": "Membantu perawatan kabin tamu di kapal pesiar."
-      },
-      {
-        "title": "Hotel F&B / Housekeeping Staff",
-        "desc": "Posisi awal untuk yang baru mulai bekerja di hotel."
-      }
+    careers: [
+      { title: "Assistant Waiter / F&B Service", desc: "Posisi awal di departemen restoran hotel dan kapal pesiar." },
+      { title: "Housekeeping Attendant", desc: "Membersihkan dan merapikan kamar tamu serta area publik." },
+      { title: "Cabin Steward Assistant", desc: "Membantu perawatan kabin tamu di kapal pesiar." },
+      { title: "Hotel F&B / Housekeeping Staff", desc: "Posisi awal untuk yang baru mulai bekerja di hotel." },
     ],
-    "faq": [
+    faq: [
       {
-        "q": "Apakah lulusan dijamin diterima bekerja di kapal pesiar?",
-        "a": "Tidak. Penerimaan, jadwal berangkat, dan penempatan adalah keputusan perusahaan kapal pesiar dan agen resmi. Program ini menyiapkan keterampilan, bahasa Inggris, CV, dan latihan interview agar kamu siap dinilai. Tidak ada biaya penempatan."
+        q: "Apakah saya bisa langsung mendaftar program 12 minggu?",
+        a: "Belum. Pendaftaran dibuka bertahap. Yang bisa didaftarkan sekarang adalah Tahap 1 (4 minggu bahasa Inggris layanan tamu, Rp1.490.000–1.990.000). Tahap 2–3 dan OJT belum dibuka karena izin LKP English Booster saat ini baru mencakup Kursus dan Pelatihan Bahasa Inggris; perluasan izin sedang diajukan. Kamu bisa masuk daftar tunggu gratis untuk Tahap 2–3 dan OJT.",
       },
       {
-        "q": "Berapa lama program utamanya?",
-        "a": "12 minggu kelas intensif di Pare, maksimal 12 peserta. Setelah lulus penilaian akhir kelas, peserta melanjutkan OJT hotel 3–6 bulan mengikuti ketersediaan dan kesepakatan tertulis, lalu pendampingan interview."
+        q: "Kalau saya sudah lulus Tahap 1 tapi izin belum diperluas, bagaimana?",
+        a: "Sertifikat Tahap 1 tetap kamu terima setelah menyelesaikan program dan penilaian sesuai ketentuan. Nama kamu tetap di daftar tunggu Tahap 2, dan biaya Tahap 2–3 baru ditagih setelah tahapnya resmi dibuka lalu kamu memutuskan lanjut. Tidak ada pembayaran di muka untuk tahap yang belum dibuka.",
       },
       {
-        "q": "Berapa biayanya?",
-        "a": "Biaya program Rp9.990.000, dibayar bertahap: deposit Rp1.000.000 setelah lolos konsultasi dan tes speaking, Rp4.500.000 sebelum kelas, dan Rp4.490.000 sebelum OJT. Untuk program offline di Pare ini, camp, modul, dan sertifikat fisik sudah termasuk; sertifikat fisik diberikan setelah menyelesaikan program dan penilaian sesuai ketentuan. Makan peserta individu bisa ditambah bila diminta, dengan biaya dan ketentuan yang dikonfirmasi tertulis; dokumen pelaut, medikal, dan visa belum termasuk."
+        q: "Apakah lulusan dijamin diterima bekerja di kapal pesiar?",
+        a: "Tidak. Penerimaan, jadwal berangkat, dan penempatan adalah keputusan perusahaan kapal pesiar dan agen resmi. Program ini menyiapkan keterampilan, bahasa Inggris, CV, dan latihan interview agar kamu siap dinilai. Tidak ada biaya penempatan.",
       },
       {
-        "q": "Apakah harus sudah mahir bahasa Inggris?",
-        "a": "Tidak harus mahir. Kamu perlu dasar yang cukup untuk mengikuti latihan layanan tamu. Itu sebabnya ada tes speaking singkat sebelum pendaftaran, agar admin bisa menyarankan jalur yang sesuai."
+        q: "Kenapa 12 minggu, bukan 6 bulan atau 1 tahun?",
+        a: "Karena yang dihitung bukan hanya tarif per bulan. Program 12 minggu selesai lebih cepat sehingga kamu bisa segera masuk tahap OJT dan melamar, sementara program yang lebih panjang menunda penghasilan pertama. Total 12 minggu kira-kira 3 bulan, dan biayanya dipecah per tahap supaya risikonya kecil.",
       },
       {
-        "q": "Apa syarat lulus penilaian akhir sebelum OJT?",
-        "a": "Kehadiran minimal 85%, lulus praktik departemen, mampu percakapan layanan tamu tanpa membaca teks, mencapai target simulasi Marlins, dinilai siap pada mock interview, serta grooming dan sikap kerja sesuai standar hotel."
-      }
+        q: "Berapa biaya program 12 minggu?",
+        a: "Rencana biaya program 12 minggu adalah Rp9.990.000, dibayar tiga tahap: Rp1.000.000 setelah lolos konsultasi, Rp4.500.000 sebelum kelas Tahap 2, dan Rp4.490.000 sebelum OJT. Angka ini belum ditagihkan sekarang karena Tahap 2–3 dan OJT belum dibuka. Yang berjalan sekarang hanya biaya Tahap 1: Rp1.490.000 tanpa camp atau Rp1.990.000 dengan camp. Rinciannya ada di halaman Biaya.",
+      },
+      {
+        q: "Apakah harus sudah mahir bahasa Inggris?",
+        a: "Tidak harus mahir. Kamu perlu dasar yang cukup untuk mengikuti latihan layanan tamu. Itu sebabnya ada tes speaking singkat sebelum pendaftaran, agar admin bisa menyarankan jalur yang sesuai.",
+      },
     ],
-    "related": [
-      "cara-jadi-crew-kapal-pesiar",
-      "syarat-kerja-di-kapal-pesiar",
-      "tips-lolos-interview-kapal-pesiar"
-    ],
-    "teaches": [
+    related: ["cara-jadi-crew-kapal-pesiar", "syarat-kerja-di-kapal-pesiar", "tips-lolos-interview-kapal-pesiar"],
+    teaches: [
+      "Guest-service English",
       "F&B Service",
       "Housekeeping",
-      "Guest-service English",
       "Marlins Test preparation",
-      "Cruise interview preparation"
+      "Cruise interview preparation",
     ],
-    "waMsg": "Halo SAIL Academy Pare, saya ingin tanya Program Utama 12 minggu. Jalur yang saya minati: "
+    waMsg: "Halo SAIL Academy Pare, saya ingin tanya Program Kru Kapal Pesiar 12 Minggu dan daftar tunggunya.",
   },
   {
-    "slug": "food-beverage",
-    "icon": "utensils",
-    "badge": "Jalur program utama",
-    "title": "Jalur F&B Service",
-    "navTitle": "F&B Service",
-    "h1": "Jalur F&B Service dalam Program 12 Minggu",
-    "eyebrow": "Jalur program utama",
-    "lead": "Ingin melamar posisi restoran, tetapi belum terbiasa table setup, tray service, dan melayani tamu dalam bahasa Inggris? Jalur ini melatihnya dalam program utama 12 minggu, termasuk table manner dan cara menjelaskan menu.",
-    "cardDesc": "Jalur restoran dalam program utama: table setup, table manner, tray service, dan English for guest service.",
-    "cardIncludes": "Offline di Pare: camp, modul & sertifikat fisik termasuk",
-    "metaTitle": "Pelatihan F&B Service di Pare | SAIL Academy Pare",
-    "metaDescription": "Jalur F&B Service dalam program utama 12 minggu SAIL Academy Pare: table manner, tray service, menu knowledge, dan latihan interview.",
-    "metaDuration": "12 minggu",
-    "metaMode": "Kampung Inggris, Pare",
-    "level": "Pemula",
-    "workload": "PT240H",
-    "image": "/assets/fb-service.webp",
-    "thumb": "/assets/fb-service-thumb.webp",
-    "imageAlt": "Peserta pelatihan Indonesia mempraktikkan table setup dan tray service di restoran hotel",
-    "facts": [
-      {
-        "icon": "clock",
-        "label": "Durasi",
-        "value": "12 minggu kelas intensif"
-      },
-      {
-        "icon": "users",
-        "label": "Kuota",
-        "value": "Maksimal 12 peserta"
-      },
-      {
-        "icon": "wallet",
-        "label": "Biaya program",
-        "value": "Rp9.990.000, bertahap"
-      },
-      {
-        "icon": "target",
-        "label": "Fokus",
-        "value": "Restoran dan layanan makanan"
-      }
+    slug: "bahasa-inggris-kapal-pesiar",
+    icon: "globe",
+    badge: "Bisa didaftarkan sekarang",
+    title: "Tahap 1 — Bahasa Inggris Kru Kapal Pesiar",
+    navTitle: "Tahap 1: Bahasa Inggris",
+    h1: "Tahap 1: Bahasa Inggris Kru Kapal Pesiar, 4 Minggu",
+    eyebrow: "Tahap 1 dari 4 · 4 minggu di Pare",
+    lead: "Pintu masuk Program 12 Minggu. Dalam 4 minggu kamu melatih bahasa Inggris yang benar-benar dipakai di kapal: menyapa tamu, menjelaskan menu, menangani keluhan, dan menjawab interview. Maksimal 12 peserta. Ini tahap yang bisa didaftarkan sekarang.",
+    cardDesc: "Tahap 1 dari program 12 minggu: 4 minggu bahasa Inggris layanan tamu, latihan interview, dan simulasi Marlins. Bisa didaftarkan sekarang.",
+    cardIncludes: "Offline di Pare: camp, modul & sertifikat fisik termasuk",
+    metaTitle: "Tahap 1: Bahasa Inggris Kru Kapal Pesiar 4 Minggu | SAIL",
+    metaDescription: "Tahap 1 Program Kru Kapal Pesiar 12 Minggu: kelas bahasa Inggris layanan tamu 4 minggu di Pare, maks. 12 peserta. Biaya Rp1.490.000–1.990.000.",
+    metaDuration: "4 minggu",
+    metaMode: "Kampung Inggris, Pare",
+    level: "Pemula–menengah",
+    workload: "PT40H",
+    image: "/assets/layanan-tamu.webp",
+    thumb: "/assets/layanan-tamu-thumb.webp",
+    imageAlt: "Staf hospitality Indonesia melayani tamu hotel dalam bahasa Inggris",
+    status: "open",
+    stage: 1,
+    facts: [
+      { icon: "clock", label: "Durasi", value: "4 minggu kelas intensif" },
+      { icon: "users", label: "Kuota", value: "Maksimal 12 peserta" },
+      { icon: "mapPin", label: "Lokasi", value: "Kampung Inggris, Pare, Kediri" },
+      { icon: "wallet", label: "Biaya", value: "Rp1.490.000–1.990.000" },
+      { icon: "target", label: "Status", value: "Dibuka untuk pendaftaran" },
     ],
-    "intro": [
+    intro: [
+      "Tahap 1 adalah kelas bahasa Inggris untuk orang yang targetnya bekerja di kapal pesiar atau hotel. Materinya bukan grammar umum, tetapi kalimat yang dipakai saat melayani tamu: menyapa, menjelaskan menu, memberi arah, menangani keluhan, dan menjawab pertanyaan interview.",
+      "Setelah lulus Tahap 1, kamu melanjutkan ke Tahap 2 (praktik F&B Service atau Housekeeping, 6 minggu) dan Tahap 3 (interview dan dokumen, 2 minggu), lalu OJT hotel 3–6 bulan. Tahap 2–3 dan OJT dibuka setelah izin program hospitality diperluas — sampai saat itu, lulusan Tahap 1 masuk daftar tunggu tanpa biaya.",
+    ],
+    audience: [
+      "Lulusan SMA/SMK yang belum punya pengalaman kerja dan ingin mulai dari bahasa Inggris dulu.",
+      "Pekerja hotel, restoran, kafe, atau front office yang ingin memperbaiki bahasa Inggris layanan tamu.",
+      "Kamu yang sudah pernah melamar dan ingin memperbaiki bagian interview dan Marlins.",
+      "Kamu yang belum yakin mau ambil jalur F&B atau Housekeeping — Tahap 1 tidak menuntutmu memilih dulu.",
+    ],
+    modules: [
+      {
+        icon: "bell",
+        title: "Minggu 1: Menyapa dan menyambut tamu",
+        desc: "Sapaan, perkenalan diri, memberi informasi fasilitas, dan kalimat pembuka layanan. Latihan speaking berpasangan setiap hari.",
+      },
+      {
+        icon: "utensils",
+        title: "Minggu 2: Menu, fasilitas, dan permintaan tamu",
+        desc: "Menjelaskan menu, bahan, dan pilihan untuk tamu dengan alergi; memberi arah; menerima permintaan khusus; menjawab telepon kerja.",
+      },
+      {
+        icon: "message",
+        title: "Minggu 3: Keluhan dan situasi sulit",
+        desc: "Menangani keluhan dengan sopan, meminta maaf tanpa berdebat, menawarkan solusi, dan melaporkan ke atasan. Role-play situasi nyata.",
+      },
+      {
+        icon: "target",
+        title: "Minggu 4: Interview dan Marlins",
+        desc: "Tell me about yourself, jawaban interview posisi dan perilaku, simulasi Marlins, lalu penilaian akhir: percakapan layanan tanpa membaca teks.",
+      },
+    ],
+    careers: [
+      { title: "Assistant Waiter / F&B Service", desc: "Posisi awal di departemen restoran hotel dan kapal pesiar." },
+      { title: "Housekeeping Attendant", desc: "Membersihkan dan merapikan kamar tamu serta area publik." },
+      { title: "Front Office / Guest Service", desc: "Menyambut tamu dan menjawab pertanyaan tamu hotel." },
+      { title: "Cabin Steward Assistant", desc: "Membantu perawatan kabin tamu di kapal pesiar." },
+    ],
+    faq: [
+      {
+        q: "Apakah Tahap 1 sama dengan Program 12 Minggu?",
+        a: "Bukan. Tahap 1 adalah bagian pertama (4 minggu) dari Program Kru Kapal Pesiar 12 Minggu. Saat ini baru Tahap 1 yang bisa didaftarkan. Tahap 2–3 dan OJT dibuka setelah izin program hospitality diperluas.",
+      },
+      {
+        q: "Berapa biaya Tahap 1?",
+        a: "Rp1.490.000 tanpa camp, atau Rp1.990.000 bila ikut camp di Pare. Dibayar dua tahap: deposit Rp500.000 setelah lolos konsultasi dan tes speaking, lalu pelunasan Rp990.000 sebelum kelas dimulai. Tambahan camp Rp500.000 dibayar bersama pelunasan. Camp, modul, dan sertifikat fisik sudah termasuk; makan peserta, dokumen pelaut, medikal, dan visa belum termasuk.",
+      },
+      {
+        q: "Setelah lulus Tahap 1, saya bisa langsung kerja?",
+        a: "Bisa melamar, karena keterampilan bahasa Inggris dan latihan interviewmu sudah terbentuk. Tetapi untuk posisi kapal pesiar biasanya diminta pengalaman departemen, dan itu bagian Tahap 2 serta OJT yang belum dibuka. Tidak ada jaminan diterima kerja, dan tidak ada biaya penempatan.",
+      },
+      {
+        q: "Apakah harus sudah bisa bahasa Inggris?",
+        a: "Tidak harus mahir. Kamu perlu dasar yang cukup untuk mengikuti latihan percakapan. Ada tes speaking singkat sebelum pendaftaran agar admin bisa menyarankan jalur yang sesuai.",
+      },
+      {
+        q: "Bagaimana ketentuan deposit dan refund?",
+        a: "Deposit Rp500.000 kembali penuh bila kelas dibatalkan lembaga atau jadwal yang dijanjikan tidak tersedia. Pembatalan oleh peserta mengikuti tahapnya: lebih dari 14 hari sebelum kelas deposit kembali dikurangi biaya admin Rp100.000, 7–14 hari deposit kembali 50%, kurang dari 7 hari deposit tidak kembali tetapi bisa dialihkan satu kali ke angkatan berikutnya dalam 6 bulan. Rinciannya ada di halaman Syarat & Ketentuan dan Kebijakan Refund.",
+      },
+    ],
+    related: ["cara-jadi-crew-kapal-pesiar", "syarat-kerja-di-kapal-pesiar", "biaya-hidup-di-kampung-inggris-pare"],
+    teaches: ["Guest-service English", "Interview English", "Marlins simulation", "Telephone & complaint handling"],
+    waMsg: "Halo SAIL Academy Pare, saya ingin tanya Tahap 1 — Bahasa Inggris Kru Kapal Pesiar (4 minggu).",
+    after: {
+      eyebrow: "Setelah lulus Tahap 1",
+      title: "Langkah berikutnya sudah jelas, tidak menggantung",
+      lead: "Lulusan Tahap 1 tidak dilepas tanpa arah. Ini urutan yang kami siapkan, termasuk dokumen yang bisa kamu urus sendiri sambil menunggu Tahap 2 dibuka.",
+      items: [
+        { title: "Sertifikat Tahap 1", desc: "Diberikan setelah menyelesaikan 4 minggu dan penilaian sesuai ketentuan. Kehadiran minimal 85%." },
+        { title: "Daftar tunggu Tahap 2", desc: "Gratis, tanpa pembayaran. Kamu dihubungi lebih dulu saat Tahap 2 (F&B Service atau Housekeeping) dibuka." },
+        { title: "Dokumen yang bisa diurus sekarang", desc: "Paspor, lalu STCW Basic Safety Training (BST), buku pelaut, SAT, CCM, dan medical check-up (PEME) di klinik yang disetujui." },
+        { title: "Cek agen sebelum membayar", desc: "Pastikan agen penempatan punya izin SIUKAK. Agen yang sah tidak memungut biaya penempatan dari pencari kerja." },
+      ],
+    },
+  },
+  {
+    slug: "food-beverage",
+    icon: "utensils",
+    badge: "Tahap 2 · daftar tunggu",
+    title: "Jalur F&B Service",
+    navTitle: "F&B Service",
+    h1: "Jalur F&B Service — Tahap 2 Program 12 Minggu",
+    eyebrow: "Jalur Tahap 2 · Minggu 5–10",
+    lead: "Ingin melamar posisi restoran, tetapi belum terbiasa table setup, tray service, dan melayani tamu dalam bahasa Inggris? Jalur ini melatihnya dalam 6 minggu, setelah kamu menyelesaikan Tahap 1.",
+    cardDesc: "Jalur restoran di Tahap 2: table setup, table manner, tray service, menu knowledge, dan English for guest service.",
+    cardIncludes: "Dibuka setelah izin diperluas",
+    metaTitle: "Jalur F&B Service | Tahap 2 Program 12 Minggu SAIL",
+    metaDescription: "Jalur F&B Service di Tahap 2 Program Kru Kapal Pesiar 12 Minggu: table setup, table manner, tray service, menu knowledge, dan guest-service English.",
+    metaDuration: "6 minggu",
+    metaMode: "Kampung Inggris, Pare",
+    level: "Pemula",
+    workload: "PT120H",
+    image: "/assets/fb-service.webp",
+    thumb: "/assets/fb-service-thumb.webp",
+    imageAlt: "Peserta pelatihan Indonesia mempraktikkan table setup dan tray service di restoran hotel",
+    status: "soon",
+    stage: 2,
+    facts: [
+      { icon: "clock", label: "Durasi", value: "6 minggu (Minggu 5–10)" },
+      { icon: "users", label: "Kuota", value: "Maksimal 12 peserta" },
+      { icon: "wallet", label: "Biaya", value: "Masuk biaya program 12 minggu" },
+      { icon: "target", label: "Status", value: "Belum dibuka · daftar tunggu" },
+    ],
+    intro: [
       "F&B Service dinilai dari hal yang terlihat sederhana: cara menyiapkan meja, membawa tray, menjelaskan menu, dan menjawab permintaan tamu tanpa panik. Di kelas, peserta berlatih berulang lewat praktik langsung.",
-      "Jalur ini bagian dari program utama 12 minggu. Setelah penilaian akhir kelas, peserta melanjutkan OJT hotel 3–6 bulan mengikuti ketersediaan dan kesepakatan tertulis, lalu pendampingan interview."
+      "Jalur ini adalah Tahap 2 dari Program 12 Minggu (Minggu 5–10) dan diambil setelah Tahap 1. Pendaftarannya belum dibuka karena izin program hospitality masih diajukan; kamu bisa masuk daftar tunggu gratis.",
     ],
-    "audience": [
-      "Lulusan SMA/SMK, terutama Kuliner dan Perhotelan.",
+    audience: [
+      "Lulusan SMA/SMK, terutama Kuliner dan Perhotelan, yang sudah menyelesaikan Tahap 1.",
       "Pekerja restoran atau kafe yang ingin belajar standar layanan hotel.",
-      "Kamu yang ingin melamar posisi assistant waiter atau F&B service."
+      "Kamu yang ingin melamar posisi assistant waiter atau F&B service.",
     ],
-    "modules": [
-      {
-        "icon": "utensils",
-        "title": "Table setup & table manner",
-        "desc": "Menyiapkan meja, urutan alat makan, dan etiket makan formal."
-      },
-      {
-        "icon": "bell",
-        "title": "Sequence of service",
-        "desc": "Menyambut tamu, mengambil pesanan, menyajikan, clearing, dan resetting."
-      },
-      {
-        "icon": "book",
-        "title": "Menu & alergi",
-        "desc": "Menjelaskan menu, bahan, dan pilihan untuk tamu dengan alergi."
-      },
-      {
-        "icon": "globe",
-        "title": "English for guest service",
-        "desc": "Percakapan tamu, keluhan, dan permintaan khusus dalam bahasa Inggris."
-      },
-      {
-        "icon": "message",
-        "title": "Mock interview",
-        "desc": "Latihan menjawab pertanyaan interview posisi F&B."
-      }
+    modules: [
+      { icon: "utensils", title: "Table setup & table manner", desc: "Menyiapkan meja, urutan alat makan, dan etiket makan formal." },
+      { icon: "bell", title: "Sequence of service", desc: "Menyambut tamu, mengambil pesanan, menyajikan, clearing, dan resetting." },
+      { icon: "book", title: "Menu & alergi", desc: "Menjelaskan menu, bahan, dan pilihan untuk tamu dengan alergi." },
+      { icon: "globe", title: "English for guest service", desc: "Percakapan tamu, keluhan, dan permintaan khusus dalam bahasa Inggris." },
+      { icon: "message", title: "Mock interview", desc: "Latihan menjawab pertanyaan interview posisi F&B." },
     ],
-    "careers": [
-      {
-        "title": "Assistant Waiter",
-        "desc": "Mendukung waiter dan menyiapkan area meja."
-      },
-      {
-        "title": "F&B Service Staff",
-        "desc": "Layanan restoran hotel dan banquet."
-      },
-      {
-        "title": "Room Service Attendant",
-        "desc": "Mengantar pesanan dan melayani tamu di kamar."
-      }
+    careers: [
+      { title: "Assistant Waiter", desc: "Mendukung waiter dan menyiapkan area meja." },
+      { title: "F&B Service Staff", desc: "Layanan restoran hotel dan banquet." },
+      { title: "Room Service Attendant", desc: "Mengantar pesanan dan melayani tamu di kamar." },
     ],
-    "faq": [
+    faq: [
       {
-        "q": "Apakah lulusan dijamin diterima bekerja di kapal pesiar?",
-        "a": "Tidak. Penerimaan, jadwal berangkat, dan penempatan adalah keputusan perusahaan kapal pesiar dan agen resmi. Program ini menyiapkan keterampilan, bahasa Inggris, CV, dan latihan interview agar kamu siap dinilai. Tidak ada biaya penempatan."
+        q: "Kapan jalur F&B Service bisa didaftarkan?",
+        a: "Belum bisa didaftarkan. Jalur ini bagian dari Tahap 2 yang menunggu perluasan izin LKP English Booster untuk program hospitality. Yang bisa kamu lakukan sekarang: selesaikan Tahap 1 (4 minggu) dan masuk daftar tunggu gratis.",
       },
       {
-        "q": "Berapa lama program utamanya?",
-        "a": "12 minggu kelas intensif di Pare, maksimal 12 peserta. Setelah lulus penilaian akhir kelas, peserta melanjutkan OJT hotel 3–6 bulan mengikuti ketersediaan dan kesepakatan tertulis, lalu pendampingan interview."
+        q: "Apakah harus lulus Tahap 1 dulu?",
+        a: "Ya. Tahap 2 dirancang untuk peserta yang sudah bisa percakapan layanan dasar, dan itu dilatih di Tahap 1. Kelas Tahap 2 langsung masuk praktik departemen tanpa mengulang dasar.",
       },
       {
-        "q": "Berapa biayanya?",
-        "a": "Biaya program Rp9.990.000, dibayar bertahap: deposit Rp1.000.000 setelah lolos konsultasi dan tes speaking, Rp4.500.000 sebelum kelas, dan Rp4.490.000 sebelum OJT. Untuk program offline di Pare ini, camp, modul, dan sertifikat fisik sudah termasuk; sertifikat fisik diberikan setelah menyelesaikan program dan penilaian sesuai ketentuan. Makan peserta individu bisa ditambah bila diminta, dengan biaya dan ketentuan yang dikonfirmasi tertulis; dokumen pelaut, medikal, dan visa belum termasuk."
+        q: "Apakah lulusan dijamin diterima bekerja di kapal pesiar?",
+        a: "Tidak. Penerimaan, jadwal berangkat, dan penempatan adalah keputusan perusahaan kapal pesiar dan agen resmi. Program ini menyiapkan keterampilan, bahasa Inggris, CV, dan latihan interview agar kamu siap dinilai. Tidak ada biaya penempatan.",
       },
-      {
-        "q": "Apakah harus sudah mahir bahasa Inggris?",
-        "a": "Tidak harus mahir. Kamu perlu dasar yang cukup untuk mengikuti latihan layanan tamu. Itu sebabnya ada tes speaking singkat sebelum pendaftaran, agar admin bisa menyarankan jalur yang sesuai."
-      },
-      {
-        "q": "Apa syarat lulus penilaian akhir sebelum OJT?",
-        "a": "Kehadiran minimal 85%, lulus praktik departemen, mampu percakapan layanan tamu tanpa membaca teks, mencapai target simulasi Marlins, dinilai siap pada mock interview, serta grooming dan sikap kerja sesuai standar hotel."
-      }
     ],
-    "related": [
-      "posisi-di-kapal-pesiar",
-      "tips-lolos-interview-kapal-pesiar",
-      "prospek-kerja-perhotelan"
-    ],
-    "teaches": [
-      "Table setup",
-      "Table manner",
-      "Tray service",
-      "Menu knowledge",
-      "Guest-service English"
-    ],
-    "waMsg": "Halo SAIL Academy Pare, saya ingin tanya jalur F&B Service."
+    related: ["posisi-di-kapal-pesiar", "tips-lolos-interview-kapal-pesiar", "prospek-kerja-perhotelan"],
+    teaches: ["Table setup", "Table manner", "Tray service", "Menu knowledge", "Guest-service English"],
+    waMsg: "Halo SAIL Academy Pare, saya ingin tanya jalur F&B Service (Tahap 2) dan daftar tunggunya.",
   },
   {
-    "slug": "housekeeping",
-    "icon": "bed",
-    "badge": "Jalur program utama",
-    "title": "Jalur Housekeeping",
-    "navTitle": "Housekeeping",
-    "h1": "Jalur Housekeeping dalam Program 12 Minggu",
-    "eyebrow": "Jalur program utama",
-    "lead": "Ingin melamar housekeeping, tetapi belum tahu urutan membersihkan kamar standar hotel? Jalur ini melatih making bed, amenities, privasi tamu, dan bahasa Inggris layanan dalam program utama 12 minggu.",
-    "cardDesc": "Jalur tata graha dalam program utama: standar kamar, making bed, trolley, dan English for housekeeping.",
-    "cardIncludes": "Offline di Pare: camp, modul & sertifikat fisik termasuk",
-    "metaTitle": "Pelatihan Housekeeping di Pare | SAIL Academy Pare",
-    "metaDescription": "Jalur Housekeeping dalam program utama 12 minggu SAIL Academy Pare: standar kamar hotel, making bed, amenities, dan latihan interview.",
-    "metaDuration": "12 minggu",
-    "metaMode": "Kampung Inggris, Pare",
-    "level": "Pemula",
-    "workload": "PT240H",
-    "image": "/assets/housekeeping.webp",
-    "thumb": "/assets/housekeeping-thumb.webp",
-    "imageAlt": "Peserta pelatihan Indonesia merapikan tempat tidur dan memeriksa kamar hotel",
-    "facts": [
-      {
-        "icon": "clock",
-        "label": "Durasi",
-        "value": "12 minggu kelas intensif"
-      },
-      {
-        "icon": "users",
-        "label": "Kuota",
-        "value": "Maksimal 12 peserta"
-      },
-      {
-        "icon": "wallet",
-        "label": "Biaya program",
-        "value": "Rp9.990.000, bertahap"
-      },
-      {
-        "icon": "target",
-        "label": "Fokus",
-        "value": "Kamar tamu dan area publik"
-      }
+    slug: "housekeeping",
+    icon: "bed",
+    badge: "Tahap 2 · daftar tunggu",
+    title: "Jalur Housekeeping",
+    navTitle: "Housekeeping",
+    h1: "Jalur Housekeeping — Tahap 2 Program 12 Minggu",
+    eyebrow: "Jalur Tahap 2 · Minggu 5–10",
+    lead: "Ingin melamar housekeeping, tetapi belum tahu urutan membersihkan kamar standar hotel? Jalur ini melatih making bed, amenities, privasi tamu, dan bahasa Inggris layanan dalam 6 minggu, setelah Tahap 1.",
+    cardDesc: "Jalur tata graha di Tahap 2: standar kamar, making bed, trolley, dan English for housekeeping.",
+    cardIncludes: "Dibuka setelah izin diperluas",
+    metaTitle: "Jalur Housekeeping | Tahap 2 Program 12 Minggu SAIL",
+    metaDescription: "Jalur Housekeeping di Tahap 2 Program Kru Kapal Pesiar 12 Minggu: standar kamar hotel, making bed, amenities, privasi tamu, dan housekeeping English.",
+    metaDuration: "6 minggu",
+    metaMode: "Kampung Inggris, Pare",
+    level: "Pemula",
+    workload: "PT120H",
+    image: "/assets/housekeeping.webp",
+    thumb: "/assets/housekeeping-thumb.webp",
+    imageAlt: "Peserta pelatihan Indonesia merapikan tempat tidur dan memeriksa kamar hotel",
+    status: "soon",
+    stage: 2,
+    facts: [
+      { icon: "clock", label: "Durasi", value: "6 minggu (Minggu 5–10)" },
+      { icon: "users", label: "Kuota", value: "Maksimal 12 peserta" },
+      { icon: "wallet", label: "Biaya", value: "Masuk biaya program 12 minggu" },
+      { icon: "target", label: "Status", value: "Belum dibuka · daftar tunggu" },
     ],
-    "intro": [
+    intro: [
       "Housekeeping adalah salah satu jalur masuk ke hotel dan kapal pesiar. Standar kerjanya ketat: urutan membersihkan kamar, detail hasil kerja, kecepatan, dan privasi tamu.",
-      "Jalur ini bagian dari program utama 12 minggu. Setelah penilaian akhir kelas, peserta melanjutkan OJT hotel 3–6 bulan mengikuti ketersediaan dan kesepakatan tertulis, lalu pendampingan interview."
+      "Jalur ini adalah Tahap 2 dari Program 12 Minggu (Minggu 5–10) dan diambil setelah Tahap 1. Pendaftarannya belum dibuka karena izin program hospitality masih diajukan; kamu bisa masuk daftar tunggu gratis.",
     ],
-    "audience": [
-      "Lulusan SMA/SMK yang ingin mulai dari departemen tata graha.",
+    audience: [
+      "Lulusan SMA/SMK yang ingin mulai dari departemen tata graha setelah menyelesaikan Tahap 1.",
       "Pekerja cleaning service atau hotel yang ingin memperbaiki standar kerjanya.",
-      "Kamu yang ingin melamar housekeeping attendant atau cabin steward assistant."
+      "Kamu yang ingin melamar housekeeping attendant atau cabin steward assistant.",
     ],
-    "modules": [
-      {
-        "icon": "bed",
-        "title": "Standar kamar",
-        "desc": "Urutan membersihkan kamar dan kamar mandi, making bed, linen, dan amenities."
-      },
-      {
-        "icon": "shield",
-        "title": "Keselamatan & bahan kimia",
-        "desc": "Penggunaan chemical, alat pelindung, dan pelaporan kerusakan."
-      },
-      {
-        "icon": "users",
-        "title": "Privasi tamu",
-        "desc": "Prosedur mengetuk pintu, lost and found, dan etika masuk kamar."
-      },
-      {
-        "icon": "globe",
-        "title": "English for housekeeping",
-        "desc": "Menjawab permintaan tamu dan melaporkan status kamar."
-      },
-      {
-        "icon": "message",
-        "title": "Mock interview",
-        "desc": "Latihan menjawab pertanyaan interview posisi housekeeping."
-      }
+    modules: [
+      { icon: "bed", title: "Standar kamar", desc: "Urutan membersihkan kamar dan kamar mandi, making bed, linen, dan amenities." },
+      { icon: "shield", title: "Keselamatan & bahan kimia", desc: "Penggunaan chemical, alat pelindung, dan pelaporan kerusakan." },
+      { icon: "users", title: "Privasi tamu", desc: "Prosedur mengetuk pintu, lost and found, dan etika masuk kamar." },
+      { icon: "globe", title: "English for housekeeping", desc: "Menjawab permintaan tamu dan melaporkan status kamar." },
+      { icon: "message", title: "Mock interview", desc: "Latihan menjawab pertanyaan interview posisi housekeeping." },
     ],
-    "careers": [
-      {
-        "title": "Housekeeping Attendant",
-        "desc": "Membersihkan dan merapikan kamar tamu serta area publik hotel."
-      },
-      {
-        "title": "Cabin Steward Assistant",
-        "desc": "Membantu perawatan kabin tamu kapal pesiar."
-      },
-      {
-        "title": "Laundry Attendant",
-        "desc": "Mengelola linen dan seragam sesuai prosedur."
-      }
+    careers: [
+      { title: "Housekeeping Attendant", desc: "Membersihkan dan merapikan kamar tamu serta area publik hotel." },
+      { title: "Cabin Steward Assistant", desc: "Membantu perawatan kabin tamu kapal pesiar." },
+      { title: "Laundry Attendant", desc: "Mengelola linen dan seragam sesuai prosedur." },
     ],
-    "faq": [
+    faq: [
       {
-        "q": "Apakah lulusan dijamin diterima bekerja di kapal pesiar?",
-        "a": "Tidak. Penerimaan, jadwal berangkat, dan penempatan adalah keputusan perusahaan kapal pesiar dan agen resmi. Program ini menyiapkan keterampilan, bahasa Inggris, CV, dan latihan interview agar kamu siap dinilai. Tidak ada biaya penempatan."
+        q: "Kapan jalur Housekeeping bisa didaftarkan?",
+        a: "Belum bisa didaftarkan. Jalur ini bagian dari Tahap 2 yang menunggu perluasan izin LKP English Booster untuk program hospitality. Yang bisa kamu lakukan sekarang: selesaikan Tahap 1 (4 minggu) dan masuk daftar tunggu gratis.",
       },
       {
-        "q": "Berapa lama program utamanya?",
-        "a": "12 minggu kelas intensif di Pare, maksimal 12 peserta. Setelah lulus penilaian akhir kelas, peserta melanjutkan OJT hotel 3–6 bulan mengikuti ketersediaan dan kesepakatan tertulis, lalu pendampingan interview."
+        q: "Apakah harus lulus Tahap 1 dulu?",
+        a: "Ya. Tahap 2 dirancang untuk peserta yang sudah bisa percakapan layanan dasar, dan itu dilatih di Tahap 1. Kelas Tahap 2 langsung masuk praktik departemen tanpa mengulang dasar.",
       },
       {
-        "q": "Berapa biayanya?",
-        "a": "Biaya program Rp9.990.000, dibayar bertahap: deposit Rp1.000.000 setelah lolos konsultasi dan tes speaking, Rp4.500.000 sebelum kelas, dan Rp4.490.000 sebelum OJT. Untuk program offline di Pare ini, camp, modul, dan sertifikat fisik sudah termasuk; sertifikat fisik diberikan setelah menyelesaikan program dan penilaian sesuai ketentuan. Makan peserta individu bisa ditambah bila diminta, dengan biaya dan ketentuan yang dikonfirmasi tertulis; dokumen pelaut, medikal, dan visa belum termasuk."
+        q: "Apakah lulusan dijamin diterima bekerja di kapal pesiar?",
+        a: "Tidak. Penerimaan, jadwal berangkat, dan penempatan adalah keputusan perusahaan kapal pesiar dan agen resmi. Program ini menyiapkan keterampilan, bahasa Inggris, CV, dan latihan interview agar kamu siap dinilai. Tidak ada biaya penempatan.",
       },
-      {
-        "q": "Apakah harus sudah mahir bahasa Inggris?",
-        "a": "Tidak harus mahir. Kamu perlu dasar yang cukup untuk mengikuti latihan layanan tamu. Itu sebabnya ada tes speaking singkat sebelum pendaftaran, agar admin bisa menyarankan jalur yang sesuai."
-      },
-      {
-        "q": "Apa syarat lulus penilaian akhir sebelum OJT?",
-        "a": "Kehadiran minimal 85%, lulus praktik departemen, mampu percakapan layanan tamu tanpa membaca teks, mencapai target simulasi Marlins, dinilai siap pada mock interview, serta grooming dan sikap kerja sesuai standar hotel."
-      }
     ],
-    "related": [
-      "posisi-di-kapal-pesiar",
-      "prospek-kerja-perhotelan",
-      "tips-lolos-interview-kapal-pesiar"
-    ],
-    "teaches": [
-      "Room cleaning sequence",
-      "Making bed",
-      "Amenities",
-      "Guest privacy",
-      "Housekeeping English"
-    ],
-    "waMsg": "Halo SAIL Academy Pare, saya ingin tanya jalur Housekeeping."
+    related: ["posisi-di-kapal-pesiar", "prospek-kerja-perhotelan", "tips-lolos-interview-kapal-pesiar"],
+    teaches: ["Room cleaning sequence", "Making bed", "Amenities", "Guest privacy", "Housekeeping English"],
+    waMsg: "Halo SAIL Academy Pare, saya ingin tanya jalur Housekeeping (Tahap 2) dan daftar tunggunya.",
   },
   {
-    "slug": "perhotelan",
-    "icon": "hotel",
-    "badge": "Program pelengkap",
-    "title": "Speaking for Hospitality Work",
-    "navTitle": "Speaking Hospitality",
-    "h1": "Speaking for Hospitality Work, 4 Minggu",
-    "eyebrow": "Program pelengkap",
-    "lead": "Sudah bekerja melayani tamu, tetapi masih kesulitan saat tamu bertanya dalam bahasa Inggris? Kelas speaking 4 minggu ini untuk pekerja dan calon pekerja hotel, restoran, kafe, dan front office.",
-    "cardDesc": "Program pelengkap 4 minggu: menyapa tamu, menjelaskan menu/fasilitas, keluhan, telepon, dan interview kerja.",
-    "cardIncludes": "Offline: camp, modul & sertifikat fisik · Online bila dibuka: modul & e-sertifikat",
-    "metaTitle": "Speaking for Hospitality Work di Pare | SAIL Academy Pare",
-    "metaDescription": "Kelas speaking hospitality 4 minggu di Pare untuk pekerja hotel, restoran, kafe, dan front office. Biaya Rp1.490.000–1.990.000.",
-    "metaDuration": "4 minggu",
-    "metaMode": "Kampung Inggris, Pare",
-    "level": "Pemula–menengah",
-    "workload": "PT40H",
-    "image": "/assets/front-office.webp",
-    "thumb": "/assets/front-office-thumb.webp",
-    "imageAlt": "Staf hospitality Indonesia menyambut tamu di meja front office hotel",
-    "facts": [
-      {
-        "icon": "clock",
-        "label": "Durasi",
-        "value": "4 minggu"
-      },
-      {
-        "icon": "wallet",
-        "label": "Biaya",
-        "value": "Rp1.490.000–1.990.000"
-      },
-      {
-        "icon": "target",
-        "label": "Cocok untuk",
-        "value": "Pekerja hospitality dan front office"
-      }
+    slug: "bahasa-inggris-hospitality",
+    icon: "file",
+    badge: "Bisa didaftarkan sekarang",
+    title: "Marlins & Interview Sprint",
+    navTitle: "Marlins & Interview",
+    h1: "Marlins & Interview Sprint, 2–4 Minggu",
+    eyebrow: "Kelas singkat · 2–4 minggu",
+    lead: "Sudah punya pengalaman hotel, tetapi pernah gagal Marlins atau interview? Kelas singkat ini fokus memperbaiki bagian yang masih kurang, tanpa mengulang materi dasar.",
+    cardDesc: "Kelas singkat 2–4 minggu: simulasi Marlins, jawaban interview, CV, dan mock interview terekam.",
+    cardIncludes: "Offline: camp, modul & sertifikat fisik · Online bila dibuka: modul & e-sertifikat",
+    metaTitle: "Marlins & Interview Sprint | SAIL Academy Pare",
+    metaDescription: "Kelas Marlins dan interview 2–4 minggu di Pare untuk yang berpengalaman hotel atau pernah gagal seleksi. Biaya Rp999.000–1.490.000.",
+    metaDuration: "2–4 minggu",
+    metaMode: "Pare / hybrid sesuai jadwal",
+    level: "Berpengalaman",
+    workload: "PT30H",
+    image: "/assets/simulasi-interview.webp",
+    thumb: "/assets/simulasi-interview-thumb.webp",
+    imageAlt: "Peserta Indonesia mengikuti simulasi interview hospitality dalam bahasa Inggris",
+    status: "open",
+    facts: [
+      { icon: "clock", label: "Durasi", value: "2–4 minggu" },
+      { icon: "wallet", label: "Biaya", value: "Rp999.000–1.490.000" },
+      { icon: "target", label: "Cocok untuk", value: "Berpengalaman hotel / pernah gagal seleksi" },
+      { icon: "users", label: "Status", value: "Dibuka untuk pendaftaran" },
     ],
-    "intro": [
-      "Banyak pekerja hospitality bisa mengerjakan tugasnya, tetapi kesulitan saat tamu bertanya dalam bahasa Inggris. Kelas ini melatih percakapan yang dipakai saat melayani tamu: menyapa tamu, menjelaskan menu, menangani keluhan, dan menjawab telepon.",
-      "Ini program pelengkap, bukan pengganti program utama 12 minggu. Kelas ini bisa diambil sebelum memilih jalur F&B Service atau Housekeeping."
-    ],
-    "audience": [
-      "Staf hotel, restoran, kafe, dan front office.",
-      "Calon pekerja yang sedang menyiapkan interview.",
-      "Peserta yang ingin menguatkan speaking sebelum program utama."
-    ],
-    "modules": [
-      {
-        "icon": "bell",
-        "title": "Menyambut tamu",
-        "desc": "Sapaan, check-in sederhana, dan memberi informasi fasilitas."
-      },
-      {
-        "icon": "utensils",
-        "title": "Menu & fasilitas",
-        "desc": "Menjelaskan menu, harga, jam operasional, dan pilihan layanan."
-      },
-      {
-        "icon": "message",
-        "title": "Keluhan & telepon",
-        "desc": "Menangani keluhan dengan sopan dan menjawab telepon kerja."
-      },
-      {
-        "icon": "target",
-        "title": "Interview kerja",
-        "desc": "Perkenalan diri dan jawaban pertanyaan interview yang umum."
-      }
-    ],
-    "careers": [
-      {
-        "title": "Front Office Staff",
-        "desc": "Menyambut dan membantu tamu hotel."
-      },
-      {
-        "title": "Restaurant / Cafe Staff",
-        "desc": "Melayani tamu dan menjelaskan menu."
-      },
-      {
-        "title": "Guest Service Staff",
-        "desc": "Menjawab pertanyaan dan keluhan tamu."
-      }
-    ],
-    "faq": [
-      {
-        "q": "Apakah ini program utama kapal pesiar?",
-        "a": "Bukan. Ini kelas speaking pelengkap selama 4 minggu. Program utama hospitality dan kapal pesiar berlangsung 12 minggu dengan jalur F&B Service atau Housekeeping."
-      },
-      {
-        "q": "Berapa biayanya?",
-        "a": "Rp1.490.000–1.990.000, mengikuti format kelas yang dibuka. Peserta offline di Pare sudah termasuk camp, modul, dan sertifikat fisik setelah menyelesaikan program dan penilaian sesuai ketentuan. Bila kelas dibuka online, yang termasuk modul dan e-sertifikat; sertifikat fisik (hard certificate) bisa diminta dengan ongkos kirim ditanggung peserta, dan camp tidak termasuk. Admin mengonfirmasi jadwal, format kelas, dan harga final sebelum pendaftaran."
-      }
-    ],
-    "related": [
-      "prospek-kerja-perhotelan",
-      "tips-lolos-interview-kapal-pesiar"
-    ],
-    "teaches": [
-      "Guest greeting",
-      "Menu explanation",
-      "Complaint handling",
-      "Job interview English"
-    ],
-    "waMsg": "Halo SAIL Academy Pare, saya ingin tanya Speaking for Hospitality Work."
-  },
-  {
-    "slug": "bahasa-inggris-hospitality",
-    "icon": "globe",
-    "badge": "Program pelengkap",
-    "title": "Marlins & Interview Sprint",
-    "navTitle": "Marlins & Interview",
-    "h1": "Marlins & Interview Sprint, 2–4 Minggu",
-    "eyebrow": "Program pelengkap",
-    "lead": "Sudah punya pengalaman hotel, tetapi pernah gagal Marlins atau interview? Kelas singkat 2–4 minggu ini fokus memperbaiki bagian yang masih kurang, tanpa mengulang materi dasar.",
-    "cardDesc": "Program pelengkap 2–4 minggu: simulasi Marlins, jawaban interview, CV, dan mock interview terekam.",
-    "cardIncludes": "Offline: camp, modul & sertifikat fisik · Online bila dibuka: modul & e-sertifikat",
-    "metaTitle": "Marlins & Interview Sprint | SAIL Academy Pare",
-    "metaDescription": "Kelas Marlins dan interview 2–4 minggu di Pare untuk yang berpengalaman hotel atau pernah gagal seleksi. Biaya Rp999.000–1.490.000.",
-    "metaDuration": "2–4 minggu",
-    "metaMode": "Pare / hybrid sesuai jadwal",
-    "level": "Berpengalaman",
-    "workload": "PT30H",
-    "image": "/assets/simulasi-interview.webp",
-    "thumb": "/assets/simulasi-interview-thumb.webp",
-    "imageAlt": "Peserta Indonesia mengikuti simulasi interview hospitality dalam bahasa Inggris",
-    "facts": [
-      {
-        "icon": "clock",
-        "label": "Durasi",
-        "value": "2–4 minggu"
-      },
-      {
-        "icon": "wallet",
-        "label": "Biaya",
-        "value": "Rp999.000–1.490.000"
-      },
-      {
-        "icon": "target",
-        "label": "Cocok untuk",
-        "value": "Berpengalaman hotel / pernah gagal seleksi"
-      }
-    ],
-    "intro": [
+    intro: [
       "Kalau pengalaman kerja sudah ada, kendala yang sering muncul adalah Marlins Test dan cara menjawab interview. Kelas ini fokus pada dua hal itu, jadi kamu tidak perlu mengulang materi dasar yang sudah dikuasai.",
-      "Ini program pelengkap. Untuk pemula tanpa pengalaman departemen, program utama 12 minggu lebih tepat."
+      "Ini kelas pelengkap, bukan pengganti Program 12 Minggu. Untuk pemula tanpa pengalaman departemen, mulailah dari Tahap 1 (4 minggu bahasa Inggris layanan tamu).",
     ],
-    "audience": [
+    audience: [
       "Pekerja hotel/restoran yang ingin melamar ke kapal pesiar.",
       "Kamu yang pernah gagal Marlins Test atau interview agen.",
-      "Peserta pelatihan lain yang perlu latihan tambahan."
+      "Peserta pelatihan lain yang perlu latihan tambahan sebelum melamar.",
     ],
-    "modules": [
+    modules: [
+      { icon: "file", title: "Simulasi Marlins", desc: "Latihan soal, mengatur waktu pengerjaan, lalu membahas bagian yang masih salah." },
+      { icon: "message", title: "Jawaban interview", desc: "Pertanyaan posisi dan perilaku, dijawab dengan pengalamanmu sendiri." },
+      { icon: "book", title: "CV bahasa Inggris", desc: "Merapikan CV agar pengalaman departemenmu terbaca jelas." },
+      { icon: "target", title: "Mock interview terekam", desc: "Simulasi penuh dan umpan balik yang bisa kamu tonton ulang." },
+    ],
+    careers: [
+      { title: "F&B Service", desc: "Menyiapkan CV dan jawaban interview untuk posisi F&B Service." },
+      { title: "Housekeeping", desc: "Menuliskan pengalaman membersihkan kamar dan standar kerja di CV." },
+    ],
+    faq: [
       {
-        "icon": "file",
-        "title": "Simulasi Marlins",
-        "desc": "Latihan soal, mengatur waktu pengerjaan, lalu membahas bagian yang masih salah."
+        q: "Apakah sprint ini menjamin lulus Marlins atau interview?",
+        a: "Tidak. Hasil seleksi tetap keputusan penguji dan agen resmi. Sprint ini melatih soal, jawaban, dan cara menyampaikan pengalamanmu.",
       },
       {
-        "icon": "message",
-        "title": "Jawaban interview",
-        "desc": "Pertanyaan posisi dan perilaku, dijawab dengan pengalamanmu sendiri."
+        q: "Berapa biayanya?",
+        a: "Rp999.000–1.490.000 untuk 2–4 minggu, mengikuti format dan kebutuhan remedial. Peserta offline di Pare sudah termasuk camp, modul, dan sertifikat fisik setelah menyelesaikan program dan penilaian sesuai ketentuan. Bila diikuti online, yang termasuk modul dan e-sertifikat; sertifikat fisik (hard certificate) bisa diminta dengan ongkos kirim ditanggung peserta, dan camp tidak termasuk. Admin mengonfirmasi format kelas dan harga final sebelum pendaftaran.",
       },
-      {
-        "icon": "book",
-        "title": "CV bahasa Inggris",
-        "desc": "Merapikan CV agar pengalaman departemenmu terbaca jelas."
-      },
-      {
-        "icon": "target",
-        "title": "Mock interview terekam",
-        "desc": "Simulasi penuh dan umpan balik yang bisa kamu tonton ulang."
-      }
     ],
-    "careers": [
-      {
-        "title": "F&B Service",
-        "desc": "Menyiapkan CV dan jawaban interview untuk posisi F&B Service."
-      },
-      {
-        "title": "Housekeeping",
-        "desc": "Menuliskan pengalaman membersihkan kamar dan standar kerja di CV."
-      }
-    ],
-    "faq": [
-      {
-        "q": "Apakah sprint ini menjamin lulus Marlins atau interview?",
-        "a": "Tidak. Hasil seleksi tetap keputusan penguji dan agen resmi. Sprint ini melatih soal, jawaban, dan cara menyampaikan pengalamanmu."
-      },
-      {
-        "q": "Berapa biayanya?",
-        "a": "Rp999.000–1.490.000 untuk 2–4 minggu, mengikuti format dan kebutuhan remedial. Peserta offline di Pare sudah termasuk camp, modul, dan sertifikat fisik setelah menyelesaikan program dan penilaian sesuai ketentuan. Bila diikuti online, yang termasuk modul dan e-sertifikat; sertifikat fisik (hard certificate) bisa diminta dengan ongkos kirim ditanggung peserta, dan camp tidak termasuk. Admin mengonfirmasi format kelas dan harga final sebelum pendaftaran."
-      }
-    ],
-    "related": [
-      "tips-lolos-interview-kapal-pesiar",
-      "syarat-kerja-di-kapal-pesiar"
-    ],
-    "teaches": [
-      "Marlins Test simulation",
-      "Interview answers",
-      "English CV",
-      "Mock interview"
-    ],
-    "waMsg": "Halo SAIL Academy Pare, saya ingin tanya Marlins & Interview Sprint."
-  }
+    related: ["tips-lolos-interview-kapal-pesiar", "syarat-kerja-di-kapal-pesiar"],
+    teaches: ["Marlins Test simulation", "Interview answers", "English CV", "Mock interview"],
+    waMsg: "Halo SAIL Academy Pare, saya ingin tanya Marlins & Interview Sprint.",
+  },
 ];
 
-function bySlug(slug){return programs.find((p)=>p.slug===slug);}
-module.exports={programs,bySlug};
+function bySlug(slug) {
+  return programs.find((p) => p.slug === slug);
+}
+module.exports = { programs, bySlug };
