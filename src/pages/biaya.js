@@ -65,7 +65,7 @@ const biayaFaq = [
   },
   {
     q: "Berapa biaya kelas lain?",
-    a: "Marlins & Interview Sprint 2–4 minggu: Rp999.000–1.490.000. Harga final mengikuti format kelas yang dibuka. Peserta offline di Pare sudah termasuk camp, modul, dan sertifikat fisik; peserta online termasuk modul dan e-sertifikat, sedangkan hard certificate bisa diminta dengan ongkos kirim ditanggung peserta.",
+    a: "Marlins & Interview Sprint 2–4 minggu: Rp999.000–1.490.000. Harga final mengikuti format kelas yang dibuka. Peserta offline di Pare mendapat modul dan sertifikat fisik; camp dihitung terpisah dan dikonfirmasi admin sebelum pendaftaran. Peserta online termasuk modul dan e-sertifikat, sedangkan sertifikat fisik bisa diminta dengan ongkos kirim ditanggung peserta.",
   },
 ];
 
@@ -167,7 +167,7 @@ function biayaPage() {
           <tr><th scope="row"><a href="/program/food-beverage/">Jalur F&amp;B Service</a> / <a href="/program/housekeeping/">Housekeeping</a></th><td>6 minggu</td><td>Masuk biaya program (Tahap 2, belum dibuka)</td></tr>
         </tbody>
       </table></div>
-      <p>Harga final mengikuti format kelas yang dibuka. Peserta offline di Pare sudah termasuk camp, modul, dan sertifikat fisik setelah menyelesaikan program dan penilaian sesuai ketentuan. Bila kelas dibuka online, biayanya termasuk modul dan e-sertifikat; sertifikat fisik (hard certificate) bisa diminta dengan ongkos kirim ditanggung peserta, dan camp tidak termasuk.</p>
+      <p>Kelas offline di Pare memakai camp sebagai tambahan Rp500.000 untuk 4 minggu, atau sekitar Rp125.000 per minggu. Kalau kamu sudah tinggal di Pare atau dapat kos sendiri, ambil harga tanpa camp. Modul dan sertifikat fisik sudah termasuk.</p>
 
       <h2>Bandingkan dengan program kursus kapal pesiar lain</h2>
       ${compareBlock({ heading: false })}
@@ -195,7 +195,7 @@ function biayaPage() {
       <p>Rincian tiap paket, rundown, dan permintaan proposal ada di <a href="/paket-sekolah/">halaman paket sekolah</a>.</p>
 
       <h2>Perkiraan biaya hidup di Pare</h2>
-      <p>Camp selama program offline di Pare sudah termasuk, begitu juga modul dan sertifikat fisiknya. Selain biaya program, siapkan anggaran makan (kecuali makan tambahan yang kamu minta dan dikonfirmasi tertulis), transport, laundry, dan pulsa selama kelas. Rinciannya ada di <a href="/blog/biaya-hidup-di-kampung-inggris-pare/">artikel biaya hidup di Kampung Inggris Pare</a>.</p>
+      <p>Modul dan sertifikat fisik sudah termasuk. Camp di Pare Rp500.000 untuk 4 minggu. Selain biaya program, siapkan anggaran makan (kecuali makan tambahan yang kamu minta dan dikonfirmasi tertulis), transport, laundry, dan pulsa selama kelas. Rinciannya ada di <a href="/blog/biaya-hidup-di-kampung-inggris-pare/">artikel biaya hidup di Kampung Inggris Pare</a>.</p>
     </div>
     <div class="inline-cta" style="margin-top:2rem">
       <div>

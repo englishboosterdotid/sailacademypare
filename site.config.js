@@ -94,7 +94,7 @@ module.exports = {
     { icon: "users", title: "Maksimal 12 peserta", text: "Kelas kecil agar setiap peserta dapat giliran praktik dan umpan balik saat mock interview." },
     { icon: "target", title: "Empat tahap yang berurutan", text: "Bahasa Inggris dulu, lalu praktik F&B Service atau Housekeeping, lalu interview dan dokumen, lalu OJT hotel." },
     { icon: "message", title: "Latihan dan penilaian", text: "Praktik departemen, percakapan layanan tanpa membaca teks, simulasi Marlins, dan mock interview." },
-    { icon: "wallet", title: "Biaya dirinci di awal", text: "Tahap 1 Rp1.490.000–1.990.000, dibayar dua tahap, termasuk camp, modul, dan sertifikat fisik. Rencana biaya program 12 minggu Rp9.990.000 ditulis terbuka, dan tahap yang belum dibuka tidak ditagih." },
+    { icon: "wallet", title: "Biaya dirinci di awal", text: "Tahap 1 Rp1.490.000 tanpa camp, Rp1.990.000 dengan camp, dibayar dua tahap. Modul dan sertifikat fisik sudah termasuk. Rencana biaya program 12 minggu Rp9.990.000 ditulis terbuka, dan tahap yang belum dibuka tidak ditagih." },
   ],
 
   // [OPSIONAL] Nomor izin / NIB lembaga (opsional, ditampilkan di halaman Tentang & footer)

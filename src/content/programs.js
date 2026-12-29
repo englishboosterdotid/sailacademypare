@@ -412,7 +412,7 @@ const programs = [
       },
       {
         q: "Berapa biayanya?",
-        a: "Rp999.000–1.490.000 untuk 2–4 minggu, mengikuti format dan kebutuhan remedial. Peserta offline di Pare sudah termasuk camp, modul, dan sertifikat fisik setelah menyelesaikan program dan penilaian sesuai ketentuan. Bila diikuti online, yang termasuk modul dan e-sertifikat; sertifikat fisik (hard certificate) bisa diminta dengan ongkos kirim ditanggung peserta, dan camp tidak termasuk. Admin mengonfirmasi format kelas dan harga final sebelum pendaftaran.",
+        a: "Rp999.000–1.490.000 untuk 2–4 minggu, mengikuti format dan kebutuhan remedial. Peserta offline di Pare mendapat modul dan sertifikat fisik setelah menyelesaikan program dan penilaian; camp dihitung terpisah dan dikonfirmasi admin sebelum pendaftaran. Bila diikuti online, yang termasuk modul dan e-sertifikat; sertifikat fisik bisa diminta dengan ongkos kirim ditanggung peserta. Admin mengonfirmasi format kelas dan harga final sebelum pendaftaran.",
       },
     ],
     related: ["tips-lolos-interview-kapal-pesiar", "syarat-kerja-di-kapal-pesiar"],

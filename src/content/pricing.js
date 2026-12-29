@@ -63,7 +63,7 @@ const pricing = {
     "Latihan menjawab pertanyaan interview dalam bahasa Inggris",
     "Simulasi Marlins Test",
     "Perbaikan CV dan panduan menyiapkan dokumen",
-    "Camp selama program offline di Pare",
+    "Camp di Pare selama 4 minggu (tambahan Rp500.000, opsional)",
     "Modul program",
     "Sertifikat fisik setelah menyelesaikan program dan penilaian sesuai ketentuan",
   ],

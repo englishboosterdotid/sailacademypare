@@ -54,10 +54,10 @@ function priceNote(p) {
       pricing.tahap1.priceTo
     )}</strong> dengan camp, dibayar dua tahap: DP ${rp(pricing.tahap1.stages[0].amount)} setelah lolos konsultasi dan tes speaking, lalu pelunasan ${rp(
       pricing.tahap1.stages[1].amount
-    )} sebelum kelas dimulai. Program offline di Pare ini sudah termasuk camp, modul, dan sertifikat fisik setelah menyelesaikan program dan penilaian sesuai ketentuan. Makan peserta individu bisa ditambah bila diminta, dengan biaya dan ketentuan yang dikonfirmasi tertulis; dokumen pelaut, medikal, dan visa belum termasuk. Tidak ada biaya penempatan.`;
+    )} sebelum kelas dimulai. Camp Rp500.000 itu untuk 4 minggu, sekitar Rp125.000 per minggu. Modul dan sertifikat fisik sudah termasuk setelah kamu menyelesaikan program dan penilaian. Makan bisa ditambah bila diminta, dengan biaya yang dikonfirmasi tertulis; dokumen pelaut, medikal, dan visa belum termasuk. Tidak ada biaya penempatan.`;
   }
   if (p.status === "open") {
-    return "Harga mengikuti format kelas yang dibuka. Peserta offline di Pare sudah termasuk camp, modul, dan sertifikat fisik setelah menyelesaikan program dan penilaian sesuai ketentuan. Bila diikuti online, yang termasuk modul dan e-sertifikat; sertifikat fisik (hard certificate) bisa diminta dengan ongkos kirim ditanggung peserta, tanpa camp. Rincian biaya ada di halaman Biaya.";
+    return "Harga mengikuti format kelas yang dibuka. Peserta offline di Pare mendapat modul dan sertifikat fisik setelah menyelesaikan program dan penilaian; camp dihitung terpisah dan dikonfirmasi admin sebelum pendaftaran. Bila diikuti online, yang termasuk modul dan e-sertifikat; sertifikat fisik bisa diminta dengan ongkos kirim ditanggung peserta. Rincian biaya ada di halaman Biaya.";
   }
   return `Pendaftaran tahap ini <strong>belum dibuka</strong>. Rencana biaya Program 12 Minggu adalah ${rp(
     pricing.main.programPrice
