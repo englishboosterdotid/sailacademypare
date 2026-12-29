@@ -78,7 +78,7 @@ const schoolFaq = [
   { q: "Apakah guru pendamping membayar?", a: "Untuk Hotel Experience Day, guru pendamping gratis dengan rasio 1 per 20 siswa. Rasio paket lain mengikuti proposal final." },
   { q: "Bagaimana dengan alergi makanan dan kondisi kesehatan siswa?", a: "Sekolah mengirim daftar alergi dan kondisi kesehatan penting sebelum kegiatan. Menu dan aktivitas disesuaikan dengan daftar tersebut dan dikonfirmasi dalam proposal." },
   { q: "Apakah siswa boleh difoto dan divideo?", a: "Dokumentasi dilakukan mengikuti izin sekolah dan orang tua/wali. Sekolah menyampaikan batasan foto/video sebelum kegiatan dimulai." },
-  { q: "Kapan harga final disepakati?", a: "Setelah tanggal, jumlah siswa, durasi, hotel, dan kebutuhan makan jelas. Angka di halaman ini adalah harga mulai; harga dan fasilitas final ada di proposal." },
+  { q: "Kapan harga final disepakati?", a: "Setelah tanggal, jumlah siswa, durasi, hotel, dan kebutuhan makan jelas. Angka di halaman adalah harga mulai; harga dan fasilitas final ada di proposal." },
   { q: "Bagaimana ketentuan pembatalan rombongan?", a: "Ketentuan final ditulis dalam proposal atau perjanjian. Bila proposal belum mengaturnya: batal lebih dari 30 hari kalender refund 100% dikurangi biaya pihak ketiga yang terbukti, 15–30 hari refund 75%, 7–14 hari refund 50%, kurang dari 7 hari refund 25% atau pindah tanggal satu kali dalam 6 bulan bila kapasitas tersedia. Rinciannya ada di halaman Syarat & Ketentuan dan Kebijakan Refund." },
   { q: "Apakah sekolah harus langsung setuju setelah meminta proposal?", a: "Tidak. Proposal merinci rundown, fasilitas, dan harga final. Sekolah bisa memeriksanya dulu dan berdiskusi dengan guru atau orang tua sebelum memutuskan." },
 ];
@@ -392,7 +392,7 @@ Ketentuan biaya dan sertifikat: harga program ditulis sebagai harga mulai; camp 
 ## Halaman utama
 - [Beranda](${chrome.absoluteUrl("/")}): ringkasan program kursus kapal pesiar dan perhotelan di Kampung Inggris Pare.
 - [Program](${chrome.absoluteUrl("/program/")}): daftar semua program pelatihan.
-- [Biaya](${chrome.absoluteUrl("/biaya/")}): biaya Tahap 1 (4 minggu, Rp1.990.000, camp sudah termasuk) dan rencana biaya program 12 minggu Rp10.490.000 yang belum dibuka.
+- [Biaya](${chrome.absoluteUrl("/biaya/")}): biaya Tahap 1 (4 minggu, Rp1.990.000, camp sudah termasuk) dan total program 12 minggu Rp10.490.000 per tahap.
 - [Kalkulator Biaya Total](${chrome.absoluteUrl("/kalkulator-biaya/")}): estimasi biaya program plus dokumen pelaut (paspor, BST, SAT, CCM, medical, visa) dan checklist dokumen.
 - [Paket untuk Sekolah](${chrome.absoluteUrl("/paket-sekolah/")}): Hotel Experience Day, edu-trip, camp, Career Day, kalkulator estimasi, dan permintaan proposal untuk SMK/SMA.
 - [Cek Kelayakan 1 Menit](${chrome.absoluteUrl("/pendaftaran/")}): cek awal calon peserta sebelum konsultasi WhatsApp dan tes speaking singkat.

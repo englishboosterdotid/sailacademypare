@@ -1411,7 +1411,7 @@ Kalau OJT-mu hanya 3 bulan, program 12 minggu selesai dalam 6 bulan dan setara R
 
 ## Kalau kamu mulai dari nol
 
-Urutannya biasanya begini: perbaiki bahasa Inggris dulu, lalu praktik departemen, lalu interview dan dokumen, lalu OJT. Di SAIL Academy Pare, tahap pertama itu 4 minggu dan bisa didaftarkan sekarang. Tahap berikutnya dibuka bertahap setelah izin program hospitality diperluas.
+Urutannya biasanya begini: perbaiki bahasa Inggris dulu, lalu praktik departemen, lalu interview dan dokumen, lalu OJT. Di SAIL Academy Pare, tahap pertama itu 4 minggu di Pare dengan camp, dan angkatannya dibuka tiap bulan.
 
 Rincian biaya dan pembandingnya ada di halaman [biaya program](/biaya/), dan peta jalannya di [Program Kru Kapal Pesiar 12 Minggu](/program/kapal-pesiar/). Kalau masih ragu, mulai dari [cek kelayakan 1 menit](/pendaftaran/).
 ', 'Biaya & Dokumen', 'published', 'Biaya Kursus Kapal Pesiar: Bandingkan 3 Model Program', 'Biaya kursus kapal pesiar di Pare Rp1,49–14,5 juta tergantung model: bahasa Inggris saja, diploma 1 tahun, atau langsung ke agen. Ini cara membandingkannya.', '2027-01-26T08:00:00.000Z', '2027-01-26T08:00:00.000Z', '2027-01-26T08:00:00.000Z');

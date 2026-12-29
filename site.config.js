@@ -23,7 +23,7 @@ module.exports = {
   locale: "id_ID",
   language: "id",
   description:
-    "SAIL Academy Pare, program pelatihan hospitality & kapal pesiar di Kampung Inggris Pare. Program Kru Kapal Pesiar 12 minggu: 4 minggu bahasa Inggris, 6 minggu praktik departemen, 2 minggu interview, lalu OJT hotel. Tahap 1 bisa didaftarkan sekarang.",
+    "SAIL Academy Pare, program pelatihan hospitality & kapal pesiar di Kampung Inggris Pare. Program Kru Kapal Pesiar 12 minggu: 4 minggu bahasa Inggris, 6 minggu praktik departemen, 2 minggu interview, lalu OJT hotel. Tahap 1 berjalan 4 minggu di Pare dengan camp.",
 
   contact: {
     // [GANTI] Nomor WhatsApp format internasional tanpa + atau spasi, contoh: 6281234567890
@@ -94,7 +94,7 @@ module.exports = {
     { icon: "users", title: "Maksimal 12 peserta", text: "Kelas kecil agar setiap peserta dapat giliran praktik dan umpan balik saat mock interview." },
     { icon: "target", title: "Empat tahap yang berurutan", text: "Bahasa Inggris dulu, lalu praktik F&B Service atau Housekeeping, lalu interview dan dokumen, lalu OJT hotel." },
     { icon: "message", title: "Latihan dan penilaian", text: "Praktik departemen, percakapan layanan tanpa membaca teks, simulasi Marlins, dan mock interview." },
-    { icon: "wallet", title: "Biaya dirinci di awal", text: "Tahap 1 Rp1.990.000, camp 4 minggu sudah termasuk, dibayar dua tahap. Modul dan sertifikat fisik juga sudah termasuk. Rencana biaya program 12 minggu Rp10.490.000 ditulis terbuka, dan tahap yang belum dibuka tidak ditagih." },
+    { icon: "wallet", title: "Biaya dirinci di awal", text: "Tahap 1 Rp1.990.000, camp 4 minggu sudah termasuk, dibayar dua tahap. Modul dan sertifikat fisik juga sudah termasuk. Total program 12 minggu Rp10.490.000, dibayar per tahap." },
   ],
 
   // [OPSIONAL] Nomor izin / NIB lembaga (opsional, ditampilkan di halaman Tentang & footer)

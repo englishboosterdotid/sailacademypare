@@ -20,7 +20,7 @@ function pendaftaranPage() {
         <div class="field"><label for="cek-age">Usia <span class="req">*</span></label><input id="cek-age" name="age" type="number" min="15" max="60" inputmode="numeric" placeholder="Contoh: 21" required><span class="error-msg"></span></div>
         <div class="field"><label for="cek-education">Pendidikan terakhir <span class="req">*</span></label><select id="cek-education" name="education" required><option value="">Pilih pendidikan</option><option>SMA</option><option>SMK</option><option>D3</option><option>S1</option><option>Lainnya</option></select><span class="error-msg"></span></div>
         <div class="field"><label for="cek-domicile">Domisili <span class="req">*</span></label><input id="cek-domicile" name="domicile" type="text" maxlength="80" placeholder="Kota/kabupaten" required><span class="error-msg"></span></div>
-        <div class="field field-full"><label for="cek-track">Program yang diminati <span class="req">*</span></label><select id="cek-track" name="track" required><option value="">Pilih program</option><option>Tahap 1 — Bahasa Inggris (4 minggu)</option><option>Marlins &amp; Interview Sprint (2–4 minggu)</option><option>Program 12 minggu (daftar tunggu)</option><option>Belum tahu</option></select><span class="error-msg"></span></div>
+        <div class="field field-full"><label for="cek-track">Program yang diminati <span class="req">*</span></label><select id="cek-track" name="track" required><option value="">Pilih program</option><option>Tahap 1 — Bahasa Inggris (4 minggu)</option><option>Marlins &amp; Interview Sprint (2–4 minggu)</option><option>Program 12 minggu (4 tahap)</option><option>Belum tahu</option></select><span class="error-msg"></span></div>
         <div class="field field-full"><label for="cek-experience">Pengalaman hotel/restoran <span class="req">*</span></label><select id="cek-experience" name="experience" required><option value="">Pilih pengalaman</option><option>Belum ada</option><option>Kurang dari 6 bulan</option><option>6–12 bulan</option><option>Lebih dari 1 tahun</option></select><span class="error-msg"></span></div>
         <div class="field field-full"><label for="cek-readiness">Kesiapan mengikuti kelas 4 minggu di Pare <span class="req">*</span></label><select id="cek-readiness" name="readiness" required><option value="">Pilih kesiapan</option><option>Siap</option><option>Masih mempertimbangkan</option><option>Belum siap</option></select><span class="error-msg"></span></div>
         <div class="field field-full"><label for="cek-start">Rencana mulai <span class="req">*</span></label><input id="cek-start" name="start" type="text" maxlength="60" placeholder="Contoh: Januari 2027 / secepatnya" required><span class="error-msg"></span></div>
@@ -42,7 +42,7 @@ function pendaftaranPage() {
         </ol>
       </div>
       <div class="info-card">
-        <h3>Yang bisa didaftarkan sekarang</h3>
+        <h3>Program yang bisa kamu mulai</h3>
         <p>Tahap 1 — Bahasa Inggris Kru Kapal Pesiar, 4 minggu di Pare, maksimal 12 peserta. Biaya Rp1.990.000, camp sudah termasuk.</p>
         <p style="margin-bottom:0"><a href="/program/bahasa-inggris-kapal-pesiar/">Lihat Tahap 1 →</a><br><a href="/biaya/">Lihat rincian biaya →</a><br><a href="/program/">Lihat semua program →</a></p>
       </div>

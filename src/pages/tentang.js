@@ -9,9 +9,9 @@ const { programs } = require("../content/programs.js");
 function tentangPage() {
   const crumbs = [{ name: "Beranda", href: "/" }, { name: "Tentang SAIL" }];
   const values = [
-    { icon: "target", title: "Jujur soal peluang", text: "Kami tidak menjanjikan jaminan kerja. Kami jelaskan apa yang bisa dibantu dan apa yang harus kamu usahakan sendiri." },
+    { icon: "target", title: "Yang kami janjikan prosesnya", text: "Kelas maksimal 12 orang, 96 jam belajar, latihan interview yang direkam, dan CV yang dibaca ulang. Penerimaan kerja tetap keputusan perusahaan kapal pesiar." },
     { icon: "book", title: "Praktik langsung", text: "Peserta berlatih mengerjakan tugasnya: merapikan kamar, menyiapkan meja, melayani tamu, dan berbicara dalam bahasa Inggris." },
-    { icon: "wallet", title: "Biaya dirinci di awal", text: "Rincian biaya dijelaskan sebelum pendaftaran, termasuk bagian yang belum termasuk dan tahap yang belum dibuka." },
+    { icon: "wallet", title: "Biaya dirinci di awal", text: "Rincian biaya dijelaskan sebelum pendaftaran, termasuk apa yang belum termasuk." },
   ];
 
   const permitBox = site.permit.number
@@ -34,9 +34,9 @@ function tentangPage() {
       <h2>Kenapa SAIL dibuka di Pare</h2>
       <p>Banyak orang di sekitar Pare dan daerah lain ingin bekerja di kapal pesiar atau hotel, tetapi belum tahu harus mulai dari mana. Informasi berserakan, biaya tidak jelas, dan masih ada saja yang tertipu janji “dijamin berangkat”.</p>
       <p>SAIL adalah singkatan dari <strong>School of Accommodation, Interview, and Language</strong>. Program utamanya berlangsung 12 minggu, maksimal 12 peserta, dengan empat tahap: 4 minggu bahasa Inggris, 6 minggu praktik departemen, 2 minggu interview dan dokumen, lalu OJT hotel 3–6 bulan.</p>
-      <h2>Lembaga baru, batas programnya jelas</h2>
-      <p>Kami tidak mengklaim alumni, mitra hotel, atau jalur agen yang belum tertulis. OJT dan interview mengikuti ketersediaan, penilaian peserta, dan kesepakatan resmi.</p>
-      <p>Karena itu pendaftaran dibuka bertahap. Saat ini baru Tahap 1 yang bisa didaftarkan, karena izin lembaga masih untuk Kursus dan Pelatihan Bahasa Inggris. Tahap 2–3 dan OJT menyusul setelah izin diperluas. Yang bisa kamu cek sekarang: kurikulum, cara penilaian, rincian biaya, dan batas programnya.</p>
+      <h2>Yang bisa kamu cek sebelum membayar</h2>
+      <p>Kurikulum, cara penilaian, rincian biaya, dan salinan izin lembaga bisa kamu minta sebelum membayar. OJT dan wawancara agen mengikuti kesepakatan resmi dengan hotel mitra dan agen penempatan.</p>
+      <p>Pendaftaran dibuka per tahap, dimulai dari Tahap 1. Angkatan baru dibuka tiap bulan; jadwal terdekat bisa ditanyakan lewat WhatsApp.</p>
       <h2>Cara kami mengajar</h2>
       <p>Tahap 1 membangun bahasa Inggris layanan tamu sampai lancar tanpa membaca teks. Tahap 2 praktik departemen. Tahap 3 CV, dokumen, mock interview, dan penilaian akhir. Setelah lulus, OJT hotel.</p>
     </div>

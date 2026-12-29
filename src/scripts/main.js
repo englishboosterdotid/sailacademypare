@@ -184,9 +184,9 @@
     var TRACK_BY_SLUG = {
       "bahasa-inggris-kapal-pesiar": "Tahap 1 — Bahasa Inggris (4 minggu)",
       "bahasa-inggris-hospitality": "Marlins & Interview Sprint (2–4 minggu)",
-      "kapal-pesiar": "Program 12 minggu (daftar tunggu)",
-      "food-beverage": "Program 12 minggu (daftar tunggu)",
-      "housekeeping": "Program 12 minggu (daftar tunggu)"
+      "kapal-pesiar": "Program 12 minggu (4 tahap)",
+      "food-beverage": "Program 12 minggu (4 tahap)",
+      "housekeeping": "Program 12 minggu (4 tahap)"
     };
     if (presetTrack && TRACK_BY_SLUG[presetTrack]) trackSelect.value = TRACK_BY_SLUG[presetTrack];
     eligibilityForm.addEventListener("submit", function (e) {

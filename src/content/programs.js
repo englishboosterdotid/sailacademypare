@@ -15,9 +15,9 @@ const programs = [
     navTitle: "Program 12 Minggu",
     h1: "Program Kru Kapal Pesiar 12 Minggu di Pare",
     eyebrow: "Program utama · 4 + 6 + 2 minggu, lalu OJT",
-    lead: "Dari bahasa Inggris ke praktik departemen, lalu interview dan OJT hotel. Program ini dibangun untuk pemula yang belum punya pengalaman hospitality. Pendaftaran dibuka bertahap: Tahap 1 (4 minggu) bisa kamu mulai sekarang, Tahap 2–3 dan OJT menyusul setelah izin program hospitality diperluas.",
+    lead: "Dari bahasa Inggris ke praktik departemen, lalu interview dan OJT hotel. Program ini dibangun untuk pemula yang belum punya pengalaman hospitality. Kamu masuk lewat Tahap 1 (4 minggu), lalu lanjut ke tahap berikutnya.",
     cardDesc: "Program utama 12 minggu: 4 minggu bahasa Inggris, 6 minggu praktik departemen, 2 minggu interview, lalu OJT hotel 3–6 bulan. Maks. 12 peserta.",
-    cardIncludes: "Tahap 1 bisa didaftarkan sekarang",
+    cardIncludes: "4 + 6 + 2 minggu, lalu OJT",
     metaTitle: "Program Kru Kapal Pesiar 12 Minggu | SAIL Academy Pare",
     metaDescription: "Program kru kapal pesiar 12 minggu di Pare: 4 minggu bahasa Inggris, 6 minggu F&B atau Housekeeping, 2 minggu interview, lalu OJT hotel.",
     metaDuration: "12 minggu + OJT",
@@ -35,11 +35,10 @@ const programs = [
       { icon: "users", label: "Kuota", value: "Maksimal 12 peserta per angkatan" },
       { icon: "mapPin", label: "Lokasi", value: "Kampung Inggris, Pare, Kediri" },
       { icon: "wallet", label: "Biaya", value: "Tahap 1 Rp1.990.000, camp sudah termasuk" },
-      { icon: "target", label: "Status", value: "Tahap 1 dibuka · Tahap 2–3 daftar tunggu" },
     ],
     intro: [
       "Banyak orang ingin bekerja di kapal pesiar atau hotel, tetapi berhenti di tengah jalan: bahasa Inggrisnya belum cukup, praktik departemennya belum pernah, dan dokumennya belum tahu urutannya. Program 12 minggu ini menyusun ketiganya dalam satu jalur yang berurutan, bukan tiga kursus terpisah.",
-      "Urutannya: 4 minggu bahasa Inggris layanan tamu (Tahap 1), 6 minggu praktik F&B Service atau Housekeeping (Tahap 2), 2 minggu interview dan dokumen (Tahap 3), lalu OJT hotel 3–6 bulan (Tahap 4). Saat ini baru Tahap 1 yang bisa didaftarkan, karena izin LKP English Booster masih untuk Kursus dan Pelatihan Bahasa Inggris. Tahap 2–3 dan OJT dibuka setelah izin diperluas.",
+      "Urutannya: 4 minggu bahasa Inggris layanan tamu (Tahap 1), 6 minggu praktik F&B Service atau Housekeeping (Tahap 2), 2 minggu interview dan dokumen (Tahap 3), lalu OJT hotel 3–6 bulan (Tahap 4). Kamu masuk lewat Tahap 1; tiap tahap dibuka untuk angkatan sendiri.",
     ],
     audience: [
       "Lulusan SMA/SMK yang belum punya pengalaman departemen dan ingin mulai dari bahasa Inggris dulu.",
@@ -71,7 +70,7 @@ const programs = [
       {
         icon: "briefcase",
         title: "Tahap 4 · Setelah lulus: OJT hotel 3–6 bulan",
-        desc: "Praktik kerja di hotel mitra sesuai kesepakatan tertulis, lalu pendampingan melamar lewat agen resmi. Belum dibuka sampai kesepakatan hotel mitra tersedia.",
+        desc: "Praktik kerja di hotel mitra sesuai kesepakatan tertulis, lalu pendampingan melamar lewat agen resmi.",
       },
       {
         icon: "target",
@@ -88,11 +87,11 @@ const programs = [
     faq: [
       {
         q: "Apakah saya bisa langsung mendaftar program 12 minggu?",
-        a: "Belum. Pendaftaran dibuka bertahap. Yang bisa didaftarkan sekarang adalah Tahap 1 (4 minggu bahasa Inggris layanan tamu, Rp1.990.000, camp sudah termasuk). Tahap 2–3 dan OJT belum dibuka karena izin LKP English Booster saat ini baru mencakup Kursus dan Pelatihan Bahasa Inggris; perluasan izin sedang diajukan. Kamu bisa masuk daftar tunggu gratis untuk Tahap 2–3 dan OJT.",
+        a: "Pendaftarannya dibuka per tahap, mulai dari Tahap 1 (4 minggu bahasa Inggris layanan tamu, Rp1.990.000, camp sudah termasuk). Setelah lulus Tahap 1, kamu lanjut ke Tahap 2 praktik departemen dan Tahap 3 interview. Jadwal angkatan berikutnya diinformasikan lewat WhatsApp.",
       },
       {
-        q: "Kalau saya sudah lulus Tahap 1 tapi izin belum diperluas, bagaimana?",
-        a: "Sertifikat Tahap 1 tetap kamu terima setelah menyelesaikan program dan penilaian sesuai ketentuan. Nama kamu tetap di daftar tunggu Tahap 2, dan biaya Tahap 2–3 baru ditagih setelah tahapnya resmi dibuka lalu kamu memutuskan lanjut. Tidak ada pembayaran di muka untuk tahap yang belum dibuka.",
+        q: "Setelah lulus Tahap 1, bagaimana kelanjutannya?",
+        a: "Sertifikat Tahap 1 kamu terima setelah menyelesaikan program dan penilaian. Setelah itu admin menghubungimu soal jadwal Tahap 2. Biaya Tahap 2 dan Tahap 3 hanya ditagih saat tahapnya dimulai dan kamu memutuskan lanjut.",
       },
       {
         q: "Apakah lulusan dijamin diterima bekerja di kapal pesiar?",
@@ -104,7 +103,7 @@ const programs = [
       },
       {
         q: "Berapa biaya program 12 minggu?",
-        a: "Rp10.490.000, camp sudah termasuk, dibayar per tahap: Tahap 1 Rp1.990.000, Tahap 2 Rp4.500.000, Tahap 3 dan pendampingan OJT Rp4.000.000. Biaya Tahap 1 yang kamu bayar sekarang sudah termasuk di angka itu, bukan tambahan. Tahap 2–3 belum ditagih karena belum dibuka. Rinciannya ada di halaman Biaya.",
+        a: "Rp10.490.000, camp sudah termasuk, dibayar per tahap: Tahap 1 Rp1.990.000, Tahap 2 Rp4.500.000, Tahap 3 dan pendampingan OJT Rp4.000.000. Biaya Tahap 1 yang kamu bayar sekarang sudah termasuk di angka itu, bukan tambahan. Rinciannya ada di halaman Biaya.",
       },
       {
         q: "Apakah harus sudah mahir bahasa Inggris?",
@@ -119,18 +118,18 @@ const programs = [
       "Marlins Test preparation",
       "Cruise interview preparation",
     ],
-    waMsg: "Halo SAIL Academy Pare, saya ingin tanya Program Kru Kapal Pesiar 12 Minggu dan daftar tunggunya.",
+    waMsg: "Halo SAIL Academy Pare, saya ingin tanya Program Kru Kapal Pesiar 12 Minggu.",
   },
   {
     slug: "bahasa-inggris-kapal-pesiar",
     icon: "globe",
-    badge: "Bisa didaftarkan sekarang",
+    badge: "Tahap 1",
     title: "Tahap 1 — Bahasa Inggris Kru Kapal Pesiar",
     navTitle: "Tahap 1: Bahasa Inggris",
     h1: "Tahap 1: Bahasa Inggris Kru Kapal Pesiar, 4 Minggu",
     eyebrow: "Tahap 1 dari 4 · 4 minggu di Pare",
-    lead: "Pintu masuk Program 12 Minggu. Dalam 4 minggu kamu melatih bahasa Inggris yang benar-benar dipakai di kapal: menyapa tamu, menjelaskan menu, menangani keluhan, dan menjawab interview. Maksimal 12 peserta. Ini tahap yang bisa didaftarkan sekarang.",
-    cardDesc: "Tahap 1 dari program 12 minggu: 4 minggu bahasa Inggris layanan tamu, latihan interview, dan simulasi Marlins. Bisa didaftarkan sekarang.",
+    lead: "Pintu masuk Program 12 Minggu. Dalam 4 minggu kamu melatih bahasa Inggris yang benar-benar dipakai di kapal: menyapa tamu, menjelaskan menu, menangani keluhan, dan menjawab interview. Maksimal 12 peserta. Kamu bisa mulai dari sini.",
+    cardDesc: "Tahap 1 dari program 12 minggu: 4 minggu bahasa Inggris layanan tamu, latihan interview, dan simulasi Marlins. Offline di Pare dengan camp.",
     cardIncludes: "4 minggu di Pare, camp & sertifikat fisik termasuk",
     metaTitle: "Tahap 1: Bahasa Inggris Kru Kapal Pesiar 4 Minggu | SAIL",
     metaDescription: "Tahap 1 Program Kru Kapal Pesiar 12 Minggu: kelas bahasa Inggris layanan tamu 4 minggu di Pare, maks. 12 peserta. Biaya Rp1.990.000, camp sudah termasuk.",
@@ -149,7 +148,6 @@ const programs = [
       { icon: "users", label: "Kuota", value: "Maksimal 12 peserta" },
       { icon: "mapPin", label: "Lokasi", value: "Kampung Inggris, Pare, Kediri" },
       { icon: "wallet", label: "Biaya", value: "Rp1.990.000, camp sudah termasuk" },
-      { icon: "target", label: "Status", value: "Dibuka untuk pendaftaran" },
     ],
     schedule: {
       eyebrow: "Jadwal harian",
@@ -166,7 +164,7 @@ const programs = [
     },
     intro: [
       "Tahap 1 adalah kelas bahasa Inggris untuk orang yang targetnya bekerja di kapal pesiar atau hotel. Materinya bukan grammar umum, tetapi kalimat yang dipakai saat melayani tamu: menyapa, menjelaskan menu, memberi arah, menangani keluhan, dan menjawab pertanyaan interview.",
-      "Setelah lulus Tahap 1, kamu melanjutkan ke Tahap 2 (praktik F&B Service atau Housekeeping, 6 minggu) dan Tahap 3 (interview dan dokumen, 2 minggu), lalu OJT hotel 3–6 bulan. Tahap 2–3 dan OJT dibuka setelah izin program hospitality diperluas — sampai saat itu, lulusan Tahap 1 masuk daftar tunggu tanpa biaya.",
+      "Setelah lulus Tahap 1, kamu melanjutkan ke Tahap 2 (praktik F&B Service atau Housekeeping, 6 minggu) dan Tahap 3 (interview dan dokumen, 2 minggu), lalu OJT hotel 3–6 bulan. Tiap tahap dibuka untuk angkatan sendiri, dan peserta Tahap 1 dihubungi lebih dulu saat Tahap 2 dibuka.",
     ],
     audience: [
       "Lulusan SMA/SMK yang belum punya pengalaman kerja dan ingin mulai dari bahasa Inggris dulu.",
@@ -209,7 +207,7 @@ const programs = [
       },
       {
         q: "Apakah Tahap 1 sama dengan Program 12 Minggu?",
-        a: "Bukan. Tahap 1 adalah bagian pertama (4 minggu) dari Program Kru Kapal Pesiar 12 Minggu. Saat ini baru Tahap 1 yang bisa didaftarkan. Tahap 2–3 dan OJT dibuka setelah izin program hospitality diperluas.",
+        a: "Bukan. Tahap 1 adalah bagian pertama (4 minggu) dari Program Kru Kapal Pesiar 12 Minggu, lalu lanjut Tahap 2 praktik departemen dan Tahap 3 interview. Kamu mulai dari Tahap 1.",
       },
       {
         q: "Berapa biaya Tahap 1?",
@@ -217,7 +215,7 @@ const programs = [
       },
       {
         q: "Setelah lulus Tahap 1, saya bisa langsung kerja?",
-        a: "Bisa melamar, karena keterampilan bahasa Inggris dan latihan interviewmu sudah terbentuk. Tetapi untuk posisi kapal pesiar biasanya diminta pengalaman departemen, dan itu bagian Tahap 2 serta OJT yang belum dibuka. Tidak ada jaminan diterima kerja, dan tidak ada biaya penempatan.",
+        a: "Bisa melamar, karena keterampilan bahasa Inggris dan latihan interviewmu sudah terbentuk. Untuk posisi kapal pesiar biasanya diminta pengalaman departemen, dan itu yang dilatih di Tahap 2 dan OJT. Tidak ada biaya penempatan di program ini.",
       },
       {
         q: "Apakah harus sudah bisa bahasa Inggris?",
@@ -225,7 +223,7 @@ const programs = [
       },
       {
         q: "Bagaimana ketentuan DP dan refund?",
-        a: "DP Rp500.000 kembali penuh bila kelas dibatalkan lembaga atau jadwal yang dijanjikan tidak tersedia. Pembatalan oleh peserta mengikuti tahapnya: lebih dari 14 hari sebelum kelas DP kembali dikurangi biaya admin Rp100.000, 7–14 hari DP kembali 50%, kurang dari 7 hari DP tidak kembali tetapi bisa dialihkan satu kali ke angkatan berikutnya dalam 6 bulan. Rinciannya ada di halaman Syarat & Ketentuan dan Kebijakan Refund.",
+        a: "DP Rp500.000 kembali penuh kalau kelas dibatalkan lembaga atau jadwal yang dijanjikan tidak tersedia. Kalau kamu sendiri yang membatalkan, berlaku potongan bertahap: makin dekat ke tanggal kelas, makin besar potongannya. Tabel lengkapnya ada di halaman Syarat & Ketentuan.",
       },
     ],
     related: ["cara-jadi-crew-kapal-pesiar", "syarat-kerja-di-kapal-pesiar", "biaya-hidup-di-kampung-inggris-pare"],
@@ -234,10 +232,10 @@ const programs = [
     after: {
       eyebrow: "Setelah lulus Tahap 1",
       title: "Langkah berikutnya sudah jelas, tidak menggantung",
-      lead: "Lulusan Tahap 1 tidak dilepas tanpa arah. Ini urutan yang kami siapkan, termasuk dokumen yang bisa kamu urus sendiri sambil menunggu Tahap 2 dibuka.",
+      lead: "Lulusan Tahap 1 tidak dilepas tanpa arah. Ini urutan yang kami siapkan, termasuk dokumen yang bisa kamu urus sendiri di sela-sela kelas.",
       items: [
         { title: "Sertifikat Tahap 1", desc: "Diberikan setelah menyelesaikan 4 minggu dan penilaian sesuai ketentuan. Kehadiran minimal 85%." },
-        { title: "Daftar tunggu Tahap 2", desc: "Gratis, tanpa pembayaran. Kamu dihubungi lebih dulu saat Tahap 2 (F&B Service atau Housekeeping) dibuka." },
+        { title: "Jadwal Tahap 2", desc: "Admin menghubungimu lebih dulu saat angkatan Tahap 2 (F&B Service atau Housekeeping) dibuka." },
         { title: "Dokumen yang bisa diurus sekarang", desc: "Paspor, lalu STCW Basic Safety Training (BST), buku pelaut, SAT, CCM, dan medical check-up (PEME) di klinik yang disetujui." },
         { title: "Cek agen sebelum membayar", desc: "Pastikan agen penempatan punya izin SIUKAK. Agen yang sah tidak memungut biaya penempatan dari pencari kerja." },
       ],
@@ -246,14 +244,14 @@ const programs = [
   {
     slug: "food-beverage",
     icon: "utensils",
-    badge: "Tahap 2 · daftar tunggu",
+    badge: "Tahap 2",
     title: "Jalur F&B Service",
     navTitle: "F&B Service",
     h1: "Jalur F&B Service — Tahap 2 Program 12 Minggu",
     eyebrow: "Jalur Tahap 2 · Minggu 5–10",
     lead: "Ingin melamar posisi restoran, tetapi belum terbiasa table setup, tray service, dan melayani tamu dalam bahasa Inggris? Jalur ini melatihnya dalam 6 minggu, setelah kamu menyelesaikan Tahap 1.",
     cardDesc: "Jalur restoran di Tahap 2: table setup, table manner, tray service, menu knowledge, dan English for guest service.",
-    cardIncludes: "Dibuka setelah izin diperluas",
+    cardIncludes: "Praktik departemen, 6 minggu",
     metaTitle: "Jalur F&B Service | Tahap 2 Program 12 Minggu SAIL",
     metaDescription: "Jalur F&B Service di Tahap 2 Program Kru Kapal Pesiar 12 Minggu: table setup, table manner, tray service, menu knowledge, dan guest-service English.",
     metaDuration: "6 minggu",
@@ -269,11 +267,10 @@ const programs = [
       { icon: "clock", label: "Durasi", value: "6 minggu (Minggu 5–10)" },
       { icon: "users", label: "Kuota", value: "Maksimal 12 peserta" },
       { icon: "wallet", label: "Biaya", value: "Masuk biaya program 12 minggu" },
-      { icon: "target", label: "Status", value: "Belum dibuka · daftar tunggu" },
     ],
     intro: [
       "F&B Service dinilai dari hal yang terlihat sederhana: cara menyiapkan meja, membawa tray, menjelaskan menu, dan menjawab permintaan tamu tanpa panik. Di kelas, peserta berlatih berulang lewat praktik langsung.",
-      "Jalur ini adalah Tahap 2 dari Program 12 Minggu (Minggu 5–10) dan diambil setelah Tahap 1. Pendaftarannya belum dibuka karena izin program hospitality masih diajukan; kamu bisa masuk daftar tunggu gratis.",
+      "Jalur ini adalah Tahap 2 dari Program 12 Minggu (Minggu 5–10) dan diambil setelah Tahap 1. Peserta Tahap 1 dihubungi lebih dulu saat angkatan Tahap 2 dibuka.",
     ],
     audience: [
       "Lulusan SMA/SMK, terutama Kuliner dan Perhotelan, yang sudah menyelesaikan Tahap 1.",
@@ -294,8 +291,8 @@ const programs = [
     ],
     faq: [
       {
-        q: "Kapan jalur F&B Service bisa didaftarkan?",
-        a: "Belum bisa didaftarkan. Jalur ini bagian dari Tahap 2 yang menunggu perluasan izin LKP English Booster untuk program hospitality. Yang bisa kamu lakukan sekarang: selesaikan Tahap 1 (4 minggu) dan masuk daftar tunggu gratis.",
+        q: "Bagaimana cara masuk jalur F&B Service?",
+        a: "Mulai dari Tahap 1 (4 minggu). Setelah lulus, admin menghubungimu untuk jadwal Tahap 2 dan kamu bisa memilih F&B Service atau Housekeeping.",
       },
       {
         q: "Apakah harus lulus Tahap 1 dulu?",
@@ -308,19 +305,19 @@ const programs = [
     ],
     related: ["posisi-di-kapal-pesiar", "tips-lolos-interview-kapal-pesiar", "prospek-kerja-perhotelan"],
     teaches: ["Table setup", "Table manner", "Tray service", "Menu knowledge", "Guest-service English"],
-    waMsg: "Halo SAIL Academy Pare, saya ingin tanya jalur F&B Service (Tahap 2) dan daftar tunggunya.",
+    waMsg: "Halo SAIL Academy Pare, saya ingin tanya jalur F&B Service (Tahap 2).",
   },
   {
     slug: "housekeeping",
     icon: "bed",
-    badge: "Tahap 2 · daftar tunggu",
+    badge: "Tahap 2",
     title: "Jalur Housekeeping",
     navTitle: "Housekeeping",
     h1: "Jalur Housekeeping — Tahap 2 Program 12 Minggu",
     eyebrow: "Jalur Tahap 2 · Minggu 5–10",
     lead: "Ingin melamar housekeeping, tetapi belum tahu urutan membersihkan kamar standar hotel? Jalur ini melatih making bed, amenities, privasi tamu, dan bahasa Inggris layanan dalam 6 minggu, setelah Tahap 1.",
     cardDesc: "Jalur tata graha di Tahap 2: standar kamar, making bed, trolley, dan English for housekeeping.",
-    cardIncludes: "Dibuka setelah izin diperluas",
+    cardIncludes: "Praktik departemen, 6 minggu",
     metaTitle: "Jalur Housekeeping | Tahap 2 Program 12 Minggu SAIL",
     metaDescription: "Jalur Housekeeping di Tahap 2 Program Kru Kapal Pesiar 12 Minggu: standar kamar hotel, making bed, amenities, privasi tamu, dan housekeeping English.",
     metaDuration: "6 minggu",
@@ -336,11 +333,10 @@ const programs = [
       { icon: "clock", label: "Durasi", value: "6 minggu (Minggu 5–10)" },
       { icon: "users", label: "Kuota", value: "Maksimal 12 peserta" },
       { icon: "wallet", label: "Biaya", value: "Masuk biaya program 12 minggu" },
-      { icon: "target", label: "Status", value: "Belum dibuka · daftar tunggu" },
     ],
     intro: [
       "Housekeeping adalah salah satu jalur masuk ke hotel dan kapal pesiar. Standar kerjanya ketat: urutan membersihkan kamar, detail hasil kerja, kecepatan, dan privasi tamu.",
-      "Jalur ini adalah Tahap 2 dari Program 12 Minggu (Minggu 5–10) dan diambil setelah Tahap 1. Pendaftarannya belum dibuka karena izin program hospitality masih diajukan; kamu bisa masuk daftar tunggu gratis.",
+      "Jalur ini adalah Tahap 2 dari Program 12 Minggu (Minggu 5–10) dan diambil setelah Tahap 1. Peserta Tahap 1 dihubungi lebih dulu saat angkatan Tahap 2 dibuka.",
     ],
     audience: [
       "Lulusan SMA/SMK yang ingin mulai dari departemen tata graha setelah menyelesaikan Tahap 1.",
@@ -361,8 +357,8 @@ const programs = [
     ],
     faq: [
       {
-        q: "Kapan jalur Housekeeping bisa didaftarkan?",
-        a: "Belum bisa didaftarkan. Jalur ini bagian dari Tahap 2 yang menunggu perluasan izin LKP English Booster untuk program hospitality. Yang bisa kamu lakukan sekarang: selesaikan Tahap 1 (4 minggu) dan masuk daftar tunggu gratis.",
+        q: "Bagaimana cara masuk jalur Housekeeping?",
+        a: "Mulai dari Tahap 1 (4 minggu). Setelah lulus, admin menghubungimu untuk jadwal Tahap 2 dan kamu bisa memilih F&B Service atau Housekeeping.",
       },
       {
         q: "Apakah harus lulus Tahap 1 dulu?",
@@ -375,12 +371,12 @@ const programs = [
     ],
     related: ["posisi-di-kapal-pesiar", "prospek-kerja-perhotelan", "tips-lolos-interview-kapal-pesiar"],
     teaches: ["Room cleaning sequence", "Making bed", "Amenities", "Guest privacy", "Housekeeping English"],
-    waMsg: "Halo SAIL Academy Pare, saya ingin tanya jalur Housekeeping (Tahap 2) dan daftar tunggunya.",
+    waMsg: "Halo SAIL Academy Pare, saya ingin tanya jalur Housekeeping (Tahap 2).",
   },
   {
     slug: "bahasa-inggris-hospitality",
     icon: "file",
-    badge: "Bisa didaftarkan sekarang",
+    badge: "Kelas singkat",
     title: "Marlins & Interview Sprint",
     navTitle: "Marlins & Interview",
     h1: "Marlins & Interview Sprint, 2–4 Minggu",
@@ -402,7 +398,6 @@ const programs = [
       { icon: "clock", label: "Durasi", value: "2–4 minggu" },
       { icon: "wallet", label: "Biaya", value: "Rp999.000–1.490.000" },
       { icon: "target", label: "Cocok untuk", value: "Berpengalaman hotel / pernah gagal seleksi" },
-      { icon: "users", label: "Status", value: "Dibuka untuk pendaftaran" },
     ],
     intro: [
       "Kalau pengalaman kerja sudah ada, kendala yang sering muncul adalah Marlins Test dan cara menjawab interview. Kelas ini fokus pada dua hal itu, jadi kamu tidak perlu mengulang materi dasar yang sudah dikuasai.",

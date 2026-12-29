@@ -80,14 +80,14 @@ const pricing = {
       name: "Tahap 1 SAIL — Bahasa Inggris Kru Kapal Pesiar",
       time: "4 minggu",
       costLabel: "Rp1.990.000, camp sudah termasuk",
-      note: "Bisa didaftarkan sekarang",
+      note: "4 minggu, camp termasuk",
       ours: true,
     },
     {
       name: "Program Kru Kapal Pesiar 12 Minggu (SAIL)",
       time: "12 minggu kelas + OJT 3–6 bulan",
       costLabel: "Rp10.490.000, camp sudah termasuk",
-      note: "Tahap 1 dibuka, Tahap 2–3 daftar tunggu",
+      note: "12 minggu kelas + OJT",
       ours: true,
     },
     {
@@ -114,8 +114,8 @@ const pricing = {
     "Biaya Tahap 1 Rp1.990.000, camp 4 minggu di Pare sudah termasuk.",
     "Pembayaran dua tahap: DP Rp500.000 setelah lolos konsultasi dan tes speaking, sisanya sebelum kelas dimulai.",
     "DP kembali penuh bila kelas dibatalkan lembaga atau jadwal yang dijanjikan tidak tersedia.",
-    "Tidak ada biaya penempatan. Kami tidak menjanjikan diterima kerja, kapal tertentu, gaji tertentu, atau tanggal berangkat.",
-    "Tahap 2–3 dan OJT pada Program 12 Minggu belum dibuka untuk pendaftaran. Daftar tunggu gratis sampai izin diperluas.",
+    "Tanpa biaya penempatan. Penerimaan dan jadwal berangkat adalah keputusan perusahaan kapal pesiar dan agen resmi.",
+    "Program 12 Minggu dijalankan per tahap. Pembayaran mengikuti tahap yang sedang berjalan; tidak ada tagihan di muka untuk tahap yang belum dimulai.",
     "Biaya Tahap 1 dihitung sebagai bagian dari biaya Program 12 Minggu, bukan tambahan. Bila kamu lanjut, sisa yang dibayar adalah Tahap 2 dan Tahap 3.",
   ],
 };
@@ -136,7 +136,7 @@ function priceMin(slug) {
 }
 function priceSummary() {
   return (
-    "Program Kru Kapal Pesiar 12 minggu. Tahap 1 (bahasa Inggris, 4 minggu) bisa didaftarkan sekarang: " +
+    "Program Kru Kapal Pesiar 12 minggu. Tahap 1 (bahasa Inggris, 4 minggu): " +
     rp(pricing.tahap1.priceFrom) +
     ", camp sudah termasuk."
   );

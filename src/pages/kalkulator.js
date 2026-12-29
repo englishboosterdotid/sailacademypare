@@ -17,8 +17,8 @@ function kalkulatorPage() {
     { id: "c1d", label: "Visa C1/D (Amerika Serikat)", note: "Sekitar USD 185. Sering diganti perusahaan setelah on board.", min: 2900000, max: 3250000, price: "± Rp3 jt", checked: false },
     { id: "mcv", label: "Visa MCV (Australia)", note: "Biaya pemerintah AUD 0.", min: 0, max: 0, price: "Gratis", checked: false },
     { id: "cadangan", label: "Dana cadangan transport & penginapan", note: "Untuk ke klinik, pusat pelatihan, dan masa tunggu.", min: 1000000, max: 3000000, price: "Rp1–3 jt", checked: false },
-    { id: "tahap1", label: "Tahap 1 — Bahasa Inggris Kru Kapal Pesiar (4 minggu)", note: "Rp1.990.000, camp 4 minggu sudah termasuk. Bisa didaftarkan sekarang.", min: 1990000, max: 1990000, price: "Rp1,99 jt", checked: false },
-    { id: "program", label: "Program Kru Kapal Pesiar 12 Minggu (rencana)", note: "Rp10.490.000, camp sudah termasuk, belum dibuka. Masuk daftar tunggu gratis.", min: 10490000, max: 10490000, price: "Rp10,49 jt", checked: false },
+    { id: "tahap1", label: "Tahap 1 — Bahasa Inggris Kru Kapal Pesiar (4 minggu)", note: "Rp1.990.000, camp 4 minggu sudah termasuk.", min: 1990000, max: 1990000, price: "Rp1,99 jt", checked: false },
+    { id: "program", label: "Program Kru Kapal Pesiar 12 Minggu (4 tahap)", note: "Rp10.490.000, camp sudah termasuk, dibayar per tahap.", min: 10490000, max: 10490000, price: "Rp10,49 jt", checked: false },
     { id: "marlins", label: "Marlins & Interview Sprint (2–4 minggu)", note: "Kelas singkat untuk yang sudah berpengalaman hotel.", min: 999000, max: 1490000, price: "Rp999 rb–1,49 jt", checked: false },
   ];
   const faq = [

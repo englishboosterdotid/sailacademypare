@@ -14,9 +14,9 @@ function programIndexPage() {
     crumbs,
     eyebrow: "Program pelatihan",
     h1: "Program SAIL Academy Pare",
-    lead: `Program utamanya Program Kru Kapal Pesiar 12 Minggu dengan empat tahap: 4 minggu bahasa Inggris, 6 minggu praktik departemen, 2 minggu interview, lalu OJT hotel. Yang bisa didaftarkan sekarang adalah Tahap 1 (4 minggu, ${rp(
+    lead: `Program utamanya Program Kru Kapal Pesiar 12 Minggu dengan empat tahap: 4 minggu bahasa Inggris, 6 minggu praktik departemen, 2 minggu interview, lalu OJT hotel. Yang bisa kamu mulai adalah Tahap 1 (4 minggu, ${rp(
       pricing.tahap1.priceFrom
-    )}, camp sudah termasuk) dan Marlins & Interview Sprint. Tahap 2–3 dan OJT menunggu perluasan izin.`,
+    )}, camp sudah termasuk) dan Marlins & Interview Sprint.`,
   })}
 <section class="section">
   <div class="container">
@@ -30,10 +30,10 @@ ${roadmapSection({ sand: true })}
   <div class="container narrow">
     ${chrome.sectionHead({ eyebrow: "Bingung memilih?", title: "Cara memilih program", lead: "Pilih berdasarkan kondisi kamu sekarang. Kalau ragu, tanya admin dulu sebelum membayar apa pun.", align: "center" })}
     <div class="grid grid-2">
-      <div class="info-card"><h3>Belum punya pengalaman dan bahasa Inggris masih dasar</h3><p>Mulai dari <a href="${TAHAP1}">Tahap 1 — Bahasa Inggris Kru Kapal Pesiar</a>, 4 minggu. Ini pintu masuk Program 12 Minggu dan satu-satunya tahap yang bisa didaftarkan sekarang.</p></div>
+      <div class="info-card"><h3>Belum punya pengalaman dan bahasa Inggris masih dasar</h3><p>Mulai dari <a href="${TAHAP1}">Tahap 1 — Bahasa Inggris Kru Kapal Pesiar</a>, 4 minggu. Ini pintu masuk Program 12 Minggu.</p></div>
       <div class="info-card"><h3>Sudah punya pengalaman hotel, pernah gagal seleksi</h3><p>Ambil <a href="/program/bahasa-inggris-hospitality/">Marlins &amp; Interview Sprint</a> 2–4 minggu untuk memperbaiki soal Marlins, jawaban interview, dan CV.</p></div>
-      <div class="info-card"><h3>Ingin lihat program lengkapnya dulu</h3><p>Baca <a href="/program/kapal-pesiar/">Program Kru Kapal Pesiar 12 Minggu</a> dan peta jalannya, lalu masuk daftar tunggu Tahap 2–3 tanpa biaya.</p></div>
-      <div class="info-card"><h3>Ingin tahu biaya dulu?</h3><p>Lihat <a href="/biaya/">rincian biaya Tahap 1 dan rencana biaya program 12 minggu</a>, atau hitung total dokumen di <a href="/kalkulator-biaya/">kalkulator biaya</a>.</p></div>
+      <div class="info-card"><h3>Ingin lihat program lengkapnya dulu</h3><p>Baca <a href="/program/kapal-pesiar/">Program Kru Kapal Pesiar 12 Minggu</a> dan peta jalannya: 4 tahap, durasi, dan biaya tiap tahap.</p></div>
+      <div class="info-card"><h3>Ingin tahu biaya dulu?</h3><p>Lihat <a href="/biaya/">rincian biaya Tahap 1 dan total program 12 minggu</a>, atau hitung total dokumen di <a href="/kalkulator-biaya/">kalkulator biaya</a>.</p></div>
     </div>
   </div>
 </section>
@@ -61,11 +61,13 @@ function priceNote(p) {
   if (p.status === "open") {
     return "Harga mengikuti kebutuhan remedial. Kelas berjalan offline di Pare; modul dan sertifikat fisik sudah termasuk setelah menyelesaikan program dan penilaian, camp dihitung terpisah dan dikonfirmasi admin sebelum pendaftaran. Rincian biaya ada di halaman Biaya.";
   }
-  return `Pendaftaran tahap ini <strong>belum dibuka</strong>. Rencana biaya Program 12 Minggu adalah ${rp(
+  return `Biaya Program 12 Minggu ${rp(
     pricing.main.programPrice
-  )}, dibayar tiga tahap setelah Tahap 2 resmi dibuka. Yang bisa kamu bayar sekarang hanya Tahap 1: ${rp(
-    pricing.tahap1.priceFrom
-  )}, camp sudah termasuk. Tidak ada pembayaran di muka untuk tahap yang belum dibuka, dan tidak ada biaya penempatan.`;
+  )}, camp sudah termasuk, dibayar per tahap: ${rp(
+    pricing.main.stages[0].amount
+  )} (Tahap 1), ${rp(pricing.main.stages[1].amount)} (Tahap 2), ${rp(
+    pricing.main.stages[2].amount
+  )} (Tahap 3 dan pendampingan OJT). Kamu mulai dari Tahap 1. Tidak ada biaya penempatan.`;
 }
 
 function heroActions(p) {
@@ -73,7 +75,7 @@ function heroActions(p) {
     return `<a class="btn btn-wa btn-lg" href="${chrome.waLink(p.waMsg)}" target="_blank" rel="noopener" data-track="whatsapp" data-track-location="program_hero">${icon("whatsapp")} Tanya via WhatsApp</a>
           <a class="btn btn-primary btn-lg" href="/pendaftaran/?program=${p.slug}">Cek Kelayakan 1 Menit ${icon("arrowRight")}</a>`;
   }
-  return `<a class="btn btn-wa btn-lg" href="${chrome.waLink(p.waMsg)}" target="_blank" rel="noopener" data-track="whatsapp" data-track-location="program_hero">${icon("whatsapp")} Masuk Daftar Tunggu</a>
+  return `<a class="btn btn-wa btn-lg" href="${chrome.waLink(p.waMsg)}" target="_blank" rel="noopener" data-track="whatsapp" data-track-location="program_hero">${icon("whatsapp")} Tanya via WhatsApp</a>
           <a class="btn btn-primary btn-lg" href="${TAHAP1}">Mulai dari Tahap 1 ${icon("arrowRight")}</a>`;
 }
 
@@ -247,11 +249,11 @@ ${chrome.faqBlock(p.faq, { eyebrow: "FAQ", title: "Pertanyaan seputar " + p.titl
 </section>
 
 ${chrome.ctaBand({
-  title: p.status === "open" ? "Tertarik dengan " + p.title + "?" : "Masuk daftar tunggu " + p.title + "?",
+  title: "Tertarik dengan " + p.title + "?",
   text:
     p.status === "open"
       ? "Tanyakan jadwal, biaya, dan apakah program ini cocok dengan latar belakangmu. Konsultasi lewat WhatsApp belum berbayar dan belum mewajibkanmu mendaftar."
-      : "Daftar tunggu gratis dan belum ada pembayaran. Kamu dihubungi lebih dulu saat tahap ini dibuka. Sementara itu, Tahap 1 sudah bisa kamu mulai sekarang.",
+      : "Tanyakan jadwal angkatan berikutnya dan biaya tahapnya lewat WhatsApp. Kamu bisa mulai dari Tahap 1 sambil menunggu.",
   waMsg: p.waMsg,
   primary:
     p.status === "open"

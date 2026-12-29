@@ -14,11 +14,11 @@ const biayaFaq = [
     )} setelah lolos konsultasi dan tes speaking, lalu pelunasan ${rp(pricing.tahap1.stages[1].amount)} sebelum kelas dimulai.`,
   },
   {
-    q: "Kenapa biaya program 12 minggu belum bisa dibayar?",
-    a: "Karena Tahap 2–3 dan OJT belum dibuka untuk pendaftaran. Izin LKP English Booster saat ini baru mencakup Kursus dan Pelatihan Bahasa Inggris, dan perluasan izin untuk program hospitality sedang diajukan. Kami tidak menagih tahap yang belum bisa kami jalankan. Daftar tunggunya gratis.",
+    q: "Bagaimana cara membayar program 12 minggu?",
+    a: "Dibayar per tahap. Tahap 1 Rp1.990.000 dibayar saat kamu mulai, Tahap 2 Rp4.500.000 saat praktik departemen dimulai, dan Tahap 3 Rp4.000.000 saat tahap interview dan pendampingan OJT dimulai. Kamu hanya membayar tahap yang sedang kamu jalani.",
   },
   {
-    q: "Berapa rencana biaya program 12 minggu?",
+    q: "Berapa total biaya program 12 minggu?",
     a: `${rp(pricing.main.programPrice)}, camp sudah termasuk. Dibayar per tahap: Tahap 1 ${rp(
       pricing.main.stages[0].amount
     )}, Tahap 2 ${rp(pricing.main.stages[1].amount)}, Tahap 3 dan pendampingan OJT ${rp(
@@ -59,7 +59,7 @@ const biayaFaq = [
   },
   {
     q: "Kalau saya batal atau ingin pindah angkatan, bagaimana?",
-    a: "Batal lebih dari 14 hari kalender sebelum kelas: DP kembali dikurangi biaya admin Rp100.000 dan pembayaran tahap lain kembali dikurangi biaya pihak ketiga yang terbukti tidak bisa dikembalikan. Batal 7–14 hari: DP kembali 50%. Batal kurang dari 7 hari: DP tidak kembali, tetapi bisa dialihkan satu kali ke angkatan berikutnya dalam 6 bulan. Setelah kelas berjalan tidak ada refund tunai untuk tahap yang sedang berjalan; keadaan darurat yang terbukti bisa diajukan untuk pembekuan atau pindah angkatan satu kali. Rincian lengkap ada di halaman Syarat & Ketentuan dan Kebijakan Refund.",
+    a: "DP Rp500.000 kembali penuh kalau kelas dibatalkan lembaga atau jadwal yang dijanjikan tidak tersedia. Kalau kamu sendiri yang membatalkan, berlaku potongan bertahap: makin dekat ke tanggal kelas, makin besar potongannya. Tabel lengkapnya ada di halaman Syarat & Ketentuan."
   },
   {
     q: "Bagaimana cara mengajukan refund dan berapa lama prosesnya?",
@@ -91,17 +91,17 @@ function biayaPage() {
     crumbs,
     eyebrow: "Biaya program",
     h1: "Biaya Program SAIL Academy Pare",
-    lead: `Yang bisa dibayar sekarang hanya Tahap 1: ${rp(
+    lead: `Mulai dari ${rp(
       pricing.tahap1.priceFrom
-    )}, camp 4 minggu di Pare sudah termasuk. Rencana biaya program 12 minggu sebesar ${rp(
+    )} untuk 4 minggu pertama, camp sudah termasuk. Total program 12 minggu ${rp(
       pricing.main.programPrice
-    )} baru ditagih setelah Tahap 2 dibuka. Semua yang belum termasuk juga ditulis di halaman ini.`,
+    )}, dibayar per tahap: kamu hanya membayar tahap yang sedang dijalani.`,
   })}
 <section class="section section-white">
   <div class="container narrow">
     <div class="prose">
-      <h2>Tahap 1 — bisa didaftarkan sekarang</h2>
-      <p>Bahasa Inggris Kru Kapal Pesiar, 4 minggu kelas intensif di Kampung Inggris Pare, maksimal 12 peserta per angkatan. Ini tahap pertama dari Program 12 Minggu dan satu-satunya tahap yang sudah dibuka untuk pendaftaran.</p>
+      <h2>Tahap 1 — 4 minggu bahasa Inggris</h2>
+      <p>Bahasa Inggris Kru Kapal Pesiar, 4 minggu kelas intensif di Kampung Inggris Pare, maksimal 12 peserta per angkatan. Ini tahap pertama dari Program 12 Minggu: Senin–Kamis 4 pertemuan sehari, Jumat exam mingguan, total 96 jam.</p>
       <div class="table-wrap"><table>
         <thead><tr><th scope="col">Tahap pembayaran</th><th scope="col">Jumlah</th></tr></thead>
         <tbody>
@@ -113,8 +113,8 @@ function biayaPage() {
       </table></div>
       <p>${chrome.esc(pricing.tahap1.refund)} Kursi angkatan terkunci setelah DP terverifikasi. Ketentuan pembatalan oleh peserta, pindah angkatan, dan proses refund ada di <a href="/syarat-ketentuan/">Syarat &amp; Ketentuan dan Kebijakan Refund</a>.</p>
 
-      <h2>Program 12 minggu — rencana biaya, belum dibuka</h2>
-      <p>Program lengkapnya berjalan 12 minggu kelas di Pare lalu OJT hotel 3–6 bulan. Tahap 2 (praktik F&amp;B Service atau Housekeeping), Tahap 3 (interview dan dokumen), dan OJT belum dibuka karena izin program hospitality masih diajukan. Biaya di bawah ini belum ditagih dan tidak perlu dibayar untuk masuk daftar tunggu.</p>
+      <h2>Program 12 minggu — total dan tahapannya</h2>
+      <p>Program lengkapnya berjalan 12 minggu kelas di Pare lalu OJT hotel 3–6 bulan: Tahap 2 praktik F&amp;B Service atau Housekeeping, Tahap 3 interview dan dokumen, lalu OJT. Pembayarannya mengikuti tahap yang sedang kamu jalani.</p>
       <div class="table-wrap"><table>
         <thead><tr><th scope="col">Tahap pembayaran</th><th scope="col">Jumlah</th></tr></thead>
         <tbody>
@@ -124,8 +124,8 @@ function biayaPage() {
           <tr><th scope="row">Total (camp sudah termasuk)</th><td><strong>${rp(pricing.main.programPrice)}</strong></td></tr>
         </tbody>
       </table></div>
-      <p>Biaya Tahap 1 yang kamu bayar sekarang dihitung sebagai bagian dari angka di atas, bukan tambahan. Kalau kamu lanjut, yang dibayar berikutnya hanya Tahap 2 dan Tahap 3.</p>
-      <p class="disclaimer-small">Tahap 2 dan Tahap 3 belum ditagih. Tidak ada pembayaran di muka untuk tahap yang belum dibuka.</p>
+      <p>Tahap 1 yang kamu bayar sekarang sudah termasuk di angka itu. Kalau kamu lanjut, sisanya hanya Tahap 2 dan Tahap 3.</p>
+      <p class="disclaimer-small">Tahap 2 dan Tahap 3 ditagih saat tahapnya dimulai, bukan di muka.</p>
 
       <h2>Biaya dalam tiga angka</h2>
       <div class="grid grid-3">
@@ -145,18 +145,18 @@ function biayaPage() {
           <p>Program 1 tahun menunda penghasilan sekitar 8 bulan lebih lama. Dengan gaji awal kru Rp10 juta per bulan, selisih 8 bulan itu sekitar Rp80 juta — jauh lebih besar daripada selisih biaya programnya.</p>
         </div>
       </div>
-      <p>Harga di halaman ini kami tulis terbuka. Di Kampung Inggris banyak lembaga baru menyebut biaya setelah kamu chat, jadi angka di atas bisa langsung kamu bandingkan. Untuk menghitung biaya program plus dokumen pelaut dalam satu angka, buka <a href="/kalkulator-biaya/">kalkulator biaya total</a>.</p>
+      <p>Semua angka di atas terbuka sejak awal, jadi kamu bisa membandingkannya sebelum menghubungi kami. Banyak lembaga di Kampung Inggris baru menyebut biaya setelah kamu chat. Mau lihat total biaya program plus dokumen pelaut dalam satu angka? Buka <a href="/kalkulator-biaya/">kalkulator biaya total</a>.</p>
 
-      <h2>Yang sudah termasuk di Tahap 1</h2>
+      <h2>Yang kamu dapat di Tahap 1</h2>
       <ul>
         ${pricing.included.map((x) => `<li>${chrome.esc(x)}</li>`).join("\n        ")}
       </ul>
 
-      <h2>Yang belum termasuk</h2>
+      <h2>Yang perlu kamu siapkan sendiri</h2>
       <ul>
         ${pricing.notIncluded.map((x) => `<li>${chrome.esc(x)}</li>`).join("\n        ")}
       </ul>
-      <p class="disclaimer-small">Tidak ada biaya penempatan. Penerimaan, jadwal berangkat, dan penempatan adalah keputusan perusahaan kapal pesiar dan agen resmi. Program ini tidak menjanjikan diterima, kapal tertentu, gaji tertentu, atau tanggal berangkat.</p>
+      <p class="disclaimer-small">Tanpa biaya penempatan. Penerimaan, jadwal berangkat, dan penempatan adalah keputusan perusahaan kapal pesiar dan agen resmi, bukan janji lembaga kursus.</p>
 
       <h2>Semua program dan statusnya</h2>
       <div class="table-wrap"><table>
@@ -175,8 +175,8 @@ function biayaPage() {
             .join("\n          ")}
           <tr><th scope="row"><a href="/program/kapal-pesiar/">Program Kru Kapal Pesiar 12 Minggu</a></th><td>12 minggu + OJT</td><td>${rp(
             pricing.main.programPrice
-          )} (rencana, belum dibuka)</td></tr>
-          <tr><th scope="row"><a href="/program/food-beverage/">Jalur F&amp;B Service</a> / <a href="/program/housekeeping/">Housekeeping</a></th><td>6 minggu</td><td>Masuk biaya program (Tahap 2, belum dibuka)</td></tr>
+          )}</td></tr>
+          <tr><th scope="row"><a href="/program/food-beverage/">Jalur F&amp;B Service</a> / <a href="/program/housekeeping/">Housekeeping</a></th><td>6 minggu</td><td>Masuk biaya program (Tahap 2)</td></tr>
         </tbody>
       </table></div>
       <p>Camp 4 minggu di Pare sudah termasuk di harga dan tidak dijual terpisah. Isinya kamar di asrama camp, kelas camp pagi (vocabulary dan drill), dan kelas camp malam (speaking practice). Main class dipegang tutor SAIL. Modul dan sertifikat fisik juga sudah termasuk.</p>
@@ -227,7 +227,7 @@ ${chrome.ctaBand({ waMsg: "Halo SAIL Academy Pare, saya ingin tanya biaya progra
   return chrome.layout({
     title: "Biaya Program Tahap 1 & Program 12 Minggu | SAIL Academy",
     description:
-      "Biaya SAIL Academy Pare: Tahap 1 (4 minggu) Rp1.990.000, camp sudah termasuk, bisa didaftarkan sekarang. Rencana biaya program 12 minggu Rp10.490.000 belum dibuka.",
+      "Biaya SAIL Academy Pare: Tahap 1 (4 minggu) Rp1.990.000, camp sudah termasuk. Total program 12 minggu Rp10.490.000, dibayar per tahap.",
     path: "/biaya/",
     active: "biaya",
     jsonLd: [schema.organization(), schema.breadcrumb(crumbs), schema.faqPage(biayaFaq)],
