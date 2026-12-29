@@ -1,5 +1,6 @@
 import programsModule from "../../src/content/programs.js";
 import { json, error, readJson, nowIso, truncate } from "../_lib/http.js";
+import { notifyNewRegistration } from "../_lib/notify.js";
 
 const ALLOWED_PROGRAMS = programsModule.programs.map((p) => p.slug).concat(["konsultasi"]);
 const ATTR_KEYS = ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term", "gclid", "fbclid", "ttclid", "referrer", "landing_page"];
@@ -11,7 +12,7 @@ function normalizePhone(raw) {
   return d;
 }
 
-export async function onRequestPost({ request, env }) {
+export async function onRequestPost({ request, env, waitUntil }) {
   if (!env.DB) return error("Layanan pendaftaran belum dikonfigurasi.", 503);
   const body = await readJson(request);
   if (!body) return error("Format data tidak valid.", 400);
@@ -72,5 +73,32 @@ export async function onRequestPost({ request, env }) {
     )
     .run();
 
-  return json({ ok: true, id: res.meta ? res.meta.last_row_id : null }, 201);
+  const id = res.meta ? res.meta.last_row_id : null;
+
+  // Notifikasi email ke admin lewat Resend. Tidak menahan respons ke calon siswa;
+  // kalau pengiriman gagal, data tetap tersimpan di D1.
+  const job = notifyNewRegistration(env, {
+    id,
+    name,
+    whatsapp,
+    email,
+    program,
+    message,
+    utm_source: a.utm_source,
+    utm_medium: a.utm_medium,
+    utm_campaign: a.utm_campaign,
+    utm_content: a.utm_content,
+    utm_term: a.utm_term,
+    gclid: a.gclid,
+    fbclid: a.fbclid,
+    ttclid: a.ttclid,
+    referrer: a.referrer,
+    landing_page: a.landing_page,
+    created_at: now,
+  }).catch(() => ({ ok: false }));
+
+  if (typeof waitUntil === "function") waitUntil(job);
+  else await job;
+
+  return json({ ok: true, id }, 201);
 }

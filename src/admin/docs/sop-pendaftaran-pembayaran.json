@@ -1,0 +1,81 @@
+{
+  "id": "sop-pendaftaran-pembayaran",
+  "title": "SOP Pendaftaran dan Pembayaran",
+  "category": "Operasional",
+  "meta": "Alur dari chat sampai hari pertama",
+  "updated": "30 Desember 2026",
+  "status": "berlaku",
+  "summary": "Urutan langkah pendaftaran Tahap 1: konsultasi, tes speaking, DP, konfirmasi angkatan, pelunasan, dan hari pertama. Termasuk aturan pembatalan yang berlaku.",
+  "sections": [
+    {
+      "type": "table",
+      "title": "Ringkasan alur",
+      "head": ["Langkah", "Siapa", "Yang dicatat"],
+      "rows": [
+        ["1. Lead masuk dari WhatsApp atau situs", "Admin", "Nama, nomor WA, program yang diminati, sumber (iklan atau langsung)"],
+        ["2. Konsultasi dan rekomendasi jalur", "Admin", "Latar belakang, rekomendasi, hasil percakapan"],
+        ["3. Tes speaking penempatan 10 menit", "Tutor atau admin", "Level awal, catatan singkat, jadwal yang cocok"],
+        ["4. Tawaran Tahap 1 dan persetujuan", "Admin", "Tanggal angkatan, harga, isi yang sudah termasuk"],
+        ["5. DP Rp500.000", "Admin", "Tanggal bayar, bukti transfer, nomor invoice"],
+        ["6. Konfirmasi kursi dan info logistik", "Admin", "Tanggal mulai, jam, alamat, barang bawaan, aturan camp"],
+        ["7. Pelunasan Rp1.490.000 sebelum kelas mulai", "Admin", "Tanggal bayar, bukti, nomor invoice"],
+        ["8. Hari pertama dan pengenalan", "Tutor", "Kehadiran, pembagian kelas dan kamar, kontak darurat"]
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Rincian tiap langkah",
+      "items": [
+        { "title": "1. Lead masuk", "text": "Setiap pendaftar dari situs otomatis masuk ke menu Pendaftaran dan dikirim ke email admin. Pesan WhatsApp yang belum mengisi formulir dicatat manual di panel dengan status baru." },
+        { "title": "2. Konsultasi", "text": "Pakai alur di dokumen Panduan Konsultasi WhatsApp: tanya latar belakang, rekomendasikan satu jalur, sebut biaya dan isi." },
+        { "title": "3. Tes speaking", "text": "Sepuluh menit, lisan, santai. Yang dinilai: bisa memperkenalkan diri, memahami pertanyaan sederhana, dan menjawab dengan kalimat pendek. Hasilnya menentukan apakah peserta masuk Tahap 1 langsung atau perlu kelas dasar dulu. Tes ini belum berbayar." },
+        { "title": "4. Tawaran dan persetujuan", "text": "Sebutkan harga Rp1.990.000, rincian yang sudah termasuk, dua tahap pembayaran, dan tanggal angkatan. Kirim tautan /biaya/ dan /syarat-ketentuan/ sebelum meminta DP." },
+        { "title": "5. DP Rp500.000", "text": "Setelah DP terverifikasi, kursi angkatan terkunci. Kirim konfirmasi tertulis berisi nama angkatan, tanggal mulai, dan sisa pembayaran. Catat status di panel: dihubungi." },
+        { "title": "6. Konfirmasi kursi dan logistik", "text": "Kirim satu pesan berisi: tanggal dan jam mulai, alamat Jl. Asparaga No. 81 Tegalsari, Tulungrejo, Pare, daftar barang bawaan, aturan camp, nomor yang bisa dihubungi, dan nama admin yang mendampingi." },
+        { "title": "7. Pelunasan Rp1.490.000", "text": "Paling lambat sebelum kelas dimulai. Kirim bukti bayar, verifikasi, kirim konfirmasi lunas. Status panel jadi selesai setelah peserta masuk kelas." },
+        { "title": "8. Hari pertama", "text": "Tutor menyambut, menjelaskan jadwal harian dan aturan, membagi kelas dan kamar, mencatat kontak darurat. Admin memastikan peserta sudah masuk daftar hadir." }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Pembayaran",
+      "head": ["Hal", "Ketentuan"],
+      "rows": [
+        ["Nominal", "DP Rp500.000; pelunasan Rp1.490.000; total Rp1.990.000"],
+        ["Metode", "Transfer ke rekening resmi lembaga, atau tautan pembayaran Midtrans bila tersedia"],
+        ["Bukti", "Simpan tangkapan layar atau mutasi; catat nomor invoice dan tanggal"],
+        ["Konfirmasi", "Kirim pesan tertulis setelah dana terverifikasi, sebut sisa pembayaran bila ada"],
+        ["Keamanan", "Lembaga tidak pernah meminta PIN, OTP, atau password. Rekening resmi hanya yang tercantum di pesan konfirmasi resmi."]
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Pembatalan dan refund",
+      "head": ["Keadaan", "Ketentuan"],
+      "rows": [
+        ["Batal lebih dari 14 hari sebelum kelas", "DP kembali dikurangi biaya admin Rp100.000"],
+        ["Batal 7–14 hari sebelum kelas", "DP kembali 50%"],
+        ["Batal kurang dari 7 hari sebelum kelas", "DP tidak kembali, bisa dialihkan satu kali ke angkatan berikutnya dalam 6 bulan"],
+        ["Setelah kelas berjalan", "Tidak ada refund tunai untuk tahap yang berjalan; sisa tahap bisa dibekukan atau pindah satu kali bila darurat dan terbukti"],
+        ["Lembaga membatalkan kelas", "Seluruh pembayaran untuk layanan yang belum diterima kembali 100% tanpa biaya admin"]
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Data yang wajib tercatat di panel",
+      "items": [
+        "Nama lengkap, nomor WhatsApp, email bila ada.",
+        "Program yang diminati dan angkatan yang dipilih.",
+        "Status: baru, dihubungi, selesai.",
+        "Tanggal DP dan pelunasan, nominal, metode, nomor invoice.",
+        "Sumber datang (iklan, Instagram, rekomendasi, langsung) bila diketahui.",
+        "Catatan penting: alergi, kebutuhan khusus, jadwal kedatangan."
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Perlu ditetapkan pemilik",
+      "text": "Rekening resmi dan nomor invoice belum ada format bakunya. Sebaiknya admin memakai penomoran tetap, misalnya SAIL-2027-001, supaya pencocokan pembayaran dan refund tidak bergantung pada ingatan."
+    }
+  ]
+}

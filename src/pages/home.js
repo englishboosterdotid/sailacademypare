@@ -28,7 +28,7 @@ const homeFaq = [
   },
   {
     q: "Apakah lembaganya berizin?",
-    a: "Ya. SAIL Academy Pare adalah unit program LKP English Booster dengan izin operasional No. 421.9/7987/418.20/2024 untuk Kursus dan Pelatihan Bahasa Inggris. Penambahan program hospitality sedang diajukan ke Dinas Pendidikan, dan salinan izin bisa kamu minta lewat WhatsApp sebelum membayar.",
+    a: "Ya. SAIL Academy Pare adalah unit program LKP English Booster, lembaga kursus berizin operasional dari Dinas Pendidikan No. 421.9/7987/418.20/2024. Salinan izin bisa kamu minta lewat WhatsApp sebelum membayar.",
   },
   {
     q: "Apakah lulusan dijamin langsung bekerja?",
@@ -190,7 +190,7 @@ ${testimonialSection()}
     <div>
       <p class="eyebrow">Untuk sekolah</p>
       <h2>Hotel Experience Day untuk rombongan siswa</h2>
-      <p class="lead" style="color:var(--muted)">Siswa belajar langsung di hotel: table manner, hotel tour, service etiquette, dan English for guest service. Minimal 30 siswa, mulai Rp279.000 per siswa, belum termasuk transport dari sekolah. Sekolah menerima dokumentasi dan laporan singkat setelah kegiatan.</p>
+      <p class="lead" style="color:var(--muted)">Siswa belajar langsung di hotel: table manner, hotel tour, service etiquette, dan English for guest service. Minimal 30 siswa, mulai Rp279.000 per siswa. Sekolah menerima dokumentasi dan laporan singkat setelah kegiatan.</p>
       <ul class="check-list dark">
         <li>${icon("checkCircle")} Cocok untuk SMK Perhotelan, Kuliner, Usaha Layanan Wisata, dan SMA</li>
         <li>${icon("checkCircle")} Sertifikat fisik sesuai proposal setelah menyelesaikan kegiatan dan penilaian sesuai ketentuan, plus dokumentasi dan laporan singkat untuk sekolah</li>

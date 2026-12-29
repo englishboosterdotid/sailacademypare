@@ -1,0 +1,74 @@
+{
+  "id": "panduan-ojt",
+  "title": "Panduan OJT Hotel",
+  "category": "Operasional",
+  "meta": "3–6 bulan di hotel mitra",
+  "updated": "30 Desember 2026",
+  "status": "draf",
+  "summary": "Aturan dan harapan selama peserta menjalani OJT setelah Tahap 3: kehadiran, penampilan, apa yang dinilai, laporan bulanan, dan serah terima ke agen.",
+  "sections": [
+    {
+      "type": "table",
+      "title": "Ringkasan",
+      "head": ["Hal", "Keterangan"],
+      "rows": [
+        ["Durasi", "3–6 bulan, mengikuti kesepakatan dengan hotel mitra"],
+        ["Tempat", "Hotel mitra. Nama dan status kerja sama perlu dikonfirmasi pemilik"],
+        ["Posisi", "Menyesuaikan departemen yang diambil di Tahap 2: F&B Service atau Housekeeping"],
+        ["Status", "Peserta OJT, bukan karyawan tetap hotel"],
+        ["Penilaian", "Laporan bulanan dari pembimbing hotel, dicatat SAIL sebagai bagian penilaian"]
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Yang diharapkan dari peserta",
+      "items": [
+        "Hadir sesuai jadwal shift yang ditetapkan hotel, termasuk akhir pekan dan hari libur bila dijadwalkan.",
+        "Mengikuti standar penampilan hotel: seragam, kebersihan diri, rambut, kuku, dan sepatu.",
+        "Menjaga kerahasiaan tamu dan data hotel.",
+        "Bertanya kepada pembimbing bila ragu, bukan menebak prosedur.",
+        "Melaporkan kendala ke admin SAIL bila ada masalah jadwal, perlakuan, atau keselamatan kerja."
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Yang dinilai",
+      "head": ["Aspek", "Indikator"],
+      "rows": [
+        ["Kehadiran", "Tidak ada absen tanpa izin; ketepatan waktu masuk shift"],
+        ["Sikap kerja", "Inisiatif, kerja sama dengan tim, menerima arahan dan koreksi"],
+        ["Penampilan", "Konsisten memenuhi standar grooming hotel"],
+        ["Layanan tamu", "Sopan, sigap, menyelesaikan permintaan tamu sesuai prosedur"],
+        ["Bahasa Inggris", "Memakai bahasa Inggris dalam interaksi tamu dan rekan kerja asing"],
+        ["Kedisiplinan administrasi", "Mengisi daftar hadir dan laporan dengan benar"]
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Alur sebelum dan selama OJT",
+      "items": [
+        { "title": "1. Penempatan", "text": "Setelah lulus Tahap 3, admin mengonfirmasi hotel mitra, departemen, tanggal mulai, dan pembimbing lapangan." },
+        { "title": "2. Pengenalan", "text": "Hari pertama: pengenalan aturan hotel, jadwal shift, seragam, dan tata tertib." },
+        { "title": "3. Laporan bulanan", "text": "Pembimbing hotel mengisi laporan singkat tentang kehadiran, sikap, dan kemampuan. SAIL mencatatnya." },
+        { "title": "4. Pendampingan", "text": "Admin menghubungi peserta secara berkala dan mencatat kendala. Peserta boleh meminta bantuan memperbaiki CV selama OJT." },
+        { "title": "5. Selesai OJT", "text": "Hotel mitra memberi surat keterangan. SAIL mengeluarkan catatan penilaian OJT sebagai lampiran lamaran." }
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Kendala yang perlu segera dilaporkan",
+      "items": [
+        "Diminta melakukan pekerjaan di luar kesepakatan OJT atau tanpa pengawasan.",
+        "Ditempatkan di departemen yang berbeda dari yang disepakati.",
+        "Jadwal shift tidak jelas atau berubah tanpa pemberitahuan.",
+        "Perlakuan tidak adil atau pelecehan, oleh siapa pun di lingkungan kerja.",
+        "Kecelakaan kerja atau kondisi kerja yang tidak aman."
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Perlu dikonfirmasi pemilik",
+      "text": "Nama hotel mitra, status MoU, uang saku (bila ada), dan asuransi peserta selama OJT belum ditetapkan. Situs saat ini menyebut OJT di hotel mitra tanpa menyebut nama. Isi bagian ini setelah kerja sama tertulis."
+    }
+  ]
+}

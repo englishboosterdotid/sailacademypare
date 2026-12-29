@@ -78,7 +78,7 @@ const schoolFaq = [
   { q: "Apakah guru pendamping membayar?", a: "Untuk Hotel Experience Day, guru pendamping gratis dengan rasio 1 per 20 siswa. Rasio paket lain mengikuti proposal final." },
   { q: "Bagaimana dengan alergi makanan dan kondisi kesehatan siswa?", a: "Sekolah mengirim daftar alergi dan kondisi kesehatan penting sebelum kegiatan. Menu dan aktivitas disesuaikan dengan daftar tersebut dan dikonfirmasi dalam proposal." },
   { q: "Apakah siswa boleh difoto dan divideo?", a: "Dokumentasi dilakukan mengikuti izin sekolah dan orang tua/wali. Sekolah menyampaikan batasan foto/video sebelum kegiatan dimulai." },
-  { q: "Kapan harga final disepakati?", a: "Setelah tanggal, jumlah siswa, durasi, hotel, dan kebutuhan makan jelas. Angka di halaman adalah harga mulai; harga dan fasilitas final ada di proposal." },
+  { q: "Kapan harga pastinya diketahui?", a: "Setelah tanggal, jumlah siswa, durasi, hotel, dan kebutuhan makan jelas. Angka di halaman adalah harga mulai; rincian biaya dan fasilitas ada di proposal." },
   { q: "Bagaimana ketentuan pembatalan rombongan?", a: "Ketentuan final ditulis dalam proposal atau perjanjian. Bila proposal belum mengaturnya: batal lebih dari 30 hari kalender refund 100% dikurangi biaya pihak ketiga yang terbukti, 15–30 hari refund 75%, 7–14 hari refund 50%, kurang dari 7 hari refund 25% atau pindah tanggal satu kali dalam 6 bulan bila kapasitas tersedia. Rinciannya ada di halaman Syarat & Ketentuan dan Kebijakan Refund." },
   { q: "Apakah sekolah harus langsung setuju setelah meminta proposal?", a: "Tidak. Proposal merinci rundown, fasilitas, dan harga final. Sekolah bisa memeriksanya dulu dan berdiskusi dengan guru atau orang tua sebelum memutuskan." },
 ];
@@ -115,7 +115,7 @@ function paketSekolahPage() {
 
 <section class="section">
   <div class="container">
-    ${chrome.sectionHead({ eyebrow: "Pilihan paket", title: "Lima format kegiatan", lead: "Harga di bawah adalah harga mulai. Harga final ditulis di proposal, setelah tanggal, jumlah siswa, dan kebutuhan makan jelas.", align: "center" })}
+    ${chrome.sectionHead({ eyebrow: "Pilihan paket", title: "Lima format kegiatan", lead: "Harga mulai per siswa. Rincian biaya dan fasilitas kami kirim di proposal, setelah tanggal dan jumlah siswa diketahui.", align: "center" })}
     <div class="school-packages">${cards}</div>
     <p class="disclaimer-small">Harga mulai sudah termasuk camp selama kegiatan di Pare dan sertifikat fisik. Transport dan tiket hanya termasuk bila tertulis di proposal.</p>
   </div>
@@ -183,7 +183,7 @@ function paketSekolahPage() {
       <div class="form-actions">
         <a class="btn btn-wa btn-lg" id="calc-wa" href="${chrome.waLink("Halo SAIL Academy Pare, kami ingin meminta proposal Paket untuk Sekolah.")}" target="_blank" rel="noopener" data-track="whatsapp" data-track-location="school_calculator">${icon("whatsapp")} Kirim Estimasi via WhatsApp</a>
       </div>
-      <p class="disclaimer-small">Estimasi memakai harga mulai dan jumlah minimum. Harga final ditulis di proposal.</p>
+      <p class="disclaimer-small">Estimasi memakai harga mulai dan jumlah minimum. Rincian akhir ada di proposal.</p>
     </form>
 
     <form class="form-card" id="school-proposal-form">

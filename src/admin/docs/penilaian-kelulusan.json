@@ -1,0 +1,83 @@
+{
+  "id": "penilaian-kelulusan",
+  "title": "Pedoman Penilaian dan Kelulusan",
+  "category": "Kurikulum",
+  "meta": "Rubrik speaking, bobot nilai, syarat lulus",
+  "updated": "30 Desember 2026",
+  "status": "berlaku",
+  "summary": "Cara tutor menilai speaking dan komponen lain, cara mengubah skor menjadi nilai akhir, syarat lulus, dan isi sertifikat.",
+  "sections": [
+    {
+      "type": "table",
+      "title": "Rubrik speaking (skor 1–5)",
+      "head": ["Skor", "Kelancaran", "Pengucapan", "Ketepatan bahasa", "Penyelesaian tugas"],
+      "rows": [
+        ["5", "Lancar, jeda wajar, sedikit mengulang", "Jelas, mudah dipahami, tekanan kata tepat", "Struktur dan kosakata sesuai konteks", "Menjawab lengkap dan sopan tanpa bantuan"],
+        ["4", "Lancar dengan beberapa jeda", "Jelas, sesekali keliru", "Kesalahan kecil, tidak mengganggu makna", "Menjawab lengkap, sedikit bantuan"],
+        ["3", "Cukup lancar, sering jeda", "Kadang sulit dipahami", "Kesalahan cukup sering, makna masih jelas", "Menjawab sebagian, perlu dituntun"],
+        ["2", "Terputus-putus, perlu banyak bantuan", "Sering sulit dipahami", "Kesalahan menghambat makna", "Menjawab sangat singkat"],
+        ["1", "Belum bisa merespons tanpa bantuan penuh", "Sangat sulit dipahami", "Belum bisa membentuk kalimat", "Tugas belum selesai"]
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Konversi skor rubrik ke nilai",
+      "head": ["Rata-rata skor 4 kriteria", "Nilai speaking (dari 100)"],
+      "rows": [
+        ["4,5–5,0", "90–100"],
+        ["3,5–4,4", "80–89"],
+        ["2,5–3,4", "70–79"],
+        ["1,5–2,4", "60–69"],
+        ["1,0–1,4", "di bawah 60, perlu remedial"]
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Bobot penilaian Tahap 1",
+      "head": ["Komponen", "Bobot", "Sumber nilai"],
+      "rows": [
+        ["Speaking", "40%", "Speaking check mingguan dan penilaian akhir"],
+        ["Listening", "20%", "Exam mingguan dan simulasi Marlins"],
+        ["Tulis dan tata bahasa", "20%", "Exam tulis dan kuis kosakata"],
+        ["Sikap kerja", "20%", "Kehadiran, ketepatan waktu, kerja sama, inisiatif"]
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Syarat lulus tahap",
+      "items": [
+        "Nilai akhir minimal 70 dari 100.",
+        "Kehadiran minimal 85% dari total pertemuan. Kehadiran di bawah itu tidak bisa ditutup dengan nilai tinggi.",
+        "Menyelesaikan semua exam mingguan dan penilaian akhir.",
+        "Sikap kerja minimal 3 dari 5."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Bila belum memenuhi syarat",
+      "items": [
+        { "title": "1. Sampaikan tertulis", "text": "Tutor dan admin menyampaikan komponen yang belum lulus beserta skornya, lewat pesan tertulis." },
+        { "title": "2. Pilih jalur", "text": "Remedial satu kali untuk komponen tertentu, mengulang bagian tahap, atau pindah angkatan satu kali bila memungkinkan." },
+        { "title": "3. Catat keputusan", "text": "Keputusan dan konsekuensinya dicatat di panel admin dan dikirim ke peserta." },
+        { "title": "4. Tidak otomatis refund", "text": "Belum memenuhi syarat lulus bukan berarti refund otomatis. Ketentuan refund mengikuti halaman Syarat dan Ketentuan." }
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Isi sertifikat fisik",
+      "items": [
+        "Nama peserta dan nomor sertifikat.",
+        "Nama program dan tahap, misalnya Tahap 1 — Bahasa Inggris Layanan Tamu.",
+        "Durasi dan jumlah jam, misalnya 4 minggu, 96 jam.",
+        "Daftar materi pokok dan nilai akhir per komponen.",
+        "Tempat, tanggal terbit, nama penandatangan, dan cap lembaga.",
+        "Catatan: sertifikat diberikan setelah penilaian selesai dan kehadiran memenuhi syarat."
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Perlu ditetapkan pemilik",
+      "text": "Format nomor sertifikat, siapa yang menandatangani, dan apakah nilai dicantumkan di sertifikat atau hanya di transkrip terpisah belum diputuskan. Sebaiknya seragam untuk semua tahap."
+    }
+  ]
+}

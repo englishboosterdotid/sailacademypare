@@ -20,4 +20,7 @@ SITE_URL = "https://sail.englishbooster.id" # domain utama SAIL; samakan dengan 
 #   npx wrangler pages secret put ADMIN_PASSWORD --project-name sail-academy-pare
 #   npx wrangler pages secret put SESSION_SECRET --project-name sail-academy-pare
 #   npx wrangler pages secret put IMAGEKIT_PRIVATE_KEY --project-name sail-academy-pare
+#   npx wrangler pages secret put RESEND_API_KEY --project-name sail-academy-pare
 # Opsional: IMAGEKIT_FOLDER = "/blog" di [vars] untuk mengganti folder upload.
+# Notifikasi email (Resend): NOTIFY_TO = "email1@domain,email2@domain" dan
+# NOTIFY_FROM = "SAIL Academy Pare <notif@englishbooster.id>" di [vars] bila perlu diganti.

@@ -1,5 +1,6 @@
 import { json, error, readJson } from "../../_lib/http.js";
 import { readSettings, writeSettings, SOCIAL_KEYS } from "../../_lib/settings.js";
+import { notifyConfigured, notifyRecipients, notifyFrom } from "../../_lib/notify.js";
 
 function mask(key) {
   if (!key) return "";
@@ -22,6 +23,9 @@ export async function onRequestGet({ env }) {
       imagekit_private_key_masked: mask(activeKey),
       imagekit_folder: String(s.imagekit_folder || (env && env.IMAGEKIT_FOLDER) || "/blog"),
       admin_password_source: s.admin_password_hash ? "panel" : (env && env.ADMIN_PASSWORD) ? "env" : "",
+      resend_key_set: notifyConfigured(env),
+      notify_to: notifyRecipients(env).join(", "),
+      notify_from: notifyFrom(env),
       social,
     },
   });

@@ -1,0 +1,91 @@
+{
+  "id": "rincian-biaya",
+  "title": "Rincian Biaya dan Jadwal Pembayaran",
+  "category": "Operasional",
+  "meta": "Harga per 30 Desember 2026",
+  "updated": "30 Desember 2026",
+  "status": "berlaku",
+  "summary": "Semua angka yang berlaku: Tahap 1, Tahap 2, Tahap 3, Marlins, paket sekolah, apa yang termasuk dan tidak, serta kapan tiap tagihan jatuh tempo.",
+  "sections": [
+    {
+      "type": "table",
+      "title": "Program 12 minggu",
+      "head": ["Tahap", "Isi", "Durasi", "Biaya"],
+      "rows": [
+        ["Tahap 1", "Bahasa Inggris layanan tamu, camp 4 minggu termasuk", "4 minggu", "Rp1.990.000"],
+        ["Tahap 2", "Praktik departemen: F&B Service atau Housekeeping", "6 minggu", "Rp4.500.000"],
+        ["Tahap 3", "Interview, dokumen, pendampingan OJT", "2 minggu + OJT 3–6 bulan", "Rp4.000.000"],
+        ["Total", "Dibayar per tahap, bukan di muka", "12 minggu + OJT", "Rp10.490.000"]
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Cara pembayaran Tahap 1",
+      "items": [
+        "DP Rp500.000 setelah lolos konsultasi dan tes speaking. Kursi angkatan terkunci setelah DP terverifikasi.",
+        "Pelunasan Rp1.490.000 paling lambat sebelum kelas dimulai.",
+        "DP kembali penuh bila kelas dibatalkan lembaga atau jadwal yang dijanjikan tidak tersedia.",
+        "Tidak ada biaya penempatan dan tidak ada tagihan lain di luar yang tertulis di sini."
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Yang sudah termasuk di Tahap 1",
+      "items": [
+        "Kelas 4 minggu di Pare, maksimal 12 peserta.",
+        "Bahasa Inggris layanan tamu: menyapa tamu, menjelaskan menu, menangani keluhan, menjawab telepon.",
+        "Latihan menjawab pertanyaan interview dalam bahasa Inggris dan simulasi Marlins Test.",
+        "Perbaikan CV dan panduan menyiapkan dokumen.",
+        "Camp di Pare selama 4 minggu, termasuk kelas camp pagi dan malam.",
+        "Modul program dan sertifikat fisik setelah menyelesaikan program dan penilaian sesuai ketentuan."
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Yang belum termasuk",
+      "items": [
+        "Makan peserta selama di Pare. Bisa ditambah bila diminta, dengan biaya dan ketentuan yang dikonfirmasi tertulis.",
+        "Dokumen pelaut, medikal, dan visa.",
+        "Biaya hidup selama menunggu jadwal interview atau keberangkatan.",
+        "Transport dari kota asal ke Pare."
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Kelas singkat",
+      "head": ["Kelas", "Durasi", "Biaya", "Catatan"],
+      "rows": [
+        ["Marlins & Interview Sprint", "2 minggu", "Rp999.000", "Perlu konfirmasi pemilik"],
+        ["Marlins & Interview Sprint", "4 minggu", "Rp1.490.000", "Perlu konfirmasi pemilik"],
+        ["Camp untuk Marlins", "—", "Belum ditetapkan", "Saat ini dihitung terpisah dan dikonfirmasi admin"]
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Paket untuk sekolah",
+      "head": ["Paket", "Durasi", "Minimal", "Harga mulai"],
+      "rows": [
+        ["Hotel Experience Day", "1 hari", "30 siswa", "Rp279.000 per siswa"],
+        ["One Day Edu-Trip", "1 hari", "35 siswa", "Rp349.000 per siswa"],
+        ["Hospitality Edu-Trip 2D1N", "2 hari 1 malam", "35 siswa", "Rp749.000 per siswa"],
+        ["Hospitality English Camp", "5 hari", "25 siswa", "Rp1.250.000 per siswa"],
+        ["Career Day di Sekolah", "Setengah hari", "50 siswa", "Rp3.000.000 per rombongan"]
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Catatan harga paket sekolah",
+      "items": [
+        "Harga mulai sudah termasuk camp selama kegiatan di Pare dan sertifikat fisik.",
+        "Transport dan tiket hanya termasuk bila tertulis di proposal.",
+        "Rincian biaya dan fasilitas dikirim di proposal, setelah tanggal dan jumlah siswa diketahui.",
+        "Harga pembanding di situs dikutip dari poster dan halaman publik lembaga kursus di Pare, dicek 30 Desember 2026."
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Jangan ditulis di halaman publik",
+      "text": "Tarif kos kerja sama lembaga Rp200–350 ribu per bulan dan isi biaya camp Rp500.000 adalah angka internal. Di situs cukup disebut bahwa camp sudah termasuk."
+    }
+  ]
+}

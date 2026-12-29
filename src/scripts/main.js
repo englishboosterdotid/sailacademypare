@@ -245,7 +245,7 @@
       var total = price * billable;
       calcTotal.textContent = rupiah(total);
       calcNote.textContent = unit === "rombongan" ? "Harga per rombongan, minimal " + min + " siswa." : "Minimal " + min + " siswa. Estimasi memakai " + billable + " siswa.";
-      calcDetail.textContent = opt.getAttribute("data-name") + " untuk " + (students || min) + " siswa. Ini estimasi awal; harga final ditulis dalam proposal.";
+      calcDetail.textContent = opt.getAttribute("data-name") + " untuk " + (students || min) + " siswa. Ini estimasi awal; rincian akhir ada di proposal.";
       calcWa.href = waMessage("Halo SAIL Academy Pare, kami ingin meminta proposal " + opt.getAttribute("data-name") + " untuk " + (students || min) + " siswa. Estimasi awal di website: " + rupiah(total) + ".");
     };
     calcPackage.addEventListener("change", updateCalc);

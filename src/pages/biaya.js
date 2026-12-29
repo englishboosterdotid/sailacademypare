@@ -185,7 +185,7 @@ function biayaPage() {
       ${compareBlock({ heading: false })}
 
       <h2>Paket untuk sekolah</h2>
-      <p>Untuk rombongan SMK/SMA. Angka di bawah adalah harga mulai; harga final ditulis di proposal setelah tanggal, jumlah siswa, dan kebutuhan makan jelas.</p>
+      <p>Untuk rombongan SMK/SMA. Angka di bawah adalah harga mulai per siswa; rincian biaya dan fasilitas ada di proposal.</p>
       <div class="table-wrap"><table>
         <thead><tr><th scope="col">Paket</th><th scope="col">Durasi</th><th scope="col">Minimal</th><th scope="col">Harga mulai</th></tr></thead>
         <tbody>

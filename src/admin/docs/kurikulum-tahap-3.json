@@ -1,0 +1,74 @@
+{
+  "id": "kurikulum-tahap-3",
+  "title": "Kurikulum Tahap 3 — Interview, Dokumen, dan Pendampingan OJT",
+  "category": "Kurikulum",
+  "meta": "2 minggu kelas + pendampingan OJT",
+  "updated": "30 Desember 2026",
+  "status": "draf",
+  "summary": "Dua minggu terakhir sebelum OJT: menyiapkan CV dan berkas, melatih interview berbahasa Inggris, mengenal agen penempatan, dan mendampingi peserta sampai masuk hotel mitra.",
+  "sections": [
+    {
+      "type": "table",
+      "title": "Ringkasan",
+      "head": ["Hal", "Keterangan"],
+      "rows": [
+        ["Durasi", "2 minggu kelas, lalu pendampingan selama OJT 3–6 bulan"],
+        ["Jam", "Asumsi 24 jam per minggu, 48 jam total — perlu konfirmasi pemilik"],
+        ["Syarat masuk", "Lulus Tahap 1 dan Tahap 2"],
+        ["Biaya", "Rp4.000.000 (bagian dari total Rp10.490.000)"],
+        ["Output", "Berkas lamaran lengkap, siap interview bahasa Inggris, dan siap mulai OJT di hotel mitra"],
+        ["Sertifikat", "Sertifikat Tahap 3 dan surat keterangan OJT dari hotel mitra"]
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Pekan 1 — CV dan dokumen",
+      "head": ["Sesi", "Isi", "Praktik"],
+      "rows": [
+        ["CV pelaut", "Format satu halaman, urutan bagian, foto, data pribadi, pendidikan, pengalaman, keterampilan, bahasa", "Menulis dan memperbaiki CV masing-masing peserta dalam bahasa Inggris"],
+        ["Surat lamaran", "Struktur surat singkat untuk agen dan hotel", "Menulis satu surat lamaran dan saling memeriksa"],
+        ["Dokumen pribadi", "KTP, KK, ijazah, transkrip, SKCK, surat keterangan sehat, paspor", "Daftar periksa per peserta, mencatat mana yang belum ada dan berapa lama pengurusannya"],
+        ["Dokumen pelaut", "Buku pelaut (seaman book), BST/STCW, pemeriksaan medis pelaut, visa", "Mengenal alur pengurusan, biaya, dan lembaga resmi; diarahkan ke panduan dokumen pelaut"],
+        ["Berkas digital", "Scan, penamaan file, ukuran, format PDF", "Merapikan satu folder lamaran siap kirim"]
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Pekan 2 — Interview dan kesiapan berangkat",
+      "head": ["Sesi", "Isi", "Praktik"],
+      "rows": [
+        ["Jenis interview", "Interview agen, hotel, dan perusahaan kapal pesiar; wawancara langsung dan video call", "Menyimak contoh dan mencatat perbedaan tiap jenis"],
+        ["Pertanyaan umum", "Ceritakan tentang diri Anda, kenapa ingin bekerja di kapal, kekuatan dan kelemahan, pengalaman menyelesaikan masalah", "Menjawab dengan pola Situasi–Tugas–Tindakan–Hasil (STAR)"],
+        ["Interview bahasa Inggris", "Kalimat pembuka, menjawab, bertanya balik, menutup", "Simulasi dua kali, direkam, lalu dibahas bersama tutor"],
+        ["Penampilan", "Grooming, pakaian, postur, kontak mata, latar belakang video call", "Gladi dengan pakaian dan pengaturan kamera seperti interview sungguhan"],
+        ["Agen penempatan", "Cara membedakan agen resmi dan tidak resmi, dokumen yang boleh diminta, kewajiban agen", "Memeriksa legalitas satu agen contoh; daftar pertanyaan yang perlu ditanyakan ke agen"],
+        ["Setelah lulus", "Alur ke OJT, dokumen keberangkatan, kontrak kerja", "Mengisi daftar kesiapan berangkat"]
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Komponen penilaian",
+      "items": [
+        "Kelengkapan berkas 30% — CV, surat lamaran, dokumen pribadi dan pelaut, folder digital.",
+        "Simulasi interview 40% — isi jawaban, struktur, bahasa Inggris, penampilan, sikap.",
+        "Bahasa Inggris 20% — kelancaran, pengucapan, ketepatan.",
+        "Sikap kerja 10% — kehadiran, ketepatan waktu, kesiapan menerima umpan balik."
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Pendampingan selama OJT",
+      "items": [
+        "Peserta dihubungi admin secara berkala untuk memastikan penempatan dan kendala.",
+        "Laporan bulanan dari hotel mitra dicatat sebagai bagian penilaian OJT.",
+        "Peserta boleh minta bantuan memperbaiki CV dan menjawab pertanyaan agen selama masa OJT.",
+        "Rincian alur dan aturan OJT ada di dokumen Panduan OJT."
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Perlu dikonfirmasi pemilik",
+      "text": "Jumlah jam, jadwal, dan bentuk pendampingan OJT (seberapa sering, lewat apa) belum ditetapkan. Nama hotel mitra dan status MoU juga belum ditulis di dokumen mana pun."
+    }
+  ]
+}
