@@ -392,7 +392,7 @@ Ketentuan biaya dan sertifikat: harga program ditulis sebagai harga mulai; camp 
 ## Halaman utama
 - [Beranda](${chrome.absoluteUrl("/")}): ringkasan program kursus kapal pesiar dan perhotelan di Kampung Inggris Pare.
 - [Program](${chrome.absoluteUrl("/program/")}): daftar semua program pelatihan.
-- [Biaya](${chrome.absoluteUrl("/biaya/")}): biaya Tahap 1 (4 minggu, Rp1.790.000, camp sudah termasuk) dan rencana biaya program 12 minggu Rp10.290.000 yang belum dibuka.
+- [Biaya](${chrome.absoluteUrl("/biaya/")}): biaya Tahap 1 (4 minggu, Rp1.990.000, camp sudah termasuk) dan rencana biaya program 12 minggu Rp10.490.000 yang belum dibuka.
 - [Kalkulator Biaya Total](${chrome.absoluteUrl("/kalkulator-biaya/")}): estimasi biaya program plus dokumen pelaut (paspor, BST, SAT, CCM, medical, visa) dan checklist dokumen.
 - [Paket untuk Sekolah](${chrome.absoluteUrl("/paket-sekolah/")}): Hotel Experience Day, edu-trip, camp, Career Day, kalkulator estimasi, dan permintaan proposal untuk SMK/SMA.
 - [Cek Kelayakan 1 Menit](${chrome.absoluteUrl("/pendaftaran/")}): cek awal calon peserta sebelum konsultasi WhatsApp dan tes speaking singkat.

@@ -13,7 +13,7 @@ const roadmap = [
     desc: "Menyapa tamu, menjelaskan menu dan fasilitas, menangani keluhan, menjawab telepon, dan latihan interview dalam bahasa Inggris. Ditutup dengan simulasi Marlins.",
     status: "open",
     statusLabel: "Bisa didaftarkan sekarang",
-    meta: "4 minggu · Rp1.790.000, camp termasuk",
+    meta: "4 minggu · Rp1.990.000, camp termasuk",
     href: "/program/bahasa-inggris-kapal-pesiar/",
     cta: "Lihat Tahap 1",
   },

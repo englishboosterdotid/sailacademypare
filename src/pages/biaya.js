@@ -133,7 +133,7 @@ function biayaPage() {
         <div class="info-card">
           <p class="eyebrow">Rencana program 12 minggu</p>
           <h3>${rp(pricing.main.programPrice)}</h3>
-          <p>Dibayar tiga tahap setelah Tahap 2 dibuka. Setara ±Rp3.430.000 per bulan untuk 12 minggu, yang kira-kira 3 bulan.</p>
+          <p>Dibayar tiga tahap setelah Tahap 2 dibuka. Setara ±Rp3.500.000 per bulan untuk 12 minggu, yang kira-kira 3 bulan.</p>
         </div>
         <div class="info-card">
           <p class="eyebrow">Waktu yang dipakai</p>
@@ -223,7 +223,7 @@ ${chrome.ctaBand({ waMsg: "Halo SAIL Academy Pare, saya ingin tanya biaya progra
   return chrome.layout({
     title: "Biaya Program Tahap 1 & Program 12 Minggu | SAIL Academy",
     description:
-      "Biaya SAIL Academy Pare: Tahap 1 (4 minggu) Rp1.790.000, camp sudah termasuk, bisa didaftarkan sekarang. Rencana biaya program 12 minggu Rp10.290.000 belum dibuka.",
+      "Biaya SAIL Academy Pare: Tahap 1 (4 minggu) Rp1.990.000, camp sudah termasuk, bisa didaftarkan sekarang. Rencana biaya program 12 minggu Rp10.490.000 belum dibuka.",
     path: "/biaya/",
     active: "biaya",
     jsonLd: [schema.organization(), schema.breadcrumb(crumbs), schema.faqPage(biayaFaq)],

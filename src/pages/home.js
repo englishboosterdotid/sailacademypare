@@ -16,15 +16,15 @@ const homeFaq = [
   },
   {
     q: "Kenapa 12 minggu, bukan 12 bulan?",
-    a: "Karena yang dihitung bukan hanya tarif per bulan. 12 minggu kira-kira 3 bulan, jadi kamu bisa segera masuk tahap OJT dan melamar, sementara program yang lebih panjang menunda penghasilan pertama. Di poster publiknya, diploma 1 tahun di Pare dijual Rp13,5–14,5 juta plus pendaftaran Rp500 ribu untuk 11 bulan; program 12 minggu kami Rp10,29 juta, camp sudah termasuk.",
+    a: "Karena yang dihitung bukan hanya tarif per bulan. 12 minggu kira-kira 3 bulan, jadi kamu bisa segera masuk tahap OJT dan melamar, sementara program yang lebih panjang menunda penghasilan pertama. Di poster publiknya, diploma 1 tahun di Pare dijual Rp13,5–14,5 juta plus pendaftaran Rp500 ribu untuk 11 bulan; program 12 minggu kami Rp10,49 juta, camp sudah termasuk.",
   },
   {
     q: "Program apa yang bisa saya daftarkan sekarang?",
-    a: "Tahap 1 — Bahasa Inggris Kru Kapal Pesiar (4 minggu, Rp1.790.000, camp sudah termasuk) dan Marlins & Interview Sprint (2–4 minggu, Rp999.000–1.490.000). Tahap 2–3 dan OJT pada Program 12 Minggu belum dibuka untuk pendaftaran; daftar tunggunya gratis.",
+    a: "Tahap 1 — Bahasa Inggris Kru Kapal Pesiar (4 minggu, Rp1.990.000, camp sudah termasuk) dan Marlins & Interview Sprint (2–4 minggu, Rp999.000–1.490.000). Tahap 2–3 dan OJT pada Program 12 Minggu belum dibuka untuk pendaftaran; daftar tunggunya gratis.",
   },
   {
     q: "Berapa biayanya?",
-    a: "Tahap 1: Rp1.790.000, camp 4 minggu di Pare sudah termasuk, dibayar dua tahap — DP Rp500.000 setelah lolos konsultasi dan tes speaking, lalu pelunasan Rp1.290.000 sebelum kelas. Modul dan sertifikat fisik sudah termasuk; makan peserta, dokumen pelaut, medikal, dan visa belum termasuk. Program 12 minggu: Rp10.290.000, camp sudah termasuk, dibayar per tahap, dan biaya Tahap 1 sudah termasuk di dalamnya.",
+    a: "Tahap 1: Rp1.990.000, camp 4 minggu di Pare sudah termasuk, dibayar dua tahap — DP Rp500.000 setelah lolos konsultasi dan tes speaking, lalu pelunasan Rp1.490.000 sebelum kelas. Modul dan sertifikat fisik sudah termasuk; makan peserta, dokumen pelaut, medikal, dan visa belum termasuk. Program 12 minggu: Rp10.490.000, camp sudah termasuk, dibayar per tahap, dan biaya Tahap 1 sudah termasuk di dalamnya.",
   },
   {
     q: "Apakah izinnya sudah mencakup program hospitality?",
@@ -94,7 +94,7 @@ function homePage(articles) {
   const latest = articles.slice(0, 3);
   const trust = [
     { label: "Program utama", title: "12 minggu, maks. 12 peserta", desc: "4 minggu bahasa Inggris, 6 minggu departemen, 2 minggu interview, lalu OJT hotel." },
-    { label: "Bisa didaftarkan sekarang", title: "Tahap 1: 4 minggu, Rp1.790.000", desc: "Kelas bahasa Inggris layanan tamu dan interview, camp sudah termasuk. Pintu masuk program 12 minggu." },
+    { label: "Bisa didaftarkan sekarang", title: "Tahap 1: 4 minggu, Rp1.990.000", desc: "Kelas bahasa Inggris layanan tamu dan interview, camp sudah termasuk. Pintu masuk program 12 minggu." },
     { label: "Legalitas", title: "Izin LKP English Booster", desc: "Izin untuk Kursus dan Pelatihan Bahasa Inggris. Perluasan untuk hospitality sedang diajukan." },
     { label: "Untuk sekolah", title: "Hotel Experience Day", desc: "Table manner, hotel tour, dan English for guest service untuk rombongan siswa." },
   ];
@@ -111,7 +111,7 @@ function homePage(articles) {
       </div>
       <ul class="hero-points">
         <li>${icon("checkCircle")} 4 minggu bahasa Inggris → 6 minggu departemen → 2 minggu interview → OJT</li>
-        <li>${icon("checkCircle")} Tahap 1 (4 minggu) Rp1.790.000, camp sudah termasuk, bisa didaftarkan sekarang</li>
+        <li>${icon("checkCircle")} Tahap 1 (4 minggu) Rp1.990.000, camp sudah termasuk, bisa didaftarkan sekarang</li>
         <li>${icon("checkCircle")} Tahap 2–3 dan OJT dibuka bertahap setelah izin diperluas</li>
         <li>${icon("checkCircle")} Cek kelayakan dan konsultasi awal tanpa pembayaran</li>
       </ul>
@@ -169,7 +169,7 @@ ${roadmapSection({ sand: true })}
       <h3>4 minggu bahasa Inggris. 6 minggu departemen. 2 minggu interview.</h3>
       <p>Tahap 1 membangun bahasa Inggris layanan tamu sampai lancar tanpa membaca teks. Tahap 2 praktik F&amp;B Service atau Housekeeping. Tahap 3 CV, dokumen, mock interview, dan penilaian akhir. Setelah lulus, OJT hotel 3–6 bulan.</p>
       <ul class="check-list">
-        <li>${icon("checkCircle")} Tahap 1 bisa didaftarkan sekarang: 4 minggu, Rp1.790.000, camp sudah termasuk</li>
+        <li>${icon("checkCircle")} Tahap 1 bisa didaftarkan sekarang: 4 minggu, Rp1.990.000, camp sudah termasuk</li>
         <li>${icon("checkCircle")} Tahap 2–3 dan OJT menyusul setelah izin diperluas</li>
         <li>${icon("checkCircle")} Penilaian akhir: kehadiran min. 85% dan percakapan tanpa membaca teks</li>
         <li>${icon("checkCircle")} Tidak ada biaya penempatan</li>

@@ -43,7 +43,7 @@ function pendaftaranPage() {
       </div>
       <div class="info-card">
         <h3>Yang bisa didaftarkan sekarang</h3>
-        <p>Tahap 1 — Bahasa Inggris Kru Kapal Pesiar, 4 minggu di Pare, maksimal 12 peserta. Biaya Rp1.790.000, camp sudah termasuk.</p>
+        <p>Tahap 1 — Bahasa Inggris Kru Kapal Pesiar, 4 minggu di Pare, maksimal 12 peserta. Biaya Rp1.990.000, camp sudah termasuk.</p>
         <p style="margin-bottom:0"><a href="/program/bahasa-inggris-kapal-pesiar/">Lihat Tahap 1 →</a><br><a href="/biaya/">Lihat rincian biaya →</a><br><a href="/program/">Lihat semua program →</a></p>
       </div>
       <div class="info-card">

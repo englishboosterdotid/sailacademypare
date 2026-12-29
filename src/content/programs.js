@@ -34,7 +34,7 @@ const programs = [
       { icon: "clock", label: "Durasi", value: "12 minggu kelas + OJT 3–6 bulan" },
       { icon: "users", label: "Kuota", value: "Maksimal 12 peserta per angkatan" },
       { icon: "mapPin", label: "Lokasi", value: "Kampung Inggris, Pare, Kediri" },
-      { icon: "wallet", label: "Biaya", value: "Tahap 1 Rp1.790.000, camp sudah termasuk" },
+      { icon: "wallet", label: "Biaya", value: "Tahap 1 Rp1.990.000, camp sudah termasuk" },
       { icon: "target", label: "Status", value: "Tahap 1 dibuka · Tahap 2–3 daftar tunggu" },
     ],
     intro: [
@@ -88,7 +88,7 @@ const programs = [
     faq: [
       {
         q: "Apakah saya bisa langsung mendaftar program 12 minggu?",
-        a: "Belum. Pendaftaran dibuka bertahap. Yang bisa didaftarkan sekarang adalah Tahap 1 (4 minggu bahasa Inggris layanan tamu, Rp1.790.000, camp sudah termasuk). Tahap 2–3 dan OJT belum dibuka karena izin LKP English Booster saat ini baru mencakup Kursus dan Pelatihan Bahasa Inggris; perluasan izin sedang diajukan. Kamu bisa masuk daftar tunggu gratis untuk Tahap 2–3 dan OJT.",
+        a: "Belum. Pendaftaran dibuka bertahap. Yang bisa didaftarkan sekarang adalah Tahap 1 (4 minggu bahasa Inggris layanan tamu, Rp1.990.000, camp sudah termasuk). Tahap 2–3 dan OJT belum dibuka karena izin LKP English Booster saat ini baru mencakup Kursus dan Pelatihan Bahasa Inggris; perluasan izin sedang diajukan. Kamu bisa masuk daftar tunggu gratis untuk Tahap 2–3 dan OJT.",
       },
       {
         q: "Kalau saya sudah lulus Tahap 1 tapi izin belum diperluas, bagaimana?",
@@ -104,7 +104,7 @@ const programs = [
       },
       {
         q: "Berapa biaya program 12 minggu?",
-        a: "Rp10.290.000, camp sudah termasuk, dibayar per tahap: Tahap 1 Rp1.790.000, Tahap 2 Rp4.500.000, Tahap 3 dan pendampingan OJT Rp4.000.000. Biaya Tahap 1 yang kamu bayar sekarang sudah termasuk di angka itu, bukan tambahan. Tahap 2–3 belum ditagih karena belum dibuka. Rinciannya ada di halaman Biaya.",
+        a: "Rp10.490.000, camp sudah termasuk, dibayar per tahap: Tahap 1 Rp1.990.000, Tahap 2 Rp4.500.000, Tahap 3 dan pendampingan OJT Rp4.000.000. Biaya Tahap 1 yang kamu bayar sekarang sudah termasuk di angka itu, bukan tambahan. Tahap 2–3 belum ditagih karena belum dibuka. Rinciannya ada di halaman Biaya.",
       },
       {
         q: "Apakah harus sudah mahir bahasa Inggris?",
@@ -133,7 +133,7 @@ const programs = [
     cardDesc: "Tahap 1 dari program 12 minggu: 4 minggu bahasa Inggris layanan tamu, latihan interview, dan simulasi Marlins. Bisa didaftarkan sekarang.",
     cardIncludes: "4 minggu di Pare, camp & sertifikat fisik termasuk",
     metaTitle: "Tahap 1: Bahasa Inggris Kru Kapal Pesiar 4 Minggu | SAIL",
-    metaDescription: "Tahap 1 Program Kru Kapal Pesiar 12 Minggu: kelas bahasa Inggris layanan tamu 4 minggu di Pare, maks. 12 peserta. Biaya Rp1.790.000, camp sudah termasuk.",
+    metaDescription: "Tahap 1 Program Kru Kapal Pesiar 12 Minggu: kelas bahasa Inggris layanan tamu 4 minggu di Pare, maks. 12 peserta. Biaya Rp1.990.000, camp sudah termasuk.",
     metaDuration: "4 minggu",
     metaMode: "Kampung Inggris, Pare",
     level: "Pemula–menengah",
@@ -147,7 +147,7 @@ const programs = [
       { icon: "clock", label: "Durasi", value: "4 minggu kelas intensif" },
       { icon: "users", label: "Kuota", value: "Maksimal 12 peserta" },
       { icon: "mapPin", label: "Lokasi", value: "Kampung Inggris, Pare, Kediri" },
-      { icon: "wallet", label: "Biaya", value: "Rp1.790.000, camp sudah termasuk" },
+      { icon: "wallet", label: "Biaya", value: "Rp1.990.000, camp sudah termasuk" },
       { icon: "target", label: "Status", value: "Dibuka untuk pendaftaran" },
     ],
     intro: [
@@ -195,7 +195,7 @@ const programs = [
       },
       {
         q: "Berapa biaya Tahap 1?",
-        a: "Rp1.790.000, camp 4 minggu di Pare sudah termasuk. Dibayar dua tahap: DP Rp500.000 setelah lolos konsultasi dan tes speaking, lalu pelunasan Rp1.290.000 sebelum kelas dimulai. Modul dan sertifikat fisik juga sudah termasuk; makan peserta, dokumen pelaut, medikal, dan visa belum termasuk.",
+        a: "Rp1.990.000, camp 4 minggu di Pare sudah termasuk. Dibayar dua tahap: DP Rp500.000 setelah lolos konsultasi dan tes speaking, lalu pelunasan Rp1.490.000 sebelum kelas dimulai. Modul dan sertifikat fisik juga sudah termasuk; makan peserta, dokumen pelaut, medikal, dan visa belum termasuk.",
       },
       {
         q: "Setelah lulus Tahap 1, saya bisa langsung kerja?",
