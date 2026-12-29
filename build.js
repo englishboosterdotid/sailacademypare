@@ -387,7 +387,7 @@ function buildLlms() {
 
 Lokasi: Kampung Inggris, Pare, Kediri, Jawa Timur, Indonesia.
 Kontak: WhatsApp ${site.contact.whatsappDisplay}${site.contact.email ? " · " + site.contact.email : ""}
-Ketentuan biaya dan sertifikat: harga program ditulis sebagai harga mulai; camp 4 minggu di Pare sudah termasuk di harga. Semua kelas berjalan offline di Pare. Modul dan sertifikat fisik sudah termasuk setelah peserta menyelesaikan program dan penilaian. Paket sekolah/rombongan: harga mulai sudah termasuk camp selama kegiatan di Pare dan sertifikat fisik; transport dan tiket hanya termasuk bila tertulis di proposal.
+Ketentuan biaya dan sertifikat: harga program ditulis sebagai harga mulai; camp 4 minggu di Pare sudah termasuk di harga. Isi camp: kamar 2–4 orang sesuai luas, kasur, almari, bantal, kipas, listrik, wifi, dan tutor pendamping. Semua kelas berjalan offline di Pare. Modul dan sertifikat fisik sudah termasuk setelah peserta menyelesaikan program dan penilaian. Paket sekolah/rombongan: harga mulai sudah termasuk camp selama kegiatan di Pare dan sertifikat fisik; transport dan tiket hanya termasuk bila tertulis di proposal.
 
 ## Halaman utama
 - [Beranda](${chrome.absoluteUrl("/")}): ringkasan program kursus kapal pesiar dan perhotelan di Kampung Inggris Pare.

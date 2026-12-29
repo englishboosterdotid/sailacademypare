@@ -214,6 +214,10 @@ const programs = [
         a: "Rp1.990.000, camp 4 minggu di Pare sudah termasuk. Dibayar dua tahap: DP Rp500.000 setelah lolos konsultasi dan tes speaking, lalu pelunasan Rp1.490.000 sebelum kelas dimulai. Modul dan sertifikat fisik juga sudah termasuk; makan peserta, dokumen pelaut, medikal, dan visa belum termasuk.",
       },
       {
+        q: "Apa saja yang didapat dari camp?",
+        a: "Kamar diisi 2–4 orang sesuai luas ruangan. Sudah ada kasur, almari, bantal, kipas, listrik, dan wifi, dengan tutor pendamping. Kamu juga ikut kelas camp pagi dan malam, jadi tidak perlu mencari kos sendiri.",
+      },
+      {
         q: "Setelah lulus Tahap 1, saya bisa langsung kerja?",
         a: "Bisa melamar, karena keterampilan bahasa Inggris dan latihan interviewmu sudah terbentuk. Untuk posisi kapal pesiar biasanya diminta pengalaman departemen, dan itu yang dilatih di Tahap 2 dan OJT. Tidak ada biaya penempatan di program ini.",
       },

@@ -39,7 +39,7 @@ const biayaFaq = [
   },
   {
     q: "Apakah camp dan makan termasuk?",
-    a: "Camp, modul, dan sertifikat fisik sudah termasuk di biaya Tahap 1. Makan peserta individu bisa ditambah bila diminta, dengan biaya dan ketentuan yang dikonfirmasi tertulis. Untuk paket sekolah, camp rombongan yang kegiatannya di Pare sudah termasuk; makan mengikuti paket rombongan atau ditambah bila diminta, sesuai proposal.",
+    a: "Camp, modul, dan sertifikat fisik sudah termasuk di biaya Tahap 1. Kamar diisi 2–4 orang sesuai luas, sudah ada kasur, almari, bantal, kipas, listrik, dan wifi, dengan tutor pendamping. Makan peserta individu bisa ditambah bila diminta, dengan biaya dan ketentuan yang dikonfirmasi tertulis. Untuk paket sekolah, camp rombongan yang kegiatannya di Pare sudah termasuk; makan mengikuti paket rombongan atau ditambah bila diminta, sesuai proposal.",
   },
   {
     q: "Apakah ada kelas online?",
@@ -179,7 +179,7 @@ function biayaPage() {
           <tr><th scope="row"><a href="/program/food-beverage/">Jalur F&amp;B Service</a> / <a href="/program/housekeeping/">Housekeeping</a></th><td>6 minggu</td><td>Masuk biaya program (Tahap 2)</td></tr>
         </tbody>
       </table></div>
-      <p>Camp 4 minggu di Pare sudah termasuk di harga dan tidak dijual terpisah. Isinya kamar di asrama camp, kelas camp pagi (vocabulary dan drill), dan kelas camp malam (speaking practice). Main class dipegang tutor SAIL. Modul dan sertifikat fisik juga sudah termasuk.</p>
+      <p>Camp 4 minggu di Pare sudah termasuk di harga dan tidak dijual terpisah. Kamar diisi 2–4 orang sesuai luas ruangan, sudah ada kasur, almari, bantal, kipas, listrik, dan wifi, dengan tutor pendamping. Kelas camp pagi (vocabulary dan drill) dan kelas camp malam (speaking practice) dipegang tutor camp. Main class dipegang tutor SAIL. Modul dan sertifikat fisik juga sudah termasuk.</p>
 
       <h2>Bandingkan dengan program kursus kapal pesiar lain</h2>
       ${compareBlock({ heading: false })}

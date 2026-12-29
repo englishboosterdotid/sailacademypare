@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1080px; height: 1920px; }
+  body { background: #0a1b2c; font-family: "Segoe UI", Arial, sans-serif; color: #fff; overflow: hidden; position: relative; }
+  .glow { position: absolute; width: 1200px; height: 1200px; border-radius: 50%; background: radial-gradient(circle, rgba(217,154,43,.16) 0%, rgba(10,27,44,0) 62%); top: -420px; right: -380px; }
+
+  .head { position: relative; padding: 70px 64px 0; }
+  .brand { display: flex; align-items: center; gap: 16px; margin-bottom: 46px; }
+  .brand img { width: 64px; height: 64px; }
+  .brand span { font-size: 24px; letter-spacing: 4px; font-weight: 700; text-transform: uppercase; }
+  .eyebrow { font-size: 24px; letter-spacing: 6px; font-weight: 700; color: #e8b04b; text-transform: uppercase; margin-bottom: 18px; }
+  h1 { font-family: Georgia, serif; font-size: 92px; line-height: 1.04; font-weight: 700; letter-spacing: -1px; }
+  h1 em { font-style: normal; color: #e8b04b; }
+  .lead { margin-top: 22px; font-size: 27px; line-height: 1.45; color: rgba(255,255,255,.78); max-width: 900px; }
+
+  .stages { position: relative; padding: 44px 64px 0; }
+  .stage { background: #f6f1e7; color: #0a1b2c; border-radius: 20px; padding: 26px 32px; display: flex; align-items: center; gap: 24px; margin-bottom: 18px; }
+  .stage .num { flex: 0 0 auto; width: 74px; height: 74px; border-radius: 50%; background: #0a1b2c; color: #e8b04b; font-family: Georgia, serif; font-size: 38px; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+  .stage .txt { flex: 1; }
+  .stage .txt strong { display: block; font-size: 31px; line-height: 1.2; }
+  .stage .txt span { display: block; font-size: 22px; color: #586878; margin-top: 4px; }
+  .stage .cost { font-family: Georgia, serif; font-size: 40px; font-weight: 700; white-space: nowrap; }
+
+  .total { margin: 10px 64px 0; border: 2px solid #d99a2b; border-radius: 20px; padding: 26px 32px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+  .total .lbl strong { display: block; font-size: 28px; }
+  .total .lbl span { display: block; font-size: 21px; color: rgba(255,255,255,.72); margin-top: 4px; }
+  .total .amt { font-family: Georgia, serif; font-size: 62px; font-weight: 700; color: #e8b04b; white-space: nowrap; }
+
+  .note { margin: 26px 64px 0; display: flex; gap: 14px; font-size: 24px; line-height: 1.45; color: rgba(255,255,255,.86); }
+  .note .dot { flex: 0 0 auto; width: 12px; height: 12px; border-radius: 50%; background: #E5212D; margin-top: 13px; }
+
+  .footer { position: absolute; left: 0; right: 0; bottom: 0; background: #E5212D; padding: 26px 64px; display: flex; align-items: center; justify-content: space-between; }
+  .footer .wa { font-size: 31px; font-weight: 700; }
+  .footer .site { font-size: 25px; opacity: .92; }
+  .legal { position: absolute; left: 64px; right: 64px; bottom: 124px; font-size: 18px; color: rgba(255,255,255,.5); line-height: 1.4; }
+  .cta { position: absolute; left: 64px; right: 64px; bottom: 200px; background: #f6f1e7; color: #0a1b2c; border-radius: 22px; padding: 28px 34px; }
+  .cta strong { display: block; font-family: Georgia, serif; font-size: 36px; line-height: 1.15; margin-bottom: 8px; }
+  .cta span { display: block; font-size: 23px; line-height: 1.4; color: #44566c; }
+</style>
+</head>
+<body>
+  <div class="glow"></div>
+
+  <div class="head">
+    <div class="brand"><img src="../../src/assets/sail-logo-white.png" alt=""><span>SAIL Academy Pare</span></div>
+    <div class="eyebrow">Program Kru Kapal Pesiar</div>
+    <h1>12 minggu,<br><em>bukan 12 bulan.</em></h1>
+    <p class="lead">Bahasa Inggris dulu, lalu praktik departemen, lalu interview dan dokumen, lalu OJT hotel. Dibayar per tahap.</p>
+  </div>
+
+  <div class="stages">
+    <div class="stage">
+      <div class="num">1</div>
+      <div class="txt"><strong>Tahap 1 — Bahasa Inggris layanan tamu</strong><span>4 minggu · 96 jam · camp sudah termasuk</span></div>
+      <div class="cost">Rp1.990.000</div>
+    </div>
+    <div class="stage">
+      <div class="num">2</div>
+      <div class="txt"><strong>Tahap 2 — Praktik departemen</strong><span>6 minggu · F&amp;B Service atau Housekeeping</span></div>
+      <div class="cost">Rp4.500.000</div>
+    </div>
+    <div class="stage">
+      <div class="num">3</div>
+      <div class="txt"><strong>Tahap 3 — Interview dan dokumen</strong><span>2 minggu · lanjut OJT hotel 3–6 bulan</span></div>
+      <div class="cost">Rp4.000.000</div>
+    </div>
+  </div>
+
+  <div class="total">
+    <div class="lbl"><strong>Total program 12 minggu</strong><span>Dibayar per tahap, bukan di muka</span></div>
+    <div class="amt">Rp10.490.000</div>
+  </div>
+
+  <div class="note"><span class="dot"></span><span><b>Mulai dari Tahap 1.</b> Kamar 2–4 orang, kasur, almari, bantal, kipas, listrik, wifi, tutor pendamping, plus kelas camp pagi dan malam.</span></div>
+
+  <div class="cta">
+    <strong>Belum tahu mulai dari mana?</strong>
+    <span>Chat admin, sebutkan pendidikan terakhir, pengalaman, dan target kerjamu. Admin bantu pilihkan jalurnya. Konsultasi awal belum berbayar.</span>
+  </div>
+
+  <div class="legal">Unit program LKP English Booster · Izin operasional Dinas Pendidikan No. 421.9/7987/418.20/2024</div>
+
+  <div class="footer">
+    <div class="wa">WhatsApp 0822-3105-0400</div>
+    <div class="site">sail.englishbooster.id</div>
+  </div>
+</body>
+</html>

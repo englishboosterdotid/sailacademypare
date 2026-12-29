@@ -62,7 +62,7 @@ const pricing = {
     "Latihan menjawab pertanyaan interview dalam bahasa Inggris",
     "Simulasi Marlins Test",
     "Perbaikan CV dan panduan menyiapkan dokumen",
-    "Camp di Pare selama 4 minggu, termasuk kelas camp pagi dan malam",
+    "Camp di Pare 4 minggu: kamar 2–4 orang, kasur, almari, bantal, kipas, listrik, wifi, tutor pendamping, termasuk kelas camp pagi dan malam",
     "Modul program",
     "Sertifikat fisik setelah menyelesaikan program dan penilaian sesuai ketentuan",
   ],
