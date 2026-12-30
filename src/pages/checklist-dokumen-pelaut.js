@@ -130,6 +130,8 @@ function checklistPage() {
         ${digital.map((t) => `<li>${chrome.esc(t)}</li>`).join("\n        ")}
       </ul>
 
+      <p>CV dan surat lamaran sebaiknya disimpan sebagai file terpisah, bukan digabung dengan hasil scan. Templat CV satu halaman berbahasa Inggris bisa diunduh gratis di <a href="/template-cv-kru-kapal-pesiar/">Template CV Kru Kapal Pesiar</a>.</p>
+
       <h2>Kewaspadaan</h2>
       <div class="callout">
         <p><strong>Hindari penipuan berkedok agen.</strong></p>

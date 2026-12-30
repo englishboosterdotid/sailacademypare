@@ -677,7 +677,7 @@ Dokumen yang biasanya diminta: paspor, KTP, ijazah, SKCK, hasil MCU, dan, setela
 
 ### 5. Susun CV format cruise
 
-CV untuk kapal pesiar berbeda dari CV biasa. Perusahaan ingin melihat: data pribadi singkat, tinggi dan berat badan, status paspor, kemampuan bahasa, pengalaman kerja atau pelatihan yang relevan, dan foto profesional dengan penampilan rapi. Buat satu halaman, urutkan pengalaman dari yang terbaru, dan dahulukan keterampilan yang sesuai dengan posisi yang dilamar.
+CV untuk kapal pesiar berbeda dari CV biasa. Perusahaan ingin melihat: data pribadi singkat, tinggi dan berat badan, status paspor, kemampuan bahasa, pengalaman kerja atau pelatihan yang relevan, dan foto profesional dengan penampilan rapi. Buat satu halaman, urutkan pengalaman dari yang terbaru, dan dahulukan keterampilan yang sesuai dengan posisi yang dilamar. Templat CV satu halaman berbahasa Inggris bisa diunduh gratis di [Template CV Kru Kapal Pesiar](/template-cv-kru-kapal-pesiar/).
 
 ### 6. Lamar lewat jalur resmi
 
@@ -712,7 +712,7 @@ Modus penipuan yang paling umum adalah meminta biaya besar di muka untuk "kursus
 ## Langkah berikutnya
 
 Kalau targetmu bekerja di kapal pesiar, mulai dari bahasa Inggris, pelatihan hospitality, dan dokumen. Di [SAIL Academy Pare](/program/kapal-pesiar/), ketiganya disiapkan dalam program 12 minggu di Kampung Inggris Pare: praktik departemen, bahasa Inggris layanan tamu, dan latihan interview. Konsultasi awalnya belum berbayar, jadi kamu bisa tanya dulu apakah programnya cocok.
-', 'Karier Kapal Pesiar', 'published', 'Cara Jadi Crew Kapal Pesiar: Panduan Lengkap 2026', 'Panduan cara jadi crew kapal pesiar dari nol: pilih posisi, kuasai bahasa Inggris, siapkan dokumen, CV, dan interview. Langkah praktis untuk pemula.', '2026-11-10T08:00:00.000Z', '2026-11-10T08:00:00.000Z', '2026-12-18T08:00:00.000Z');
+', 'Karier Kapal Pesiar', 'published', 'Cara Jadi Crew Kapal Pesiar: Panduan Lengkap 2026', 'Panduan cara jadi crew kapal pesiar dari nol: pilih posisi, kuasai bahasa Inggris, siapkan dokumen, CV, dan interview. Langkah praktis untuk pemula.', '2026-11-10T08:00:00.000Z', '2026-11-10T08:00:00.000Z', '2026-12-30T08:00:00.000Z');
 -- 2026-12-31 (terjadwal): STCW, BST, SAT, dan CCM: Sertifikat Wajib Kru Kapal Pesiar
 INSERT OR IGNORE INTO posts (slug, title, excerpt, content, category, status, meta_title, meta_description, published_at, created_at, updated_at)
 VALUES ('sertifikat-stcw-bst-sat-ccm', 'STCW, BST, SAT, dan CCM: Sertifikat Wajib Kru Kapal Pesiar', 'Panduan sertifikat keselamatan kru kapal pesiar: STCW, BST, SAT, dan CCM — fungsi, biaya, masa berlaku, dan urutan mengurusnya.', 'Kalau kamu membaca lowongan kru kapal pesiar, kamu akan melihat singkatan yang sama berulang: STCW, BST, SAT, CCM. Bagi pemula, ini terdengar seperti syarat administratif yang rumit. Padahal semuanya bisa dijelaskan dalam satu halaman. Urutan mengurusnya, bersama dokumen lain, ada di [Checklist Dokumen Pelaut](/checklist-dokumen-pelaut/).

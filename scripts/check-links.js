@@ -27,6 +27,7 @@ const STATIC_ROUTES = new Set([
   "/biaya/",
   "/kalkulator-biaya/",
   "/checklist-dokumen-pelaut/",
+  "/template-cv-kru-kapal-pesiar/",
   "/checklist-dokumen-pelaut/",
   "/paket-sekolah/",
   "/tentang/",
