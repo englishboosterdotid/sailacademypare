@@ -37,7 +37,7 @@ function termsPage() {
     crumbs,
     eyebrow: "Syarat & Ketentuan",
     h1: "Syarat & Ketentuan dan Kebijakan Refund",
-    lead: "Ketentuan pendaftaran, DP, pembatalan, pindah angkatan, kehadiran, dan refund SAIL Academy Pare — Sekolah Hospitality & Kapal Pesiar. Baca halaman ini sebelum membayar, supaya tidak ada yang mengejutkan di tengah jalan.",
+    lead: "Ketentuan pendaftaran, DP, pembatalan, pindah angkatan, kehadiran, dan refund SAIL Academy Pare — Pelatihan Hospitality & Kapal Pesiar. Baca halaman ini sebelum membayar, supaya tidak ada yang mengejutkan di tengah jalan.",
   })}
 <section class="section section-white">
   <div class="container narrow">

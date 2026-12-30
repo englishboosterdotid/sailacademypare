@@ -102,7 +102,7 @@ function homePage(articles) {
   const body = `<section class="hero">
   <div class="container hero-grid">
     <div class="hero-copy">
-      <p class="eyebrow">SAIL Academy Pare — Sekolah Hospitality &amp; Kapal Pesiar</p>
+      <p class="eyebrow">SAIL Academy Pare — Pelatihan Hospitality &amp; Kapal Pesiar</p>
       <h1>12 Minggu, Bukan 12 Bulan</h1>
       <p class="hero-lead">Belajar 4 minggu bahasa Inggris layanan tamu, 6 minggu praktik F&amp;B Service atau Housekeeping, lalu 2 minggu interview dan dokumen. Semuanya di Kampung Inggris Pare, maksimal 12 orang per angkatan. Kamu mulai dari Tahap 1.</p>
       <div class="hero-actions">
@@ -230,7 +230,7 @@ ${chrome.ctaBand({
 })}`;
 
   return chrome.layout({
-    title: "SAIL Academy Pare — Sekolah Hospitality & Kapal Pesiar",
+    title: "SAIL Academy Pare — Pelatihan Hospitality & Kapal Pesiar",
     description:
       "Program Kru Kapal Pesiar 12 minggu di Pare: 4 minggu bahasa Inggris, 6 minggu F&B atau Housekeeping, 2 minggu interview dan dokumen. Tahap 1 sudah dibuka.",
     path: "/",

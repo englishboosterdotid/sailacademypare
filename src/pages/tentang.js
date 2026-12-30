@@ -25,7 +25,7 @@ function tentangPage() {
   const body = `${pageHero({
     crumbs,
     eyebrow: "Tentang kami",
-    h1: "SAIL Academy Pare — Sekolah Hospitality &amp; Kapal Pesiar",
+    h1: "SAIL Academy Pare — Pelatihan Hospitality &amp; Kapal Pesiar",
     lead: "SAIL Academy Pare adalah program pelatihan hospitality dan kapal pesiar di Kampung Inggris Pare, di bawah LKP English Booster. Programnya untuk pemula yang ingin menyiapkan diri bekerja di hotel atau kapal pesiar: bahasa Inggris layanan tamu, praktik departemen, dan latihan interview.",
   })}
 <section class="section section-white">
@@ -106,9 +106,9 @@ function tentangPage() {
 ${chrome.ctaBand({ title: "Ingin datang dan melihat kelasnya?", text: "Datang langsung ke lokasi kami di Kampung Inggris Pare, atau chat admin dulu untuk membuat janji agar ada yang menyambut dan menjelaskan programnya.", waMsg: "Halo SAIL Academy Pare, saya ingin berkunjung ke lokasi." })}`;
 
   return chrome.layout({
-    title: "Tentang SAIL — Sekolah Hospitality & Kapal Pesiar",
+    title: "Tentang SAIL — Pelatihan Hospitality & Kapal Pesiar",
     description:
-      "Kenali SAIL Academy Pare, Sekolah Hospitality & Kapal Pesiar di Kampung Inggris Pare: kepanjangan SAIL, cara mengajar, prinsip, legalitas, dan tim.",
+      "Kenali SAIL Academy Pare, Pelatihan Hospitality & Kapal Pesiar di Kampung Inggris Pare: kepanjangan SAIL, cara mengajar, prinsip, legalitas, dan tim.",
     path: "/tentang/",
     active: "tentang",
     jsonLd: [schema.organization(), schema.breadcrumb(crumbs)],
