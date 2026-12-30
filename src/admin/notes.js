@@ -69,8 +69,7 @@ window.SAIL_NOTES = {
       rows: [
         ["Tahap 1 (4 minggu, offline Pare)", "Rp1.990.000, camp 4 minggu sudah termasuk"],
         ["Pembayaran Tahap 1", "DP Rp500.000 setelah lolos konsultasi dan tes speaking, pelunasan Rp1.490.000 sebelum kelas"],
-        ["Program 12 minggu", "Rp10.490.000 (Tahap 1 Rp1.990.000 + Tahap 2 Rp4.500.000 + Tahap 3 Rp4.000.000)"],
-        ["Biaya per bulan sampai siap melamar", "±Rp1.166.000 (9 bulan); diploma 1 tahun ±Rp1.227.000"],
+        ["Program 12 minggu", "Rp9.990.000 (Tahap 1 Rp1.990.000 + Tahap 2 Rp4.500.000 + Tahap 3 Rp3.500.000)"],
         ["Jadwal Tahap 1", "Senin–Kamis 4 pertemuan: kelas camp pagi 60', main class 2 × 90', kelas camp malam 90'; Jumat exam 2 jam"],
         ["Total jam Tahap 1", "96 jam untuk 4 minggu (48 main class, 40 kelas camp, 8 exam), 24 jam per minggu"],
         ["Kuota", "Maksimal 12 peserta per angkatan"],
@@ -78,7 +77,7 @@ window.SAIL_NOTES = {
         ["Kos pasar Pare (tanpa kerja sama)", "Rp400–700 ribu per bulan, kamar AC/kamar mandi dalam bisa lebih"],
         ["Tarif kos kerja sama lembaga", "Rp200–350 ribu per bulan (internal, jangan ditulis di situs)"],
         ["Isi camp 4 minggu (biaya internal Rp500.000)", "Kamar 2–4 orang sesuai luas; kasur, almari, bantal, kipas, listrik, wifi, tutor pendamping; kelas camp pagi dan malam dipegang tutor camp"],
-        ["Pembanding pasar (poster publik, Des 2026)", "Diploma 1 tahun Rp13,5–14,5 jt + 500 rb; Executive 10 bulan Rp12–12,5 jt + 250 rb; EFCS 2 bulan Rp7 jt + 150 rb"],
+        ["Pembanding pasar internal (poster publik, Des 2026) — jangan ditampilkan ke publik, modelnya tidak setara", "Diploma 1 tahun Rp13,5–14,5 jt + 500 rb; Executive 10 bulan Rp12–12,5 jt + 250 rb; EFCS 2 bulan Rp7 jt + 150 rb"],
         ["Notifikasi pendaftar baru", "Email ke sailacademypare@gmail.com lewat Resend, pengirim notif@englishbooster.id. Uji lewat Pengaturan → Kirim email uji"],
       ],
     },

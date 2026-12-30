@@ -14,13 +14,13 @@ const programs = [
     title: "Program Kru Kapal Pesiar 12 Minggu",
     navTitle: "Program 12 Minggu",
     h1: "Program Kru Kapal Pesiar 12 Minggu di Pare",
-    eyebrow: "Program utama · 4 + 6 + 2 minggu, lalu OJT",
-    lead: "Dari bahasa Inggris ke praktik departemen, lalu interview dan OJT hotel. Program ini dibangun untuk pemula yang belum punya pengalaman hospitality. Kamu masuk lewat Tahap 1 (4 minggu), lalu lanjut ke tahap berikutnya.",
-    cardDesc: "Program utama 12 minggu: 4 minggu bahasa Inggris, 6 minggu praktik departemen, 2 minggu interview, lalu OJT hotel 3–6 bulan. Maks. 12 peserta.",
-    cardIncludes: "4 + 6 + 2 minggu, lalu OJT",
+    eyebrow: "Program utama · 4 + 6 + 2 minggu kelas",
+    lead: "Dari bahasa Inggris ke praktik departemen, lalu interview dan dokumen. Program ini dibangun untuk pemula yang belum punya pengalaman hospitality. Kamu masuk lewat Tahap 1 (4 minggu), lalu lanjut ke tahap berikutnya.",
+    cardDesc: "Program utama 12 minggu: 4 minggu bahasa Inggris, 6 minggu praktik departemen, 2 minggu interview dan dokumen. Maks. 12 peserta.",
+    cardIncludes: "4 + 6 + 2 minggu kelas",
     metaTitle: "Program Kru Kapal Pesiar 12 Minggu | SAIL Academy Pare",
-    metaDescription: "Program kru kapal pesiar 12 minggu di Pare: 4 minggu bahasa Inggris, 6 minggu F&B atau Housekeeping, 2 minggu interview, lalu OJT hotel.",
-    metaDuration: "12 minggu + OJT",
+    metaDescription: "Program kru kapal pesiar 12 minggu di Pare: 4 minggu bahasa Inggris, 6 minggu F&B atau Housekeeping, 2 minggu interview dan dokumen.",
+    metaDuration: "12 minggu",
     metaMode: "Kampung Inggris, Pare",
     level: "Pemula",
     workload: "PT240H",
@@ -31,20 +31,20 @@ const programs = [
     roadmap: true,
     compare: true,
     facts: [
-      { icon: "clock", label: "Durasi", value: "12 minggu kelas + OJT 3–6 bulan" },
+      { icon: "clock", label: "Durasi", value: "12 minggu kelas intensif" },
       { icon: "users", label: "Kuota", value: "Maksimal 12 peserta per angkatan" },
       { icon: "mapPin", label: "Lokasi", value: "Kampung Inggris, Pare, Kediri" },
       { icon: "wallet", label: "Biaya", value: "Tahap 1 Rp1.990.000, camp sudah termasuk" },
     ],
     intro: [
       "Banyak orang ingin bekerja di kapal pesiar atau hotel, tetapi berhenti di tengah jalan: bahasa Inggrisnya belum cukup, praktik departemennya belum pernah, dan dokumennya belum tahu urutannya. Program 12 minggu ini menyusun ketiganya dalam satu jalur yang berurutan, bukan tiga kursus terpisah.",
-      "Urutannya: 4 minggu bahasa Inggris layanan tamu (Tahap 1), 6 minggu praktik F&B Service atau Housekeeping (Tahap 2), 2 minggu interview dan dokumen (Tahap 3), lalu OJT hotel 3–6 bulan (Tahap 4). Kamu masuk lewat Tahap 1; tiap tahap dibuka untuk angkatan sendiri.",
+      "Urutannya: 4 minggu bahasa Inggris layanan tamu (Tahap 1), 6 minggu praktik F&B Service atau Housekeeping (Tahap 2), lalu 2 minggu interview dan dokumen (Tahap 3). Setelah lulus, kamu dibantu menyiapkan lamaran OJT hotel dan lamaran kerja; penempatan OJT mengikuti ketersediaan dan kesepakatan tertulis dengan hotel, jadi tidak dijanjikan sebagai bagian pasti program. Kamu masuk lewat Tahap 1; tiap tahap dibuka untuk angkatan sendiri.",
     ],
     audience: [
       "Lulusan SMA/SMK yang belum punya pengalaman departemen dan ingin mulai dari bahasa Inggris dulu.",
       "Pekerja hotel, restoran, atau kafe yang ingin memperbaiki bahasa Inggris layanan tamu sebelum masuk tahap praktik.",
       "Kamu yang pernah gagal interview atau Marlins dan ingin memperbaiki bagian yang masih kurang.",
-      "Kamu yang siap tinggal di Pare untuk kelas intensif dan mengikuti OJT setelah lulus penilaian akhir.",
+      "Kamu yang siap tinggal di Pare untuk kelas intensif dan menyiapkan lamaran OJT serta lamaran kerja setelah lulus penilaian akhir.",
     ],
     modules: [
       {
@@ -69,8 +69,8 @@ const programs = [
       },
       {
         icon: "briefcase",
-        title: "Tahap 4 · Setelah lulus: OJT hotel 3–6 bulan",
-        desc: "Praktik kerja di hotel mitra sesuai kesepakatan tertulis, lalu pendampingan melamar lewat agen resmi.",
+        title: "Setelah lulus: persiapan OJT dan lamaran kerja",
+        desc: "Dibantu menyiapkan lamaran OJT hotel dan lamaran lewat agen resmi. Penempatan OJT mengikuti ketersediaan dan kesepakatan tertulis dengan hotel, jadi tidak dijanjikan sebagai bagian pasti program.",
       },
       {
         icon: "target",
@@ -99,11 +99,15 @@ const programs = [
       },
       {
         q: "Kenapa 12 minggu, bukan 6 bulan atau 1 tahun?",
-        a: "Karena yang dihitung bukan hanya tarif per bulan. Program 12 minggu selesai lebih cepat sehingga kamu bisa segera masuk tahap OJT dan melamar, sementara program yang lebih panjang menunda penghasilan pertama. Total 12 minggu kira-kira 3 bulan, dan biayanya dipecah per tahap supaya risikonya kecil.",
+        a: "Karena 12 minggu kelas intensif cukup untuk membangun bahasa Inggris layanan tamu, praktik satu departemen, dan persiapan interview secara berurutan, tanpa menunggu setahun untuk mulai melamar. Biayanya dipecah per tahap supaya risikonya kecil.",
       },
       {
         q: "Berapa biaya program 12 minggu?",
-        a: "Rp10.490.000, camp sudah termasuk, dibayar per tahap: Tahap 1 Rp1.990.000, Tahap 2 Rp4.500.000, Tahap 3 dan pendampingan OJT Rp4.000.000. Biaya Tahap 1 yang kamu bayar sekarang sudah termasuk di angka itu, bukan tambahan. Rinciannya ada di halaman Biaya.",
+        a: "Rp9.990.000, camp sudah termasuk, dibayar per tahap: Tahap 1 Rp1.990.000 (DP Rp500.000, sisa Rp1.490.000 sebelum kelas), Tahap 2 Rp4.500.000, Tahap 3 Rp3.500.000. Biaya Tahap 1 yang kamu bayar sekarang sudah termasuk di angka itu, bukan tambahan. Rinciannya ada di halaman Biaya.",
+      },
+      {
+        q: "Apakah OJT hotel dijanjikan?",
+        a: "Tidak dijanjikan sebagai bagian pasti program. Setelah lulus 12 minggu, kamu dibantu menyiapkan lamaran OJT hotel dan lamaran kerja. Penempatan OJT mengikuti ketersediaan dan kesepakatan tertulis dengan hotel, dan keterangannya disampaikan tertulis sebelum kamu memutuskan lanjut ke tahap berikutnya.",
       },
       {
         q: "Apakah harus sudah mahir bahasa Inggris?",
@@ -127,7 +131,7 @@ const programs = [
     title: "Tahap 1 — Bahasa Inggris Kru Kapal Pesiar",
     navTitle: "Tahap 1: Bahasa Inggris",
     h1: "Tahap 1: Bahasa Inggris Kru Kapal Pesiar, 4 Minggu",
-    eyebrow: "Tahap 1 dari 4 · 4 minggu di Pare",
+    eyebrow: "Tahap 1 dari 3 · 4 minggu di Pare",
     lead: "Pintu masuk Program 12 Minggu. Dalam 4 minggu kamu melatih bahasa Inggris yang benar-benar dipakai di kapal: menyapa tamu, menjelaskan menu, menangani keluhan, dan menjawab interview. Maksimal 12 peserta. Kamu bisa mulai dari sini.",
     cardDesc: "Tahap 1 dari program 12 minggu: 4 minggu bahasa Inggris layanan tamu, latihan interview, dan simulasi Marlins. Offline di Pare dengan camp.",
     cardIncludes: "4 minggu di Pare, camp & sertifikat fisik termasuk",
@@ -164,7 +168,7 @@ const programs = [
     },
     intro: [
       "Tahap 1 adalah kelas bahasa Inggris untuk orang yang targetnya bekerja di kapal pesiar atau hotel. Materinya bukan grammar umum, tetapi kalimat yang dipakai saat melayani tamu: menyapa, menjelaskan menu, memberi arah, menangani keluhan, dan menjawab pertanyaan interview.",
-      "Setelah lulus Tahap 1, kamu melanjutkan ke Tahap 2 (praktik F&B Service atau Housekeeping, 6 minggu) dan Tahap 3 (interview dan dokumen, 2 minggu), lalu OJT hotel 3–6 bulan. Tiap tahap dibuka untuk angkatan sendiri, dan peserta Tahap 1 dihubungi lebih dulu saat Tahap 2 dibuka.",
+      "Setelah lulus Tahap 1, kamu melanjutkan ke Tahap 2 (praktik F&B Service atau Housekeeping, 6 minggu) dan Tahap 3 (interview dan dokumen, 2 minggu). Setelah lulus 12 minggu, kamu dibantu menyiapkan lamaran OJT hotel dan lamaran kerja. Tiap tahap dibuka untuk angkatan sendiri, dan peserta Tahap 1 dihubungi lebih dulu saat Tahap 2 dibuka.",
     ],
     audience: [
       "Lulusan SMA/SMK yang belum punya pengalaman kerja dan ingin mulai dari bahasa Inggris dulu.",
@@ -219,7 +223,7 @@ const programs = [
       },
       {
         q: "Setelah lulus Tahap 1, saya bisa langsung kerja?",
-        a: "Bisa melamar, karena keterampilan bahasa Inggris dan latihan interviewmu sudah terbentuk. Untuk posisi kapal pesiar biasanya diminta pengalaman departemen, dan itu yang dilatih di Tahap 2 dan OJT. Tidak ada biaya penempatan di program ini.",
+        a: "Bisa melamar, karena keterampilan bahasa Inggris dan latihan interviewmu sudah terbentuk. Untuk posisi kapal pesiar biasanya diminta pengalaman departemen; itu yang dilatih di Tahap 2, lalu diperkuat lewat OJT bila penempatannya tersedia. Tidak ada biaya penempatan di program ini.",
       },
       {
         q: "Apakah harus sudah bisa bahasa Inggris?",

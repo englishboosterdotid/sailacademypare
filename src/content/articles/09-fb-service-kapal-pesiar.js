@@ -26,7 +26,7 @@ module.exports = {
     },
     {
       q: "Berapa lama persiapan sebelum melamar posisi F&B?",
-      a: "Tergantung titik awalmu. Yang dinilai perusahaan adalah pengalaman layanan yang bisa dibuktikan, bahasa Inggris percakapan, dan kesiapan dokumen. Di SAIL Academy Pare, jalur F&B Service dilatih dalam program 12 minggu lalu dilanjutkan OJT hotel 3–6 bulan setelah lulus penilaian, mengikuti ketersediaan dan kesepakatan tertulis.",
+      a: "Tergantung titik awalmu. Yang dinilai perusahaan adalah pengalaman layanan yang bisa dibuktikan, bahasa Inggris percakapan, dan kesiapan dokumen. Di SAIL Academy Pare, jalur F&B Service dilatih dalam program 12 minggu; setelah lulus penilaian, peserta dibantu menyiapkan lamaran OJT hotel, yang penempatannya mengikuti ketersediaan dan kesepakatan tertulis dengan hotel.",
     },
   ],
   body: `Kalau kamu membayangkan kerja di kapal pesiar sebagai waiter, bayangan itu tidak salah — tetapi urutannya sering terbalik. Waiter adalah posisi yang sudah berpengalaman. Jalur masuknya biasanya assistant waiter, dan yang membuat seseorang lolos seleksi bukan sekadar bisa membawa piring, melainkan menguasai urutan layanan dan bisa melayani tamu dalam bahasa Inggris tanpa gugup.
@@ -104,7 +104,7 @@ Kalau sebagian besar belum tercentang, itu wajar untuk pemula. Yang penting adal
 
 ## Cara menyiapkan diri di SAIL Academy Pare
 
-Di [SAIL Academy Pare — Sekolah Hospitality & Kapal Pesiar](/tentang/), F&B Service adalah salah satu dari dua jalur [program utama 12 minggu](/program/food-beverage/), maksimal 12 peserta. Peserta berlatih table setup, table manner, tray service, sequence of service, menjelaskan menu dan alergi, serta percakapan layanan tamu dalam bahasa Inggris, ditutup simulasi Marlins dan mock interview. Setelah lulus penilaian akhir kelas, peserta melanjutkan OJT hotel 3–6 bulan mengikuti ketersediaan dan kesepakatan tertulis, lalu pendampingan interview.
+Di [SAIL Academy Pare — Sekolah Hospitality & Kapal Pesiar](/tentang/), F&B Service adalah salah satu dari dua jalur [program utama 12 minggu](/program/food-beverage/), maksimal 12 peserta. Peserta berlatih table setup, table manner, tray service, sequence of service, menjelaskan menu dan alergi, serta percakapan layanan tamu dalam bahasa Inggris, ditutup simulasi Marlins dan mock interview. Setelah lulus penilaian akhir kelas, peserta dibantu menyiapkan lamaran OJT hotel dan lamaran kerja. Penempatan OJT mengikuti ketersediaan dan kesepakatan tertulis dengan hotel, jadi tidak dijanjikan sebagai bagian pasti program.
 
 Biaya program Rp9.990.000 dibayar bertahap dan untuk program offline di Pare sudah termasuk camp, modul, dan sertifikat fisik; makan peserta individu bisa ditambah bila diminta, sedangkan dokumen pelaut, medikal, dan visa belum termasuk. Rinciannya ada di halaman [biaya program](/biaya/). Keputusan diterima kerja tetap mengikuti seleksi perusahaan, dan tidak ada biaya penempatan.
 

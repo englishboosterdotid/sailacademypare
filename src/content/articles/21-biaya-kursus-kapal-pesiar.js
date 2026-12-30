@@ -3,9 +3,9 @@ module.exports = {
   title: "Biaya Kursus Kapal Pesiar: Bandingkan Modelnya, Bukan Cuma Harganya",
   metaTitle: "Biaya Kursus Kapal Pesiar: Bandingkan 3 Model Program",
   metaDescription:
-    "Biaya kursus kapal pesiar di Pare Rp1,49–14,5 juta tergantung model: bahasa Inggris saja, diploma 1 tahun, atau langsung ke agen. Ini cara membandingkannya.",
+    "Biaya kursus kapal pesiar tergantung modelnya: bahasa Inggris saja, program praktik departemen, diploma, atau langsung ke agen. Ini cara membandingkannya secara setara.",
   excerpt:
-    "Biaya kursus kapal pesiar bisa Rp1,49 juta sampai Rp14,5 juta. Selisihnya karena model programnya beda, bukan sekadar mahal dan murah.",
+    "Selisih biaya kursus kapal pesiar biasanya karena model programnya beda — syarat masuk, isi, dan lama programnya — bukan sekadar mahal dan murah.",
   category: "Biaya & Dokumen",
   icon: "wallet",
   date: "2027-01-26",
@@ -26,7 +26,7 @@ module.exports = {
     },
   ],
   body: `
-Kalau kamu mencari "biaya kursus kapal pesiar", angkanya bisa Rp1,5 juta sampai Rp14,5 juta. Selisih sebesar itu bukan karena satu lembaga mahal dan yang lain murah. Model programnya memang berbeda, dan kamu perlu tahu bedanya sebelum membandingkan harga.
+Kalau kamu mencari "biaya kursus kapal pesiar", angkanya bisa berbeda jauh antarlembaga. Selisih sebesar itu biasanya bukan karena satu lembaga mahal dan yang lain murah. Model programnya memang berbeda, dan kamu perlu tahu bedanya sebelum membandingkan harga.
 
 ## Tiga model yang beredar
 
@@ -36,18 +36,11 @@ Kalau kamu mencari "biaya kursus kapal pesiar", angkanya bisa Rp1,5 juta sampai 
 
 **Langsung ke agen penempatan.** Tidak ada biaya kelas. Kamu dinilai dengan keterampilan yang sudah ada, dan peluangnya bergantung pada apa yang agen minta saat itu.
 
-## Angka yang dipublikasikan di Pare (Desember 2026)
+## Contoh angka SAIL, dan kenapa tabel pembanding bisa menyesatkan
 
-| Program | Waktu | Biaya |
-| --- | --- | --- |
-| Kursus bahasa Inggris untuk kru (Tahap 1, SAIL Academy Pare) | 4 minggu | Rp1.990.000, camp sudah termasuk |
-| English for Cruise Ship (syarat: pengalaman hotel 6–12 bulan) | 2 bulan | Rp7.000.000 + pendaftaran Rp150.000 |
-| Program Executive (usia 23–33) | 3 bulan kelas + 6 bulan OJT + 1 bulan pendalaman | Rp12.000.000–12.500.000 + pendaftaran Rp250.000 |
-| Diploma 1 (usia 17–22) | 3 bulan kelas + 6 bulan OJT + 2 bulan pendalaman | Rp13.500.000–14.500.000 + pendaftaran Rp500.000 |
+Di SAIL Academy Pare, Tahap 1 (4 minggu bahasa Inggris layanan tamu, camp sudah termasuk) biayanya Rp1.990.000, dibayar DP Rp500.000 dan sisa Rp1.490.000 sebelum kelas. Program lengkap 12 minggu totalnya Rp9.990.000, dibayar per tahap: Tahap 1 Rp1.990.000, Tahap 2 Rp4.500.000, Tahap 3 Rp3.500.000.
 
-Angka pembanding diambil dari poster publik lembaga kursus kapal pesiar di Pare, Desember 2026. Nama lembaganya tidak saya tulis karena harganya bisa berubah; konfirmasi langsung ke sana.
-
-Perhatikan satu hal di tabel: kursus 2 bulan Rp7 juta itu mensyaratkan pengalaman hotel 6–12 bulan. Untuk pemula, pintu masuk termurahnya bukan Rp7 juta, tapi program 10–12 bulan yang harganya Rp12–14,5 juta.
+Kami sengaja tidak menampilkan tabel harga lembaga lain di sini. Modelnya tidak setara: ada program yang mensyaratkan pengalaman hotel 6–12 bulan sehingga pemula tidak bisa masuk, ada yang isinya bahasa Inggris saja tanpa praktik departemen, dan ada yang berjalan 10–12 bulan. Menjejerkan angkanya dalam satu tabel — apalagi membaginya per bulan — membuat perbandingannya terlihat rapi padahal isinya beda. Kalau kamu membandingkan, samakan dulu syarat masuk, isi program, fasilitas yang termasuk, dan lama sampai bisa melamar.
 
 ## Yang sering lupa dihitung
 
@@ -57,13 +50,11 @@ Ada juga biaya hidup. Di Kampung Inggris Pare, kost, makan, transport, dan kebut
 
 Jadi pertanyaan yang lebih tepat bukan "berapa biaya kursusnya", tapi "berapa total yang keluar sampai saya bisa melamar".
 
-## Per bulan atau total?
+## Total sampai bisa melamar, bukan tarif per bulan
 
-Dua cara ini sering dicampur. Per bulan itu total dibagi lama program, dan hasilnya bisa menyesatkan kalau masa programnya beda jauh.
+Cara membandingkan yang paling jujur adalah total biaya sampai kamu siap melamar, ditambah waktu yang dipakai. Membagi total biaya dengan lama program menghasilkan "tarif per bulan" yang menyesatkan: program yang lebih lama terlihat lebih murah per bulan hanya karena penyebutnya besar, padahal total yang keluar dan waktu menunggu sebelum bisa melamar juga lebih besar.
 
-Contoh: program diploma 1 tahun Rp13,5 juta untuk 11 bulan, berarti sekitar Rp1.227.000 per bulan. Program 12 minggu Rp10,49 juta untuk 12 minggu kelas plus OJT 6 bulan sama dengan 9 bulan, berarti sekitar Rp1.166.000 per bulan.
-
-Kalau OJT-mu hanya 3 bulan, program 12 minggu selesai dalam 6 bulan dan setara Rp1.665.000 per bulan. Lebih mahal per bulan, tapi kamu selesai 5 bulan lebih cepat dan bisa mulai melamar lebih awal. Selisih waktu itu yang jarang dihitung.
+Jadi hitung tiga hal: total biaya program, biaya dokumen dan hidup selama program berjalan, dan berapa lama sampai kamu bisa mulai melamar. Lalu cek apakah OJT atau penyaluran yang disebut di brosur benar-benar tertulis keterangannya.
 
 ## Lima pertanyaan sebelum membayar
 
@@ -75,8 +66,8 @@ Kalau OJT-mu hanya 3 bulan, program 12 minggu selesai dalam 6 bulan dan setara R
 
 ## Kalau kamu mulai dari nol
 
-Urutannya biasanya begini: perbaiki bahasa Inggris dulu, lalu praktik departemen, lalu interview dan dokumen, lalu OJT. Di SAIL Academy Pare, tahap pertama itu 4 minggu di Pare dengan camp, dan angkatannya dibuka tiap bulan.
+Urutannya biasanya begini: perbaiki bahasa Inggris dulu, lalu praktik departemen, lalu interview dan dokumen, lalu menyiapkan lamaran OJT dan lamaran kerja. Di SAIL Academy Pare, tahap pertama itu 4 minggu di Pare dengan camp. Penempatan OJT mengikuti ketersediaan dan kesepakatan tertulis dengan hotel, jadi tanyakan keterangannya tertulis di lembaga mana pun.
 
-Rincian biaya dan pembandingnya ada di halaman [biaya program](/biaya/), dan peta jalannya di [Program Kru Kapal Pesiar 12 Minggu](/program/kapal-pesiar/). Kalau masih ragu, mulai dari [cek kelayakan 1 menit](/pendaftaran/).
+Rincian biaya SAIL ada di halaman [biaya program](/biaya/), dan peta jalannya di [Program Kru Kapal Pesiar 12 Minggu](/program/kapal-pesiar/). Kalau masih ragu, mulai dari [cek kelayakan 1 menit](/pendaftaran/).
 `,
 };

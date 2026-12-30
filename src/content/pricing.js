@@ -2,7 +2,9 @@
 //
 // Posisi: program 12 minggu adalah flagship. Yang bisa didaftarkan sekarang adalah
 // Tahap 1 (bahasa Inggris, 4 minggu) — masih dalam cakupan izin LKP English Booster
-// ("Kursus dan Pelatihan Bahasa Inggris"). Tahap 2–3 dan OJT menunggu perluasan izin.
+// ("Kursus dan Pelatihan Bahasa Inggris"). Tahap 2–3 menunggu perluasan izin.
+// OJT bukan bagian pasti program: belum ada perjanjian tertulis dengan hotel,
+// jadi penempatannya tidak dijanjikan; yang disiapkan adalah lamaran OJT-nya.
 function rp(n) {
   return "Rp" + String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ".");
 }
@@ -32,17 +34,17 @@ const pricing = {
   // Tahap 1 yang dibayar sekarang BUKAN tambahan, tapi cicilan pertama.
   main: {
     name: "Program Kru Kapal Pesiar 12 Minggu",
-    duration: "12 minggu kelas intensif di Pare, lalu OJT hotel 3–6 bulan",
+    duration: "12 minggu kelas intensif di Pare",
     capacity: "Maksimal 12 peserta per angkatan",
-    programPrice: 10490000,
+    programPrice: 9990000,
     status: "waitlist",
     stages: [
       { label: "Tahap 1 — Bahasa Inggris layanan tamu (4 minggu)", amount: 1990000 },
       { label: "Tahap 2 — Praktik departemen, F&B Service atau Housekeeping (6 minggu)", amount: 4500000 },
-      { label: "Tahap 3 — Interview, dokumen, dan pendampingan OJT (2 minggu + OJT)", amount: 4000000 },
+      { label: "Tahap 3 — Interview, dokumen, dan persiapan OJT (2 minggu)", amount: 3500000 },
     ],
     refund:
-      "DP kembali bila program dibatalkan atau OJT yang dijanjikan tidak tersedia.",
+      "DP kembali penuh bila kelas dibatalkan lembaga atau jadwal yang dijanjikan tidak tersedia.",
   },
 
   supporting: [
@@ -73,8 +75,8 @@ const pricing = {
     "Biaya hidup selama menunggu jadwal interview atau keberangkatan",
   ],
 
-  // Pembanding pasar: diambil dari poster publik lembaga kursus kapal pesiar di
-  // Pare (Instagram, Desember 2026). Nama lembaga tidak ditulis di halaman.
+  // Tabel biaya SAIL saja. Perbandingan dengan lembaga lain tidak ditampilkan:
+  // model, syarat, dan isi programnya tidak setara sehingga mudah menyesatkan.
   compare: [
     {
       name: "Tahap 1 SAIL — Bahasa Inggris Kru Kapal Pesiar",
@@ -85,28 +87,10 @@ const pricing = {
     },
     {
       name: "Program Kru Kapal Pesiar 12 Minggu (SAIL)",
-      time: "12 minggu kelas + OJT 3–6 bulan",
-      costLabel: "Rp10.490.000, camp sudah termasuk",
-      note: "12 minggu kelas + OJT",
+      time: "12 minggu kelas",
+      costLabel: "Rp9.990.000, camp sudah termasuk",
+      note: "Dibayar per tahap, camp termasuk",
       ours: true,
-    },
-    {
-      name: "Kursus English for cruise, 2 bulan",
-      time: "2 bulan",
-      costLabel: "Rp7.000.000 + pendaftaran Rp150.000",
-      note: "Syarat: pengalaman hotel minimal 6–12 bulan",
-    },
-    {
-      name: "Diploma 1 tahun perhotelan & kapal pesiar",
-      time: "3 bulan kelas + 6 bulan OJT + 2 bulan pendalaman",
-      costLabel: "Rp13.500.000–14.500.000 + pendaftaran Rp500.000",
-      note: "Usia 17–22 tahun",
-    },
-    {
-      name: "Program Executive 10 bulan",
-      time: "3 bulan kelas + 6 bulan OJT + 1 bulan pendalaman",
-      costLabel: "Rp12.000.000–12.500.000 + pendaftaran Rp250.000",
-      note: "Usia 23–33 tahun",
     },
   ],
 

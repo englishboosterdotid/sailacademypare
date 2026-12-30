@@ -1,23 +1,23 @@
 {
   "id": "kurikulum-tahap-3",
-  "title": "Kurikulum Tahap 3 — Interview, Dokumen, dan Pendampingan OJT",
+  "title": "Kurikulum Tahap 3 — Interview, Dokumen, dan Persiapan OJT",
   "category": "Kurikulum",
-  "meta": "2 minggu kelas + pendampingan OJT",
+  "meta": "2 minggu kelas",
   "updated": "30 Desember 2026",
   "status": "draf",
-  "summary": "Dua minggu terakhir sebelum OJT: menyiapkan CV dan berkas, melatih interview berbahasa Inggris, mengenal agen penempatan, dan mendampingi peserta sampai masuk hotel mitra.",
+  "summary": "Dua minggu terakhir kelas: menyiapkan CV dan berkas, melatih interview berbahasa Inggris, mengenal agen penempatan, dan menyiapkan lamaran OJT. Penempatan OJT mengikuti ketersediaan dan kesepakatan tertulis dengan hotel; belum ada perjanjian tertulis, jadi tidak dijanjikan.",
   "sections": [
     {
       "type": "table",
       "title": "Ringkasan",
       "head": ["Hal", "Keterangan"],
       "rows": [
-        ["Durasi", "2 minggu kelas, lalu pendampingan selama OJT 3–6 bulan"],
+        ["Durasi", "2 minggu kelas"],
         ["Jam", "Asumsi 24 jam per minggu, 48 jam total — perlu konfirmasi pemilik"],
         ["Syarat masuk", "Lulus Tahap 1 dan Tahap 2"],
-        ["Biaya", "Rp4.000.000 (bagian dari total Rp10.490.000)"],
-        ["Output", "Berkas lamaran lengkap, siap interview bahasa Inggris, dan siap mulai OJT di hotel mitra"],
-        ["Sertifikat", "Sertifikat Tahap 3 dan surat keterangan OJT dari hotel mitra"]
+        ["Biaya", "Rp3.500.000 (bagian dari total Rp9.990.000)"],
+        ["Output", "Berkas lamaran lengkap, siap interview bahasa Inggris, dan siap mengajukan lamaran OJT"],
+        ["Sertifikat", "Sertifikat Tahap 3; surat keterangan OJT diterbitkan hotel bila peserta menjalani OJT"]
       ]
     },
     {
@@ -57,7 +57,7 @@
     },
     {
       "type": "list",
-      "title": "Pendampingan selama OJT",
+      "title": "Pendampingan lamaran OJT (bila penempatan tersedia)",
       "items": [
         "Peserta dihubungi admin secara berkala untuk memastikan penempatan dan kendala.",
         "Laporan bulanan dari hotel mitra dicatat sebagai bagian penilaian OJT.",

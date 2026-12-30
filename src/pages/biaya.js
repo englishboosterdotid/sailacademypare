@@ -15,13 +15,13 @@ const biayaFaq = [
   },
   {
     q: "Bagaimana cara membayar program 12 minggu?",
-    a: "Dibayar per tahap. Tahap 1 Rp1.990.000 dibayar saat kamu mulai, Tahap 2 Rp4.500.000 saat praktik departemen dimulai, dan Tahap 3 Rp4.000.000 saat tahap interview dan pendampingan OJT dimulai. Kamu hanya membayar tahap yang sedang kamu jalani.",
+    a: "Dibayar per tahap. Tahap 1 Rp1.990.000 dibayar saat kamu mulai (DP Rp500.000 setelah lolos konsultasi dan tes speaking, sisa Rp1.490.000 sebelum kelas), Tahap 2 Rp4.500.000 saat praktik departemen dimulai, dan Tahap 3 Rp3.500.000 saat tahap interview dimulai. Kamu hanya membayar tahap yang sedang kamu jalani.",
   },
   {
     q: "Berapa total biaya program 12 minggu?",
     a: `${rp(pricing.main.programPrice)}, camp sudah termasuk. Dibayar per tahap: Tahap 1 ${rp(
       pricing.main.stages[0].amount
-    )}, Tahap 2 ${rp(pricing.main.stages[1].amount)}, Tahap 3 dan pendampingan OJT ${rp(
+    )}, Tahap 2 ${rp(pricing.main.stages[1].amount)}, Tahap 3 ${rp(
       pricing.main.stages[2].amount
     )}. Tahap 2 dan 3 baru ditagih setelah tahapnya resmi dibuka dan kamu memutuskan lanjut.`,
   },
@@ -70,14 +70,16 @@ const biayaFaq = [
     a: "Tidak. DP SAIL untuk Tahap 1 adalah Rp500.000, dibayar setelah lolos konsultasi dan tes speaking, dan kursi angkatan terkunci setelah DP terverifikasi. DP 30% minimal Rp250.000 dengan sisa maksimal 3 hari sebelum kelas adalah ketentuan program offline English Booster, bukan SAIL.",
   },
   {
-    q: "Bagaimana kalau dibandingkan program diploma 1 tahun di Pare?",
-    a: `Di poster publiknya, diploma 1 tahun di Pare dijual Rp13.500.000–14.500.000 plus pendaftaran Rp500.000 untuk 3 bulan kelas, 6 bulan OJT, dan 2 bulan pendalaman. Program 12 minggu kami ${rp(
-      pricing.main.programPrice
-    )}, camp sudah termasuk, untuk 12 minggu kelas dan OJT 3–6 bulan. Kalau dihitung per bulan, program 1 tahun terlihat lebih murah karena waktunya lebih panjang; kalau dihitung total dan waktu sampai bisa melamar, 12 minggu lebih ringan. Cek juga izin, akreditasi, dan janji OJT tertulis di lembaga mana pun.`,
+    q: "Bagaimana cara membandingkan dengan program lain?",
+    a: "Samakan dulu isinya: syarat masuknya (ada program yang mensyaratkan pengalaman hotel), apa saja yang termasuk, berapa lama sampai bisa melamar, dan bagaimana keterangan OJT-nya tertulis. Menghitung tarif per bulan dari program yang lama dan isinya berbeda gampang menyesatkan. Di SAIL totalnya Rp9.990.000 untuk 12 minggu kelas, camp sudah termasuk, dibayar per tahap.",
+  },
+  {
+    q: "Apakah OJT hotel dijanjikan?",
+    a: "Tidak dijanjikan sebagai bagian pasti program. Setelah lulus 12 minggu, kamu dibantu menyiapkan lamaran OJT hotel dan lamaran kerja. Penempatan OJT mengikuti ketersediaan dan kesepakatan tertulis dengan hotel, dan keterangannya disampaikan tertulis sebelum kamu memutuskan lanjut ke tahap berikutnya.",
   },
   {
     q: "Kenapa 12 minggu, bukan 6 bulan atau 1 tahun?",
-    a: "Karena yang dibandingkan bukan hanya tarif per bulan. Program 12 minggu selesai lebih cepat sehingga kamu bisa segera masuk tahap OJT dan melamar, sementara program yang lebih panjang menunda penghasilan pertama. Biaya program juga dipecah per tahap supaya risikonya kecil.",
+    a: "Karena 12 minggu kelas intensif cukup untuk membangun bahasa Inggris layanan tamu, praktik satu departemen, dan persiapan interview secara berurutan, tanpa menunggu setahun untuk mulai melamar. Biaya program juga dipecah per tahap supaya risikonya kecil: kamu hanya membayar tahap yang sedang dijalani.",
   },
   {
     q: "Berapa biaya kelas lain?",
@@ -114,7 +116,7 @@ function biayaPage() {
       <p>${chrome.esc(pricing.tahap1.refund)} Kursi angkatan terkunci setelah DP terverifikasi. Ketentuan pembatalan oleh peserta, pindah angkatan, dan proses refund ada di <a href="/syarat-ketentuan/">Syarat &amp; Ketentuan dan Kebijakan Refund</a>.</p>
 
       <h2>Program 12 minggu — total dan tahapannya</h2>
-      <p>Program lengkapnya berjalan 12 minggu kelas di Pare lalu OJT hotel 3–6 bulan: Tahap 2 praktik F&amp;B Service atau Housekeeping, Tahap 3 interview dan dokumen, lalu OJT. Pembayarannya mengikuti tahap yang sedang kamu jalani.</p>
+      <p>Program lengkapnya berjalan 12 minggu kelas di Pare: Tahap 2 praktik F&amp;B Service atau Housekeeping, lalu Tahap 3 interview dan dokumen. Setelah lulus, kamu dibantu menyiapkan lamaran OJT hotel dan lamaran kerja; penempatan OJT mengikuti ketersediaan dan kesepakatan tertulis dengan hotel, jadi tidak dijanjikan sebagai bagian pasti program. Pembayarannya mengikuti tahap yang sedang kamu jalani.</p>
       <div class="table-wrap"><table>
         <thead><tr><th scope="col">Tahap pembayaran</th><th scope="col">Jumlah</th></tr></thead>
         <tbody>
@@ -137,12 +139,12 @@ function biayaPage() {
         <div class="info-card">
           <p class="eyebrow">Rencana program 12 minggu</p>
           <h3>${rp(pricing.main.programPrice)}</h3>
-          <p>Dibayar tiga tahap setelah Tahap 2 dibuka. Setara ±Rp3.500.000 per bulan untuk 12 minggu, yang kira-kira 3 bulan.</p>
+          <p>Dibayar per tahap: Tahap 1 Rp1.990.000, Tahap 2 Rp4.500.000, Tahap 3 Rp3.500.000. Kamu hanya membayar tahap yang sedang dijalani.</p>
         </div>
         <div class="info-card">
           <p class="eyebrow">Waktu yang dipakai</p>
-          <h3>3 bulan, bukan 12</h3>
-          <p>Program 1 tahun menunda penghasilan sekitar 8 bulan lebih lama. Dengan gaji awal kru Rp10 juta per bulan, selisih 8 bulan itu sekitar Rp80 juta — jauh lebih besar daripada selisih biaya programnya.</p>
+          <h3>12 minggu kelas</h3>
+          <p>4 minggu bahasa Inggris, 6 minggu praktik departemen, 2 minggu interview dan dokumen. Setelah itu kamu menyiapkan lamaran OJT dan lamaran kerja.</p>
         </div>
       </div>
       <p>Semua angka di atas terbuka sejak awal, jadi kamu bisa membandingkannya sebelum menghubungi kami. Banyak lembaga di Kampung Inggris baru menyebut biaya setelah kamu chat. Mau lihat total biaya program plus dokumen pelaut dalam satu angka? Buka <a href="/kalkulator-biaya/">kalkulator biaya total</a>.</p>
@@ -173,7 +175,7 @@ function biayaPage() {
                 )}</td><td>${chrome.esc(x.priceLabel)}</td></tr>`
             )
             .join("\n          ")}
-          <tr><th scope="row"><a href="/program/kapal-pesiar/">Program Kru Kapal Pesiar 12 Minggu</a></th><td>12 minggu + OJT</td><td>${rp(
+          <tr><th scope="row"><a href="/program/kapal-pesiar/">Program Kru Kapal Pesiar 12 Minggu</a></th><td>12 minggu</td><td>${rp(
             pricing.main.programPrice
           )}</td></tr>
           <tr><th scope="row"><a href="/program/food-beverage/">Jalur F&amp;B Service</a> / <a href="/program/housekeeping/">Housekeeping</a></th><td>6 minggu</td><td>Masuk biaya program (Tahap 2)</td></tr>
@@ -181,7 +183,7 @@ function biayaPage() {
       </table></div>
       <p>Camp 4 minggu di Pare sudah termasuk di harga dan tidak dijual terpisah. Kamar diisi 2–4 orang sesuai luas ruangan, sudah ada kasur, almari, bantal, kipas, listrik, dan wifi, dengan tutor pendamping. Kelas camp pagi (vocabulary dan drill) dan kelas camp malam (speaking practice) dipegang tutor camp. Main class dipegang tutor SAIL. Modul dan sertifikat fisik juga sudah termasuk.</p>
 
-      <h2>Bandingkan dengan program kursus kapal pesiar lain</h2>
+      <h2>Biaya SAIL, dan cara membandingkannya</h2>
       ${compareBlock({ heading: false })}
 
       <h2>Paket untuk sekolah</h2>
@@ -227,7 +229,7 @@ ${chrome.ctaBand({ waMsg: "Halo SAIL Academy Pare, saya ingin tanya biaya progra
   return chrome.layout({
     title: "Biaya Program Tahap 1 & Program 12 Minggu | SAIL Academy",
     description:
-      "Biaya SAIL Academy Pare: Tahap 1 (4 minggu) Rp1.990.000, camp sudah termasuk. Total program 12 minggu Rp10.490.000, dibayar per tahap.",
+      "Biaya SAIL Academy Pare: Tahap 1 (4 minggu) Rp1.990.000, camp sudah termasuk. Total program 12 minggu Rp9.990.000, dibayar per tahap.",
     path: "/biaya/",
     active: "biaya",
     jsonLd: [schema.organization(), schema.breadcrumb(crumbs), schema.faqPage(biayaFaq)],

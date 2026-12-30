@@ -4,13 +4,13 @@
     { "id": "kurikulum-tahap-1", "title": "Kurikulum Tahap 1 — Bahasa Inggris Layanan Tamu", "category": "Kurikulum", "meta": "4 minggu · 96 jam", "status": "berlaku" },
     { "id": "kurikulum-fnb", "title": "Kurikulum Tahap 2 — Food & Beverage Service", "category": "Kurikulum", "meta": "6 minggu", "status": "draf" },
     { "id": "kurikulum-housekeeping", "title": "Kurikulum Tahap 2 — Housekeeping & Cabin Service", "category": "Kurikulum", "meta": "6 minggu", "status": "draf" },
-    { "id": "kurikulum-tahap-3", "title": "Kurikulum Tahap 3 — Interview, Dokumen, dan Pendampingan OJT", "category": "Kurikulum", "meta": "2 minggu + OJT", "status": "draf" },
+    { "id": "kurikulum-tahap-3", "title": "Kurikulum Tahap 3 — Interview, Dokumen, dan Persiapan OJT", "category": "Kurikulum", "meta": "2 minggu", "status": "draf" },
     { "id": "kurikulum-marlins", "title": "Kurikulum Marlins & Interview Sprint", "category": "Kurikulum", "meta": "2–4 minggu", "status": "draf" },
     { "id": "penilaian-kelulusan", "title": "Pedoman Penilaian dan Kelulusan", "category": "Kurikulum", "meta": "Rubrik dan syarat lulus", "status": "berlaku" },
     { "id": "panduan-konsultasi-whatsapp", "title": "Panduan Konsultasi WhatsApp", "category": "Penjualan", "meta": "Skrip balasan dan alur", "status": "berlaku" },
     { "id": "sop-pendaftaran-pembayaran", "title": "SOP Pendaftaran dan Pembayaran", "category": "Operasional", "meta": "Alur chat sampai hari pertama", "status": "berlaku" },
     { "id": "rincian-biaya", "title": "Rincian Biaya dan Jadwal Pembayaran", "category": "Operasional", "meta": "Harga per 30 Desember 2026", "status": "berlaku" },
-    { "id": "panduan-ojt", "title": "Panduan OJT Hotel", "category": "Operasional", "meta": "3–6 bulan di hotel mitra", "status": "draf" },
+    { "id": "panduan-ojt", "title": "Panduan OJT Hotel", "category": "Operasional", "meta": "Mengikuti ketersediaan & kesepakatan tertulis hotel (belum ada perjanjian)", "status": "draf" },
     { "id": "checklist-dokumen-pelaut", "title": "Daftar Periksa Dokumen Pelaut", "category": "Peserta", "meta": "Dokumen untuk melamar", "status": "berlaku" }
   ]
 }

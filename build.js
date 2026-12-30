@@ -398,7 +398,7 @@ Ketentuan biaya dan sertifikat: harga program ditulis sebagai harga mulai; camp 
 ## Halaman utama
 - [Beranda](${chrome.absoluteUrl("/")}): ringkasan program kursus kapal pesiar dan perhotelan di Kampung Inggris Pare.
 - [Program](${chrome.absoluteUrl("/program/")}): daftar semua program pelatihan.
-- [Biaya](${chrome.absoluteUrl("/biaya/")}): biaya Tahap 1 (4 minggu, Rp1.990.000, camp sudah termasuk) dan total program 12 minggu Rp10.490.000 per tahap.
+- [Biaya](${chrome.absoluteUrl("/biaya/")}): biaya Tahap 1 (4 minggu, Rp1.990.000, camp sudah termasuk) dan total program 12 minggu Rp9.990.000 per tahap.
 - [Kalkulator Biaya Total](${chrome.absoluteUrl("/kalkulator-biaya/")}): estimasi biaya program plus dokumen pelaut (paspor, BST, SAT, CCM, medical, visa) dan checklist dokumen.
 - [Checklist Dokumen Pelaut](${chrome.absoluteUrl("/checklist-dokumen-pelaut/")}): panduan gratis dokumen pribadi dan dokumen pelaut untuk melamar kapal pesiar, urutan mengurus, kewaspadaan agen, dan kisaran biaya; tersedia PDF di /downloads/checklist-dokumen-pelaut.pdf.
 - [Template CV Kru Kapal Pesiar](${chrome.absoluteUrl("/template-cv-kru-kapal-pesiar/")}): templat CV satu halaman bahasa Inggris plus contoh terisi; file Word di /downloads/template-cv-kru-kapal-pesiar.docx dan /downloads/contoh-cv-kru-kapal-pesiar.docx.
@@ -444,6 +444,7 @@ function buildManifest() {
 function buildHeaders() {
   return `/*
   X-Content-Type-Options: nosniff
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
   Referrer-Policy: strict-origin-when-cross-origin
   X-Frame-Options: SAMEORIGIN
   Permissions-Policy: camera=(), microphone=(), geolocation=()

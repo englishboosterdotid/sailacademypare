@@ -93,7 +93,7 @@ Pengaturan kampanye:
 1. Biaya Kursus Kapal Pesiar
 2. Rp1.990.000, Camp Termasuk
 3. Rincian Biaya Terbuka
-4. Total 12 Minggu Rp10.490.000
+4. Total 12 Minggu Rp9.990.000
 5. Dibayar per Tahap
 
 **Deskripsi (2):**

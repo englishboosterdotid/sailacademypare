@@ -17,7 +17,7 @@ module.exports = {
   organizerNote: "SAIL Academy Pare adalah unit program LKP English Booster.",
   parentName: "English Booster Pare",
   parentUrl: "https://kampunginggrisbooster.com",
-  descriptor: "Program Pelatihan Hospitality & Kapal Pesiar",
+  descriptor: "Sekolah Hospitality & Kapal Pesiar",
   expansion: "School of Accommodation, Interview, and Language",
   tagline: "12 Minggu, Bukan 12 Bulan",
   locale: "id_ID",
@@ -26,7 +26,7 @@ module.exports = {
   // /<kunci>.txt berisi kunci ini; dipakai saat mengirim URL ke IndexNow.
   indexNowKey: "b6dae09c3cbfd2b7c32d4659d01c181b",
   description:
-    "SAIL Academy Pare, program pelatihan hospitality & kapal pesiar di Kampung Inggris Pare. Program Kru Kapal Pesiar 12 minggu: 4 minggu bahasa Inggris, 6 minggu praktik departemen, 2 minggu interview, lalu OJT hotel. Tahap 1 berjalan 4 minggu di Pare dengan camp.",
+    "SAIL Academy Pare, Sekolah Hospitality & Kapal Pesiar di Kampung Inggris Pare. Program Kru Kapal Pesiar 12 minggu: 4 minggu bahasa Inggris, 6 minggu praktik departemen, 2 minggu interview dan dokumen. Tahap 1 berjalan 4 minggu di Pare dengan camp.",
 
   contact: {
     // [GANTI] Nomor WhatsApp format internasional tanpa + atau spasi, contoh: 6281234567890
@@ -95,9 +95,9 @@ module.exports = {
   // Sesuaikan dengan kondisi nyata (fasilitas, metode, siapa pengajarnya).
   highlights: [
     { icon: "users", title: "Maksimal 12 peserta", text: "Kelas kecil agar setiap peserta dapat giliran praktik dan umpan balik saat mock interview." },
-    { icon: "target", title: "Empat tahap yang berurutan", text: "Bahasa Inggris dulu, lalu praktik F&B Service atau Housekeeping, lalu interview dan dokumen, lalu OJT hotel." },
+    { icon: "target", title: "Tiga tahap kelas yang berurutan", text: "Bahasa Inggris dulu, lalu praktik F&B Service atau Housekeeping, lalu interview dan dokumen. Setelah lulus dibantu menyiapkan lamaran OJT dan lamaran kerja." },
     { icon: "message", title: "Latihan dan penilaian", text: "Praktik departemen, percakapan layanan tanpa membaca teks, simulasi Marlins, dan mock interview." },
-    { icon: "wallet", title: "Biaya dirinci di awal", text: "Tahap 1 Rp1.990.000, camp 4 minggu sudah termasuk, dibayar dua tahap. Modul dan sertifikat fisik juga sudah termasuk. Total program 12 minggu Rp10.490.000, dibayar per tahap." },
+    { icon: "wallet", title: "Biaya dirinci di awal", text: "Tahap 1 Rp1.990.000, camp 4 minggu sudah termasuk, dibayar dua tahap. Modul dan sertifikat fisik juga sudah termasuk. Total program 12 minggu Rp9.990.000, dibayar per tahap: Tahap 1 Rp1.990.000, Tahap 2 Rp4.500.000, Tahap 3 Rp3.500.000." },
   ],
 
   // [OPSIONAL] Nomor izin / NIB lembaga (opsional, ditampilkan di halaman Tentang & footer)
@@ -121,7 +121,7 @@ module.exports = {
       role: "Kru kapal pesiar",
       program: "Kelas Bahasa Inggris English Booster",
       caption:
-        "Belajar bahasa Inggris di English Booster, sekarang sudah diterima kerja di kapal pesiar dan melanglang buana ke luar negeri.",
+        "Belajar bahasa Inggris di English Booster, sekarang sudah diterima kerja di kapal pesiar dan melanglang buana ke luar negeri. (Alumni English Booster, bukan program 12 minggu SAIL.)",
       images: ["/assets/testimoni-rian-sebelum.webp", "/assets/testimoni-rian-sesudah.webp"],
     },
   ],

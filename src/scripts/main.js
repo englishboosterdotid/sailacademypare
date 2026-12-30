@@ -184,9 +184,9 @@
     var TRACK_BY_SLUG = {
       "bahasa-inggris-kapal-pesiar": "Tahap 1 — Bahasa Inggris (4 minggu)",
       "bahasa-inggris-hospitality": "Marlins & Interview Sprint (2–4 minggu)",
-      "kapal-pesiar": "Program 12 minggu (4 tahap)",
-      "food-beverage": "Program 12 minggu (4 tahap)",
-      "housekeeping": "Program 12 minggu (4 tahap)"
+      "kapal-pesiar": "Program 12 minggu (3 tahap kelas)",
+      "food-beverage": "Program 12 minggu (3 tahap kelas)",
+      "housekeeping": "Program 12 minggu (3 tahap kelas)"
     };
     if (presetTrack && TRACK_BY_SLUG[presetTrack]) trackSelect.value = TRACK_BY_SLUG[presetTrack];
     eligibilityForm.addEventListener("submit", function (e) {
@@ -220,6 +220,47 @@
         "Kesiapan mengikuti kelas 4 minggu di Pare: " + values.readiness,
         "Rencana mulai: " + values.start
       ].join("\n");
+      var waInput = eligibilityForm.elements["whatsapp"];
+      var consentInput = eligibilityForm.elements["consent"];
+      var waNumber = waInput ? waInput.value.trim() : "";
+      if (waNumber && consentInput && !consentInput.checked) {
+        markField(consentInput, "Centang persetujuan dulu, atau kosongkan nomor WhatsApp.");
+        consentInput.focus();
+        return;
+      }
+      if (waNumber && consentInput && consentInput.checked) {
+        var slugByTrack = {
+          "Tahap 1 — Bahasa Inggris (4 minggu)": "bahasa-inggris-kapal-pesiar",
+          "Marlins & Interview Sprint (2–4 minggu)": "bahasa-inggris-hospitality",
+          "Program 12 minggu (3 tahap kelas)": "kapal-pesiar"
+        };
+        var params = new URLSearchParams(window.location.search);
+        // Simpan lead ke admin (D1 + notifikasi email) tanpa menahan WhatsApp.
+        fetch("/api/registrations", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          keepalive: true,
+          body: JSON.stringify({
+            name: values.name,
+            whatsapp: waNumber,
+            program: slugByTrack[values.track] || "konsultasi",
+            message: text,
+            consent: true,
+            attribution: {
+              utm_source: params.get("utm_source") || "",
+              utm_medium: params.get("utm_medium") || "",
+              utm_campaign: params.get("utm_campaign") || "",
+              utm_content: params.get("utm_content") || "",
+              utm_term: params.get("utm_term") || "",
+              gclid: params.get("gclid") || "",
+              fbclid: params.get("fbclid") || "",
+              ttclid: params.get("ttclid") || "",
+              referrer: document.referrer || "",
+              landing_page: window.location.pathname
+            }
+          })
+        }).catch(function () {});
+      }
       if (typeof window.sailTrack === "function") window.sailTrack("eligibility_whatsapp", { track: values.track });
       window.open(waMessage(text), "_blank", "noopener");
     });

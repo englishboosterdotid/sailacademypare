@@ -25,7 +25,7 @@ function tentangPage() {
   const body = `${pageHero({
     crumbs,
     eyebrow: "Tentang kami",
-    h1: "SAIL Academy Pare — Program Pelatihan Hospitality &amp; Kapal Pesiar",
+    h1: "SAIL Academy Pare — Sekolah Hospitality &amp; Kapal Pesiar",
     lead: "SAIL Academy Pare adalah program pelatihan hospitality dan kapal pesiar di Kampung Inggris Pare, di bawah LKP English Booster. Programnya untuk pemula yang ingin menyiapkan diri bekerja di hotel atau kapal pesiar: bahasa Inggris layanan tamu, praktik departemen, dan latihan interview.",
   })}
 <section class="section section-white">
@@ -33,12 +33,12 @@ function tentangPage() {
     <div class="prose">
       <h2>Kenapa SAIL dibuka di Pare</h2>
       <p>Banyak orang di sekitar Pare dan daerah lain ingin bekerja di kapal pesiar atau hotel, tetapi belum tahu harus mulai dari mana. Informasi berserakan, biaya tidak jelas, dan masih ada saja yang tertipu janji “dijamin berangkat”.</p>
-      <p>SAIL adalah singkatan dari <strong>School of Accommodation, Interview, and Language</strong>. Program utamanya berlangsung 12 minggu, maksimal 12 peserta, dengan empat tahap: 4 minggu bahasa Inggris, 6 minggu praktik departemen, 2 minggu interview dan dokumen, lalu OJT hotel 3–6 bulan.</p>
+      <p>SAIL adalah singkatan dari <strong>School of Accommodation, Interview, and Language</strong>. Program utamanya berlangsung 12 minggu, maksimal 12 peserta, dengan tiga tahap kelas: 4 minggu bahasa Inggris, 6 minggu praktik departemen, lalu 2 minggu interview dan dokumen. Setelah lulus, peserta dibantu menyiapkan lamaran OJT hotel dan lamaran kerja.</p>
       <h2>Yang bisa kamu cek sebelum membayar</h2>
-      <p>Kurikulum, cara penilaian, rincian biaya, dan salinan izin lembaga bisa kamu minta sebelum membayar. OJT berjalan di hotel mitra, dan wawancara mengikuti jadwal agen penempatan.</p>
+      <p>Kurikulum, cara penilaian, rincian biaya, dan salinan izin lembaga bisa kamu minta sebelum membayar. Penempatan OJT mengikuti ketersediaan dan kesepakatan tertulis dengan hotel, jadi tidak dijanjikan sebagai bagian pasti program; wawancara kerja mengikuti jadwal agen penempatan.</p>
       <p>Pendaftaran dibuka per tahap, dimulai dari Tahap 1. Angkatan baru dibuka tiap bulan; jadwal terdekat bisa ditanyakan lewat WhatsApp.</p>
       <h2>Cara kami mengajar</h2>
-      <p>Tahap 1 membangun bahasa Inggris layanan tamu sampai lancar tanpa membaca teks. Tahap 2 praktik departemen. Tahap 3 CV, dokumen, mock interview, dan penilaian akhir. Setelah lulus, OJT hotel.</p>
+      <p>Tahap 1 membangun bahasa Inggris layanan tamu sampai lancar tanpa membaca teks. Tahap 2 praktik departemen. Tahap 3 CV, dokumen, mock interview, dan penilaian akhir. Setelah lulus, persiapan lamaran OJT dan lamaran kerja.</p>
     </div>
     <aside class="form-aside">
       ${permitBox}
@@ -106,9 +106,9 @@ function tentangPage() {
 ${chrome.ctaBand({ title: "Ingin datang dan melihat kelasnya?", text: "Datang langsung ke lokasi kami di Kampung Inggris Pare, atau chat admin dulu untuk membuat janji agar ada yang menyambut dan menjelaskan programnya.", waMsg: "Halo SAIL Academy Pare, saya ingin berkunjung ke lokasi." })}`;
 
   return chrome.layout({
-    title: "Tentang SAIL — Program Pelatihan Hospitality & Kapal Pesiar",
+    title: "Tentang SAIL — Sekolah Hospitality & Kapal Pesiar",
     description:
-      "Kenali SAIL Academy Pare, program pelatihan hospitality & kapal pesiar di Kampung Inggris Pare: kepanjangan SAIL, cara mengajar, prinsip, legalitas, dan tim.",
+      "Kenali SAIL Academy Pare, Sekolah Hospitality & Kapal Pesiar di Kampung Inggris Pare: kepanjangan SAIL, cara mengajar, prinsip, legalitas, dan tim.",
     path: "/tentang/",
     active: "tentang",
     jsonLd: [schema.organization(), schema.breadcrumb(crumbs)],

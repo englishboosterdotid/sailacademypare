@@ -14,7 +14,7 @@ function programIndexPage() {
     crumbs,
     eyebrow: "Program pelatihan",
     h1: "Program SAIL Academy Pare",
-    lead: `Program utamanya Program Kru Kapal Pesiar 12 Minggu dengan empat tahap: 4 minggu bahasa Inggris, 6 minggu praktik departemen, 2 minggu interview, lalu OJT hotel. Yang bisa kamu mulai adalah Tahap 1 (4 minggu, ${rp(
+    lead: `Program utamanya Program Kru Kapal Pesiar 12 Minggu dengan tiga tahap kelas: 4 minggu bahasa Inggris, 6 minggu praktik departemen, 2 minggu interview dan dokumen. Yang bisa kamu mulai adalah Tahap 1 (4 minggu, ${rp(
       pricing.tahap1.priceFrom
     )}, camp sudah termasuk) dan Marlins & Interview Sprint.`,
   })}
@@ -32,7 +32,7 @@ ${roadmapSection({ sand: true })}
     <div class="grid grid-2">
       <div class="info-card"><h3>Belum punya pengalaman dan bahasa Inggris masih dasar</h3><p>Mulai dari <a href="${TAHAP1}">Tahap 1 — Bahasa Inggris Kru Kapal Pesiar</a>, 4 minggu. Ini pintu masuk Program 12 Minggu.</p></div>
       <div class="info-card"><h3>Sudah punya pengalaman hotel, pernah gagal seleksi</h3><p>Ambil <a href="/program/bahasa-inggris-hospitality/">Marlins &amp; Interview Sprint</a> 2–4 minggu untuk memperbaiki soal Marlins, jawaban interview, dan CV.</p></div>
-      <div class="info-card"><h3>Ingin lihat program lengkapnya dulu</h3><p>Baca <a href="/program/kapal-pesiar/">Program Kru Kapal Pesiar 12 Minggu</a> dan peta jalannya: 4 tahap, durasi, dan biaya tiap tahap.</p></div>
+      <div class="info-card"><h3>Ingin lihat program lengkapnya dulu</h3><p>Baca <a href="/program/kapal-pesiar/">Program Kru Kapal Pesiar 12 Minggu</a> dan peta jalannya: 3 tahap kelas, durasi, dan biaya tiap tahap.</p></div>
       <div class="info-card"><h3>Ingin tahu biaya dulu?</h3><p>Lihat <a href="/biaya/">rincian biaya Tahap 1 dan total program 12 minggu</a>, atau hitung total dokumen di <a href="/kalkulator-biaya/">kalkulator biaya</a>.</p></div>
     </div>
   </div>
@@ -67,7 +67,7 @@ function priceNote(p) {
     pricing.main.stages[0].amount
   )} (Tahap 1), ${rp(pricing.main.stages[1].amount)} (Tahap 2), ${rp(
     pricing.main.stages[2].amount
-  )} (Tahap 3 dan pendampingan OJT). Kamu mulai dari Tahap 1. Tidak ada biaya penempatan.`;
+   )} (Tahap 3). Kamu mulai dari Tahap 1. Tidak ada biaya penempatan.`;
 }
 
 function heroActions(p) {

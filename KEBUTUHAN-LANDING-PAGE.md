@@ -68,16 +68,16 @@ Tagline: **Siap Interview Kapal Pesiar**. Pendukung: *Bukan sekadar bisa bahasa 
 ### Program utama
 
 12 minggu kelas intensif di Pare, maksimal 12 peserta, jalur F&B Service atau Housekeeping.
-Setelah lulus penilaian akhir kelas: OJT hotel 3–6 bulan mengikuti ketersediaan dan kesepakatan tertulis, lalu pendampingan interview.
+Setelah lulus penilaian akhir kelas: dibantu menyiapkan lamaran OJT hotel dan lamaran kerja. Penempatan OJT mengikuti ketersediaan dan kesepakatan tertulis dengan hotel; belum ada perjanjian tertulis, jadi OJT tidak dijanjikan.
 
 | Tahap | Jumlah |
 | --- | --- |
-| Deposit setelah lolos konsultasi dan tes speaking | Rp1.000.000 |
-| Sebelum kelas | Rp4.500.000 |
-| Sebelum OJT | Rp4.490.000 |
+| Tahap 1 (4 minggu) — DP Rp500.000 setelah lolos konsultasi dan tes speaking, sisa Rp1.490.000 sebelum kelas | Rp1.990.000 |
+| Tahap 2 (6 minggu praktik departemen) | Rp4.500.000 |
+| Tahap 3 (2 minggu interview dan dokumen) | Rp3.500.000 |
 | **Total biaya program** | **Rp9.990.000** |
 
-Deposit kembali bila program dibatalkan atau OJT yang dijanjikan tidak tersedia.
+DP Rp500.000 adalah bagian dari Tahap 1, bukan deposit terpisah. DP kembali penuh bila kelas dibatalkan lembaga atau jadwal yang dijanjikan tidak tersedia.
 Tidak ada biaya penempatan.
 
 ### Program pelengkap

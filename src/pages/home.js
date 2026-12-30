@@ -12,27 +12,27 @@ const homeFaq = [
   },
   {
     q: "Berapa lama programnya?",
-    a: "Program utamanya 12 minggu kelas intensif: 4 minggu bahasa Inggris layanan tamu, 6 minggu praktik departemen, 2 minggu interview dan dokumen, lalu OJT hotel 3–6 bulan. Maksimal 12 peserta per angkatan.",
+    a: "Program utamanya 12 minggu kelas intensif: 4 minggu bahasa Inggris layanan tamu, 6 minggu praktik departemen, 2 minggu interview dan dokumen. Setelah lulus, peserta dibantu menyiapkan lamaran OJT hotel dan lamaran kerja; penempatan OJT mengikuti ketersediaan dan kesepakatan tertulis dengan hotel. Maksimal 12 peserta per angkatan.",
   },
   {
     q: "Kenapa 12 minggu, bukan 12 bulan?",
-    a: "Karena yang dihitung bukan hanya tarif per bulan. 12 minggu kira-kira 3 bulan, jadi kamu bisa segera masuk tahap OJT dan melamar, sementara program yang lebih panjang menunda penghasilan pertama. Di poster publiknya, diploma 1 tahun di Pare dijual Rp13,5–14,5 juta plus pendaftaran Rp500 ribu untuk 11 bulan; program 12 minggu kami Rp10,49 juta, camp sudah termasuk.",
+    a: "Karena 12 minggu kelas intensif cukup untuk membangun bahasa Inggris layanan tamu, praktik satu departemen, dan persiapan interview secara berurutan, tanpa menunggu setahun untuk mulai melamar. Total biayanya Rp9.990.000, camp sudah termasuk, dibayar per tahap.",
   },
   {
     q: "Program apa saja yang ada?",
-    a: "Program utamanya Program Kru Kapal Pesiar 12 Minggu: Tahap 1 bahasa Inggris layanan tamu 4 minggu (Rp1.990.000, camp sudah termasuk), Tahap 2 praktik F&B Service atau Housekeeping 6 minggu, Tahap 3 interview dan dokumen 2 minggu, lalu OJT hotel 3–6 bulan. Ada juga Marlins & Interview Sprint 2–4 minggu (Rp999.000–1.490.000) untuk yang sudah punya pengalaman hotel.",
+    a: "Program utamanya Program Kru Kapal Pesiar 12 Minggu: Tahap 1 bahasa Inggris layanan tamu 4 minggu (Rp1.990.000, camp sudah termasuk), Tahap 2 praktik F&B Service atau Housekeeping 6 minggu, Tahap 3 interview dan dokumen 2 minggu. Setelah lulus dibantu menyiapkan lamaran OJT dan lamaran kerja. Ada juga Marlins & Interview Sprint 2–4 minggu (Rp999.000–1.490.000) untuk yang sudah punya pengalaman hotel.",
   },
   {
     q: "Berapa biayanya?",
-    a: "Tahap 1: Rp1.990.000, camp 4 minggu di Pare sudah termasuk, dibayar dua tahap — DP Rp500.000 setelah lolos konsultasi dan tes speaking, lalu pelunasan Rp1.490.000 sebelum kelas. Modul dan sertifikat fisik sudah termasuk; makan peserta, dokumen pelaut, medikal, dan visa belum termasuk. Program 12 minggu: Rp10.490.000, camp sudah termasuk, dibayar per tahap, dan biaya Tahap 1 sudah termasuk di dalamnya.",
+    a: "Tahap 1: Rp1.990.000, camp 4 minggu di Pare sudah termasuk, dibayar dua tahap — DP Rp500.000 setelah lolos konsultasi dan tes speaking, lalu pelunasan Rp1.490.000 sebelum kelas. Modul dan sertifikat fisik sudah termasuk; makan peserta, dokumen pelaut, medikal, dan visa belum termasuk. Program 12 minggu: Rp9.990.000, camp sudah termasuk, dibayar per tahap (Tahap 1 Rp1.990.000, Tahap 2 Rp4.500.000, Tahap 3 Rp3.500.000), dan biaya Tahap 1 sudah termasuk di dalamnya.",
   },
   {
     q: "Apakah lembaganya berizin?",
-    a: "Ya. SAIL Academy Pare adalah unit program LKP English Booster, lembaga kursus berizin operasional dari Dinas Pendidikan No. 421.9/7987/418.20/2024. Salinan izin bisa kamu minta lewat WhatsApp sebelum membayar.",
+    a: "SAIL Academy Pare adalah unit program LKP English Booster. Izin operasional Dinas Pendidikan No. 421.9/7987/418.20/2024 cakupannya Kursus dan Pelatihan Bahasa Inggris; program hospitality dan kapal pesiar belum tercakup dalam izin itu dan penambahannya sedang diajukan. Salinan izin bisa kamu minta lewat WhatsApp sebelum membayar.",
   },
   {
     q: "Apakah lulusan dijamin langsung bekerja?",
-    a: "Tidak. Penerimaan, jadwal berangkat, dan penempatan adalah keputusan perusahaan kapal pesiar dan agen resmi. Kami menyiapkan keterampilan, bahasa Inggris, CV, dan latihan interview. Tidak ada biaya penempatan.",
+    a: "Tidak ada lembaga yang bisa memastikan seseorang diterima kerja sebelum proses seleksi perusahaan. Karena itu, pastikan syarat, tahapan, dan seluruh biaya dijelaskan tertulis sejak awal. Kami menyiapkan keterampilan, bahasa Inggris, CV, dan latihan interview agar kamu siap dinilai. Tidak ada biaya penempatan.",
   },
   {
     q: "Apakah harus sudah bisa bahasa Inggris?",
@@ -66,9 +66,9 @@ function testimonialSection() {
   const list = site.testimonials || [];
   if (!list.length) return "";
   return `<section class="section section-sand" id="testimoni"><div class="container">${chrome.sectionHead({
-    eyebrow: "Jejak alumni",
+    eyebrow: "Jejak alumni English Booster",
     title: "Dari kelas bahasa Inggris ke kapal pesiar",
-    lead: "Alumni kelas Bahasa Inggris English Booster — lembaga yang menaungi SAIL Academy Pare.",
+    lead: "Ini alumni kelas Bahasa Inggris English Booster, lembaga yang menaungi SAIL Academy Pare — bukan alumni program 12 minggu SAIL, yang angkatan pertamanya belum lulus.",
     align: "center",
   })}<div class="testi-grid">${list
     .map(
@@ -93,24 +93,24 @@ function testimonialSection() {
 function homePage(articles) {
   const latest = articles.slice(0, 3);
   const trust = [
-    { label: "Program utama", title: "12 minggu, maks. 12 peserta", desc: "4 minggu bahasa Inggris, 6 minggu departemen, 2 minggu interview, lalu OJT hotel." },
+    { label: "Program utama", title: "12 minggu, maks. 12 peserta", desc: "4 minggu bahasa Inggris, 6 minggu departemen, 2 minggu interview dan dokumen." },
     { label: "Tahap 1", title: "4 minggu, Rp1.990.000", desc: "Kelas bahasa Inggris layanan tamu dan interview, camp sudah termasuk. Pintu masuk program 12 minggu." },
-    { label: "Legalitas", title: "Izin LKP English Booster", desc: "Izin operasional No. 421.9/7987/418.20/2024 dari Dinas Pendidikan. Salinan izin bisa diminta lewat WhatsApp." },
+    { label: "Legalitas", title: "Izin LKP English Booster", desc: "Izin operasional No. 421.9/7987/418.20/2024 untuk Kursus dan Pelatihan Bahasa Inggris. Salinan izin bisa diminta lewat WhatsApp." },
     { label: "Untuk sekolah", title: "Hotel Experience Day", desc: "Table manner, hotel tour, dan English for guest service untuk rombongan siswa." },
   ];
 
   const body = `<section class="hero">
   <div class="container hero-grid">
     <div class="hero-copy">
-      <p class="eyebrow">SAIL Academy Pare — Program Pelatihan Hospitality &amp; Kapal Pesiar</p>
+      <p class="eyebrow">SAIL Academy Pare — Sekolah Hospitality &amp; Kapal Pesiar</p>
       <h1>12 Minggu, Bukan 12 Bulan</h1>
-      <p class="hero-lead">Belajar 4 minggu bahasa Inggris layanan tamu, 6 minggu praktik F&amp;B Service atau Housekeeping, 2 minggu interview dan dokumen, lalu OJT hotel. Semuanya di Kampung Inggris Pare, maksimal 12 orang per angkatan. Kamu mulai dari Tahap 1.</p>
+      <p class="hero-lead">Belajar 4 minggu bahasa Inggris layanan tamu, 6 minggu praktik F&amp;B Service atau Housekeeping, lalu 2 minggu interview dan dokumen. Semuanya di Kampung Inggris Pare, maksimal 12 orang per angkatan. Kamu mulai dari Tahap 1.</p>
       <div class="hero-actions">
         <a class="btn btn-primary btn-lg" href="/pendaftaran/">Cek Kelayakan 1 Menit ${icon("arrowRight")}</a>
         <a class="btn btn-outline-light btn-lg" href="#peta-jalan">Lihat Peta Jalan ${icon("arrowRight")}</a>
       </div>
       <ul class="hero-points">
-        <li>${icon("checkCircle")} 4 minggu bahasa Inggris → 6 minggu departemen → 2 minggu interview → OJT</li>
+        <li>${icon("checkCircle")} 4 minggu bahasa Inggris → 6 minggu departemen → 2 minggu interview</li>
         <li>${icon("checkCircle")} Tahap 1 (4 minggu) Rp1.990.000, camp sudah termasuk</li>
         <li>${icon("checkCircle")} Tahap 2 praktik F&amp;B Service atau Housekeeping, 6 minggu</li>
         <li>${icon("checkCircle")} Cek kelayakan dan konsultasi awal tanpa pembayaran</li>
@@ -136,8 +136,8 @@ function homePage(articles) {
     <div class="section-head-row">
       <div class="section-head">
         <p class="eyebrow">Program pelatihan</p>
-        <h2>Empat tahap, mulai dari bahasa Inggris</h2>
-        <p class="lead">Program utamanya 12 minggu dengan empat tahap. Kamu mulai dari Tahap 1: 4 minggu bahasa Inggris layanan tamu. Setelah lulus, lanjut ke Tahap 2 praktik departemen.</p>
+        <h2>Tiga tahap kelas, mulai dari bahasa Inggris</h2>
+        <p class="lead">Program utamanya 12 minggu dengan tiga tahap kelas. Kamu mulai dari Tahap 1: 4 minggu bahasa Inggris layanan tamu. Setelah lulus, lanjut ke Tahap 2 praktik departemen.</p>
       </div>
       <a class="link-arrow" href="/program/">Semua program ${icon("arrowRight")}</a>
     </div>
@@ -167,10 +167,10 @@ ${roadmapSection({ sand: true })}
     <aside class="why-panel">
       <p class="eyebrow">Cara kami mengajar</p>
       <h3>4 minggu bahasa Inggris. 6 minggu departemen. 2 minggu interview.</h3>
-      <p>Tahap 1 membangun bahasa Inggris layanan tamu sampai lancar tanpa membaca teks. Tahap 2 praktik F&amp;B Service atau Housekeeping. Tahap 3 CV, dokumen, mock interview, dan penilaian akhir. Setelah lulus, OJT hotel 3–6 bulan.</p>
+      <p>Tahap 1 membangun bahasa Inggris layanan tamu sampai lancar tanpa membaca teks. Tahap 2 praktik F&amp;B Service atau Housekeeping. Tahap 3 CV, dokumen, mock interview, dan penilaian akhir. Setelah lulus, kamu dibantu menyiapkan lamaran OJT hotel dan lamaran kerja; penempatan OJT mengikuti ketersediaan dan kesepakatan tertulis dengan hotel.</p>
       <ul class="check-list">
         <li>${icon("checkCircle")} Tahap 1: 4 minggu, Rp1.990.000, camp sudah termasuk</li>
-        <li>${icon("checkCircle")} Tahap 2 praktik departemen 6 minggu, Tahap 3 interview 2 minggu, lalu OJT hotel</li>
+        <li>${icon("checkCircle")} Tahap 2 praktik departemen 6 minggu, Tahap 3 interview dan dokumen 2 minggu</li>
         <li>${icon("checkCircle")} Penilaian akhir: kehadiran min. 85% dan percakapan tanpa membaca teks</li>
         <li>${icon("checkCircle")} Tidak ada biaya penempatan</li>
       </ul>
@@ -230,9 +230,9 @@ ${chrome.ctaBand({
 })}`;
 
   return chrome.layout({
-    title: "SAIL Academy Pare — Pelatihan Hospitality & Kapal Pesiar",
+    title: "SAIL Academy Pare — Sekolah Hospitality & Kapal Pesiar",
     description:
-      "Program Kru Kapal Pesiar 12 minggu di Pare: 4 minggu bahasa Inggris, 6 minggu F&B atau Housekeeping, 2 minggu interview, lalu OJT hotel. Tahap 1 sudah dibuka.",
+      "Program Kru Kapal Pesiar 12 minggu di Pare: 4 minggu bahasa Inggris, 6 minggu F&B atau Housekeeping, 2 minggu interview dan dokumen. Tahap 1 sudah dibuka.",
     path: "/",
     active: "home",
     jsonLd: [schema.organization(), schema.website(), schema.faqPage(homeFaq)],
