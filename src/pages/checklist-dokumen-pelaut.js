@@ -169,7 +169,7 @@ ${chrome.ctaBand({
     description:
       "Dokumen pribadi dan dokumen pelaut untuk melamar kapal pesiar: penerbit, urutan mengurus, kewaspadaan agen, dan kisaran biaya. Gratis, ada PDF.",
     path: "/checklist-dokumen-pelaut/",
-    active: "biaya",
+    active: "blog",
     jsonLd: [schema.organization(), schema.breadcrumb(crumbs), schema.faqPage(faq)],
     body,
   });

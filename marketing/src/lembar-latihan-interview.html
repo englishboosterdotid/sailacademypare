@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>30 Pertanyaan Interview Kru Kapal Pesiar — SAIL Academy Pare</title>
+<style>
+  @page { size: A4; margin: 0; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { background: #fff; }
+  body { font-family: "Segoe UI", Arial, sans-serif; color: #0a1b2c; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+
+  .page { width: 210mm; height: 297mm; position: relative; overflow: hidden; page-break-after: always; background: #fff; }
+  .page:last-child { page-break-after: auto; }
+
+  /* header band */
+  .band { background: #0a1b2c; color: #fff; padding: 9mm 15mm 6.5mm; }
+  .brand { display: flex; align-items: center; gap: 3mm; }
+  .brand img { width: 11mm; height: 11mm; }
+  .brand span { font-size: 10pt; font-weight: 700; letter-spacing: 2.2pt; text-transform: uppercase; }
+  .eyebrow { margin-top: 4mm; font-size: 8.5pt; font-weight: 700; letter-spacing: 2.4pt; text-transform: uppercase; color: #e8b04b; }
+  h1 { font-family: Georgia, "Times New Roman", serif; font-size: 20.5pt; line-height: 1.08; font-weight: 700; margin-top: 2.4mm; }
+  .lead { margin-top: 2.2mm; font-size: 9.5pt; line-height: 1.45; color: rgba(255,255,255,.82); max-width: 158mm; }
+
+  .body { padding: 8.5mm 15mm 0; }
+  .kicker { font-size: 8pt; font-weight: 700; letter-spacing: 1.8pt; text-transform: uppercase; color: #b07d20; margin-bottom: 2mm; }
+  h2 { font-family: Georgia, "Times New Roman", serif; font-size: 13pt; font-weight: 700; line-height: 1.2; margin-bottom: 2.6mm; }
+  h2 .lbl { display: inline-block; width: 6.6mm; height: 6.6mm; line-height: 6.6mm; text-align: center; border-radius: 50%; background: #0a1b2c; color: #e8b04b; font-family: "Segoe UI", Arial, sans-serif; font-size: 9pt; margin-right: 2mm; vertical-align: 0.6mm; }
+  .section { margin-bottom: 3.2mm; }
+
+  /* how-to steps */
+  .steps { list-style: none; counter-reset: step; }
+  .steps li { counter-increment: step; position: relative; padding-left: 8.4mm; font-size: 8.8pt; line-height: 1.45; color: #263646; margin-bottom: 1.2mm; }
+  .steps li:last-child { margin-bottom: 0; }
+  .steps li::before { content: counter(step); position: absolute; left: 0; top: -0.2mm; width: 5.8mm; height: 5.8mm; border-radius: 50%; background: #f6f1e7; border: 0.3mm solid #e2d6bd; color: #0a1b2c; font-size: 7.6pt; font-weight: 700; text-align: center; line-height: 5.4mm; }
+
+  /* question list */
+  .qlist { list-style: none; }
+  .qlist li { display: flex; gap: 2.4mm; align-items: flex-start; padding: 0.8mm 0; border-bottom: 0.25mm solid #edf0f4; }
+  .qlist li:last-child { border-bottom: 0; }
+  .qn { flex: none; width: 5.6mm; height: 5.6mm; line-height: 5.6mm; text-align: center; border-radius: 50%; background: #0a1b2c; color: #fff; font-size: 7.2pt; font-weight: 700; }
+  .qt { display: block; font-size: 8.8pt; font-weight: 700; color: #0a1b2c; line-height: 1.35; }
+  .fr { display: block; font-size: 8pt; font-style: italic; color: #4d5d6d; line-height: 1.42; margin-top: 0.5mm; }
+
+  /* boxes */
+  .note { background: #f6f1e7; border-left: 1.1mm solid #e8b04b; border-radius: 0 2mm 2mm 0; padding: 3.4mm 4.2mm; font-size: 8.4pt; line-height: 1.55; color: #4a4233; }
+  .note strong { color: #0a1b2c; }
+  .warn { background: #fdf3f3; border-left: 1.1mm solid #E5212D; border-radius: 0 2mm 2mm 0; padding: 3.4mm 4.2mm; font-size: 8.6pt; line-height: 1.55; color: #4a2b2b; }
+  .warn strong { color: #9a1620; }
+
+  /* model answers */
+  .model { border: 0.3mm solid #e2e7ee; border-radius: 2.4mm; padding: 3.6mm 4.2mm; margin-bottom: 3.4mm; }
+  .model .q { font-size: 9.2pt; font-weight: 700; color: #0a1b2c; margin-bottom: 1.4mm; }
+  .model .q span { color: #b07d20; margin-right: 1.6mm; }
+  .model .a { font-size: 9pt; line-height: 1.55; color: #1f2d3a; font-family: Georgia, "Times New Roman", serif; }
+  .model .why { margin-top: 1.4mm; font-size: 7.8pt; font-style: italic; color: #6a7684; line-height: 1.4; }
+
+  /* checklist */
+  .checks { list-style: none; display: grid; grid-template-columns: 1fr 1fr; column-gap: 6mm; }
+  .checks li { position: relative; padding-left: 5.6mm; font-size: 8.6pt; line-height: 1.45; color: #263646; margin-bottom: 1.9mm; }
+  .checks li::before { content: ""; position: absolute; left: 0; top: 0.6mm; width: 3.2mm; height: 3.2mm; border: 0.32mm solid #b6c1cd; border-radius: 0.7mm; }
+
+  /* table */
+  table { width: 100%; border-collapse: collapse; border: 0.3mm solid #dfe5ec; }
+  thead th { background: #10263a; color: #fff; font-size: 7pt; font-weight: 700; letter-spacing: 1pt; text-transform: uppercase; text-align: left; padding: 2mm 2.4mm; }
+  tbody td { padding: 4.4mm 2.4mm; border-bottom: 0.25mm solid #e4e9ef; font-size: 8.2pt; color: #263646; }
+  tbody tr:last-child td { border-bottom: 0; }
+
+  /* footer / cta */
+  .cta { position: absolute; left: 0; right: 0; bottom: 0; background: #E5212D; color: #fff; padding: 4.8mm 15mm; display: flex; align-items: center; justify-content: space-between; }
+  .cta strong { display: block; font-size: 11.5pt; font-weight: 700; line-height: 1.25; }
+  .cta span { display: block; font-size: 8.4pt; opacity: .92; margin-top: 1mm; }
+  .cta .right { text-align: right; font-size: 9.4pt; font-weight: 700; line-height: 1.45; }
+  .cta .right small { display: block; font-weight: 400; font-size: 8pt; opacity: .9; margin-top: 1mm; }
+  .pfoot { position: absolute; left: 15mm; right: 15mm; bottom: 5mm; display: flex; justify-content: space-between; font-size: 7.4pt; color: #8391a0; letter-spacing: .3pt; }
+  .pfoot b { color: #0a1b2c; font-weight: 700; }
+</style>
+</head>
+<body>
+
+<!-- ============================ PAGE 1 ============================ -->
+<div class="page">
+  <div class="band">
+    <div class="brand"><img src="../../src/assets/sail-logo-white.png" alt=""><span>SAIL Academy Pare</span></div>
+    <div class="eyebrow">Lembar latihan gratis · Calon kru kapal pesiar</div>
+    <h1>30 Pertanyaan Interview<br>Kru Kapal Pesiar</h1>
+    <p class="lead">Pertanyaan yang sering keluar, kerangka jawaban satu baris untuk tiap pertanyaan, dan lima contoh jawaban lengkap. Cetak, isi, lalu latih dengan suara.</p>
+  </div>
+
+  <div class="body">
+    <div class="section">
+      <div class="kicker">Sebelum mulai</div>
+      <h2>Cara pakai lembar ini</h2>
+      <ol class="steps">
+        <li>Jawab dulu di kertas, dalam bahasa Inggris, tanpa melihat contoh. Tulis poin, bukan kalimat panjang.</li>
+        <li>Rekam suaramu dengan ponsel. Target 45–60 detik untuk pertanyaan pembuka, 20–40 detik untuk sisanya.</li>
+        <li>Dengarkan ulang, tandai kalimat yang tersendat, lalu latih lagi di depan cermin atau teman sampai tidak terdengar menghafal.</li>
+      </ol>
+    </div>
+
+    <div class="section">
+      <div class="kicker">Bagian A</div>
+      <h2><span class="lbl">A</span>Pembuka</h2>
+      <ol class="qlist">
+        <li><span class="qn">1</span><div><span class="qt">Tell me about yourself.</span><span class="fr">Jawab 45–60 detik: siapa kamu, pengalaman atau pelatihan yang relevan, dan kenapa melamar posisi ini. Jangan bercerita sejak SMA.</span></div></li>
+        <li><span class="qn">2</span><div><span class="qt">Why do you want to work on a cruise ship?</span><span class="fr">Sebut alasan yang spesifik: suka melayani tamu, ingin bekerja dengan orang dari berbagai negara, ingin berkembang. Hindari “ingin jalan-jalan”.</span></div></li>
+        <li><span class="qn">3</span><div><span class="qt">Why should we hire you?</span><span class="fr">Dua kekuatan yang cocok dengan posisi, masing-masing dengan satu bukti singkat.</span></div></li>
+        <li><span class="qn">4</span><div><span class="qt">What do you know about our company?</span><span class="fr">Nama perusahaan, jenis kapal, dan rute utama. Tiga fakta yang benar sudah cukup.</span></div></li>
+        <li><span class="qn">5</span><div><span class="qt">What do you know about this position?</span><span class="fr">Sebut tiga tugas utama posisi yang dilamar, dalam bahasa Inggris.</span></div></li>
+      </ol>
+    </div>
+
+<div class="section">
+      <div class="kicker">Bagian B</div>
+      <h2><span class="lbl">B</span>Pengalaman dan keterampilan</h2>
+      <ol class="qlist">
+        <li><span class="qn">6</span><div><span class="qt">Describe your work experience.</span><span class="fr">Fokus ke tugas yang berhubungan dengan posisi: melayani tamu, kerja tim, jam sibuk.</span></div></li>
+        <li><span class="qn">7</span><div><span class="qt">Have you worked in a team? Give an example.</span><span class="fr">Satu cerita singkat: situasi, tugasmu, hasilnya.</span></div></li>
+        <li><span class="qn">8</span><div><span class="qt">What is your biggest strength?</span><span class="fr">Pilih satu yang berguna di kapal: sabar menghadapi tamu, cepat belajar menu, atau kuat di jam sibuk.</span></div></li>
+        <li><span class="qn">9</span><div><span class="qt">What is your weakness?</span><span class="fr">Sebut kelemahan nyata dan langkah yang sudah kamu lakukan untuk memperbaikinya.</span></div></li>
+        <li><span class="qn">10</span><div><span class="qt">Are you comfortable working long hours?</span><span class="fr">Jawab jujur. Sebut pengalaman shift panjang dan cara menjaga stamina.</span></div></li>
+        <li><span class="qn">11</span><div><span class="qt">How do you handle stress during a busy shift?</span><span class="fr">Sebut kebiasaan konkret: urutkan prioritas, minta bantuan, tarik napas sebelum menjawab tamu.</span></div></li>
+        <li><span class="qn">12</span><div><span class="qt">Tell me about a time you received a compliment from a guest.</span><span class="fr">Ceritakan apa yang kamu lakukan, bukan hanya pujiannya.</span></div></li>
+        <li><span class="qn">13</span><div><span class="qt">How do you learn a new menu or procedure quickly?</span><span class="fr">Sebut caramu: catat, ulangi, tanya senior, cek sendiri sebelum shift.</span></div></li>
+      </ol>
+    </div>
+
+  </div>
+
+  <div class="pfoot"><span><b>SAIL Academy Pare</b> · Kampung Inggris, Pare, Kediri</span><span>Halaman 1 dari 4</span></div>
+</div>
+
+<!-- ============================ PAGE 2 ============================ -->
+<div class="page">
+  <div class="body" style="padding-top:13mm">
+<div class="section">
+      <div class="kicker">Bagian C</div>
+      <h2><span class="lbl">C</span>Situasional</h2>
+      <ol class="qlist">
+        <li><span class="qn">14</span><div><span class="qt">What would you do if a guest complains?</span><span class="fr">Dengar, minta maaf, cari solusi yang bisa kamu berikan, lalu lapor atasan.</span></div></li>
+        <li><span class="qn">15</span><div><span class="qt">A guest is angry about the room. What do you do?</span><span class="fr">Kamu mungkin bukan housekeeping. Tetap dengar dan minta maaf, lalu hubungi departemen terkait atau atasan.</span></div></li>
+        <li><span class="qn">16</span><div><span class="qt">You see a colleague doing something wrong. What do you do?</span><span class="fr">Jangan menegur di depan tamu. Bicara empat mata, atau lapor atasan kalau menyangkut keselamatan.</span></div></li>
+        <li><span class="qn">17</span><div><span class="qt">A guest asks for something you cannot provide. How do you respond?</span><span class="fr">Jelaskan dengan sopan apa yang bisa dilakukan, tawarkan alternatif, jangan menjanjikan yang tidak pasti.</span></div></li>
+        <li><span class="qn">18</span><div><span class="qt">Your supervisor gives an instruction you do not understand. What do you do?</span><span class="fr">Ulangi instruksi dengan bahasamu sendiri, tanya bagian yang belum jelas, jangan berpura-pura paham.</span></div></li>
+        <li><span class="qn">19</span><div><span class="qt">You have two tasks at the same time. How do you prioritize?</span><span class="fr">Sebut mana yang menyangkut keselamatan atau tamu yang menunggu, lalu kabari atasan soal urutannya.</span></div></li>
+        <li><span class="qn">20</span><div><span class="qt">Your relief does not arrive on time and the restaurant is full. What do you do?</span><span class="fr">Tetap layani tamu yang sudah ada, kabari atasan, minta bantuan rekan terdekat.</span></div></li>
+      </ol>
+    </div>
+
+    <div class="section">
+      <div class="kicker">Bagian D</div>
+      <h2><span class="lbl">D</span>Kepribadian dan kesiapan</h2>
+      <ol class="qlist">
+        <li><span class="qn">21</span><div><span class="qt">Are you willing to work far from home for months?</span><span class="fr">Jawab jujur soal kesiapan dan keluarga. Sebut apa yang sudah kamu bicarakan di rumah.</span></div></li>
+        <li><span class="qn">22</span><div><span class="qt">How do you adapt to a new culture?</span><span class="fr">Contoh nyata: berteman dengan orang dari daerah lain, belajar bahasa atau kebiasaan baru.</span></div></li>
+        <li><span class="qn">23</span><div><span class="qt">Do you have any health conditions we should know about?</span><span class="fr">Jawab jujur dan singkat. Jangan menyembunyikan kondisi yang akan terlihat di medical check-up.</span></div></li>
+        <li><span class="qn">24</span><div><span class="qt">Are you willing to share a cabin?</span><span class="fr">Jawab terus terang. Sebut kebiasaan tidur dan kerapianmu.</span></div></li>
+        <li><span class="qn">25</span><div><span class="qt">What do you do in your free time?</span><span class="fr">Pilih kegiatan yang menunjukkan pribadi aktif: olahraga, masak, belajar bahasa.</span></div></li>
+      </ol>
+    </div>
+
+    <div class="section">
+      <div class="kicker">Bagian E</div>
+      <h2><span class="lbl">E</span>Penutup</h2>
+      <ol class="qlist">
+        <li><span class="qn">26</span><div><span class="qt">Why did you leave your previous job?</span><span class="fr">Ceritakan alasan yang sopan soal atasan lama. Fokus ke arah yang kamu tuju.</span></div></li>
+        <li><span class="qn">27</span><div><span class="qt">Where do you see yourself in three years?</span><span class="fr">Kaitkan dengan karier di kapal: naik ke posisi lain, atau menjadi pelatih kru baru.</span></div></li>
+        <li><span class="qn">28</span><div><span class="qt">What does good grooming mean to you?</span><span class="fr">Sebut standar nyata: bersih, rapi, wangi, seragam disetrika, kuku pendek, rambut tertata.</span></div></li>
+        <li><span class="qn">29</span><div><span class="qt">How do you feel about safety drills and emergency procedures?</span><span class="fr">Tunjukkan paham itu wajib: ikut drill serius, hafal jalur evakuasi dan alat keselamatan.</span></div></li>
+        <li><span class="qn">30</span><div><span class="qt">Do you have any questions for us?</span><span class="fr">Siapkan satu atau dua: jadwal pelatihan, rute awal, atau dokumen yang perlu disiapkan.</span></div></li>
+      </ol>
+    </div>
+
+    <div class="section">
+      <div class="note">
+        <strong>Kerangka jawaban pengalaman: Situasi – Tugas – Tindakan – Hasil.</strong> Sebut kapan dan di mana, apa tanggung jawabmu, apa yang kamu lakukan, lalu apa dampaknya. Untuk pertanyaan situasional pakai urutan <strong>dengar – minta maaf – solusi – lapor</strong>. Jawaban 20–40 detik sudah cukup; yang dinilai kejelasan, bukan panjangnya.
+      </div>
+    </div>
+  </div>
+
+  <div class="pfoot"><span><b>SAIL Academy Pare</b> · Lembar latihan interview</span><span>Halaman 2 dari 4</span></div>
+</div>
+
+<!-- ============================ PAGE 4 ============================ -->
+<div class="page">
+  <div class="body" style="padding-top:13mm">
+    <div class="section">
+      <div class="kicker">Contoh jawaban</div>
+      <h2>Lima jawaban lengkap</h2>
+      <p style="font-size:8.8pt;line-height:1.5;color:#3c4b5a;margin-bottom:4mm">Dipakai profil yang sama dengan contoh CV: waitress hotel satu tahun, melamar posisi F&amp;B Service. Pakai strukturnya, ganti isinya dengan pengalamanmu sendiri.</p>
+
+      <div class="model">
+        <p class="q"><span>1</span>Tell me about yourself.</p>
+        <p class="a">Good morning. My name is Rina Kusumawati, I am 23 and I come from Surabaya. For the last year I have worked as a waitress at Hotel Grand Nusantara, where I serve 40 to 60 guests per shift and take orders in English for foreign guests. Before that I worked part-time in a cafe while I was at SMK Negeri 1 Surabaya, majoring in hospitality. I am applying for Food and Beverage Service because I enjoy meeting guests and I want to work with a team from different countries.</p>
+        <p class="why">Lima kalimat: pembuka, pengalaman, latar pendidikan, alasan melamar. Tidak ada kalimat yang tidak perlu.</p>
+      </div>
+
+      <div class="model">
+        <p class="q"><span>2</span>Why do you want to work on a cruise ship?</p>
+        <p class="a">Two reasons. First, I like working with guests from many countries, and on a ship I can do that every day. Second, I want to grow in this field: I would like to learn different departments and maybe become a supervisor later. I also like that the work is team-based, because I work best when the team is close.</p>
+        <p class="why">Alasan pribadi dan karier, bukan “melihat dunia”. Kalau ingin menyebut traveling, taruh sebagai tambahan, bukan alasan utama.</p>
+      </div>
+
+      <div class="model">
+        <p class="q"><span>9</span>What is your weakness?</p>
+        <p class="a">My English is still improving, especially when a guest speaks quickly. So I practice every day by recording my answers and I ask my supervisor to repeat an order when I am not sure. In the last few months I can already take orders for a full section without help.</p>
+        <p class="why">Kelemahan nyata, tindakan yang sudah jalan, dan bukti kemajuan. Jangan menjawab “I am a perfectionist”.</p>
+      </div>
+
+      <div class="model">
+        <p class="q"><span>14</span>What would you do if a guest complains?</p>
+        <p class="a">First I listen until the guest finishes, then I apologise for the problem. If the food is cold, I offer to replace it right away. If I cannot solve it myself, I tell my supervisor and stay with the guest until someone comes. After that I write it down so the next shift knows.</p>
+        <p class="why">Mengikuti urutan dengar–maaf–solusi–lapor, dengan bahasa Inggris yang sederhana dan pasti.</p>
+      </div>
+
+      <div class="model">
+        <p class="q"><span>30</span>Do you have any questions for us?</p>
+        <p class="a">Yes. What is the training like for new crew before the first contract? And is there anything I should prepare for the medical check-up?</p>
+        <p class="why">Dua pertanyaan yang menunjukkan kesiapan. Hindari pertanyaan soal gaji atau cuti di wawancara pertama.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="pfoot"><span><b>SAIL Academy Pare</b> · Lembar latihan interview</span><span>Halaman 3 dari 4</span></div>
+</div>
+
+<!-- ============================ PAGE 5 ============================ -->
+<div class="page">
+  <div class="body" style="padding-top:13mm">
+    <div class="section">
+      <div class="kicker">Sebelum wawancara</div>
+      <h2>Cek sendiri, sudah siap atau belum</h2>
+      <ul class="checks">
+        <li>Aku bisa menjawab tell me about yourself dalam 60 detik tanpa membaca.</li>
+        <li>Aku tahu tiga tugas utama posisi yang dilamar.</li>
+        <li>Aku bisa menyebut tiga fakta tentang perusahaan.</li>
+        <li>Aku punya satu cerita lengkap soal kerja sama tim.</li>
+        <li>Aku bisa menyebut kelemahan nyata dan tindakannya.</li>
+        <li>Aku paham urutan dengar–maaf–solusi–lapor.</li>
+        <li>Aku siap dengan dua pertanyaan untuk pewawancara.</li>
+        <li>Aku sudah interview palsu minimal dua kali, direkam.</li>
+        <li>Aku siap menjawab soal jauh dari rumah dan berbagi kabin.</li>
+        <li>Aku tahu dokumen mana yang sudah siap dan mana yang masih diurus.</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <div class="kicker">Yang sering bikin gagal</div>
+      <h2>Kesalahan yang sering terjadi</h2>
+      <div class="warn">
+        <strong>Lima hal yang paling sering.</strong> Menghafal jawaban sampai terdengar kaku; menjawab terlalu panjang tanpa inti; mengklaim pengalaman yang tidak dimiliki; tidak bisa menjelaskan tugas posisi yang dilamar; dan tidak bertanya apa pun di akhir wawancara.
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="kicker">Lembar catatan</div>
+      <h2>Catatan latihan</h2>
+      <table>
+        <thead><tr><th style="width:22%">Tanggal</th><th style="width:38%">Pertanyaan</th><th>Yang masih tersendat</th></tr></thead>
+        <tbody>
+          <tr><td>&nbsp;</td><td></td><td></td></tr>
+          <tr><td>&nbsp;</td><td></td><td></td></tr>
+          <tr><td>&nbsp;</td><td></td><td></td></tr>
+          <tr><td>&nbsp;</td><td></td><td></td></tr>
+          <tr><td>&nbsp;</td><td></td><td></td></tr>
+          <tr><td>&nbsp;</td><td></td><td></td></tr>
+          <tr><td>&nbsp;</td><td></td><td></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="section">
+      <div class="note">Latihan ini bukan jaminan lolos. Keputusan penerimaan ada di agen dan perusahaan kapal pesiar. Yang bisa kamu kendalikan: kejelasan bahasa Inggris, cerita pengalaman yang jujur, dan kesiapan dokumen.</div>
+    </div>
+  </div>
+
+  <div class="cta">
+    <div>
+      <strong>Mau dilatih langsung oleh tutor?</strong>
+      <span>Simulasi interview bahasa Inggris dan latihan Marlins ada di Marlins &amp; Interview Sprint.</span>
+    </div>
+    <div class="right">WhatsApp 0822-3105-0400<small>sail.englishbooster.id/latihan-interview-kapal-pesiar</small></div>
+  </div>
+
+  <div class="pfoot" style="display:none"><span></span><span></span></div>
+</div>
+
+</body>
+</html>

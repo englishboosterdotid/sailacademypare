@@ -1005,7 +1005,7 @@ Daripada mengejar janji, siapkan dirimu untuk seleksi yang sebenarnya: [program 
 INSERT OR IGNORE INTO posts (slug, title, excerpt, content, category, status, meta_title, meta_description, published_at, created_at, updated_at)
 VALUES ('pertanyaan-interview-kapal-pesiar-dan-jawaban', '25 Pertanyaan Interview Kapal Pesiar dan Contoh Jawaban', '25 pertanyaan interview kapal pesiar yang paling sering muncul, dikelompokkan per jenis, lengkap dengan kerangka jawaban dan contoh singkat.', 'Interview kapal pesiar tidak jauh berbeda dengan interview hotel: yang dicari adalah orang yang bisa melayani tamu dengan ramah, bekerja dalam tim, dan tahan tekanan. Bedanya, semuanya dilakukan dalam bahasa Inggris dan biasanya lewat beberapa tahap.
 
-Berikut 25 pertanyaan yang paling sering muncul, dikelompokkan supaya mudah dilatih.
+Berikut 25 pertanyaan yang paling sering muncul, dikelompokkan supaya mudah dilatih. Versi cetaknya, lengkap dengan 30 pertanyaan, lima contoh jawaban, dan lembar catatan latihan, bisa diunduh gratis di [Lembar Latihan Interview Kapal Pesiar](/latihan-interview-kapal-pesiar/).
 
 ## A. Pertanyaan pembuka
 

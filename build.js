@@ -22,6 +22,7 @@ const { biayaPage } = require("./src/pages/biaya.js");
 const { kalkulatorPage } = require("./src/pages/kalkulator.js");
 const { checklistPage } = require("./src/pages/checklist-dokumen-pelaut.js");
 const { cvTemplatePage } = require("./src/pages/template-cv-kru-kapal-pesiar.js");
+const { interviewSheetPage } = require("./src/pages/latihan-interview-kapal-pesiar.js");
 const { tentangPage } = require("./src/pages/tentang.js");
 const { kontakPage } = require("./src/pages/kontak.js");
 const { pendaftaranPage } = require("./src/pages/pendaftaran.js");
@@ -316,6 +317,7 @@ function buildSitemap() {
     { loc: "/kalkulator-biaya/", lastmod: TODAY, priority: "0.8", changefreq: "monthly" },
     { loc: "/checklist-dokumen-pelaut/", lastmod: TODAY, priority: "0.8", changefreq: "monthly" },
     { loc: "/template-cv-kru-kapal-pesiar/", lastmod: TODAY, priority: "0.8", changefreq: "monthly" },
+    { loc: "/latihan-interview-kapal-pesiar/", lastmod: TODAY, priority: "0.8", changefreq: "monthly" },
     { loc: "/paket-sekolah/", lastmod: TODAY, priority: "0.9", changefreq: "monthly" },
     { loc: "/pendaftaran/", lastmod: TODAY, priority: "0.8", changefreq: "monthly" },
     { loc: "/tentang/", lastmod: TODAY, priority: "0.6", changefreq: "monthly" },
@@ -400,6 +402,7 @@ Ketentuan biaya dan sertifikat: harga program ditulis sebagai harga mulai; camp 
 - [Kalkulator Biaya Total](${chrome.absoluteUrl("/kalkulator-biaya/")}): estimasi biaya program plus dokumen pelaut (paspor, BST, SAT, CCM, medical, visa) dan checklist dokumen.
 - [Checklist Dokumen Pelaut](${chrome.absoluteUrl("/checklist-dokumen-pelaut/")}): panduan gratis dokumen pribadi dan dokumen pelaut untuk melamar kapal pesiar, urutan mengurus, kewaspadaan agen, dan kisaran biaya; tersedia PDF di /downloads/checklist-dokumen-pelaut.pdf.
 - [Template CV Kru Kapal Pesiar](${chrome.absoluteUrl("/template-cv-kru-kapal-pesiar/")}): templat CV satu halaman bahasa Inggris plus contoh terisi; file Word di /downloads/template-cv-kru-kapal-pesiar.docx dan /downloads/contoh-cv-kru-kapal-pesiar.docx.
+- [Lembar Latihan Interview](${chrome.absoluteUrl("/latihan-interview-kapal-pesiar/")}): 30 pertanyaan interview kru kapal pesiar dengan kerangka jawaban, lima contoh jawaban bahasa Inggris, dan checklist kesiapan; PDF di /downloads/lembar-latihan-interview-kapal-pesiar.pdf.
 - [Paket untuk Sekolah](${chrome.absoluteUrl("/paket-sekolah/")}): Hotel Experience Day, edu-trip, camp, Career Day, kalkulator estimasi, dan permintaan proposal untuk SMK/SMA.
 - [Cek Kelayakan 1 Menit](${chrome.absoluteUrl("/pendaftaran/")}): cek awal calon peserta sebelum konsultasi WhatsApp dan tes speaking singkat.
 - [Tentang](${chrome.absoluteUrl("/tentang/")}): profil, legalitas, dan prinsip lembaga.
@@ -527,6 +530,7 @@ function build() {
   route("/kalkulator-biaya/", kalkulatorPage());
   route("/checklist-dokumen-pelaut/", checklistPage());
   route("/template-cv-kru-kapal-pesiar/", cvTemplatePage());
+  route("/latihan-interview-kapal-pesiar/", interviewSheetPage());
   route("/paket-sekolah/", paketSekolahPage());
   route("/tentang/", tentangPage());
   route("/kontak/", kontakPage());

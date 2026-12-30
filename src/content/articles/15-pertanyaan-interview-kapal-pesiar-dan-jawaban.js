@@ -31,7 +31,7 @@ module.exports = {
   ],
   body: `Interview kapal pesiar tidak jauh berbeda dengan interview hotel: yang dicari adalah orang yang bisa melayani tamu dengan ramah, bekerja dalam tim, dan tahan tekanan. Bedanya, semuanya dilakukan dalam bahasa Inggris dan biasanya lewat beberapa tahap.
 
-Berikut 25 pertanyaan yang paling sering muncul, dikelompokkan supaya mudah dilatih.
+Berikut 25 pertanyaan yang paling sering muncul, dikelompokkan supaya mudah dilatih. Versi cetaknya, lengkap dengan 30 pertanyaan, lima contoh jawaban, dan lembar catatan latihan, bisa diunduh gratis di [Lembar Latihan Interview Kapal Pesiar](/latihan-interview-kapal-pesiar/).
 
 ## A. Pertanyaan pembuka
 

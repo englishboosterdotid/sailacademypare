@@ -199,7 +199,7 @@ function cvTemplatePage() {
     <div class="prose">
       <h2>Setelah CV selesai</h2>
       <p>CV hanya membuka pintu seleksi berkas. Setelah itu ada interview bahasa Inggris dan, di banyak perusahaan, Marlins Test. Perbaikan CV dibahas di <a href="/program/bahasa-inggris-kapal-pesiar/">Tahap 1</a> dan <a href="/program/bahasa-inggris-hospitality/">Marlins &amp; Interview Sprint</a>, jadi tulisanmu dibaca tutor dan dilatih sampai wajar diucapkan.</p>
-      <p>Dokumen yang perlu disiapkan bersama CV ada di <a href="/checklist-dokumen-pelaut/">Checklist Dokumen Pelaut</a>. Perkiraan biayanya bisa dihitung di <a href="/kalkulator-biaya/">kalkulator biaya</a>.</p>
+      <p>Dokumen yang perlu disiapkan bersama CV ada di <a href="/checklist-dokumen-pelaut/">Checklist Dokumen Pelaut</a>. Perkiraan biayanya bisa dihitung di <a href="/kalkulator-biaya/">kalkulator biaya</a>. Untuk latihan menjawab, unduh <a href="/latihan-interview-kapal-pesiar/">Lembar Latihan Interview</a> (PDF gratis, 30 pertanyaan).</p>
     </div>
   </div>
 </section>
@@ -215,7 +215,7 @@ ${chrome.ctaBand({
     description:
       "Template CV satu halaman dalam bahasa Inggris untuk melamar kerja di kapal pesiar. Unduh file Word, lihat contoh terisi, dan baca urutan bagiannya.",
     path: "/template-cv-kru-kapal-pesiar/",
-    active: "biaya",
+    active: "blog",
     jsonLd: [schema.organization(), schema.breadcrumb(crumbs), schema.faqPage(faq)],
     body,
   });

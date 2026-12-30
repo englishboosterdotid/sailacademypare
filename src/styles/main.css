@@ -2762,3 +2762,10 @@ body.nav-open .wa-float,body.nav-open .back-to-top{display:none!important}
   .cv-card .cv-job{flex-direction:column;gap:.05rem}
   .cv-card .cv-job span{white-space:normal}
 }
+
+/* ---------- Kartu tanya-jawab (halaman latihan interview) ---------- */
+.qa-card{border:1px solid var(--line);border-radius:var(--radius);background:var(--white);padding:1.05rem 1.25rem;margin:1rem 0}
+.qa-q{font-weight:700;color:var(--ink-900);margin:0 0 .45rem;font-size:.98rem;line-height:1.4}
+.qa-q span{color:var(--gold-600);margin-right:.5rem}
+.qa-a{margin:0;font-size:.95rem;line-height:1.68;color:var(--text)}
+.qa-why{margin:.6rem 0 0;font-size:.82rem;line-height:1.5;color:var(--muted);font-style:italic}

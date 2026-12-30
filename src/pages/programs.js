@@ -207,7 +207,7 @@ ${p.schedule ? scheduleSection(p.schedule) : ""}
         .map((c) => `<div class="career-item">${icon("briefcase")}<div><strong>${chrome.esc(c.title)}</strong><span>${chrome.esc(c.desc)}</span></div></div>`)
         .join("\n      ")}
     </div>
-    <p style="margin-top:1.4rem;font-size:.92rem;color:var(--muted)">Ingin tahu kisaran penghasilannya? Baca <a href="/blog/gaji-crew-kapal-pesiar/">gaji crew kapal pesiar per posisi</a> dan <a href="/blog/prospek-kerja-perhotelan/">prospek kerja perhotelan</a>.</p>
+    <p style="margin-top:1.4rem;font-size:.92rem;color:var(--muted)">Ingin tahu kisaran penghasilannya? Baca <a href="/blog/gaji-crew-kapal-pesiar/">gaji crew kapal pesiar per posisi</a> dan <a href="/blog/prospek-kerja-perhotelan/">prospek kerja perhotelan</a>.${p.slug === "bahasa-inggris-hospitality" ? ' Untuk latihan di rumah, unduh <a href="/latihan-interview-kapal-pesiar/">lembar latihan interview (PDF gratis)</a>.' : ""}</p>
   </div>
 </section>
 
