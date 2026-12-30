@@ -1,4 +1,5 @@
 import { initSite } from "./_lib/render.js";
+import { LIVE_SQL } from "./_lib/schedule.js";
 
 function escXml(s) {
   return String(s == null ? "" : s)
@@ -26,7 +27,7 @@ export async function onRequestGet(context) {
   if (env.DB) {
     try {
       const r = await env.DB.prepare(
-        "SELECT slug, title, excerpt, category, published_at, updated_at FROM posts WHERE status = 'published' ORDER BY published_at DESC LIMIT 50"
+        "SELECT slug, title, excerpt, category, published_at, updated_at FROM posts WHERE " + LIVE_SQL + " ORDER BY published_at DESC LIMIT 50"
       ).all();
       const existingPaths = new Set();
       for (const m of xml.matchAll(/<link>([^<]+)<\/link>/g)) {

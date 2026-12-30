@@ -1,0 +1,112 @@
+{
+  "id": "kurikulum-housekeeping",
+  "title": "Kurikulum Tahap 2 — Housekeeping & Cabin Service",
+  "category": "Kurikulum",
+  "meta": "6 minggu · praktik departemen · Pare",
+  "updated": "30 Desember 2026",
+  "status": "draf",
+  "summary": "Enam minggu praktik kamar dan area publik: prosedur cabin service, kamar mandi, linen dan laundry, public area, sampai praktik terpadu dengan waktu terukur.",
+  "sections": [
+    {
+      "type": "table",
+      "title": "Ringkasan",
+      "head": ["Hal", "Keterangan"],
+      "rows": [
+        ["Durasi", "6 minggu (Senin–Jumat)"],
+        ["Jam", "Asumsi 24 jam per minggu, 144 jam total, mengikuti pola Tahap 1 — perlu konfirmasi pemilik"],
+        ["Syarat masuk", "Lulus Tahap 1 atau tes penempatan setara"],
+        ["Kuota", "Maksimal 12 peserta"],
+        ["Output", "Mampu mengerjakan cabin service sesuai urutan dan standar, melaporkan temuan, dan melayani permintaan tamu dalam bahasa Inggris"],
+        ["Sertifikat", "Sertifikat fisik Tahap 2 dengan daftar kompetensi dan nilai"]
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Pekan 1 — Orientasi housekeeping dan kesiapan kerja",
+      "head": ["Topik", "Isi"],
+      "rows": [
+        ["Struktur departemen", "Housekeeping manager, supervisor, stateroom attendant, public area, linen, laundry"],
+        ["Area kerja", "Kamar tamu, koridor, lift, lobby, toilet umum, area rekreasi, ruang kru"],
+        ["Trolley dan bahan", "Isi trolley, chemical dasar, alat pelindung, pelabelan, penyimpanan aman"],
+        ["Penampilan dan etika", "Seragam, kebersihan diri, masuk kamar tamu, privasi tamu, larangan menyentuh barang tamu"],
+        ["Bahasa", "Sapaan ke tamu, meminta izin masuk, menyebut area dan alat"]
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Pekan 2 — Cabin service",
+      "head": ["Topik", "Isi"],
+      "rows": [
+        ["Urutan masuk", "Mengetuk, menyebut diri, membuka pintu, memeriksa situasi, menutup pintu saat bekerja"],
+        ["Tempat tidur", "Mengganti linen, mengelas sudut, merapikan bantal dan selimut, memeriksa bawah tempat tidur"],
+        ["Debu dan lantai", "Dari atas ke bawah, area yang sering disentuh lebih dulu, vacuum, pel"],
+        ["Kamar mandi", "Toilet, wastafel, shower, cermin, keringkan, isi ulang perlengkapan tamu"],
+        ["Penutup", "Lampu, tirai, AC, wewangian, pemeriksaan akhir sebelum keluar"],
+        ["Bahasa", "Frasa melaporkan kerusakan, menawarkan bantuan, menjawab permintaan tambahan"]
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Pekan 3 — Public area",
+      "head": ["Topik", "Isi"],
+      "rows": [
+        ["Jadwal dan zona", "Pembagian area, frekuensi, urutan pengerjaan saat sepi dan ramai"],
+        ["Koridor dan lift", "Debu, karpet, tombol lift, cermin, tempat sampah"],
+        ["Lobby dan toilet umum", "Toilet check berkala, isi ulang, tanda basah, pewangi"],
+        ["Laporan", "Mencatat temuan, kehilangan, dan kerusakan; serah terima antar-shift"],
+        ["Bahasa", "Memberi arah ke tamu, menjawab pertanyaan fasilitas, melaporkan ke supervisor"]
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Pekan 4 — Linen dan laundry",
+      "head": ["Topik", "Isi"],
+      "rows": [
+        ["Jenis linen", "Sheet, duvet cover, pillow case, towel, bath mat; ukuran dan kode"],
+        ["Sortir", "Kotor ringan, kotor berat, warna, noda, barang tamu yang tertinggal"],
+        ["Noda", "Jenis noda umum dan penanganan awal sebelum dicuci"],
+        ["Mesin", "Prosedur cuci, kering, lipat, simpan; pencatatan stok"],
+        ["Bahasa", "Nama linen, instruksi kerja, laporan stok dan kerusakan"]
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Pekan 5 — Permintaan tamu dan situasi khusus",
+      "head": ["Topik", "Isi"],
+      "rows": [
+        ["Permintaan tamu", "Handuk tambahan, bantal, perlengkapan bayi, adaptor, permintaan perbaikan"],
+        ["Do not disturb", "Aturan tidak mengganggu, kapan boleh masuk, kapan melapor"],
+        ["Lost and found", "Prosedur pencatatan, penyimpanan, penyerahan, dokumentasi"],
+        ["Keluhan", "Kamar belum bersih, barang hilang, AC rusak; siapa yang dihubungi"],
+        ["Bahasa", "Frasa permintaan maaf, klarifikasi, janji waktu, eskalasi ke supervisor"]
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Pekan 6 — Praktik terpadu dan penilaian",
+      "head": ["Hari", "Kegiatan"],
+      "rows": [
+        ["Senin–Selasa", "Cabin make-up lengkap dengan batas waktu, diperiksa memakai daftar periksa"],
+        ["Rabu", "Public area dan toilet check, dilanjutkan laporan shift"],
+        ["Kamis", "Simulasi situasi khusus: DND, keluhan, lost and found, permintaan mendadak"],
+        ["Jumat", "Ujian praktik cabin service dan ujian tulis singkat"]
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Komponen penilaian",
+      "items": [
+        "Praktik cabin service 50% — urutan, kebersihan, kelengkapan, kecepatan, pemeriksaan akhir.",
+        "Public area dan laundry 15% — prosedur, ketelitian, laporan.",
+        "Bahasa Inggris layanan tamu 20% — sapaan, permintaan izin, menjawab permintaan, melapor.",
+        "Ujian tulis dan sikap kerja 15% — prosedur, kebersihan pangan dan chemical, kehadiran, ketepatan waktu, grooming.",
+        "Syarat ikut ujian akhir: kehadiran minimal 85%."
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Perlu dikonfirmasi pemilik",
+      "text": "Jumlah jam per minggu, jam mulai kelas, dan ketersediaan kamar praktik (atau kerja sama kamar hotel) untuk praktik cabin service perlu dipastikan sebelum angkatan pertama dibuka."
+    }
+  ]
+}

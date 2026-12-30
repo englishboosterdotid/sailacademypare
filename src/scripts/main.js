@@ -181,8 +181,14 @@
   if (eligibilityForm) {
     var presetTrack = new URLSearchParams(window.location.search).get("program");
     var trackSelect = eligibilityForm.elements["track"];
-    if (presetTrack === "food-beverage") trackSelect.value = "F&B Service";
-    if (presetTrack === "housekeeping") trackSelect.value = "Housekeeping";
+    var TRACK_BY_SLUG = {
+      "bahasa-inggris-kapal-pesiar": "Tahap 1 — Bahasa Inggris (4 minggu)",
+      "bahasa-inggris-hospitality": "Marlins & Interview Sprint (2–4 minggu)",
+      "kapal-pesiar": "Program 12 minggu (4 tahap)",
+      "food-beverage": "Program 12 minggu (4 tahap)",
+      "housekeeping": "Program 12 minggu (4 tahap)"
+    };
+    if (presetTrack && TRACK_BY_SLUG[presetTrack]) trackSelect.value = TRACK_BY_SLUG[presetTrack];
     eligibilityForm.addEventListener("submit", function (e) {
       e.preventDefault();
       var fields = ["name", "age", "education", "domicile", "track", "experience", "readiness", "start"];
@@ -209,9 +215,9 @@
         "Usia: " + values.age,
         "Pendidikan terakhir: " + values.education,
         "Domisili: " + values.domicile,
-        "Pilihan jalur: " + values.track,
+        "Program yang diminati: " + values.track,
         "Pengalaman hotel/restoran: " + values.experience,
-        "Kesiapan program 12 minggu di Pare: " + values.readiness,
+        "Kesiapan mengikuti kelas 4 minggu di Pare: " + values.readiness,
         "Rencana mulai: " + values.start
       ].join("\n");
       if (typeof window.sailTrack === "function") window.sailTrack("eligibility_whatsapp", { track: values.track });
@@ -239,7 +245,7 @@
       var total = price * billable;
       calcTotal.textContent = rupiah(total);
       calcNote.textContent = unit === "rombongan" ? "Harga per rombongan, minimal " + min + " siswa." : "Minimal " + min + " siswa. Estimasi memakai " + billable + " siswa.";
-      calcDetail.textContent = opt.getAttribute("data-name") + " untuk " + (students || min) + " siswa. Ini estimasi awal; harga final ditulis dalam proposal.";
+      calcDetail.textContent = opt.getAttribute("data-name") + " untuk " + (students || min) + " siswa. Ini estimasi awal; rincian akhir ada di proposal.";
       calcWa.href = waMessage("Halo SAIL Academy Pare, kami ingin meminta proposal " + opt.getAttribute("data-name") + " untuk " + (students || min) + " siswa. Estimasi awal di website: " + rupiah(total) + ".");
     };
     calcPackage.addEventListener("change", updateCalc);

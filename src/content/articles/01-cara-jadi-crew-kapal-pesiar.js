@@ -9,7 +9,7 @@ module.exports = {
   category: "Karier Kapal Pesiar",
   icon: "ship",
   date: "2026-11-10",
-  updated: "2026-12-18",
+  updated: "2026-12-30",
   related: ["syarat-kerja-di-kapal-pesiar", "gaji-crew-kapal-pesiar", "tips-lolos-interview-kapal-pesiar"],
   faq: [
     {
@@ -78,7 +78,7 @@ Dokumen yang biasanya diminta: paspor, KTP, ijazah, SKCK, hasil MCU, dan, setela
 
 ### 5. Susun CV format cruise
 
-CV untuk kapal pesiar berbeda dari CV biasa. Perusahaan ingin melihat: data pribadi singkat, tinggi dan berat badan, status paspor, kemampuan bahasa, pengalaman kerja atau pelatihan yang relevan, dan foto profesional dengan penampilan rapi. Buat satu halaman, urutkan pengalaman dari yang terbaru, dan dahulukan keterampilan yang sesuai dengan posisi yang dilamar.
+CV untuk kapal pesiar berbeda dari CV biasa. Perusahaan ingin melihat: data pribadi singkat, tinggi dan berat badan, status paspor, kemampuan bahasa, pengalaman kerja atau pelatihan yang relevan, dan foto profesional dengan penampilan rapi. Buat satu halaman, urutkan pengalaman dari yang terbaru, dan dahulukan keterampilan yang sesuai dengan posisi yang dilamar. Templat CV satu halaman berbahasa Inggris bisa diunduh gratis di [Template CV Kru Kapal Pesiar](/template-cv-kru-kapal-pesiar/).
 
 ### 6. Lamar lewat jalur resmi
 

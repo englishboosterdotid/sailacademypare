@@ -3,12 +3,11 @@
   "use strict";
 
   var PROGRAMS = {
-    "kapal-pesiar": "Kelas Kapal Pesiar",
-    "perhotelan": "Kelas Perhotelan",
+    "kapal-pesiar": "Kru Kapal Pesiar 12 Minggu (4 tahap)",
+    "bahasa-inggris-kapal-pesiar": "Tahap 1 — Bahasa Inggris",
     "housekeeping": "Housekeeping & Cabin Service",
     "food-beverage": "Food & Beverage Service",
-    "front-office": "Front Office & Receptionist",
-    "bahasa-inggris-hospitality": "English for Hospitality",
+    "bahasa-inggris-hospitality": "Marlins & Interview Sprint",
     konsultasi: "Konsultasi dulu",
   };
   var CATEGORIES = ["Karier Kapal Pesiar", "Karier Perhotelan", "Info Kampung Inggris", "Info Kursus", "Artikel"];
@@ -20,6 +19,7 @@
     regs: { items: [], counts: { baru: 0, dihubungi: 0, selesai: 0, total: 0 }, loaded: false },
     posts: { items: [], loaded: false },
     settings: null,
+    docs: { index: null, items: {} },
     filter: { status: "all", q: "" },
     modal: null,
     editing: null,
@@ -44,6 +44,22 @@
       return d.toISOString().slice(0, 16).replace("T", " ");
     }
   }
+  // Artikel terjadwal = sudah "published" tapi tanggal terbitnya di masa depan.
+  // Gerbang tanggalnya ada di functions/_lib/schedule.js (D1) dan build.js (statis).
+  function isScheduled(p) {
+    if (!p || p.status !== "published" || !p.published_at) return false;
+    var d = new Date(p.published_at);
+    return !isNaN(d.getTime()) && d.getTime() > Date.now();
+  }
+
+  function toLocalInput(iso) {
+    if (!iso) return "";
+    var d = new Date(iso);
+    if (isNaN(d.getTime())) return "";
+    var pad = function (n) { return (n < 10 ? "0" : "") + n; };
+    return d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate()) + "T" + pad(d.getHours()) + ":" + pad(d.getMinutes());
+  }
+
   function fmtDateShort(iso) {
     if (!iso) return "—";
     var d = new Date(iso);
@@ -96,6 +112,8 @@
       trash: '<path d="M4 7h16"/><path d="M9 7V4h6v3"/><path d="M6 7l1 13h10l1-13"/>',
       upload: '<path d="M12 16V5"/><path d="m7 10 5-5 5 5"/><path d="M4 19h16"/>',
       image: '<rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8.5" cy="9.5" r="1.5"/><path d="m21 15-5-5L5 20"/>',
+      book: '<path d="M4 5a2 2 0 0 1 2-2h11v16H6a2 2 0 0 0-2 2z"/><path d="M4 19a2 2 0 0 0 2 2h11"/><path d="M8 7h6M8 11h6"/>',
+      docs: '<rect x="8" y="3" width="12" height="15" rx="2"/><path d="M16 21H6a2 2 0 0 1-2-2V8"/><path d="M11 8h6M11 12h6"/>',
       settings: '<circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/>',
     };
     return '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + (p[name] || "") + "</svg>";
@@ -163,6 +181,8 @@
     var parts = h.split("/").filter(Boolean);
     if (parts[0] === "pendaftaran") return { name: "pendaftaran" };
     if (parts[0] === "pengaturan") return { name: "pengaturan" };
+    if (parts[0] === "catatan") return { name: "catatan" };
+    if (parts[0] === "dokumen") return parts[1] ? { name: "dokumen-view", id: decodeURIComponent(parts[1]) } : { name: "dokumen" };
     if (parts[0] === "blog") {
       if (parts[1] === "baru") return { name: "post-new" };
       if (parts[1] === "edit" && parts[2]) return { name: "post-edit", id: parts[2] };
@@ -181,6 +201,13 @@
       api("/api/admin/posts/" + r.id)
         .then(function (data) { state.editing = data.item; render(); })
         .catch(function (e) { toast(e.message, "err"); location.hash = "#/blog"; });
+      return;
+    }
+    if (r.name === "dokumen" || r.name === "dokumen-view") {
+      state.editing = null;
+      loadDocs(r.name === "dokumen-view" ? r.id : null)
+        .then(function () { render(); })
+        .catch(function (e) { toast(e.message, "err"); render(); });
       return;
     }
     if (r.name === "pengaturan") {
@@ -228,6 +255,8 @@
       navItem("#/dashboard", "Dashboard", "grid", r === "dashboard", null) +
       navItem("#/pendaftaran", "Pendaftaran", "inbox", r === "pendaftaran", newCount, newCount === 0) +
       navItem("#/blog", "Artikel", "file", r === "blog" || r === "post-new" || r === "post-edit", postCount, postCount === 0) +
+      navItem("#/catatan", "Catatan", "book", r === "catatan", null) +
+      navItem("#/dokumen", "Dokumen", "docs", r === "dokumen" || r === "dokumen-view", null) +
       navItem("#/pengaturan", "Pengaturan", "settings", r === "pengaturan", null) +
       "</nav>" +
       '<div class="side-bottom">' +
@@ -265,7 +294,7 @@
       ? recentPosts.map(function (p) {
           return "<tr>" +
             '<td><div class="name">' + esc(p.title) + '</div><div class="sub">' + esc(p.category || "Artikel") + "</div></td>" +
-            '<td><span class="badge-status st-' + esc(p.status) + '">' + (p.status === "published" ? "Terbit" : "Draft") + "</span></td>" +
+            '<td><span class="badge-status st-' + esc(p.status) + '">' + (p.status === "published" ? (isScheduled(p) ? "Terjadwal" : "Terbit") : "Draft") + "</span></td>" +
             '<td class="sub">' + esc(fmtDateShort(p.updated_at || p.created_at)) + "</td>" +
             "</tr>";
         }).join("")
@@ -370,10 +399,10 @@
   function blogView() {
     var rows = state.posts.items.length
       ? state.posts.items.map(function (p) {
-          var live = p.status === "published";
+          var live = p.status === "published" && !isScheduled(p);
           return "<tr>" +
             '<td><div class="name">' + esc(p.title) + '</div><div class="sub">/blog/' + esc(p.slug) + "/</div></td>" +
-            '<td><span class="badge-status st-' + esc(p.status) + '">' + (live ? "Terbit" : "Draft") + "</span></td>" +
+            '<td><span class="badge-status st-' + esc(p.status) + '">' + (p.status === "published" ? (isScheduled(p) ? "Terjadwal" : "Terbit") : "Draft") + "</span></td>" +
             "<td>" + esc(p.category || "Artikel") + "</td>" +
             '<td class="sub">' + esc(fmtDateShort(p.published_at || p.created_at)) + "</td>" +
             '<td class="actions">' +
@@ -389,7 +418,7 @@
       '<div class="card-head"><h2>Daftar Artikel</h2><a class="btn btn-navy" href="#/blog/baru">' + icon("plus") + " Tulis Artikel</a></div>" +
       '<div class="table-wrap"><table class="tbl"><thead><tr><th>Judul</th><th>Status</th><th>Kategori</th><th>Tanggal</th><th></th></tr></thead><tbody>' + rows + "</tbody></table></div>" +
       "</div>" +
-      '<p class="small muted mt-16">Artikel berstatus <strong>Terbit</strong> langsung tampil di /blog/, masuk sitemap.xml, dan bisa diakses di /blog/&lt;slug&gt;/.</p>'
+      '<p class="small muted mt-16">Artikel berstatus <strong>Terbit</strong> langsung tampil di /blog/, masuk sitemap.xml, dan bisa diakses di /blog/&lt;slug&gt;/. Kalau <strong>Tanggal terbit</strong> diisi tanggal mendatang, artikel berstatus <strong>Terjadwal</strong> dan baru muncul saat tanggalnya tiba.</p>'
     );
   }
 
@@ -430,8 +459,9 @@
       "</ul></div>" +
       '<div class="grid-2 mt-16">' +
       '<div class="field"><label for="f-mt">Meta title (SEO)</label><input class="input" id="f-mt" name="meta_title" value="' + esc(p.meta_title || "") + '" maxlength="70" placeholder="Kosongkan = judul + | SAIL Academy Pare" data-count="70"><div class="counter" data-counter-for="f-mt">' + String(p.meta_title || "").length + "/70</div><span class=\"help\">Idealnya 50–60 karakter.</span></div>" +
-      '<div class="field"><label for="f-status">Status</label><select class="select" id="f-status" name="status"><option value="draft"' + (p.status !== "published" ? " selected" : "") + '>Draft (belum tampil)</option><option value="published"' + (p.status === "published" ? " selected" : "") + '>Terbit (tampil di blog)</option></select><span class="help">Saat pertama kali diterbitkan, tanggal publish diisi otomatis.</span></div>' +
+      '<div class="field"><label for="f-status">Status</label><select class="select" id="f-status" name="status"><option value="draft"' + (p.status !== "published" ? " selected" : "") + '>Draft (belum tampil)</option><option value="published"' + (p.status === "published" ? " selected" : "") + '>Terbit (tampil di blog)</option></select><span class="help">Kalau tanggal terbit dibiarkan kosong, tanggal publish diisi otomatis saat pertama kali diterbitkan.</span></div>' +
       "</div>" +
+      '<div class="field" style="margin-top:16px"><label for="f-pub">Tanggal terbit</label><input class="input" type="datetime-local" id="f-pub" name="published_at" value="' + esc(toLocalInput(p.published_at)) + '"><span class="help">Isi tanggal di masa depan untuk menjadwalkan artikel. Artikel berstatus Terbit dengan tanggal mendatang tampil sebagai <strong>Terjadwal</strong> dan baru muncul di /blog/, sitemap, dan RSS saat tanggal itu tiba.</span></div>' +
       '<div class="field"><label for="f-md">Meta description (SEO)</label><textarea class="textarea" id="f-md" name="meta_description" maxlength="180" style="min-height:70px" placeholder="Kosongkan = memakai ringkasan. Idealnya 140–155 karakter." data-count="180">' + esc(p.meta_description || "") + '</textarea><div class="counter" data-counter-for="f-md">' + String(p.meta_description || "").length + "/180</div></div>" +
       '<div class="row between mt-16">' +
       '<div class="row">' +
@@ -445,6 +475,138 @@
   }
 
   /* ---------------- settings ---------------- */
+  /* ---------------- catatan internal ---------------- */
+  function notesView() {
+    var n = window.SAIL_NOTES || { updated: "", intro: "", sections: [] };
+    var html = '<div class="card"><div class="card-pad"><p class="muted small">Diperbarui ' + esc(n.updated) + "</p><p>" + esc(n.intro) + "</p></div></div>";
+    n.sections.forEach(function (s) {
+      var body = "";
+      if (s.type === "table") {
+        body = '<div class="table-wrap"><table class="tbl"><thead><tr>' +
+          s.head.map(function (h) { return "<th>" + esc(h) + "</th>"; }).join("") +
+          "</tr></thead><tbody>" +
+          s.rows.map(function (r) {
+            return "<tr>" + r.map(function (c) { return "<td>" + esc(c) + "</td>"; }).join("") + "</tr>";
+          }).join("") +
+          "</tbody></table></div>";
+      } else {
+        body = '<ul class="note-list">' + s.items.map(function (i) { return "<li>" + esc(i) + "</li>"; }).join("") + "</ul>";
+      }
+      html += '<div class="card"><div class="card-head"><h2>' + esc(s.title) + "</h2>" +
+        (s.note ? '<span class="muted small">' + esc(s.note) + "</span>" : "") +
+        '</div><div class="card-pad">' + body + "</div></div>";
+    });
+    return shell("Catatan internal", html);
+  }
+
+  /* ---------------- dokumen ---------------- */
+  function fetchJson(url) {
+    return fetch(url, { headers: { Accept: "application/json" } }).then(function (res) {
+      if (!res.ok) throw new Error("Dokumen tidak bisa dimuat (" + res.status + ").");
+      return res.json();
+    });
+  }
+
+  function loadDocs(id) {
+    var jobs = [];
+    if (!state.docs.index) {
+      jobs.push(fetchJson("/admin/docs/index.json").then(function (d) { state.docs.index = d; }));
+    }
+    if (id && !state.docs.items[id]) {
+      jobs.push(
+        fetchJson("/admin/docs/" + encodeURIComponent(id) + ".json").then(function (d) { state.docs.items[id] = d; })
+      );
+    }
+    return jobs.length ? Promise.all(jobs) : Promise.resolve();
+  }
+
+  function docsIndexView() {
+    var idx = state.docs.index;
+    if (!idx) return shell("Dokumen", '<div class="card card-pad"><div class="empty">Memuat dokumen…</div></div>');
+    var docs = idx.docs || [];
+    var cats = [];
+    docs.forEach(function (d) { if (cats.indexOf(d.category) < 0) cats.push(d.category); });
+    var html = '<p class="muted small" style="margin-bottom:16px">Dokumen internal: kurikulum, panduan penjualan, SOP, dan bahan pendampingan peserta. Tidak tampil di situs publik. Diperbarui ' + esc(idx.updated || "") + ".</p>";
+    cats.forEach(function (c) {
+      var items = docs.filter(function (d) { return d.category === c; });
+      html +=
+        '<div class="card" style="margin-bottom:16px">' +
+        '<div class="card-head"><h2>' + esc(c) + '</h2><span class="muted small">' + items.length + " dokumen</span></div>" +
+        '<div class="card-pad"><div class="doc-grid">' +
+        items
+          .map(function (d) {
+            return (
+              '<a class="doc-card" href="#/dokumen/' + esc(d.id) + '">' +
+              '<span class="doc-card-cat">' + esc(d.category) + "</span>" +
+              "<strong>" + esc(d.title) + "</strong>" +
+              '<span class="doc-card-meta">' + esc(d.meta || "") + "</span>" +
+              (d.status === "draf" ? '<span class="doc-badge">draf</span>' : "") +
+              "</a>"
+            );
+          })
+          .join("") +
+        "</div></div></div>";
+    });
+    return shell("Dokumen", html);
+  }
+
+  function docSection(s) {
+    var body = "";
+    if (s.type === "table") {
+      body =
+        '<div class="table-wrap"><table class="tbl"><thead><tr>' +
+        (s.head || []).map(function (h) { return "<th>" + esc(h) + "</th>"; }).join("") +
+        "</tr></thead><tbody>" +
+        (s.rows || [])
+          .map(function (r) {
+            return "<tr>" + r.map(function (c) { return "<td>" + esc(c) + "</td>"; }).join("") + "</tr>";
+          })
+          .join("") +
+        "</tbody></table></div>";
+    } else if (s.type === "list") {
+      body = '<ul class="note-list">' + (s.items || []).map(function (i) { return "<li>" + esc(i) + "</li>"; }).join("") + "</ul>";
+    } else if (s.type === "steps") {
+      body =
+        '<ol class="doc-steps">' +
+        (s.items || [])
+          .map(function (i) { return "<li><strong>" + esc(i.title) + "</strong><p>" + esc(i.text) + "</p></li>"; })
+          .join("") +
+        "</ol>";
+    } else if (s.type === "callout") {
+      return '<div class="doc-callout"><strong>' + esc(s.title || "Catatan") + "</strong><p>" + esc(s.text || "") + "</p></div>";
+    } else {
+      body = (s.body || []).map(function (p) { return '<p class="doc-para">' + esc(p) + "</p>"; }).join("");
+    }
+    return (
+      '<div class="card" style="margin-bottom:16px">' +
+      (s.title
+        ? '<div class="card-head"><h3>' + esc(s.title) + "</h3>" + (s.note ? '<span class="muted small">' + esc(s.note) + "</span>" : "") + "</div>"
+        : "") +
+      '<div class="card-pad">' + body + "</div></div>"
+    );
+  }
+
+  function docView(id) {
+    var d = state.docs.items[id];
+    if (!d) {
+      return shell(
+        "Dokumen",
+        '<div class="card card-pad"><div class="empty"><strong>Dokumen tidak ditemukan</strong>Mungkin tautannya salah atau dokumen sudah diganti nama.</div>' +
+          '<div class="row" style="justify-content:center"><a class="btn btn-outline" href="#/dokumen">Kembali ke daftar dokumen</a></div></div>'
+      );
+    }
+    var html =
+      '<p style="margin-bottom:14px"><a class="btn btn-outline btn-sm" href="#/dokumen">← Semua dokumen</a></p>' +
+      '<div class="card" style="margin-bottom:16px"><div class="card-pad">' +
+      '<p class="doc-card-cat">' + esc(d.category) + (d.status === "draf" ? " · draf" : "") + "</p>" +
+      '<h2 style="margin:4px 0 6px;font-size:22px">' + esc(d.title) + "</h2>" +
+      '<p class="muted small">' + esc(d.meta || "") + " · diperbarui " + esc(d.updated || "") + "</p>" +
+      (d.summary ? '<p class="doc-para" style="margin-top:12px">' + esc(d.summary) + "</p>" : "") +
+      "</div></div>" +
+      (d.sections || []).map(docSection).join("");
+    return shell(d.title, html);
+  }
+
   function settingsView() {
     var s = state.settings;
     if (!s) {
@@ -495,7 +657,15 @@
       '<div class="field"><label for="s-pw-confirm">Ulangi password baru</label><input class="input" id="s-pw-confirm" name="confirm" type="password" autocomplete="new-password" minlength="8" required></div>' +
       "</div>" +
       '<div class="row" style="margin-top:6px"><button class="btn btn-primary" type="submit">Simpan Password</button></div>' +
-      "</form>"
+      "</form>" +
+      '<div class="card card-pad mt-16">' +
+      '<h2 style="margin-bottom:4px">Notifikasi email pendaftar</h2>' +
+      '<p class="small muted" style="margin-bottom:14px">Setiap pendaftar baru dari situs dikirim ke email admin lewat Resend. Pengirim <code>' + esc(s.notify_from || "notif@englishbooster.id") + '</code>, penerima <code>' + esc(s.notify_to || "-") + "</code>.</p>" +
+      (s.resend_key_set
+        ? '<p class="small" style="margin-bottom:12px"><strong>Status:</strong> aktif. Klik untuk memastikan email benar-benar masuk.</p>' +
+          '<div class="row"><button class="btn btn-outline" type="button" data-action="notify-test">Kirim email uji</button></div>'
+        : '<p class="small" style="margin-bottom:12px"><strong>Status:</strong> belum aktif. Secret <code>RESEND_API_KEY</code> belum diatur di Cloudflare Pages → Settings → Variables and Secrets, lalu deploy ulang.</p>') +
+      "</div>"
     );
   }
 
@@ -562,6 +732,9 @@
     else if (r === "blog") html = blogView();
     else if (r === "post-new") html = editorView(true);
     else if (r === "post-edit") html = editorView(false);
+    else if (r === "catatan") html = notesView();
+    else if (r === "dokumen") html = docsIndexView();
+    else if (r === "dokumen-view") html = docView(state.route.id);
     else if (r === "pengaturan") html = settingsView();
     else html = dashboardView();
 
@@ -610,6 +783,9 @@
       status: form.elements["status"].value,
       meta_title: form.elements["meta_title"].value.trim(),
       meta_description: form.elements["meta_description"].value.trim(),
+      published_at: form.elements["published_at"] && form.elements["published_at"].value
+        ? new Date(form.elements["published_at"].value).toISOString()
+        : "",
     };
     if (!payload.title || !payload.content) {
       toast("Judul dan konten wajib diisi.", "err");
@@ -749,6 +925,19 @@
         })
         .then(render)
         .catch(function (err) { toast(err.message, "err"); });
+    } else if (action === "notify-test") {
+      var nbtn = el;
+      nbtn.disabled = true;
+      nbtn.textContent = "Mengirim…";
+      api("/api/admin/notify-test", { method: "POST" })
+        .then(function (r) {
+          toast("Email uji terkirim ke " + (r && r.to ? r.to.join(", ") : "email admin") + ". Cek kotak masuk atau folder spam.", "ok");
+        })
+        .catch(function (err) { toast(err.message, "err"); })
+        .then(function () {
+          nbtn.disabled = false;
+          nbtn.textContent = "Kirim email uji";
+        });
     } else if (action === "cover-pick") {
       var picker = document.getElementById("f-image-file");
       if (picker) picker.click();

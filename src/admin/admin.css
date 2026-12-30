@@ -297,6 +297,28 @@ table.tbl .name { font-weight: 700; color: var(--navy-800); }
 table.tbl .sub { font-size: 12px; color: var(--muted); }
 table.tbl td.actions { white-space: nowrap; text-align: right; }
 table.tbl td.actions .btn { margin-left: 4px; }
+.note-list { margin: 0; padding-left: 20px; font-size: 14px; line-height: 1.65; color: var(--navy-800); }
+.note-list li { margin-bottom: 8px; }
+.note-list li:last-child { margin-bottom: 0; }
+.note-list li::marker { color: var(--muted); }
+.doc-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 12px; }
+.doc-card { display: flex; flex-direction: column; gap: 4px; padding: 14px; border: 1px solid var(--line); border-radius: 10px; text-decoration: none; color: var(--navy-800); background: #fff; transition: border-color .15s, box-shadow .15s; }
+.doc-card:hover { border-color: var(--navy-800); box-shadow: 0 4px 14px rgba(10, 27, 44, 0.08); }
+.doc-card strong { font-size: 14.5px; line-height: 1.35; }
+.doc-card-cat { font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); font-weight: 800; margin: 0; }
+.doc-card-meta { font-size: 12.5px; color: var(--muted); }
+.doc-badge { display: inline-block; align-self: flex-start; margin-top: 4px; font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 999px; background: #fdf0d5; color: #8a5a00; }
+.card-head h3 { margin: 0; font-size: 15px; }
+.doc-para { margin: 0 0 10px; font-size: 14px; line-height: 1.65; }
+.doc-para:last-child { margin-bottom: 0; }
+.doc-steps { margin: 0; padding-left: 20px; }
+.doc-steps li { margin-bottom: 12px; }
+.doc-steps li:last-child { margin-bottom: 0; }
+.doc-steps li strong { display: block; font-size: 13.5px; color: var(--navy-800); }
+.doc-steps li p { margin: 2px 0 0; font-size: 13.5px; line-height: 1.6; }
+.doc-callout { background: #fff8e6; border: 1px solid #f2dfae; border-radius: 10px; padding: 14px 16px; margin-bottom: 16px; font-size: 13.5px; line-height: 1.6; }
+.doc-callout strong { display: block; margin-bottom: 3px; }
+.doc-callout p { margin: 0; }
 .empty { padding: 34px 20px; text-align: center; color: var(--muted); }
 .empty strong { display: block; color: var(--navy-800); margin-bottom: 4px; }
 .prog-pill { display: inline-block; background: var(--sand-100); border-radius: 6px; padding: 2px 7px; font-size: 12px; font-weight: 600; color: var(--navy-800); white-space: nowrap; }

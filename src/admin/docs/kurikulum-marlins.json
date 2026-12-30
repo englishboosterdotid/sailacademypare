@@ -1,0 +1,77 @@
+{
+  "id": "kurikulum-marlins",
+  "title": "Kurikulum Marlins & Interview Sprint",
+  "category": "Kurikulum",
+  "meta": "2–4 minggu · Rp999.000–1.490.000",
+  "updated": "30 Desember 2026",
+  "status": "draf",
+  "summary": "Kelas singkat untuk yang ingin mengejar tes bahasa Inggris Marlins dan interview: latihan listening, reading, grammar, kosakata kapal, speaking, lalu simulasi tes.",
+  "sections": [
+    {
+      "type": "table",
+      "title": "Ringkasan",
+      "head": ["Hal", "Keterangan"],
+      "rows": [
+        ["Durasi", "2 minggu (intensif) atau 4 minggu (dengan latihan tambahan)"],
+        ["Biaya", "Rp999.000 untuk 2 minggu, Rp1.490.000 untuk 4 minggu — perlu konfirmasi pemilik"],
+        ["Lokasi", "Offline di Pare. Modul dan sertifikat fisik termasuk"],
+        ["Camp", "Belum ditetapkan untuk Marlins; konfirmasi admin sebelum pendaftaran"],
+        ["Sasaran", "Calon kru yang sudah punya dasar bahasa Inggris, atau lulusan Tahap 1 yang ingin menambah latihan tes"],
+        ["Output", "Siap mengerjakan tes bahasa Inggris bergaya Marlins dan menjawab interview dalam bahasa Inggris"]
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Tentang tes Marlins",
+      "body": [
+        "Marlins English Language Test adalah tes bahasa Inggris berbasis komputer yang dipakai banyak perusahaan kapal pesiar dan agen penempatan untuk mengukur kemampuan calon kru. Isinya biasanya mencakup listening, reading, grammar dan kosakata, dengan sesi speaking pada versi tertentu.",
+        "Format dan ambang nilai bisa berbeda tergantung perusahaan yang meminta. Karena itu kelas ini melatih kemampuan dasarnya, bukan menghafal satu bentuk soal. Sebelum peserta mendaftar tes resmi, admin membantu memastikan format yang diminta agen atau perusahaan tujuan."
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Minggu 1 — Mendengar, membaca, dan kosakata kerja",
+      "head": ["Sesi", "Isi"],
+      "rows": [
+        ["Listening", "Pengumuman di kapal, instruksi kerja, dialog tamu dan kru, pesan suara"],
+        ["Reading", "Menu, prosedur keselamatan, manual peralatan, formulir, email kerja"],
+        ["Kosakata", "Departemen, area kapal, peralatan, makanan, keluhan, dokumen perjalanan"],
+        ["Grammar", "Tenses dasar, pertanyaan, negatif, preposisi, kalimat sopan"]
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Minggu 2 — Speaking dan simulasi tes",
+      "head": ["Sesi", "Isi"],
+      "rows": [
+        ["Speaking", "Memperkenalkan diri, menjelaskan pengalaman, menjawab pertanyaan situasional"],
+        ["Strategi tes", "Manajemen waktu, membaca instruksi, menebak dengan alasan, menandai soal yang dilewati"],
+        ["Simulasi", "Tes lengkap bergaya Marlins dengan waktu terukur"],
+        ["Pembahasan", "Analisis kesalahan per bagian dan rencana latihan mandiri"]
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Tambahan untuk paket 4 minggu",
+      "head": ["Pekan", "Isi"],
+      "rows": [
+        ["Pekan 3", "Latihan intensif listening dan reading dengan materi bertingkat; memperbanyak kosakata departemen"],
+        ["Pekan 4", "Interview bahasa Inggris, simulasi kedua, dan latihan mandiri terarah"]
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Penilaian",
+      "items": [
+        "Skor simulasi tes (listening, reading, grammar, kosakata) dibandingkan skor awal.",
+        "Speaking: kelancaran, pengucapan, ketepatan jawaban.",
+        "Kehadiran minimal 85% untuk mendapat sertifikat."
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Perlu dikonfirmasi pemilik",
+      "text": "Jumlah jam per minggu dan apakah peserta Marlins mendapat camp (dan dengan tarif berapa) masih terbuka. Situs saat ini menyebut camp Marlins dihitung terpisah dan dikonfirmasi admin — kalau angkanya sudah tetap, kalimat itu bisa diganti dengan harga langsung."
+    }
+  ]
+}

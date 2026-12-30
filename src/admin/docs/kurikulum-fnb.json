@@ -1,0 +1,109 @@
+{
+  "id": "kurikulum-fnb",
+  "title": "Kurikulum Tahap 2 — Food & Beverage Service",
+  "category": "Kurikulum",
+  "meta": "6 minggu · praktik departemen · Pare",
+  "updated": "30 Desember 2026",
+  "status": "draf",
+  "summary": "Enam minggu praktik restoran dan bar: table setting, urutan layanan, menu dan minuman, buffet dan room service, sampai praktik terpadu dengan penilaian.",
+  "sections": [
+    {
+      "type": "table",
+      "title": "Ringkasan",
+      "head": ["Hal", "Keterangan"],
+      "rows": [
+        ["Durasi", "6 minggu (Senin–Jumat)"],
+        ["Jam", "Asumsi 24 jam per minggu, 144 jam total, mengikuti pola Tahap 1 — perlu konfirmasi pemilik"],
+        ["Syarat masuk", "Lulus Tahap 1 atau tes penempatan setara"],
+        ["Kuota", "Maksimal 12 peserta"],
+        ["Output", "Mampu menjalankan layanan restoran dari persiapan sampai pembayaran dengan bahasa Inggris layanan tamu"],
+        ["Sertifikat", "Sertifikat fisik Tahap 2 dengan daftar kompetensi dan nilai"]
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Pekan 1 — Orientasi F&B dan standar penampilan",
+      "head": ["Topik", "Isi"],
+      "rows": [
+        ["Struktur departemen", "Restoran, bar, buffet, room service, banqueting; peran waiter, assistant waiter, runner, bartender, supervisor"],
+        ["Alur layanan", "Dari persiapan (mise en place) sampai pembayaran dan clearing"],
+        ["Standar penampilan", "Grooming, seragam, kebersihan tangan, rambut, kuku, parfum, sikap berdiri"],
+        ["Kebersihan pangan", "Tangan, suhu, penyimpanan, kontaminasi silang; dasar HACCP"],
+        ["Bahasa", "Sapaan pembuka, memperkenalkan diri sebagai staf F&B, meminta izin"]
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Pekan 2 — Persiapan dan table setting",
+      "head": ["Topik", "Isi"],
+      "rows": [
+        ["Mise en place", "Cek meja, alat, linen, menu, dan stasiun; daftar periksa harian"],
+        ["Table setting", "Alat makan breakfast, lunch, dinner; urutan dari luar ke dalam; lipatan serbet"],
+        ["Peralatan", "Jenis gelas, sendok garpu, piring, tray; cara membawa tray dan membawa piring"],
+        ["Bahasa", "Nama peralatan, instruksi singkat ke rekan kerja, kalimat memberi arahan"]
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Pekan 3 — Layanan tamu",
+      "head": ["Topik", "Isi"],
+      "rows": [
+        ["Menyambut dan mengantar", "Greeting, memeriksa reservasi, mengantar ke meja, membuka kursi"],
+        ["Menerima pesanan", "Mencatat, mengulang pesanan, menawarkan rekomendasi, menangani alergi"],
+        ["Menyajikan", "Urutan dan arah menyajikan, clear-up, mengganti alat, refill air"],
+        ["Pembayaran", "Menyerahkan bill, menerima kartu dan tunai, mengembalikan kembalian, ucapan penutup"],
+        ["Bahasa", "Kalimat menawarkan, mengonfirmasi, meminta izin, mengucapkan terima kasih"]
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Pekan 4 — Menu dan minuman",
+      "head": ["Topik", "Isi"],
+      "rows": [
+        ["Struktur menu", "Appetizer, soup, main course, dessert, breakfast menu, set menu"],
+        ["Menjelaskan hidangan", "Bahan, cara masak, tingkat kematangan, rekomendasi, pasangan minuman"],
+        ["Minuman", "Air, kopi, teh, soft drink, mocktail, wine dan beer dasar; cara menuang dan menyajikan"],
+        ["Bahasa", "Kosakata menu, deskripsi hidangan, menjawab pertanyaan tamu soal bahan"]
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Pekan 5 — Situasi khusus dan keluhan",
+      "head": ["Topik", "Isi"],
+      "rows": [
+        ["Buffet", "Persiapan, replenishment, menjaga kebersihan, membantu tamu"],
+        ["Room service", "Menerima pesanan lewat telepon, membawa tray, menyajikan di kamar, mengambil kembali"],
+        ["Keluhan", "Mendengar, meminta maaf, mencari solusi, meneruskan ke supervisor, mencatat"],
+        ["Acara khusus", "Ulang tahun, tamu VIP, tamu dengan kebutuhan khusus, tamu vegetarian dan alergi"],
+        ["Bahasa", "Frasa penanganan keluhan, permintaan maaf, klarifikasi, eskalasi"]
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Pekan 6 — Praktik terpadu dan penilaian",
+      "head": ["Hari", "Kegiatan"],
+      "rows": [
+        ["Senin–Selasa", "Simulasi layanan penuh: menyambut, memesan, menyajikan, membayar, clearing, dengan waktu terukur"],
+        ["Rabu", "Simulasi situasi khusus: buffet, room service, keluhan tamu"],
+        ["Kamis", "Gladi dan perbaikan berdasarkan catatan tutor"],
+        ["Jumat", "Ujian praktik (layanan penuh) dan ujian tulis singkat"]
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Komponen penilaian",
+      "items": [
+        "Praktik layanan 50% — table setting, urutan layanan, kebersihan, kerja sama.",
+        "Bahasa Inggris layanan tamu 20% — kelancaran, ketepatan frasa, pengucapan.",
+        "Ujian tulis 15% — menu, peralatan, prosedur, kebersihan pangan.",
+        "Sikap kerja 15% — kehadiran, ketepatan waktu, grooming, inisiatif.",
+        "Syarat ikut ujian akhir: kehadiran minimal 85%."
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Perlu dikonfirmasi pemilik",
+      "text": "Jumlah jam per minggu, jam mulai kelas, dan apakah Tahap 2 memakai camp yang sama dengan Tahap 1 belum ditetapkan. Biaya Tahap 2 Rp4.500.000 sudah tercantum di situs, tetapi jadwal dan rincian fasilitasnya belum."
+    }
+  ]
+}

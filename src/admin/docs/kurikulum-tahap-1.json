@@ -1,0 +1,128 @@
+{
+  "id": "kurikulum-tahap-1",
+  "title": "Kurikulum Tahap 1 — Bahasa Inggris Layanan Tamu",
+  "category": "Kurikulum",
+  "meta": "4 minggu · 96 jam · offline di Pare",
+  "updated": "30 Desember 2026",
+  "status": "berlaku",
+  "summary": "Kurikulum inti SAIL: 4 minggu bahasa Inggris untuk kerja di kapal pesiar dan hotel, 96 jam, dengan pola Kampung Inggris (kelas camp pagi, dua main class, kelas camp malam) dan exam mingguan setiap Jumat.",
+  "sections": [
+    {
+      "type": "table",
+      "title": "Ringkasan",
+      "head": ["Hal", "Keterangan"],
+      "rows": [
+        ["Durasi", "4 minggu, Senin–Jumat"],
+        ["Total jam", "96 jam: 48 jam main class, 40 jam kelas camp, 8 jam exam"],
+        ["Pola harian", "Kelas camp pagi 60' → main class 1 (90') → main class 2 (90') → kelas camp malam (90')"],
+        ["Jumat", "Exam mingguan 2 jam (tes lisan dan tulis, lalu pembahasan)"],
+        ["Kuota", "Maksimal 12 peserta per angkatan"],
+        ["Syarat masuk", "Konsultasi dan tes speaking penempatan (10 menit). Tidak ada syarat nilai sekolah."],
+        ["Pengajar", "Main class: tutor SAIL. Kelas camp: tutor camp (konfirmasi pemilik)."],
+        ["Sertifikat", "Sertifikat fisik mencantumkan 96 jam, daftar materi, dan nilai akhir"]
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Tujuan pembelajaran",
+      "note": "Peserta selesai Tahap 1 bisa:",
+      "items": [
+        "Memperkenalkan diri dan menjelaskan tugasnya sebagai kru kapal atau staf hotel dalam bahasa Inggris.",
+        "Menyapa tamu, menawarkan bantuan, dan memberi arah di atas kapal atau di hotel.",
+        "Menerima pesanan makanan dan minuman, menjelaskan menu, serta mengulang pesanan untuk memastikan.",
+        "Menangani keluhan tamu dengan frasa sopan dan menawarkan solusi.",
+        "Memahami instruksi keselamatan dan pengumuman sederhana di kapal.",
+        "Menjawab pertanyaan interview awal dalam bahasa Inggris dan mengerjakan simulasi Marlins Test."
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Minggu 1 — Diri sendiri, tempat kerja, dan angka",
+      "head": ["Hari", "Main class 1 (90')", "Main class 2 (90')", "Camp pagi (60')", "Camp malam (90')"],
+      "rows": [
+        ["Senin", "Perkenalan diri untuk kerja di kapal: nama, asal, posisi, pengalaman", "Angka, tanggal, jam, harga: menyebut dan menuliskan", "Kosakata profesi dan area kapal (20 kata)", "Speaking practice: self-intro 60 detik"],
+        ["Selasa", "Departemen di kapal: housekeeping, F&B, cabin, deck", "Alfabet dan ejaan: nama, nomor kabin, nomor telepon", "Pengucapan: vokal pendek–panjang (ship/sheep)", "Simulasi: kru baru masuk kabin"],
+        ["Rabu", "Simple present untuk rutinitas kerja", "Kalimat tanya dasar: what, where, when, who", "Drill angka dan jam berpasangan", "Latihan mendengar: instruksi sederhana"],
+        ["Kamis", "Review materi dan latihan gabungan", "Speaking check: memperkenalkan diri ke supervisor", "Review kartu kosakata", "Review pekan + kuis kosakata"]
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Minggu 2 — Bertemu tamu: menyapa, menawarkan bantuan, memberi arah",
+      "head": ["Hari", "Main class 1 (90')", "Main class 2 (90')", "Camp pagi (60')", "Camp malam (90')"],
+      "rows": [
+        ["Senin", "Greeting dan offering help: Good morning, may I help you?", "Preposisi tempat: deck, lobby, cabin, muster station", "Kosakata area publik dan tanda", "Speaking practice: menyapa tamu"],
+        ["Selasa", "Question forms: Where, How, What time", "Menjelaskan fasilitas: restoran, kolam, spa, gym", "Pengucapan: /θ/ dan /ð/, akhiran -s", "Simulasi: tamu baru bertanya restoran"],
+        ["Rabu", "Modals: can, could, would untuk permintaan sopan", "Memberi arah di kapal: naik-turun deck, lift, tangga darurat", "Drill sapaan dan respons cepat", "Latihan mendengar: pengumuman kapal"],
+        ["Kamis", "Review dan latihan gabungan", "Speaking check: memberi arah dengan peta dek", "Review kartu kosakata", "Review pekan + kuis"]
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Minggu 3 — Layanan, pesanan, dan menangani keluhan",
+      "head": ["Hari", "Main class 1 (90')", "Main class 2 (90')", "Camp pagi (60')", "Camp malam (90')"],
+      "rows": [
+        ["Senin", "Taking orders: mencatat dan mengulang pesanan", "Menjelaskan menu: bahan, cara masak, rekomendasi", "Kosakata menu dan peralatan", "Speaking practice: role-play restoran"],
+        ["Selasa", "Past simple untuk menceritakan kejadian", "Handling complaints: mendengar, meminta maaf, menawarkan solusi", "Intonasi: nada sopan dan nada datar", "Simulasi: tamu komplain soal kamar"],
+        ["Rabu", "Clarifying and checking: Sorry, do you mean…?", "Telepon dan radio dasar: frasa standar", "Drill frasa permintaan maaf", "Latihan mendengar: rekaman keluhan tamu"],
+        ["Kamis", "Review dan latihan gabungan", "Speaking check: salah pesanan dan makanan terlambat", "Review kartu kosakata", "Review pekan + kuis"]
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Minggu 4 — Prosedur, keselamatan, dan penilaian akhir",
+      "head": ["Hari", "Main class 1 (90')", "Main class 2 (90')", "Camp pagi (60')", "Camp malam (90')"],
+      "rows": [
+        ["Senin", "Safety and emergency: must, must not, imperative", "Muster station, life jacket, emergency exits", "Kosakata keselamatan dan darurat", "Speaking practice: simulasi evakuasi"],
+        ["Selasa", "Frasa permintaan bantuan medis dan darurat", "Team communication: shift handover dan laporan singkat", "Drill pengucapan perintah keselamatan", "Simulasi gabungan: satu hari kerja kru"],
+        ["Rabu", "Review menyeluruh minggu 1–3", "Interview self-intro 90 detik dan pertanyaan lanjutan", "Latihan membaca papan petunjuk", "Persiapan penilaian akhir"],
+        ["Kamis", "Simulasi Marlins: listening dan reading", "Pembahasan hasil simulasi", "Review kartu kosakata", "Gladi penilaian akhir"]
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Exam mingguan",
+      "head": ["Jumat", "Bentuk", "Isi", "Tindak lanjut"],
+      "rows": [
+        ["Minggu 1–3", "Exam formatif 2 jam: tes lisan dan tulis", "Materi sepekan: kosakata, struktur kalimat, speaking task", "Pembahasan di kelas yang sama; nilai masuk catatan tutor"],
+        ["Minggu 4", "Penilaian akhir 2 jam + simulasi Marlins", "Speaking (role-play), listening, tulis, dan tugas terpadu", "Nilai akhir dan rekomendasi untuk Tahap 2"]
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Komponen penilaian",
+      "items": [
+        "Speaking 40% — kelancaran, pengucapan, ketepatan, dan penyelesaian tugas.",
+        "Listening 20% — pengumuman, instruksi, dan dialog pendek.",
+        "Tulis dan tata bahasa 20% — kosakata, struktur kalimat, dan pemahaman bacaan singkat.",
+        "Sikap kerja 20% — kehadiran, ketepatan waktu, kerja sama, dan inisiatif.",
+        "Syarat ikut penilaian akhir: kehadiran minimal 85%."
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Kriteria lulus",
+      "items": [
+        "Nilai akhir minimal 70 dari 100.",
+        "Kehadiran minimal 85% dari total pertemuan.",
+        "Menyelesaikan exam mingguan dan penilaian akhir.",
+        "Nilai di bawah 70: remedial satu kali untuk komponen yang belum lulus, atau diskusi dengan admin untuk mengulang bagian tertentu."
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Materi dan media",
+      "items": [
+        "Modul Tahap 1 (pegangan peserta dan tutor), kartu kosakata mingguan.",
+        "Rekaman audio pengumuman dan dialog, peta dek kapal, contoh menu, formulir pesanan.",
+        "Skrip role-play per minggu dan rubrik penilaian speaking.",
+        "Papan tulis, proyektor bila tersedia, ruang kelas dan area camp untuk latihan speaking."
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Camp (sudah termasuk di biaya Tahap 1)",
+      "text": "Kamar diisi 2–4 orang sesuai luas ruangan. Fasilitas: kasur, almari, bantal, kipas, listrik, wifi, dan tutor pendamping. Kelas camp pagi dan malam dipegang tutor camp. Yang belum ditetapkan: aturan jam malam, pembagian kamar per angkatan, dan aturan tamu."
+    }
+  ]
+}

@@ -9,7 +9,7 @@ module.exports = {
   category: "Karier Kapal Pesiar",
   icon: "file",
   date: "2026-11-14",
-  updated: "2026-12-12",
+  updated: "2026-12-30",
   related: ["cara-jadi-crew-kapal-pesiar", "gaji-crew-kapal-pesiar", "tips-lolos-interview-kapal-pesiar"],
   faq: [
     {
@@ -31,7 +31,7 @@ module.exports = {
   ],
   body: `Banyak pelamar sebenarnya lolos interview, tetapi gagal berangkat karena dokumennya belum siap. Padahal perusahaan kapal pesiar biasanya butuh crew dalam waktu singkat setelah seleksi.
 
-Jadi, pisahkan dokumen yang bisa diurus sekarang dari yang menunggu setelah lolos seleksi. Daftarnya ada di bawah ini.
+Jadi, pisahkan dokumen yang bisa diurus sekarang dari yang menunggu setelah lolos seleksi. Daftarnya ada di bawah ini, dan versi ringkasnya bisa dibaca atau diunduh gratis di [Checklist Dokumen Pelaut](/checklist-dokumen-pelaut/).
 
 ## Syarat personal yang dicari perusahaan
 

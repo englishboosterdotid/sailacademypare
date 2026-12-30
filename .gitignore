@@ -5,3 +5,4 @@ env.txt
 dist/
 *.log
 .workbuddy-ai/
+wrangler.prod.bak

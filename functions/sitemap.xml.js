@@ -1,4 +1,5 @@
 import { initSite } from "./_lib/render.js";
+import { LIVE_SQL } from "./_lib/schedule.js";
 
 // GET /sitemap.xml — static sitemap + published D1 posts merged in.
 export async function onRequestGet(context) {
@@ -18,7 +19,7 @@ export async function onRequestGet(context) {
 
   if (env.DB) {
     try {
-      const r = await env.DB.prepare("SELECT slug, updated_at, published_at FROM posts WHERE status = 'published'").all();
+      const r = await env.DB.prepare("SELECT slug, updated_at, published_at FROM posts WHERE " + LIVE_SQL).all();
       const existingPaths = new Set();
       for (const m of xml.matchAll(/<loc>([^<]+)<\/loc>/g)) {
         try {

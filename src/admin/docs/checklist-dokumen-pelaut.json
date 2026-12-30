@@ -1,0 +1,73 @@
+{
+  "id": "checklist-dokumen-pelaut",
+  "title": "Daftar Periksa Dokumen Pelaut",
+  "category": "Peserta",
+  "meta": "Dokumen untuk melamar kapal pesiar",
+  "updated": "30 Desember 2026",
+  "status": "berlaku",
+  "summary": "Dokumen apa saja yang perlu disiapkan calon kru, siapa yang menerbitkan, dan urutan mengurusnya. Dipakai admin saat mendampingi peserta Tahap 3.",
+  "sections": [
+    {
+      "type": "table",
+      "title": "Dokumen pribadi",
+      "head": ["Dokumen", "Untuk apa", "Diterbitkan oleh", "Catatan"],
+      "rows": [
+        ["KTP", "Identitas dasar untuk semua pendaftaran", "Dinas Kependudukan dan Pencatatan Sipil", "Pastikan nama dan tanggal lahir sama persis dengan dokumen lain"],
+        ["Kartu Keluarga", "Berkas administrasi agen dan perusahaan", "Dinas Kependudukan dan Pencatatan Sipil", "Fotokopi satu lembar, nama kepala keluarga jelas"],
+        ["Paspor", "Identitas perjalanan dan syarat utama melamar", "Kantor Imigrasi", "Masa berlaku sebaiknya masih 18–24 bulan saat melamar"],
+        ["Ijazah dan transkrip", "Bukti pendidikan terakhir", "Sekolah atau perguruan tinggi", "Legalisir bila diminta agen"],
+        ["SKCK", "Surat keterangan catatan kepolisian", "Polres setempat", "Masa berlaku terbatas, urus mendekati waktu melamar"],
+        ["Surat keterangan sehat", "Kesehatan umum", "Puskesmas atau klinik", "Beberapa agen meminta hasil laboratorium dasar"],
+        ["Foto", "Berkas lamaran dan dokumen pelaut", "Studio foto", "Siapkan latar merah dan putih, ukuran 3x4 dan 4x6, pakaian formal"]
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Dokumen pelaut",
+      "head": ["Dokumen", "Untuk apa", "Diterbitkan oleh", "Catatan"],
+      "rows": [
+        ["Buku pelaut (seaman book)", "Buku identitas pelaut, wajib untuk bekerja di kapal", "Kantor Kesyahbandaran dan Otoritas Pelabuhan (Kemenhub)", "Alur dan biaya mengikuti kantor setempat; bawa dokumen pribadi lengkap"],
+        ["Sertifikat BST/STCW", "Pelatihan keselamatan dasar pelaut", "Lembaga pelatihan yang disetujui", "Masa berlaku terbatas dan perlu diperbarui berkala"],
+        ["Sertifikat medis pelaut", "Kelayakan kesehatan untuk bekerja di kapal", "Klinik atau dokter yang ditunjuk", "Periksa daftar klinik yang diterima agen tujuan"],
+        ["Sertifikat pelatihan", "Bukti kursus bahasa dan hospitality", "SAIL Academy Pare dan lembaga terkait", "Sertifikat fisik Tahap 1, Tahap 2, Tahap 3, dan Marlins bila diambil"]
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Urutan yang disarankan",
+      "items": [
+        "1. Rapikan KTP, KK, ijazah, dan foto. Ini paling cepat dan tidak bergantung orang lain.",
+        "2. Urus paspor lebih awal; prosesnya butuh waktu dan menjadi syarat dokumen lain.",
+        "3. Urus SKCK dan surat sehat mendekati waktu melamar, karena masa berlakunya terbatas.",
+        "4. Buku pelaut dan BST/STCW diurus setelah ada kepastian agen atau perusahaan yang dituju, supaya jenis dan masa berlakunya sesuai permintaan.",
+        "5. Pemeriksaan medis pelaut dilakukan setelah ada instruksi agen.",
+        "6. Visa dan tiket diurus setelah dinyatakan diterima, biasanya dibantu agen."
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Berkas digital",
+      "items": [
+        "Scan semua dokumen dalam format PDF, warna, terbaca jelas, ukuran wajar.",
+        "Beri nama file yang seragam: NAMA_Dokumen_Tahun.pdf.",
+        "Simpan satu folder cadangan di penyimpanan awan, bukan hanya di ponsel.",
+        "CV dan surat lamaran disimpan dalam format PDF terpisah, bukan hasil scan."
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Kewaspadaan",
+      "items": [
+        "Jangan menyerahkan dokumen asli ke agen tanpa tanda terima tertulis.",
+        "Periksa legalitas agen sebelum membayar biaya apa pun; tanyakan nomor izin dan alamat kantornya.",
+        "Lembaga tidak meminta PIN, OTP, atau password. Jangan pernah mengirimkannya.",
+        "Biaya dokumen dibayar langsung ke penerbit atau agen resmi, bukan lewat perantara pribadi."
+      ]
+    },
+    {
+      "type": "callout",
+      "title": "Perlu dicek sebelum dipakai",
+      "text": "Biaya, masa berlaku, dan persyaratan tiap dokumen bisa berubah dan berbeda antar-kantor. Konfirmasi ke penerbit atau agen tujuan sebelum peserta membayar. Dokumen pelaut, medikal, dan visa tidak termasuk biaya program."
+    }
+  ]
+}

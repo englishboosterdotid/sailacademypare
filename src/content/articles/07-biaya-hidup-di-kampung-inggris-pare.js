@@ -10,7 +10,7 @@ module.exports = {
   icon: "mapPin",
   date: "2026-12-10",
   updated: "2026-12-20",
-  related: ["perhotelan", "memilih-lembaga-kursus-kapal-pesiar", "cara-jadi-crew-kapal-pesiar"],
+  related: ["bahasa-inggris-kapal-pesiar", "memilih-lembaga-kursus-kapal-pesiar", "cara-jadi-crew-kapal-pesiar"],
   faq: [
     {
       q: "Berapa biaya kost di Kampung Inggris Pare per bulan?",
@@ -18,7 +18,7 @@ module.exports = {
     },
     {
       q: "Apakah biaya hidup sudah termasuk biaya kursus?",
-      a: "Untuk program offline SAIL Academy Pare di Pare, camp, modul, dan sertifikat fisik sudah termasuk biaya program. Makan peserta individu belum termasuk, tetapi bisa ditambah bila diminta dengan biaya dan ketentuan yang dikonfirmasi tertulis. Transport dan laundry disiapkan sendiri. Bila kelas dibuka online, yang termasuk modul dan e-sertifikat, tanpa camp.",
+      a: "Untuk program offline SAIL Academy Pare di Pare, camp, modul, dan sertifikat fisik sudah termasuk biaya program. Makan peserta individu belum termasuk, tetapi bisa ditambah bila diminta dengan biaya dan ketentuan yang dikonfirmasi tertulis. Transport dan laundry disiapkan sendiri.",
     },
     {
       q: "Berapa total uang yang perlu disiapkan untuk kursus 1 bulan di Pare?",
@@ -77,7 +77,7 @@ Laundry kiloan tersedia di banyak titik dengan tarif terjangkau. Untuk pulsa dan
 
 ## Berapa total dana yang perlu disiapkan?
 
-Untuk program utama 12 minggu SAIL yang offline di Pare, camp, modul, dan sertifikat fisik sudah termasuk biaya program Rp9.990.000 yang dibayar bertahap. Siapkan anggaran makan, transport, laundry, dan kebutuhan pribadi. Makan bisa ditambah bila diminta, dengan biaya dan ketentuan yang dikonfirmasi tertulis. Jangan lupa ongkos dari kota asal ke Pare.
+Untuk program utama 12 minggu SAIL yang offline di Pare, camp, modul, dan sertifikat fisik sudah termasuk biaya program Rp10.490.000 yang dibayar bertahap. Siapkan anggaran makan, transport, laundry, dan kebutuhan pribadi. Makan bisa ditambah bila diminta, dengan biaya dan ketentuan yang dikonfirmasi tertulis. Jangan lupa ongkos dari kota asal ke Pare.
 
 Untuk melihat program yang tersedia beserta komponen biayanya, kunjungi halaman [biaya kursus](/biaya/) atau [program pelatihan](/program/).
 `,

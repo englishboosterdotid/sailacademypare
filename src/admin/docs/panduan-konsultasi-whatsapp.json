@@ -1,0 +1,76 @@
+{
+  "id": "panduan-konsultasi-whatsapp",
+  "title": "Panduan Konsultasi WhatsApp",
+  "category": "Penjualan",
+  "meta": "Skrip balasan dan alur percakapan",
+  "updated": "30 Desember 2026",
+  "status": "berlaku",
+  "summary": "Cara menjawab pertanyaan calon siswa lewat WhatsApp: urutan bertanya, kalimat yang dipakai, kalimat yang dihindari, dan kapan mengarahkan ke pendaftaran.",
+  "sections": [
+    {
+      "type": "list",
+      "title": "Lima prinsip",
+      "items": [
+        "Balas di jam kerja yang sama. Calon siswa biasanya bertanya ke beberapa lembaga sekaligus; yang menjawab lebih dulu dan lebih jelas biasanya lanjut.",
+        "Tanya dulu sebelum menjelaskan. Tiga pertanyaan cukup: pendidikan terakhir, pengalaman kerja, dan target (kapal pesiar, hotel, atau masih mencari).",
+        "Rekomendasikan satu jalur, bukan daftar semua program. Sebut alasannya dalam satu kalimat.",
+        "Jangan menjanjikan pekerjaan. Yang bisa dijanjikan hanya proses: kelas, latihan, sertifikat, pendampingan.",
+        "Selalu akhiri dengan satu langkah berikutnya yang jelas: tes speaking, cek kelayakan, atau transfer DP."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Alur percakapan",
+      "items": [
+        { "title": "1. Sapa dan terima pertanyaan", "text": "Jawab singkat, lalu tanya latar belakang. Contoh: \"Halo, terima kasih sudah menghubungi SAIL Academy Pare. Boleh tahu pendidikan terakhir dan pengalaman kerjanya? Supaya kami bisa sarankan jalur yang paling pas.\"" },
+        { "title": "2. Rekomendasikan satu jalur", "text": "Sebut nama jalur, durasi, dan alasan singkat. Contoh: \"Kalau dari nol dan belum ada pengalaman hotel, mulainya dari Tahap 1: 4 minggu bahasa Inggris layanan tamu di Pare, Rp1.990.000, camp sudah termasuk.\"" },
+        { "title": "3. Jelaskan biaya dan isi dengan percaya diri", "text": "Sebut angka, sebut yang sudah termasuk (camp, modul, sertifikat), lalu sebut cara bayarnya: DP Rp500.000, pelunasan sebelum kelas. Jangan menawarkan diskon yang tidak ada." },
+        { "title": "4. Arahkan ke tes speaking atau Cek Kelayakan", "text": "Kirim tautan https://sail.englishbooster.id/pendaftaran/ atau atur jadwal tes speaking 10 menit. Tes ini juga berfungsi memastikan peserta masuk di level yang tepat." },
+        { "title": "5. Tutup dengan satu langkah", "text": "Contoh: \"Kalau sudah cocok, DP Rp500.000 bisa ditransfer setelah tes speaking. Mau saya kirimkan jadwal tes terdekat?\"" },
+        { "title": "6. Catat di panel admin", "text": "Kalau calon siswa mengisi formulir atau memberi data, pastikan tercatat di menu Pendaftaran dan statusnya diperbarui: baru, dihubungi, selesai." }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Balasan siap pakai",
+      "head": ["Pertanyaan", "Balasan"],
+      "rows": [
+        ["Berapa biayanya?", "Tahap 1 Rp1.990.000 untuk 4 minggu di Pare, camp sudah termasuk (kamar di asrama camp, kelas camp pagi dan malam). Pembayaran dua tahap: DP Rp500.000 setelah tes speaking, pelunasan Rp1.490.000 sebelum kelas mulai."],
+        ["Camp-nya dapat apa saja?", "Kamar diisi 2–4 orang sesuai luas, sudah ada kasur, almari, bantal, kipas, listrik, dan wifi, dengan tutor pendamping. Kamu juga ikut kelas camp pagi dan malam. Jadi tidak perlu cari kos sendiri."],
+        ["Kapan kelas mulai?", "Angkatan baru dibuka tiap bulan, maksimal 12 peserta. Jadwal terdekat kami kabari lewat WhatsApp setelah kamu isi Cek Kelayakan atau kirim nama dan nomor."],
+        ["Ada kelas online?", "Belum. Semua kelas berjalan offline di Pare, karena 40 dari 96 jam Tahap 1 ada di kelas camp pagi dan malam."],
+        ["Sertifikatnya seperti apa?", "Sertifikat fisik, mencantumkan 96 jam pelatihan, daftar materi, dan nilai. Diberikan setelah kamu menyelesaikan penilaian dengan kehadiran minimal 85%."],
+        ["Apakah setelah ini dijamin kerja di kapal?", "Tidak ada lembaga yang bisa menjamin itu, karena keputusan penerimaan ada di perusahaan kapal dan agen. Yang kami siapkan: bahasa Inggris layanan tamu, latihan interview, simulasi Marlins, dan perbaikan CV supaya kamu masuk seleksi dengan siap."],
+        ["OJT-nya bagaimana?", "OJT berjalan di hotel mitra setelah Tahap 3 selesai, 3–6 bulan. Ini bagian dari program 12 minggu, bukan program terpisah."],
+        ["Apakah lembaganya berizin?", "SAIL Academy Pare adalah unit program LKP English Booster dengan izin operasional Dinas Pendidikan No. 421.9/7987/418.20/2024. Salinan izin bisa kami kirim sebelum kamu membayar."],
+        ["Syarat umur dan pendidikan?", "Tidak ada syarat nilai sekolah. Kami tanya usia, pendidikan terakhir, dan kesiapan waktu, lalu tes speaking 10 menit untuk menentukan level. Seleksi berikutnya mengikuti syarat perusahaan kapal."],
+        ["Bisa dicicil?", "Tahap 1 dua tahap: DP Rp500.000 dan pelunasan Rp1.490.000 sebelum kelas mulai. Untuk program 12 minggu, pembayaran mengikuti tahap yang sedang berjalan."],
+        ["Kalau batal, uangnya kembali?", "DP kembali penuh bila kelas dibatalkan lembaga atau jadwal yang dijanjikan tidak tersedia. Ketentuan pembatalan dari pihak peserta ada di halaman Syarat & Ketentuan."],
+        ["Bedanya dengan lembaga lain?", "Di Pare, tahap pertama kami 4 minggu dengan camp sudah termasuk, total 96 jam, dan biaya program 12 minggu Rp10.490.000 dibayar per tahap. Kami tidak menjual janji berangkat, hanya proses yang bisa kamu jalani."],
+        ["Masih ragu, nanti dulu ya.", "Baik, tidak masalah. Kalau nanti mau dihitung, cukup kirim pendidikan terakhir dan target kerjamu. Saya kirimkan rincian biaya dan jadwal angkatan terdekat."]
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Kalimat yang tidak boleh dipakai",
+      "items": [
+        "\"Dijamin berangkat\" atau \"dijamin kerja di kapal\".",
+        "\"Pasti diterima\", \"kapal bagus\", \"gaji besar\".",
+        "\"Izinnya sedang diurus\" atau \"program hospitality masih diajukan\" — cukup sebut nomor izin yang berlaku.",
+        "\"Daftar tunggu\" atau \"belum bisa didaftarkan\" — yang bisa didaftarkan sekarang Tahap 1, arahkan ke situ.",
+        "\"Harganya bisa nego\" tanpa persetujuan pemilik.",
+        "\"Visa dan dokumen semua termasuk\" — dokumen pelaut, medikal, dan visa tidak termasuk biaya program."
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Tindak lanjut",
+      "items": [
+        "H+1 setelah pertanyaan terakhir, kalau belum dijawab: kirim satu pertanyaan ringan, bukan diskon.",
+        "H+3: kirim info jadwal angkatan terdekat dan sisa kuota.",
+        "H+7: tawarkan tes speaking sebagai langkah kecil tanpa biaya.",
+        "Jangan menghubungi lebih dari tiga kali tanpa balasan. Catat di panel admin agar tidak dobel."
+      ]
+    }
+  ]
+}

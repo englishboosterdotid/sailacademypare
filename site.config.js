@@ -17,13 +17,16 @@ module.exports = {
   organizerNote: "SAIL Academy Pare adalah unit program LKP English Booster.",
   parentName: "English Booster Pare",
   parentUrl: "https://kampunginggrisbooster.com",
-  descriptor: "Sekolah Hospitality & Kapal Pesiar",
+  descriptor: "Program Pelatihan Hospitality & Kapal Pesiar",
   expansion: "School of Accommodation, Interview, and Language",
-  tagline: "Siap Interview Kapal Pesiar",
+  tagline: "12 Minggu, Bukan 12 Bulan",
   locale: "id_ID",
   language: "id",
+  // Kunci IndexNow (Bing, Yandex, Seznam, Naver). Build menulis file
+  // /<kunci>.txt berisi kunci ini; dipakai saat mengirim URL ke IndexNow.
+  indexNowKey: "b6dae09c3cbfd2b7c32d4659d01c181b",
   description:
-    "SAIL Academy Pare, Sekolah Hospitality & Kapal Pesiar di Kampung Inggris Pare. Program 12 minggu F&B Service atau Housekeeping, maks. 12 peserta, dengan praktik departemen dan mock interview.",
+    "SAIL Academy Pare, program pelatihan hospitality & kapal pesiar di Kampung Inggris Pare. Program Kru Kapal Pesiar 12 minggu: 4 minggu bahasa Inggris, 6 minggu praktik departemen, 2 minggu interview, lalu OJT hotel. Tahap 1 berjalan 4 minggu di Pare dengan camp.",
 
   contact: {
     // [GANTI] Nomor WhatsApp format internasional tanpa + atau spasi, contoh: 6281234567890
@@ -92,22 +95,36 @@ module.exports = {
   // Sesuaikan dengan kondisi nyata (fasilitas, metode, siapa pengajarnya).
   highlights: [
     { icon: "users", title: "Maksimal 12 peserta", text: "Kelas kecil agar setiap peserta dapat giliran praktik dan umpan balik saat mock interview." },
-    { icon: "target", title: "Dua jalur yang jelas", text: "Peserta memilih satu jalur sejak awal: F&B Service atau Housekeeping." },
+    { icon: "target", title: "Empat tahap yang berurutan", text: "Bahasa Inggris dulu, lalu praktik F&B Service atau Housekeeping, lalu interview dan dokumen, lalu OJT hotel." },
     { icon: "message", title: "Latihan dan penilaian", text: "Praktik departemen, percakapan layanan tanpa membaca teks, simulasi Marlins, dan mock interview." },
-    { icon: "wallet", title: "Biaya dirinci di awal", text: "Biaya program offline Rp9.990.000, dibayar bertahap, termasuk camp, modul, dan sertifikat fisik. Makan bisa ditambah bila diminta; dokumen, medikal, dan visa belum termasuk." },
+    { icon: "wallet", title: "Biaya dirinci di awal", text: "Tahap 1 Rp1.990.000, camp 4 minggu sudah termasuk, dibayar dua tahap. Modul dan sertifikat fisik juga sudah termasuk. Total program 12 minggu Rp10.490.000, dibayar per tahap." },
   ],
 
   // [OPSIONAL] Nomor izin / NIB lembaga (opsional, ditampilkan di halaman Tentang & footer)
   // Jika sudah ada, isi dan bagian ini akan tampil sebagai bukti legalitas.
   permit: {
-    label: "Izin operasional LKP English Booster (Bahasa Inggris; penambahan program hospitality dalam proses pengajuan)",
+    label: "Izin operasional LKP English Booster — Kursus dan Pelatihan Bahasa Inggris",
     number: "421.9/7987/418.20/2024",
+    issued: "30 Desember 2024",
+    validUntil: "29 Desember 2027",
+    // Ditulis apa adanya: izin yang ada hanya untuk Bahasa Inggris.
+    scopeNote:
+      "Cakupan izin saat ini adalah Kursus dan Pelatihan Bahasa Inggris. Program hospitality dan kapal pesiar belum tercakup dalam izin ini.",
   },
 
   // [GANTI] Testimoni alumni asli. Kosongkan array jika belum ada.
-  // Contoh format:
-  // { name: "Nama Alumni", program: "Kelas Kapal Pesiar", role: "Cabin Steward, Cruise Line", quote: "..." }
-  testimonials: [],
+  // Tulis apa adanya: program yang diikuti harus sesuai kenyataan.
+  // Field opsional: images (array, tampil berdampingan sebagai sebelum/sesudah).
+  testimonials: [
+    {
+      name: "Rian",
+      role: "Kru kapal pesiar",
+      program: "Kelas Bahasa Inggris English Booster",
+      caption:
+        "Belajar bahasa Inggris di English Booster, sekarang sudah diterima kerja di kapal pesiar dan melanglang buana ke luar negeri.",
+      images: ["/assets/testimoni-rian-sebelum.webp", "/assets/testimoni-rian-sesudah.webp"],
+    },
+  ],
 
   // [GANTI] Angka faktual lembaga (jumlah alumni, hiring partner, dll).
   // Hanya isi jika benar-benar bisa dipertanggungjawabkan. Yang kosong tidak ditampilkan.
