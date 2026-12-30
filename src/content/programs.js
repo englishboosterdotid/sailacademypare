@@ -387,8 +387,8 @@ const programs = [
       }
     ],
     "related": [
+      "housekeeping-kapal-pesiar",
       "posisi-di-kapal-pesiar",
-      "prospek-kerja-perhotelan",
       "tips-lolos-interview-kapal-pesiar"
     ],
     "teaches": [

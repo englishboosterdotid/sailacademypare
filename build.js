@@ -26,7 +26,7 @@ programs.forEach((p, i) => {
   p.priceFrom = priceMin(p.slug);
 });
 
-const TODAY = "2026-12-25";
+const TODAY = "2026-12-30";
 
 /* ------------------------------ fs helpers ------------------------------ */
 function rmrf(dir) {
@@ -1411,8 +1411,8 @@ function sqlEscape(s) {
 function buildSeedSql() {
   const rows = articles.map((a) => {
     const norm = normalizePost(a);
-    return `INSERT OR IGNORE INTO posts (slug, title, excerpt, content, category, status, meta_title, meta_description, published_at, created_at, updated_at)
-VALUES ('${sqlEscape(a.slug)}', '${sqlEscape(a.title)}', '${sqlEscape(a.excerpt)}', '${sqlEscape(a.body)}', '${sqlEscape(a.category)}', 'published', '${sqlEscape(norm.metaTitle)}', '${sqlEscape(norm.metaDescription)}', '${sqlEscape(a.date)}T08:00:00.000Z', '${sqlEscape(a.date)}T08:00:00.000Z', '${sqlEscape((a.updated || a.date) + "T08:00:00.000Z")}');`;
+    return `INSERT OR IGNORE INTO posts (slug, title, excerpt, content, category, icon, image, faq, status, meta_title, meta_description, published_at, created_at, updated_at)
+VALUES ('${sqlEscape(a.slug)}', '${sqlEscape(a.title)}', '${sqlEscape(a.excerpt)}', '${sqlEscape(a.body)}', '${sqlEscape(a.category)}', '${sqlEscape(a.icon || "")}', '${sqlEscape(a.image || "")}', '${sqlEscape(JSON.stringify(a.faq || []))}', 'published', '${sqlEscape(norm.metaTitle)}', '${sqlEscape(norm.metaDescription)}', '${sqlEscape(a.date)}T08:00:00.000Z', '${sqlEscape(a.date)}T08:00:00.000Z', '${sqlEscape((a.updated || a.date) + "T08:00:00.000Z")}');`;
   });
   return `-- Seed 8 artikel bawaan ke tabel posts (opsional, aman dijalankan berulang).
 -- Jalankan: wrangler d1 execute sail-academy-db --remote --file=./seed.sql

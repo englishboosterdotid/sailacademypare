@@ -3,18 +3,18 @@ module.exports = {
   title: "Daftar Posisi di Kapal Pesiar dan Tugasnya (Lengkap)",
   metaTitle: "Daftar Posisi di Kapal Pesiar & Tugasnya untuk Pemula",
   metaDescription:
-    "Kenali departemen dan posisi di kapal pesiar: housekeeping, waiter, bartender, cook, guest services, laundry, entertainment. Lengkap dengan tugas dan jalur masuknya.",
+    "Kenali departemen dan posisi di kapal pesiar: housekeeping, waiter, bartender, cook, guest services, laundry, entertainment, plus jalur masuknya.",
   excerpt:
     "Panduan memilih posisi di kapal pesiar: daftar departemen, posisi entry-level, tugas harian, dan cara menentukan posisi yang cocok dengan latar belakangmu.",
   category: "Karier Kapal Pesiar",
   icon: "briefcase",
   date: "2026-11-26",
-  updated: "2026-12-08",
-  related: ["cara-jadi-crew-kapal-pesiar", "gaji-crew-kapal-pesiar", "tips-lolos-interview-kapal-pesiar"],
+  updated: "2026-12-30",
+  related: ["housekeeping-kapal-pesiar", "fb-service-kapal-pesiar", "cara-jadi-crew-kapal-pesiar"],
   faq: [
     {
       q: "Posisi apa yang paling mudah dimasuki pemula di kapal pesiar?",
-      a: "Posisi entry-level di departemen hotel: housekeeping utility, galley utility, laundry attendant, assistant steward, dan assistant waiter. Posisi ini biasanya menerima kandidat tanpa pengalaman asalkan sehat, komunikatif, dan mau bekerja keras.",
+      a: "Posisi entry-level di departemen hotel: housekeeping utility, galley utility, laundry attendant, assistant steward, dan assistant waiter. Entry-level bukan berarti tanpa pengalaman: sebagian perusahaan tetap meminta pengalaman hotel atau restoran satu sampai tiga tahun, jadi baca syarat lowongan resminya dan siapkan pengalaman atau OJT yang relevan.",
     },
     {
       q: "Apa perbedaan waiter dan assistant waiter?",
@@ -59,6 +59,8 @@ Perawat, dokter kapal, dan petugas keamanan. Membutuhkan kualifikasi profesi mas
 
 ## Posisi entry-level yang bisa dilamar pemula
 
+Entry-level artinya posisi awal di departemen, bukan otomatis tanpa pengalaman. Sebagian perusahaan menerima pemula untuk utility, tetapi posisi assistant steward dan assistant waiter sering tetap meminta pengalaman hotel atau restoran. Tabel berikut membantu memilih target, lalu syarat pastinya tetap mengikuti lowongan resmi.
+
 | Posisi | Departemen | Tugas utama | Cocok untuk |
 | --- | --- | --- | --- |
 | Housekeeping Utility | Housekeeping | Membantu kebersihan area publik, koridor, dan gudang | Pemula, teliti, bugar |
@@ -76,11 +78,11 @@ Perawat, dokter kapal, dan petugas keamanan. Membutuhkan kualifikasi profesi mas
 
 ### Cabin Steward
 
-Setiap hari membersihkan kabin tamu: merapikan tempat tidur, mengganti linen, membersihkan kamar mandi, menata amenities, dan menanggapi permintaan tamu. Standar kebersihannya tinggi dan waktunya terukur. Posisi ini cocok untuk yang teliti dan terbiasa bekerja cepat.
+Setiap hari membersihkan kabin tamu: merapikan tempat tidur, mengganti linen, membersihkan kamar mandi, menata amenities, dan menanggapi permintaan tamu. Standar kebersihannya tinggi dan waktunya terukur, sehingga posisi ini umumnya meminta pengalaman housekeeping hotel. Pemula biasanya mulai dari utility atau assistant steward. Urutan kerjanya dibahas di artikel [housekeeping di kapal pesiar](/blog/housekeeping-kapal-pesiar/).
 
 ### Waiter dan Assistant Waiter
 
-Waiter melayani tamu di area mejanya: menyambut tamu, mengambil pesanan, mengantar makanan, dan melayani sampai tamu selesai makan. Assistant waiter membantu waiter, terutama saat jam sibuk. Keduanya bekerja dalam ritme yang cepat dan harus hafal menu.
+Waiter melayani tamu di area mejanya: menyambut tamu, mengambil pesanan, mengantar makanan, dan melayani sampai tamu selesai makan. Assistant waiter membantu waiter, terutama saat jam sibuk. Keduanya bekerja dalam ritme yang cepat dan harus hafal menu. Perbedaan tugas dan cara menyiapkannya ada di artikel [F&B Service di kapal pesiar](/blog/fb-service-kapal-pesiar/).
 
 ### Bartender
 
