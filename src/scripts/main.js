@@ -115,10 +115,21 @@
   var TRACK_KEYS = ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term", "gclid", "fbclid", "ttclid"];
   function readAttr() {
     try {
-      return JSON.parse(sessionStorage.getItem(ATTR_KEY) || "null") || {};
+      var raw = localStorage.getItem(ATTR_KEY) || sessionStorage.getItem(ATTR_KEY);
+      var attr = JSON.parse(raw || "null") || {};
+      if (attr._ts && Date.now() - attr._ts > 30 * 864e5) {
+        try { localStorage.removeItem(ATTR_KEY); } catch (e) {}
+        return {};
+      }
+      return attr;
     } catch (e) {
       return {};
     }
+  }
+  function saveAttr(attr) {
+    attr._ts = Date.now();
+    try { localStorage.setItem(ATTR_KEY, JSON.stringify(attr)); } catch (e) {}
+    try { sessionStorage.setItem(ATTR_KEY, JSON.stringify(attr)); } catch (e) {}
   }
   function captureAttribution() {
     var params = new URLSearchParams(window.location.search);
@@ -135,16 +146,37 @@
     if (has) {
       attr.referrer = document.referrer || stored.referrer || "";
       attr.landing_page = window.location.pathname + window.location.search;
-      try { sessionStorage.setItem(ATTR_KEY, JSON.stringify(attr)); } catch (e) {}
+      saveAttr(attr);
       return attr;
     }
     if (stored && Object.keys(stored).length) return stored;
     attr.referrer = document.referrer || "";
     attr.landing_page = window.location.pathname + window.location.search;
-    try { sessionStorage.setItem(ATTR_KEY, JSON.stringify(attr)); } catch (e) {}
+    saveAttr(attr);
     return attr;
   }
   var attribution = captureAttribution();
+  function attrSourceLine() {
+    var parts = ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term"]
+      .filter(function (k) { return attribution[k]; })
+      .map(function (k) { return k + "=" + attribution[k]; });
+    return parts.length ? "Sumber: " + parts.join(" ") : "";
+  }
+  // Tempel asal kampanye ke semua tombol WhatsApp supaya admin tahu sumber lead WA.
+  (function decorateWa() {
+    var line = attrSourceLine();
+    if (!line) return;
+    $$('a[href*="wa.me/"]').forEach(function (link) {
+      try {
+        var url = new URL(link.href);
+        var text = url.searchParams.get("text") || "";
+        if (text.indexOf("Sumber: utm_") === -1) {
+          url.searchParams.set("text", text + (text ? "\n" : "") + line);
+          link.href = url.toString();
+        }
+      } catch (e) {}
+    });
+  })();
 
   /* ---------- Track WhatsApp clicks (pixels only fire if loaded) ---------- */
   document.addEventListener("click", function (e) {
@@ -219,7 +251,7 @@
         "Pengalaman hotel/restoran: " + values.experience,
         "Kesiapan mengikuti kelas 4 minggu di Pare: " + values.readiness,
         "Rencana mulai: " + values.start
-      ].join("\n");
+      ].concat(attrSourceLine() ? [attrSourceLine()] : []).join("\n");
       var waInput = eligibilityForm.elements["whatsapp"];
       var consentInput = eligibilityForm.elements["consent"];
       var waNumber = waInput ? waInput.value.trim() : "";
@@ -235,6 +267,7 @@
           "Program 12 minggu (3 tahap kelas)": "kapal-pesiar"
         };
         var params = new URLSearchParams(window.location.search);
+        var attrVal = function (k) { return params.get(k) || attribution[k] || ""; };
         // Simpan lead ke admin (D1 + notifikasi email) tanpa menahan WhatsApp.
         fetch("/api/registrations", {
           method: "POST",
@@ -247,16 +280,16 @@
             message: text,
             consent: true,
             attribution: {
-              utm_source: params.get("utm_source") || "",
-              utm_medium: params.get("utm_medium") || "",
-              utm_campaign: params.get("utm_campaign") || "",
-              utm_content: params.get("utm_content") || "",
-              utm_term: params.get("utm_term") || "",
-              gclid: params.get("gclid") || "",
-              fbclid: params.get("fbclid") || "",
-              ttclid: params.get("ttclid") || "",
-              referrer: document.referrer || "",
-              landing_page: window.location.pathname
+              utm_source: attrVal("utm_source"),
+              utm_medium: attrVal("utm_medium"),
+              utm_campaign: attrVal("utm_campaign"),
+              utm_content: attrVal("utm_content"),
+              utm_term: attrVal("utm_term"),
+              gclid: attrVal("gclid"),
+              fbclid: attrVal("fbclid"),
+              ttclid: attrVal("ttclid"),
+              referrer: attribution.referrer || document.referrer || "",
+              landing_page: attribution.landing_page || window.location.pathname
             }
           })
         }).catch(function () {});
@@ -320,7 +353,7 @@
         "Jumlah siswa: " + values.students,
         "Paket: " + values.package,
         "Rencana tanggal: " + (values.date || "belum ditentukan")
-      ].join("\n");
+      ].concat(attrSourceLine() ? [attrSourceLine()] : []).join("\n");
       if (typeof window.sailTrack === "function") window.sailTrack("school_proposal_whatsapp", { package: values.package });
       window.open(waMessage(text), "_blank", "noopener");
     });
