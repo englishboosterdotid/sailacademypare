@@ -162,7 +162,7 @@ const programs = [
         { time: "08.45–10.15", label: "Kelas utama 1", desc: "Materi baru: kalimat layanan tamu sesuai tema minggu itu" },
         { time: "10.30–12.00", label: "Kelas utama 2", desc: "Latihan berpasangan, role-play, dan koreksi pengucapan" },
         { time: "19.30–21.00", label: "Kelas camp malam", desc: "Speaking practice, simulasi situasi tamu, dan review hari itu" },
-        { time: "Jumat 08.00–10.00", label: "Exam mingguan", desc: "Tes lisan dan tulis materi sepekan, lalu pembahasan" },
+        { time: "Jumat 08.00–10.00", label: "Ujian mingguan", desc: "Tes lisan dan tulis materi sepekan, lalu pembahasan" },
       ],
       note: "Senin–Kamis 4 pertemuan, Jumat exam. Total 24 jam per minggu dan 96 jam untuk 4 minggu: 48 jam kelas utama, 40 jam kelas camp, 8 jam exam. Exam minggu ke-4 sekaligus penilaian akhir dan simulasi Marlins.",
     },

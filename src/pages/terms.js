@@ -118,7 +118,7 @@ function termsPage() {
         <li>Bukti refund, persetujuan, dan perhitungan disimpan pada invoice dan catatan administrasi lembaga.</li>
       </ol>
 
-      <p class="disclaimer-small">Tidak ada biaya penempatan. Penerimaan, jadwal berangkat, dan penempatan adalah keputusan perusahaan kapal pesiar dan agen resmi; program ini tidak menjanjikan diterima, kapal tertentu, gaji tertentu, atau tanggal berangkat. SAIL Academy Pare adalah unit program LKP English Booster; izin operasional Kursus dan Pelatihan Bahasa Inggris No. 421.9/7987/418.20/2024, penambahan program hospitality dalam proses pengajuan.</p>
+      <p class="disclaimer-small">Tidak ada biaya penempatan. Penerimaan, jadwal berangkat, dan penempatan adalah keputusan perusahaan kapal pesiar dan agen resmi; program ini tidak menjanjikan diterima, kapal tertentu, gaji tertentu, atau tanggal berangkat. SAIL Academy Pare adalah unit program LKP English Booster; izin operasional Kursus dan Pelatihan Bahasa Inggris No. 421.9/7987/418.20/2024, program hospitality dan kapal pesiar belum tercakup dalam izin tersebut.</p>
     </div>
   </div>
 </section>

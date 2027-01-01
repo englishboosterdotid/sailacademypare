@@ -232,7 +232,7 @@ ${chrome.ctaBand({
   return chrome.layout({
     title: "SAIL Academy Pare — Pelatihan Hospitality & Kapal Pesiar",
     description:
-      "Program Kru Kapal Pesiar 12 minggu di Pare: 4 minggu bahasa Inggris, 6 minggu F&B atau Housekeeping, 2 minggu interview dan dokumen. Tahap 1 sudah dibuka.",
+      "Program Kru Kapal Pesiar 12 minggu di Pare: bahasa Inggris, F&B atau Housekeeping, interview dan dokumen. Mulai dari Tahap 1, cek kelayakan dulu.",
     path: "/",
     active: "home",
     jsonLd: [schema.organization(), schema.website(), schema.faqPage(homeFaq)],

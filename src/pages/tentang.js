@@ -36,7 +36,7 @@ function tentangPage() {
       <p>SAIL adalah singkatan dari <strong>School of Accommodation, Interview, and Language</strong>. Program utamanya berlangsung 12 minggu, maksimal 12 peserta, dengan tiga tahap kelas: 4 minggu bahasa Inggris, 6 minggu praktik departemen, lalu 2 minggu interview dan dokumen. Setelah lulus, peserta dibantu menyiapkan lamaran OJT hotel dan lamaran kerja.</p>
       <h2>Yang bisa kamu cek sebelum membayar</h2>
       <p>Kurikulum, cara penilaian, rincian biaya, dan salinan izin lembaga bisa kamu minta sebelum membayar. Penempatan OJT mengikuti ketersediaan dan kesepakatan tertulis dengan hotel, jadi tidak dijanjikan sebagai bagian pasti program; wawancara kerja mengikuti jadwal agen penempatan.</p>
-      <p>Pendaftaran dibuka per tahap, dimulai dari Tahap 1. Angkatan baru dibuka tiap bulan; jadwal terdekat bisa ditanyakan lewat WhatsApp.</p>
+      <p>Pendaftaran dibuka per tahap, dimulai dari Tahap 1. Jadwal angkatan Tahap 1 berikutnya dikonfirmasi admin lewat WhatsApp.</p>
       <h2>Cara kami mengajar</h2>
       <p>Tahap 1 membangun bahasa Inggris layanan tamu sampai lancar tanpa membaca teks. Tahap 2 praktik departemen. Tahap 3 CV, dokumen, mock interview, dan penilaian akhir. Setelah lulus, persiapan lamaran OJT dan lamaran kerja.</p>
     </div>
