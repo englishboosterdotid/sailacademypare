@@ -148,23 +148,23 @@ const programs = [
     stage: 1,
     facts: [
       { icon: "clock", label: "Durasi", value: "4 minggu, 96 jam belajar" },
-      { icon: "calendar", label: "Jadwal", value: "Senin–Kamis 4 pertemuan, Jumat exam mingguan" },
+      { icon: "calendar", label: "Jadwal", value: "Senin–Kamis 4 pertemuan, Jumat ujian mingguan" },
       { icon: "users", label: "Kuota", value: "Maksimal 12 peserta" },
       { icon: "mapPin", label: "Lokasi", value: "Kampung Inggris, Pare, Kediri" },
       { icon: "wallet", label: "Biaya", value: "Rp1.990.000, camp sudah termasuk" },
     ],
     schedule: {
       eyebrow: "Jadwal harian",
-      title: "Pagi di camp, main class, malam di camp",
-      lead: "Pola ini yang berjalan di Kampung Inggris: kelas camp di pagi hari, main class setelahnya, lalu ditutup kelas camp lagi malam hari. Jumat dipakai untuk exam mingguan.",
+      title: "Pagi di camp, kelas utama, malam di camp",
+      lead: "Pola ini yang berjalan di Kampung Inggris: kelas camp di pagi hari, kelas utama setelahnya, lalu ditutup kelas camp lagi malam hari. Jumat dipakai untuk ujian mingguan.",
       rows: [
         { time: "07.30–08.30", label: "Kelas camp pagi", desc: "Vocabulary, pronunciation drill, dan pemanasan speaking" },
-        { time: "08.45–10.15", label: "Main class 1", desc: "Materi baru: kalimat layanan tamu sesuai tema minggu itu" },
-        { time: "10.30–12.00", label: "Main class 2", desc: "Latihan berpasangan, role-play, dan koreksi pengucapan" },
+        { time: "08.45–10.15", label: "Kelas utama 1", desc: "Materi baru: kalimat layanan tamu sesuai tema minggu itu" },
+        { time: "10.30–12.00", label: "Kelas utama 2", desc: "Latihan berpasangan, role-play, dan koreksi pengucapan" },
         { time: "19.30–21.00", label: "Kelas camp malam", desc: "Speaking practice, simulasi situasi tamu, dan review hari itu" },
         { time: "Jumat 08.00–10.00", label: "Exam mingguan", desc: "Tes lisan dan tulis materi sepekan, lalu pembahasan" },
       ],
-      note: "Senin–Kamis 4 pertemuan, Jumat exam. Total 24 jam per minggu dan 96 jam untuk 4 minggu: 48 jam main class, 40 jam kelas camp, 8 jam exam. Exam minggu ke-4 sekaligus penilaian akhir dan simulasi Marlins.",
+      note: "Senin–Kamis 4 pertemuan, Jumat exam. Total 24 jam per minggu dan 96 jam untuk 4 minggu: 48 jam kelas utama, 40 jam kelas camp, 8 jam exam. Exam minggu ke-4 sekaligus penilaian akhir dan simulasi Marlins.",
     },
     intro: [
       "Tahap 1 adalah kelas bahasa Inggris untuk orang yang targetnya bekerja di kapal pesiar atau hotel. Materinya bukan grammar umum, tetapi kalimat yang dipakai saat melayani tamu: menyapa, menjelaskan menu, memberi arah, menangani keluhan, dan menjawab pertanyaan interview.",
@@ -207,7 +207,7 @@ const programs = [
     faq: [
       {
         q: "Sehari berapa kali pertemuan?",
-        a: "Senin–Kamis empat pertemuan: kelas camp pagi 60 menit, dua main class masing-masing 90 menit, lalu kelas camp malam 90 menit. Jumat exam mingguan 2 jam. Totalnya 24 jam per minggu dan 96 jam untuk 4 minggu.",
+        a: "Senin–Kamis empat pertemuan: kelas camp pagi 60 menit, dua kelas utama masing-masing 90 menit, lalu kelas camp malam 90 menit. Jumat ujian mingguan 2 jam. Totalnya 24 jam per minggu dan 96 jam untuk 4 minggu.",
       },
       {
         q: "Apakah Tahap 1 sama dengan Program 12 Minggu?",

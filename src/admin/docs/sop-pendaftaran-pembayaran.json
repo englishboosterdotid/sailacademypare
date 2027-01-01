@@ -16,9 +16,9 @@
         ["2. Konsultasi dan rekomendasi jalur", "Admin", "Latar belakang, rekomendasi, hasil percakapan"],
         ["3. Tes speaking penempatan 10 menit", "Tutor atau admin", "Level awal, catatan singkat, jadwal yang cocok"],
         ["4. Tawaran Tahap 1 dan persetujuan", "Admin", "Tanggal angkatan, harga, isi yang sudah termasuk"],
-        ["5. DP Rp500.000", "Admin", "Tanggal bayar, bukti transfer, nomor invoice"],
+        ["5. DP Rp500.000", "Admin", "Tanggal bayar, bukti transfer, nomor tagihan pembayaran"],
         ["6. Konfirmasi kursi dan info logistik", "Admin", "Tanggal mulai, jam, alamat, barang bawaan, aturan camp"],
-        ["7. Pelunasan Rp1.490.000 sebelum kelas mulai", "Admin", "Tanggal bayar, bukti, nomor invoice"],
+        ["7. Pelunasan Rp1.490.000 sebelum kelas mulai", "Admin", "Tanggal bayar, bukti, nomor tagihan pembayaran"],
         ["8. Hari pertama dan pengenalan", "Tutor", "Kehadiran, pembagian kelas dan kamar, kontak darurat"]
       ]
     },
@@ -43,7 +43,7 @@
       "rows": [
         ["Nominal", "DP Rp500.000; pelunasan Rp1.490.000; total Rp1.990.000"],
         ["Metode", "Transfer ke rekening resmi lembaga, atau tautan pembayaran Midtrans bila tersedia"],
-        ["Bukti", "Simpan tangkapan layar atau mutasi; catat nomor invoice dan tanggal"],
+        ["Bukti", "Simpan tangkapan layar atau mutasi; catat nomor tagihan pembayaran dan tanggal"],
         ["Konfirmasi", "Kirim pesan tertulis setelah dana terverifikasi, sebut sisa pembayaran bila ada"],
         ["Keamanan", "Lembaga tidak pernah meminta PIN, OTP, atau password. Rekening resmi hanya yang tercantum di pesan konfirmasi resmi."]
       ]
@@ -67,7 +67,7 @@
         "Nama lengkap, nomor WhatsApp, email bila ada.",
         "Program yang diminati dan angkatan yang dipilih.",
         "Status: baru, dihubungi, selesai.",
-        "Tanggal DP dan pelunasan, nominal, metode, nomor invoice.",
+        "Tanggal DP dan pelunasan, nominal, metode, nomor tagihan pembayaran.",
         "Sumber datang (iklan, Instagram, rekomendasi, langsung) bila diketahui.",
         "Catatan penting: alergi, kebutuhan khusus, jadwal kedatangan."
       ]
@@ -75,7 +75,7 @@
     {
       "type": "callout",
       "title": "Perlu ditetapkan pemilik",
-      "text": "Rekening resmi dan nomor invoice belum ada format bakunya. Sebaiknya admin memakai penomoran tetap, misalnya SAIL-2027-001, supaya pencocokan pembayaran dan refund tidak bergantung pada ingatan."
+      "text": "Rekening resmi dan nomor tagihan pembayaran belum ada format bakunya. Sebaiknya admin memakai penomoran tetap, misalnya SAIL-2027-001, supaya pencocokan pembayaran dan refund tidak bergantung pada ingatan."
     }
   ]
 }

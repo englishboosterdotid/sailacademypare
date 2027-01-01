@@ -28,7 +28,7 @@ const homeFaq = [
   },
   {
     q: "Apakah lembaganya berizin?",
-    a: "SAIL Academy Pare adalah unit program LKP English Booster. Izin operasional Dinas Pendidikan No. 421.9/7987/418.20/2024 cakupannya Kursus dan Pelatihan Bahasa Inggris; program hospitality dan kapal pesiar belum tercakup dalam izin itu dan penambahannya sedang diajukan. Salinan izin bisa kamu minta lewat WhatsApp sebelum membayar.",
+    a: "SAIL Academy Pare adalah unit program LKP English Booster. Izin operasional Dinas Pendidikan No. 421.9/7987/418.20/2024 cakupannya Kursus dan Pelatihan Bahasa Inggris; program hospitality dan kapal pesiar belum tercakup dalam izin itu. Salinan izin bisa kamu minta lewat WhatsApp sebelum membayar.",
   },
   {
     q: "Apakah lulusan dijamin langsung bekerja?",

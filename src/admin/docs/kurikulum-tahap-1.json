@@ -5,7 +5,7 @@
   "meta": "4 minggu · 96 jam · offline di Pare",
   "updated": "30 Desember 2026",
   "status": "berlaku",
-  "summary": "Kurikulum inti SAIL: 4 minggu bahasa Inggris untuk kerja di kapal pesiar dan hotel, 96 jam, dengan pola Kampung Inggris (kelas camp pagi, dua main class, kelas camp malam) dan exam mingguan setiap Jumat.",
+  "summary": "Kurikulum inti SAIL: 4 minggu bahasa Inggris untuk kerja di kapal pesiar dan hotel, 96 jam, dengan pola Kampung Inggris (kelas camp pagi, dua kelas utama, kelas camp malam) dan ujian mingguan setiap Jumat.",
   "sections": [
     {
       "type": "table",
@@ -13,12 +13,12 @@
       "head": ["Hal", "Keterangan"],
       "rows": [
         ["Durasi", "4 minggu, Senin–Jumat"],
-        ["Total jam", "96 jam: 48 jam main class, 40 jam kelas camp, 8 jam exam"],
-        ["Pola harian", "Kelas camp pagi 60' → main class 1 (90') → main class 2 (90') → kelas camp malam (90')"],
+        ["Total jam", "96 jam: 48 jam kelas utama, 40 jam kelas camp, 8 jam exam"],
+        ["Pola harian", "Kelas camp pagi 60' → kelas utama 1 (90') → kelas utama 2 (90') → kelas camp malam (90')"],
         ["Jumat", "Exam mingguan 2 jam (tes lisan dan tulis, lalu pembahasan)"],
         ["Kuota", "Maksimal 12 peserta per angkatan"],
         ["Syarat masuk", "Konsultasi dan tes speaking penempatan (10 menit). Tidak ada syarat nilai sekolah."],
-        ["Pengajar", "Main class: tutor SAIL. Kelas camp: tutor camp (konfirmasi pemilik)."],
+        ["Pengajar", "Kelas utama: tutor SAIL. Kelas camp: tutor camp (konfirmasi pemilik)."],
         ["Sertifikat", "Sertifikat fisik mencantumkan 96 jam, daftar materi, dan nilai akhir"]
       ]
     },
@@ -38,7 +38,7 @@
     {
       "type": "table",
       "title": "Minggu 1 — Diri sendiri, tempat kerja, dan angka",
-      "head": ["Hari", "Main class 1 (90')", "Main class 2 (90')", "Camp pagi (60')", "Camp malam (90')"],
+      "head": ["Hari", "Kelas utama 1 (90')", "Kelas utama 2 (90')", "Camp pagi (60')", "Camp malam (90')"],
       "rows": [
         ["Senin", "Perkenalan diri untuk kerja di kapal: nama, asal, posisi, pengalaman", "Angka, tanggal, jam, harga: menyebut dan menuliskan", "Kosakata profesi dan area kapal (20 kata)", "Speaking practice: self-intro 60 detik"],
         ["Selasa", "Departemen di kapal: housekeeping, F&B, cabin, deck", "Alfabet dan ejaan: nama, nomor kabin, nomor telepon", "Pengucapan: vokal pendek–panjang (ship/sheep)", "Simulasi: kru baru masuk kabin"],
@@ -49,7 +49,7 @@
     {
       "type": "table",
       "title": "Minggu 2 — Bertemu tamu: menyapa, menawarkan bantuan, memberi arah",
-      "head": ["Hari", "Main class 1 (90')", "Main class 2 (90')", "Camp pagi (60')", "Camp malam (90')"],
+      "head": ["Hari", "Kelas utama 1 (90')", "Kelas utama 2 (90')", "Camp pagi (60')", "Camp malam (90')"],
       "rows": [
         ["Senin", "Greeting dan offering help: Good morning, may I help you?", "Preposisi tempat: deck, lobby, cabin, muster station", "Kosakata area publik dan tanda", "Speaking practice: menyapa tamu"],
         ["Selasa", "Question forms: Where, How, What time", "Menjelaskan fasilitas: restoran, kolam, spa, gym", "Pengucapan: /θ/ dan /ð/, akhiran -s", "Simulasi: tamu baru bertanya restoran"],
@@ -60,7 +60,7 @@
     {
       "type": "table",
       "title": "Minggu 3 — Layanan, pesanan, dan menangani keluhan",
-      "head": ["Hari", "Main class 1 (90')", "Main class 2 (90')", "Camp pagi (60')", "Camp malam (90')"],
+      "head": ["Hari", "Kelas utama 1 (90')", "Kelas utama 2 (90')", "Camp pagi (60')", "Camp malam (90')"],
       "rows": [
         ["Senin", "Taking orders: mencatat dan mengulang pesanan", "Menjelaskan menu: bahan, cara masak, rekomendasi", "Kosakata menu dan peralatan", "Speaking practice: role-play restoran"],
         ["Selasa", "Past simple untuk menceritakan kejadian", "Handling complaints: mendengar, meminta maaf, menawarkan solusi", "Intonasi: nada sopan dan nada datar", "Simulasi: tamu komplain soal kamar"],
@@ -71,7 +71,7 @@
     {
       "type": "table",
       "title": "Minggu 4 — Prosedur, keselamatan, dan penilaian akhir",
-      "head": ["Hari", "Main class 1 (90')", "Main class 2 (90')", "Camp pagi (60')", "Camp malam (90')"],
+      "head": ["Hari", "Kelas utama 1 (90')", "Kelas utama 2 (90')", "Camp pagi (60')", "Camp malam (90')"],
       "rows": [
         ["Senin", "Safety and emergency: must, must not, imperative", "Muster station, life jacket, emergency exits", "Kosakata keselamatan dan darurat", "Speaking practice: simulasi evakuasi"],
         ["Selasa", "Frasa permintaan bantuan medis dan darurat", "Team communication: shift handover dan laporan singkat", "Drill pengucapan perintah keselamatan", "Simulasi gabungan: satu hari kerja kru"],
@@ -105,7 +105,7 @@
       "items": [
         "Nilai akhir minimal 70 dari 100.",
         "Kehadiran minimal 85% dari total pertemuan.",
-        "Menyelesaikan exam mingguan dan penilaian akhir.",
+        "Menyelesaikan ujian mingguan dan penilaian akhir.",
         "Nilai di bawah 70: remedial satu kali untuk komponen yang belum lulus, atau diskusi dengan admin untuk mengulang bagian tertentu."
       ]
     },

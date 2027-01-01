@@ -44,6 +44,6 @@ const roadmap = [
 ];
 
 const roadmapNote =
-  "Tahap 1 berjalan sekarang. Tahap 2 dan Tahap 3 dibuka per angkatan, dan jadwalnya diumumkan lebih dulu ke peserta Tahap 1 lewat WhatsApp.";
+  "Jadwal angkatan Tahap 1 berikutnya dikonfirmasi admin lewat WhatsApp. Tahap 2 dan Tahap 3 dibuka per angkatan, dan jadwalnya diumumkan lebih dulu ke peserta Tahap 1.";
 
 module.exports = { roadmap, roadmapNote };

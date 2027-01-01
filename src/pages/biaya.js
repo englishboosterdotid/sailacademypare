@@ -63,7 +63,7 @@ const biayaFaq = [
   },
   {
     q: "Bagaimana cara mengajukan refund dan berapa lama prosesnya?",
-    a: "Ajukan tertulis lewat WhatsApp resmi SAIL 082231050400 dengan nama, program, nomor invoice, alasan, dan pilihan refund atau pindah jadwal. Keputusan dan rincian perhitungan dikirim tertulis maksimal 3 hari kerja setelah data lengkap. Refund yang disetujui diproses maksimal 7 hari kerja untuk transfer langsung dan 14 hari kerja untuk Midtrans, terhitung sejak data rekening tujuan lengkap dan keputusan final.",
+    a: "Ajukan tertulis lewat WhatsApp resmi SAIL 082231050400 dengan nama, program, nomor tagihan pembayaran, alasan, dan pilihan refund atau pindah jadwal. Keputusan dan rincian perhitungan dikirim tertulis maksimal 3 hari kerja setelah data lengkap. Refund yang disetujui diproses maksimal 7 hari kerja untuk transfer langsung dan 14 hari kerja untuk Midtrans, terhitung sejak data rekening tujuan lengkap dan keputusan final.",
   },
   {
     q: "Apakah DP SAIL sama dengan DP English Booster?",
@@ -103,7 +103,7 @@ function biayaPage() {
   <div class="container narrow">
     <div class="prose">
       <h2>Tahap 1 — 4 minggu bahasa Inggris</h2>
-      <p>Bahasa Inggris Kru Kapal Pesiar, 4 minggu kelas intensif di Kampung Inggris Pare, maksimal 12 peserta per angkatan. Ini tahap pertama dari Program 12 Minggu: Senin–Kamis 4 pertemuan sehari, Jumat exam mingguan, total 96 jam.</p>
+      <p>Bahasa Inggris Kru Kapal Pesiar, 4 minggu kelas intensif di Kampung Inggris Pare, maksimal 12 peserta per angkatan. Ini tahap pertama dari Program 12 Minggu: Senin–Kamis 4 pertemuan sehari, Jumat ujian mingguan, total 96 jam.</p>
       <div class="table-wrap"><table>
         <thead><tr><th scope="col">Tahap pembayaran</th><th scope="col">Jumlah</th></tr></thead>
         <tbody>
@@ -181,7 +181,7 @@ function biayaPage() {
           <tr><th scope="row"><a href="/program/food-beverage/">Jalur F&amp;B Service</a> / <a href="/program/housekeeping/">Housekeeping</a></th><td>6 minggu</td><td>Masuk biaya program (Tahap 2)</td></tr>
         </tbody>
       </table></div>
-      <p>Camp 4 minggu di Pare sudah termasuk di harga dan tidak dijual terpisah. Kamar diisi 2–4 orang sesuai luas ruangan, sudah ada kasur, almari, bantal, kipas, listrik, dan wifi, dengan tutor pendamping. Kelas camp pagi (vocabulary dan drill) dan kelas camp malam (speaking practice) dipegang tutor camp. Main class dipegang tutor SAIL. Modul dan sertifikat fisik juga sudah termasuk.</p>
+      <p>Camp 4 minggu di Pare sudah termasuk di harga dan tidak dijual terpisah. Kamar diisi 2–4 orang sesuai luas ruangan, sudah ada kasur, almari, bantal, kipas, listrik, dan wifi, dengan tutor pendamping. Kelas camp pagi (vocabulary dan drill) dan kelas camp malam (speaking practice) dipegang tutor camp. Kelas utama dipegang tutor SAIL. Modul dan sertifikat fisik juga sudah termasuk.</p>
 
       <h2>Biaya SAIL, dan cara membandingkannya</h2>
       ${compareBlock({ heading: false })}

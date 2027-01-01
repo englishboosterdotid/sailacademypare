@@ -1,7 +1,67 @@
 -- Seed artikel ke tabel posts. Aman dijalankan berulang (INSERT OR IGNORE).
--- Berisi 11 artikel terbit dan 12 artikel terjadwal (published_at di masa depan).
+-- Berisi 12 artikel terbit dan 11 artikel terjadwal (published_at di masa depan).
 -- Artikel terjadwal otomatis tampil saat tanggalnya tiba — lihat functions/_lib/schedule.js.
 -- Jalankan: wrangler d1 execute sail-academy-db --remote --file=./seed.sql
+-- 2026-12-31: STCW, BST, SAT, dan CCM: Sertifikat Wajib Kru Kapal Pesiar
+INSERT OR IGNORE INTO posts (slug, title, excerpt, content, category, icon, image, faq, status, meta_title, meta_description, published_at, created_at, updated_at)
+VALUES ('sertifikat-stcw-bst-sat-ccm', 'STCW, BST, SAT, dan CCM: Sertifikat Wajib Kru Kapal Pesiar', 'Panduan sertifikat keselamatan kru kapal pesiar: STCW, BST, SAT, dan CCM — fungsi, biaya, masa berlaku, dan urutan mengurusnya.', 'Kalau kamu membaca lowongan kru kapal pesiar, kamu akan melihat singkatan yang sama berulang: STCW, BST, SAT, CCM. Bagi pemula, ini terdengar seperti syarat administratif yang rumit. Padahal semuanya bisa dijelaskan dalam satu halaman. Urutan mengurusnya, bersama dokumen lain, ada di [Checklist Dokumen Pelaut](/checklist-dokumen-pelaut/).
+
+## STCW: payung aturannya
+
+STCW adalah singkatan dari Standards of Training, Certification and Watchkeeping for Seafarers. Ini konvensi internasional yang mengatur standar pelatihan dan sertifikasi pelaut, termasuk kru kapal yang bekerja di bagian keselamatan dan pelayanan.
+
+Di bawah STCW ada beberapa pelatihan dasar yang wajib diikuti. Yang paling sering diminta untuk kru kapal pesiar adalah BST, SAT, dan CCM.
+
+## BST: Basic Safety Training
+
+BST adalah pelatihan keselamatan dasar yang wajib untuk semua kru. Materinya biasanya mencakup:
+
+- Teknik bertahan hidup di laut (personal survival techniques)
+- Pencegahan dan pemadaman kebakaran (fire prevention and fire fighting)
+- Pertolongan pertama dasar (elementary first aid)
+- Keselamatan pribadi dan tanggung jawab sosial (personal safety and social responsibility)
+
+Durasi pelatihan umumnya beberapa hari, dengan kombinasi teori dan praktik di kolam, ruang asap, dan area pemadam. Biaya di pasar berkisar Rp1,8–3,5 juta, tergantung kota dan penyelenggara. Sertifikat berlaku 5 tahun.
+
+## SAT: Security Awareness Training
+
+SAT atau SDSD adalah pelatihan kesadaran keamanan sesuai ISPS Code. Tujuannya agar kru memahami prosedur keamanan kapal, mengenali ancaman, dan tahu cara melapor. Biayanya sekitar Rp600 ribu–1,2 juta.
+
+## CCM: Crowd and Crisis Management
+
+CCM adalah pelatihan manajemen massa dan krisis. Materinya tentang cara mengevakuasi penumpang, mengatur alur orang di dek, dan berkomunikasi saat darurat. Pelatihan ini terutama diminta untuk posisi yang berhubungan langsung dengan penumpang. Biayanya sekitar Rp750 ribu–1,5 juta.
+
+## Urutan yang disarankan
+
+1. **Paspor** — urus lebih dulu karena butuh waktu.
+2. **BST** — setelah punya BST, kamu bisa mengurus buku pelaut.
+3. **Buku pelaut** — dokumen identitas pelaut.
+4. **SAT dan CCM** — lengkapi sebelum atau sesaat setelah lolos wawancara.
+5. **Medical check-up** — biasanya setelah ada instruksi dari agen atau perusahaan.
+
+Urutan ini bukan aturan mutlak, tetapi membantu karena banyak dokumen saling bergantung.
+
+## Apakah harus lengkap sebelum melamar?
+
+Tidak selalu. Sebagian kandidat melamar dalam kondisi BST belum selesai, lalu melengkapinya setelah lolos. Namun ada keuntungan nyata kalau dokumen sudah siap lebih awal: agen dan perusahaan biasanya butuh kru dalam waktu singkat. Kandidat yang dokumennya lengkap lebih mudah ditempatkan pada jadwal kapal terdekat.
+
+Karena itu, kalau kamu serius, siapkan paspor dan BST lebih dulu, lalu lanjutkan ke SAT, CCM, dan medical.
+
+## Jangan tertipu "sertifikat instan"
+
+- Sertifikat harus diterbitkan oleh penyelenggara yang diakui.
+- Jangan percaya sertifikat yang bisa didapat tanpa pelatihan.
+- Simpan salinan digital semua sertifikat.
+- Cek apakah agen atau perusahaan menerima sertifikat dari penyelenggara tersebut.
+
+Baca juga [rincian biaya dokumen kru kapal pesiar](/blog/biaya-asli-jadi-kru-kapal-pesiar/) dan [syarat kerja di kapal pesiar](/blog/syarat-kerja-di-kapal-pesiar/).
+
+{{cta}}
+
+## Langkah berikutnya
+
+Kalau kamu ingin menyiapkan diri sambil mengurus dokumen, [program 12 minggu SAIL Academy Pare](/program/kapal-pesiar/) memberi latihan praktik departemen, bahasa Inggris layanan tamu, dan simulasi interview. Hitung dulu total biayamu di [kalkulator biaya](/kalkulator-biaya/).
+', 'Biaya & Dokumen', 'shield', '/assets/hero-kapal-pesiar.webp', '[{"q":"Apakah BST wajib untuk semua kru kapal pesiar?","a":"Ya. Basic Safety Training mengikuti STCW dan menjadi syarat dasar bagi kru yang bekerja di kapal. Tanpa BST, buku pelaut dan proses keberangkatan biasanya terhambat."},{"q":"Berapa lama sertifikat BST berlaku?","a":"Umumnya 5 tahun, lalu harus diperpanjang atau diikuti revalidasi. Sertifikat SAT dan CCM juga memiliki masa berlaku dan ketentuan perpanjangan sendiri."},{"q":"Apakah harus punya BST sebelum melamar?","a":"Tidak selalu. Sebagian kandidat melamar dulu lalu melengkapi BST setelah lolos wawancara. Namun kandidat yang sudah punya BST dan paspor aktif biasanya lebih cepat diproses agen."},{"q":"Di mana bisa mengambil BST?","a":"Di pusat pelatihan yang diakui untuk pelatihan keselamatan pelayaran. Pastikan penyelenggara dan sertifikatnya diterima oleh agen atau perusahaan yang akan kamu lamar."}]', 'published', 'STCW, BST, SAT, CCM: Sertifikat Wajib Kru Kapal Pesiar', 'Apa itu STCW, BST, SAT, dan CCM, berapa biayanya, berapa lama berlaku, dan urutan mengurusnya sebelum melamar kerja di kapal pesiar.', '2026-12-31T08:00:00.000Z', '2026-12-31T08:00:00.000Z', '2026-12-31T08:00:00.000Z');
 -- 2026-12-30: Housekeeping di Kapal Pesiar: Tugas Cabin Steward dan Cara Menyiapkan Diri
 INSERT OR IGNORE INTO posts (slug, title, excerpt, content, category, icon, image, faq, status, meta_title, meta_description, published_at, created_at, updated_at)
 VALUES ('housekeeping-kapal-pesiar', 'Housekeeping di Kapal Pesiar: Tugas Cabin Steward dan Cara Menyiapkan Diri', 'Panduan housekeeping kapal pesiar: beda cabin steward, assistant steward, dan utility, urutan kerja membersihkan kabin, frasa layanan tamu, dan checklist persiapan dari nol.', 'Housekeeping sering dianggap jalur paling mudah masuk kapal pesiar karena pekerjaannya terlihat familiar: membersihkan kamar dan merapikan tempat tidur. Kenyataannya, standar kabin kapal pesiar jauh lebih rinci daripada bersih-bersih biasa. Ada urutan kerja yang tetap, waktu yang terukur, aturan privasi tamu, dan bahasa Inggris layanan yang dipakai setiap hari.
@@ -887,66 +947,6 @@ Modus penipuan yang paling umum adalah meminta biaya besar di muka untuk "kursus
 
 Kalau targetmu bekerja di kapal pesiar, mulai dari bahasa Inggris, pelatihan hospitality, dan dokumen. Di [SAIL Academy Pare](/program/kapal-pesiar/), ketiganya disiapkan dalam program 12 minggu di Kampung Inggris Pare: praktik departemen, bahasa Inggris layanan tamu, dan latihan interview. Konsultasi awalnya belum berbayar, jadi kamu bisa tanya dulu apakah programnya cocok.
 ', 'Karier Kapal Pesiar', 'ship', '/assets/hero-kapal-pesiar.webp', '[{"q":"Apakah harus lulusan perhotelan untuk jadi crew kapal pesiar?","a":"Tidak wajib. Banyak crew berasal dari SMA/SMK berbagai jurusan. Yang dinilai adalah keterampilan hospitality, kemampuan berbicara bahasa Inggris dengan tamu, dan pengalaman atau pelatihan yang sesuai dengan departemen yang dilamar."},{"q":"Berapa lama proses dari melamar sampai berangkat?","a":"Rata-rata 1–6 bulan setelah lolos interview, tergantung kelengkapan dokumen (paspor, MCU, seaman book, BST), jadwal kapal, dan visa. Proses bisa lebih cepat jika dokumen sudah siap."},{"q":"Apakah bisa melamar tanpa pengalaman kerja?","a":"Bisa, untuk posisi entry-level seperti utility, assistant steward, atau assistant waiter. Pelatihan hospitality dan pengalaman magang atau kerja di kafe/restoran membantu saat seleksi."},{"q":"Apakah perlu bayar agen untuk dapat kerja di kapal pesiar?","a":"Perusahaan pelayaran resmi dan agen crewing yang sah tidak memungut biaya penempatan dari pelaut. Biaya wajar adalah untuk pelatihan dan dokumen pribadi seperti paspor, MCU, atau seaman book. Waspadai pihak yang meminta bayaran besar dengan janji ''dijamin berangkat''."}]', 'published', 'Cara Jadi Crew Kapal Pesiar: Panduan Lengkap 2026', 'Panduan cara jadi crew kapal pesiar dari nol: pilih posisi, kuasai bahasa Inggris, siapkan dokumen, CV, dan interview. Langkah praktis untuk pemula.', '2026-11-10T08:00:00.000Z', '2026-11-10T08:00:00.000Z', '2026-12-30T08:00:00.000Z');
--- 2026-12-31 (terjadwal): STCW, BST, SAT, dan CCM: Sertifikat Wajib Kru Kapal Pesiar
-INSERT OR IGNORE INTO posts (slug, title, excerpt, content, category, icon, image, faq, status, meta_title, meta_description, published_at, created_at, updated_at)
-VALUES ('sertifikat-stcw-bst-sat-ccm', 'STCW, BST, SAT, dan CCM: Sertifikat Wajib Kru Kapal Pesiar', 'Panduan sertifikat keselamatan kru kapal pesiar: STCW, BST, SAT, dan CCM — fungsi, biaya, masa berlaku, dan urutan mengurusnya.', 'Kalau kamu membaca lowongan kru kapal pesiar, kamu akan melihat singkatan yang sama berulang: STCW, BST, SAT, CCM. Bagi pemula, ini terdengar seperti syarat administratif yang rumit. Padahal semuanya bisa dijelaskan dalam satu halaman. Urutan mengurusnya, bersama dokumen lain, ada di [Checklist Dokumen Pelaut](/checklist-dokumen-pelaut/).
-
-## STCW: payung aturannya
-
-STCW adalah singkatan dari Standards of Training, Certification and Watchkeeping for Seafarers. Ini konvensi internasional yang mengatur standar pelatihan dan sertifikasi pelaut, termasuk kru kapal yang bekerja di bagian keselamatan dan pelayanan.
-
-Di bawah STCW ada beberapa pelatihan dasar yang wajib diikuti. Yang paling sering diminta untuk kru kapal pesiar adalah BST, SAT, dan CCM.
-
-## BST: Basic Safety Training
-
-BST adalah pelatihan keselamatan dasar yang wajib untuk semua kru. Materinya biasanya mencakup:
-
-- Teknik bertahan hidup di laut (personal survival techniques)
-- Pencegahan dan pemadaman kebakaran (fire prevention and fire fighting)
-- Pertolongan pertama dasar (elementary first aid)
-- Keselamatan pribadi dan tanggung jawab sosial (personal safety and social responsibility)
-
-Durasi pelatihan umumnya beberapa hari, dengan kombinasi teori dan praktik di kolam, ruang asap, dan area pemadam. Biaya di pasar berkisar Rp1,8–3,5 juta, tergantung kota dan penyelenggara. Sertifikat berlaku 5 tahun.
-
-## SAT: Security Awareness Training
-
-SAT atau SDSD adalah pelatihan kesadaran keamanan sesuai ISPS Code. Tujuannya agar kru memahami prosedur keamanan kapal, mengenali ancaman, dan tahu cara melapor. Biayanya sekitar Rp600 ribu–1,2 juta.
-
-## CCM: Crowd and Crisis Management
-
-CCM adalah pelatihan manajemen massa dan krisis. Materinya tentang cara mengevakuasi penumpang, mengatur alur orang di dek, dan berkomunikasi saat darurat. Pelatihan ini terutama diminta untuk posisi yang berhubungan langsung dengan penumpang. Biayanya sekitar Rp750 ribu–1,5 juta.
-
-## Urutan yang disarankan
-
-1. **Paspor** — urus lebih dulu karena butuh waktu.
-2. **BST** — setelah punya BST, kamu bisa mengurus buku pelaut.
-3. **Buku pelaut** — dokumen identitas pelaut.
-4. **SAT dan CCM** — lengkapi sebelum atau sesaat setelah lolos wawancara.
-5. **Medical check-up** — biasanya setelah ada instruksi dari agen atau perusahaan.
-
-Urutan ini bukan aturan mutlak, tetapi membantu karena banyak dokumen saling bergantung.
-
-## Apakah harus lengkap sebelum melamar?
-
-Tidak selalu. Sebagian kandidat melamar dalam kondisi BST belum selesai, lalu melengkapinya setelah lolos. Namun ada keuntungan nyata kalau dokumen sudah siap lebih awal: agen dan perusahaan biasanya butuh kru dalam waktu singkat. Kandidat yang dokumennya lengkap lebih mudah ditempatkan pada jadwal kapal terdekat.
-
-Karena itu, kalau kamu serius, siapkan paspor dan BST lebih dulu, lalu lanjutkan ke SAT, CCM, dan medical.
-
-## Jangan tertipu "sertifikat instan"
-
-- Sertifikat harus diterbitkan oleh penyelenggara yang diakui.
-- Jangan percaya sertifikat yang bisa didapat tanpa pelatihan.
-- Simpan salinan digital semua sertifikat.
-- Cek apakah agen atau perusahaan menerima sertifikat dari penyelenggara tersebut.
-
-Baca juga [rincian biaya dokumen kru kapal pesiar](/blog/biaya-asli-jadi-kru-kapal-pesiar/) dan [syarat kerja di kapal pesiar](/blog/syarat-kerja-di-kapal-pesiar/).
-
-{{cta}}
-
-## Langkah berikutnya
-
-Kalau kamu ingin menyiapkan diri sambil mengurus dokumen, [program 12 minggu SAIL Academy Pare](/program/kapal-pesiar/) memberi latihan praktik departemen, bahasa Inggris layanan tamu, dan simulasi interview. Hitung dulu total biayamu di [kalkulator biaya](/kalkulator-biaya/).
-', 'Biaya & Dokumen', 'shield', '/assets/hero-kapal-pesiar.webp', '[{"q":"Apakah BST wajib untuk semua kru kapal pesiar?","a":"Ya. Basic Safety Training mengikuti STCW dan menjadi syarat dasar bagi kru yang bekerja di kapal. Tanpa BST, buku pelaut dan proses keberangkatan biasanya terhambat."},{"q":"Berapa lama sertifikat BST berlaku?","a":"Umumnya 5 tahun, lalu harus diperpanjang atau diikuti revalidasi. Sertifikat SAT dan CCM juga memiliki masa berlaku dan ketentuan perpanjangan sendiri."},{"q":"Apakah harus punya BST sebelum melamar?","a":"Tidak selalu. Sebagian kandidat melamar dulu lalu melengkapi BST setelah lolos wawancara. Namun kandidat yang sudah punya BST dan paspor aktif biasanya lebih cepat diproses agen."},{"q":"Di mana bisa mengambil BST?","a":"Di pusat pelatihan yang diakui untuk pelatihan keselamatan pelayaran. Pastikan penyelenggara dan sertifikatnya diterima oleh agen atau perusahaan yang akan kamu lamar."}]', 'published', 'STCW, BST, SAT, CCM: Sertifikat Wajib Kru Kapal Pesiar', 'Apa itu STCW, BST, SAT, dan CCM, berapa biayanya, berapa lama berlaku, dan urutan mengurusnya sebelum melamar kerja di kapal pesiar.', '2026-12-31T08:00:00.000Z', '2026-12-31T08:00:00.000Z', '2026-12-31T08:00:00.000Z');
 -- 2027-01-02 (terjadwal): Berapa Lama Proses dari Nol sampai On Board?
 INSERT OR IGNORE INTO posts (slug, title, excerpt, content, category, icon, image, faq, status, meta_title, meta_description, published_at, created_at, updated_at)
 VALUES ('berapa-lama-proses-sampai-on-board', 'Berapa Lama Proses dari Nol sampai On Board?', 'Dari belum bisa bahasa Inggris sampai berdiri di dek kapal: perkiraan waktu tiap tahap, dari belajar, dokumen, wawancara, sampai menunggu jadwal kapal.', 'Pertanyaan ini hampir selalu muncul setelah pertanyaan biaya: "kalau saya mulai hari ini, kapan bisa berangkat?" Jawaban jujurnya: tidak ada yang bisa menjamin tanggal. Tetapi ada urutan tahap yang bisa diperkirakan, dan itu cukup untuk membuat rencana.

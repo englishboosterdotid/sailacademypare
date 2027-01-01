@@ -109,7 +109,7 @@ function termsPage() {
 
       <h2>7. Cara mengajukan refund atau pindah jadwal</h2>
       <ol>
-        <li>Kirim nama, program, nomor invoice, alasan, dan pilihanmu (refund atau pindah jadwal) melalui WhatsApp resmi SAIL Academy Pare <a href="${chrome.waLink("Halo SAIL Academy Pare, saya ingin mengajukan refund/pindah jadwal.")}" target="_blank" rel="noopener" data-track="whatsapp" data-track-location="syarat_ketentuan">082231050400</a> pada jam layanan setiap hari 08.00–20.00 WIB. Untuk keperluan tertulis lain, email kami <a href="mailto:sailacademypare@gmail.com">sailacademypare@gmail.com</a>.</li>
+        <li>Kirim nama, program, nomor tagihan pembayaran, alasan, dan pilihanmu (refund atau pindah jadwal) melalui WhatsApp resmi SAIL Academy Pare <a href="${chrome.waLink("Halo SAIL Academy Pare, saya ingin mengajukan refund/pindah jadwal.")}" target="_blank" rel="noopener" data-track="whatsapp" data-track-location="syarat_ketentuan">082231050400</a> pada jam layanan setiap hari 08.00–20.00 WIB. Untuk keperluan tertulis lain, email kami <a href="mailto:sailacademypare@gmail.com">sailacademypare@gmail.com</a>.</li>
         <li>Admin mencatat tanggal pengajuan dan memeriksa data kehadiran, layanan yang sudah diterima, serta fasilitas yang sudah dipakai.</li>
         <li>Keputusan dan rincian perhitungan dikirim tertulis maksimal <strong>3 hari kerja</strong> setelah data lengkap.</li>
         <li>Refund yang disetujui diproses maksimal <strong>7 hari kerja</strong> untuk transfer langsung dan maksimal <strong>14 hari kerja</strong> untuk Midtrans, terhitung sejak data rekening tujuan lengkap dan keputusan final. Waktu dana masuk setelah dilepas mengikuti bank atau payment gateway.</li>
